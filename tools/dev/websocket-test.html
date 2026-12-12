@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>WebSocket测试客户端 - WebUtils</title>
+    <title>WebSockettest istemcisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="WebSocket测试客户端，在线使用，开发工具，浏览器本地运行无需上传"
+      content="WebSocketİstemciyi test edin, çevrimiçi kullanın, araçlar geliştirin, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="keywords" content="websocket test websocket测试客户端" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="websocket test websockettest istemcisi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/websocket-test" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/websocket-test" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="WebSocket测试客户端 - WebUtils" />
+    <meta property="og:title" content="WebSockettest istemcisi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="WebSocket测试客户端，在线使用，开发工具，浏览器本地运行无需上传"
+      content="WebSocketİstemciyi test edin, çevrimiçi kullanın, araçlar geliştirin, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/websocket-test" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/websocket-test" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="WebSocket测试客户端 - WebUtils" />
+    <meta name="twitter:title" content="WebSockettest istemcisi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="WebSocket测试客户端，在线使用，开发工具，浏览器本地运行无需上传"
+      content="WebSocketİstemciyi test edin, çevrimiçi kullanın, araçlar geliştirin, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "WebSocket测试客户端",
-            "item": "https://tools.realtime-ai.chat/tools/dev/websocket-test"
+            "name": "WebSockettest istemcisi",
+            "item": "https://tools.veridostu.com/tools/dev/websocket-test"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "WebSocket测试客户端 - WebUtils",
+        "name": "WebSockettest istemcisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -602,27 +602,29 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>WebSocket测试客户端</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>WebSockettest istemcisi</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </header>
 
         <div class="connection-panel">
           <div class="protocol-select">
-            <button id="wsBtn" class="active outline">WS (不安全)</button>
-            <button id="wssBtn" class="outline">WSS (安全)</button>
+            <button id="wsBtn" class="active outline">WS (güvenli değil)</button>
+            <button id="wssBtn" class="outline">WSS (güvenli)</button>
           </div>
           <div class="connection-row">
             <label style="flex: 1">
-              服务器地址
+              Sunucu adresi
               <input type="text" id="wsUrl" placeholder="localhost:8080/ws" />
             </label>
-            <button id="connectBtn">连接</button>
-            <button id="disconnectBtn" class="secondary" disabled="">断开</button>
+            <button id="connectBtn">bağlanmak</button>
+            <button id="disconnectBtn" class="secondary" disabled="">Bağlantıyı kes</button>
           </div>
           <div
             style="
@@ -634,7 +636,7 @@
           >
             <div class="status-indicator">
               <span class="status-dot" id="statusDot"></span>
-              <span id="statusText">未连接</span>
+              <span id="statusText">Bağlı değil</span>
             </div>
             <small id="connectionInfo" style="color: var(--pico-muted-color)"></small>
           </div>
@@ -644,13 +646,13 @@
           <div class="chat-panel">
             <div class="messages-container">
               <div class="messages-header">
-                <span>消息记录</span>
+                <span>Mesaj kaydı</span>
                 <button
                   id="clearMessagesBtn"
                   class="outline"
                   style="padding: 0.25rem 0.5rem; font-size: 0.8rem"
                 >
-                  清空
+                  Temizle
                 </button>
               </div>
               <div class="messages-list" id="messagesList"></div>
@@ -658,7 +660,7 @@
                 <div class="format-options">
                   <label>
                     <input type="radio" name="msgFormat" value="text" checked="" />
-                    文本
+                    metin
                   </label>
                   <label>
                     <input type="radio" name="msgFormat" value="json" />
@@ -666,19 +668,19 @@
                   </label>
                   <label>
                     <input type="checkbox" id="prettyJson" />
-                    美化JSON
+                    güzelleştirmekJSON
                   </label>
                 </div>
                 <div class="send-row">
                   <textarea
                     id="messageInput"
-                    placeholder="输入要发送的消息..."
+                    placeholder="Göndermek istediğiniz mesajı girin..."
                     disabled=""
                   ></textarea>
                   <div style="display: flex; flex-direction: column; gap: 0.5rem">
-                    <button id="sendBtn" disabled="">发送</button>
+                    <button id="sendBtn" disabled="">gönder</button>
                     <button id="saveMessageBtn" class="outline" style="padding: 0.5rem">
-                      保存
+                      kaydet
                     </button>
                   </div>
                 </div>
@@ -688,41 +690,41 @@
 
           <div class="sidebar">
             <div class="panel">
-              <h3>连接统计</h3>
+              <h3>bağlantı istatistikleri</h3>
               <div class="stats">
                 <div class="stat-item">
                   <div class="stat-value" id="sentCount">0</div>
-                  <div>已发送</div>
+                  <div>Gönderildi</div>
                 </div>
                 <div class="stat-item">
                   <div class="stat-value" id="receivedCount">0</div>
-                  <div>已接收</div>
+                  <div>Alındı</div>
                 </div>
                 <div class="stat-item">
                   <div class="stat-value" id="sentBytes">0</div>
-                  <div>发送字节</div>
+                  <div>Bayt gönder</div>
                 </div>
                 <div class="stat-item">
                   <div class="stat-value" id="receivedBytes">0</div>
-                  <div>接收字节</div>
+                  <div>Bayt al</div>
                 </div>
               </div>
             </div>
 
             <div class="panel">
-              <h3>保存的消息</h3>
+              <h3>kayıtlı mesaj</h3>
               <div class="saved-messages" id="savedMessages">
                 <p style="color: var(--pico-muted-color); font-size: 0.85rem; text-align: center">
-                  暂无保存的消息
+                  Henüz kayıtlı mesaj yok
                 </p>
               </div>
             </div>
 
             <div class="panel">
-              <h3>连接历史</h3>
+              <h3>bağlantı geçmişi</h3>
               <div id="connectionHistory">
                 <p style="color: var(--pico-muted-color); font-size: 0.85rem; text-align: center">
-                  暂无历史记录
+                  Henüz geçmiş yok
                 </p>
               </div>
             </div>

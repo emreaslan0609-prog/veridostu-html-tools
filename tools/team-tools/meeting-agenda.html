@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>会议议程生成器 - WebUtils</title>
+    <title>Toplantı gündemi oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成结构化的会议议程" />
-    <meta name="keywords" content="会议议程 会议安排 议程表 会议记录" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Yapılandırılmış toplantı gündemi oluşturun" />
+    <meta
+      name="keywords"
+      content="Toplantı gündemi Toplantı düzenlemeleri Gündem Listesi Toplantı tutanakları"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/team-tools/meeting-agenda" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/team-tools/meeting-agenda" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="会议议程生成器 - WebUtils" />
-    <meta property="og:description" content="生成结构化的会议议程" />
+    <meta property="og:title" content="Toplantı gündemi oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="Yapılandırılmış toplantı gündemi oluşturun" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/team-tools/meeting-agenda"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/team-tools/meeting-agenda" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="会议议程生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成结构化的会议议程" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Toplantı gündemi oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Yapılandırılmış toplantı gündemi oluşturun" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "团队协作",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/"
+            "name": "Ekip çalışması",
+            "item": "https://tools.veridostu.com/tools/team-tools/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "会议议程生成器",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/meeting-agenda"
+            "name": "Toplantı gündemi oluşturucu",
+            "item": "https://tools.veridostu.com/tools/team-tools/meeting-agenda"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "会议议程生成器 - WebUtils",
+        "name": "Toplantı gündemi oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -587,91 +587,113 @@
         border-color: var(--accent-color);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-          <h1>会议议程生成器</h1>
-          <p>快速创建专业的会议议程</p>
-          <button class="theme-toggle" onclick="toggleTheme()">🌓 切换主题</button>
+          <a href="../.." data-file-href="../../index.html" class="back-link">
+            ← Araç listesine dön
+          </a>
+          <h1>Toplantı gündemi oluşturucu</h1>
+          <p>Hızla profesyonel toplantı gündemleri oluşturun</p>
+          <button class="theme-toggle" onclick="toggleTheme()">🌓 temayı değiştir</button>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📋 会议基本信息</div>
+          <div class="panel-title">📋 Toplantıya ilişkin temel bilgiler</div>
           <div class="form-group">
-            <label>会议主题</label>
-            <input type="text" id="meetingTitle" placeholder="例如：Q4 产品规划会议" />
+            <label>Konferans teması</label>
+            <input
+              type="text"
+              id="meetingTitle"
+              placeholder="örneğin:Q4 ürün planlama toplantısı"
+            />
           </div>
           <div class="form-row">
             <div class="form-group">
-              <label>会议日期</label>
+              <label>toplantı tarihi</label>
               <input type="date" id="meetingDate" />
             </div>
             <div class="form-group">
-              <label>开始时间</label>
+              <label>başlangıç zamanı</label>
               <input type="time" id="meetingTime" value="14:00" />
             </div>
           </div>
           <div class="form-row">
             <div class="form-group">
-              <label>会议地点/链接</label>
-              <input type="text" id="meetingLocation" placeholder="会议室名称或在线会议链接" />
+              <label>buluşma yeri/bağlantı</label>
+              <input
+                type="text"
+                id="meetingLocation"
+                placeholder="Toplantı odası adı veya çevrimiçi toplantı bağlantısı"
+              />
             </div>
             <div class="form-group">
-              <label>主持人</label>
-              <input type="text" id="meetingHost" placeholder="主持人姓名" />
+              <label>Moderatör</label>
+              <input type="text" id="meetingHost" placeholder="Ana bilgisayar adı" />
             </div>
           </div>
           <div class="form-group">
-            <label>参会人员</label>
+            <label>Katılımcılar</label>
             <input
               type="text"
               id="meetingAttendees"
-              placeholder="用逗号分隔，例如：张三, 李四, 王五"
+              placeholder="Virgülle ayırın, örneğin: Zhang San, John Doe, Wang Wu"
             />
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">🎯 快速模板</div>
+          <div class="panel-title">🎯 hızlı şablon</div>
           <div>
-            <button class="template-btn" onclick="loadTemplate('standup')">每日站会</button>
-            <button class="template-btn" onclick="loadTemplate('sprint')">冲刺规划</button>
-            <button class="template-btn" onclick="loadTemplate('review')">评审会议</button>
-            <button class="template-btn" onclick="loadTemplate('retro')">回顾会议</button>
-            <button class="template-btn" onclick="loadTemplate('brainstorm')">头脑风暴</button>
-            <button class="template-btn" onclick="loadTemplate('oneonone')">1:1 会议</button>
-            <button class="template-btn" onclick="loadTemplate('kickoff')">项目启动</button>
+            <button class="template-btn" onclick="loadTemplate('standup')">
+              Günlük stand-up toplantısı
+            </button>
+            <button class="template-btn" onclick="loadTemplate('sprint')">sprint planlama</button>
+            <button class="template-btn" onclick="loadTemplate('review')">
+              gözden geçirme toplantısı
+            </button>
+            <button class="template-btn" onclick="loadTemplate('retro')">
+              gözden geçirme toplantısı
+            </button>
+            <button class="template-btn" onclick="loadTemplate('brainstorm')">
+              beyin fırtınası
+            </button>
+            <button class="template-btn" onclick="loadTemplate('oneonone')">1:1 toplantı</button>
+            <button class="template-btn" onclick="loadTemplate('kickoff')">Proje başlangıcı</button>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📝 议程项目</div>
+          <div class="panel-title">📝 gündem maddeleri</div>
           <div id="agendaList"></div>
           <div class="btn-group">
-            <button class="btn btn-secondary" onclick="addAgendaItem()">+ 添加议程项</button>
+            <button class="btn btn-secondary" onclick="addAgendaItem()">
+              + Gündem maddesi ekle
+            </button>
             <span class="total-time">
-              总时长:
+              toplam süre:
               <span id="totalTime">0</span>
-              分钟
+              dakika
             </span>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">👁️ 预览与导出</div>
+          <div class="panel-title">👁️ Önizleme ve dışa aktarma</div>
           <div class="tabs">
             <button class="tab active" onclick="switchTab('markdown', this)">Markdown</button>
-            <button class="tab" onclick="switchTab('text', this)">纯文本</button>
+            <button class="tab" onclick="switchTab('text', this)">düz metin</button>
             <button class="tab" onclick="switchTab('html', this)">HTML</button>
           </div>
           <div class="preview-area" id="preview"></div>
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="copyToClipboard()">📋 复制</button>
-            <button class="btn btn-secondary" onclick="downloadFile()">💾 下载</button>
-            <button class="btn btn-secondary" onclick="shareLink()">🔗 分享链接</button>
+            <button class="btn btn-primary" onclick="copyToClipboard()">📋 Kopyala</button>
+            <button class="btn btn-secondary" onclick="downloadFile()">💾 İndir</button>
+            <button class="btn btn-secondary" onclick="shareLink()">🔗 bağlantıyı paylaş</button>
           </div>
         </div>
       </div>
@@ -1008,7 +1030,7 @@
 
         var lines = [];
         lines.push("<!DOCTYPE html>");
-        lines.push('<html lang="zh-CN">');
+        lines.push('<html lang="tr">');
         lines.push("<head>");
         lines.push('<meta charset="UTF-8">');
         lines.push("<title>" + escapeHtml(info.title) + "</title>");

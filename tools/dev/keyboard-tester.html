@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>键盘测试器 - WebUtils</title>
+    <title>Klavye test aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="测试键盘按键，显示按键事件详细信息" />
-    <meta name="keywords" content="keyboard key 键盘 按键 keycode 测试" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Klavye tuşlarını test edin ve önemli etkinlik ayrıntılarını görüntüleyin"
+    />
+    <meta name="keywords" content="keyboard key klavye tuşları keycode test" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/keyboard-tester" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/keyboard-tester" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="键盘测试器 - WebUtils" />
-    <meta property="og:description" content="测试键盘按键，显示按键事件详细信息" />
+    <meta property="og:title" content="klavye test cihazı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Klavye tuşlarını test edin ve önemli etkinlik ayrıntılarını görüntüleyin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/keyboard-tester" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/keyboard-tester" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="键盘测试器 - WebUtils" />
-    <meta name="twitter:description" content="测试键盘按键，显示按键事件详细信息" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="klavye test cihazı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Klavye tuşlarını test edin ve önemli etkinlik ayrıntılarını görüntüleyin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "键盘测试器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/keyboard-tester"
+            "name": "klavye test cihazı",
+            "item": "https://tools.veridostu.com/tools/dev/keyboard-tester"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "键盘测试器 - WebUtils",
+        "name": "klavye test cihazı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -550,20 +559,24 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>⌨️ 键盘测试器</h1>
-          <p class="subtitle">按下任意键查看按键信息和键码</p>
+          <h1>Klavye test aracı</h1>
+          <p class="subtitle">
+            Tuş bilgilerini ve tuş kodlarını görüntülemek için herhangi bir tuşa basın
+          </p>
         </header>
 
         <div class="card">
           <div class="key-display">
             <div class="key-visual" id="keyVisual">?</div>
-            <div class="combo-display" id="comboDisplay">按下任意键...</div>
-            <div class="key-hint">点击此区域后按下键盘按键</div>
+            <div class="combo-display" id="comboDisplay">herhangi bir tuşa basın...</div>
+            <div class="key-hint">Bu alana tıklayın ve klavye tuşuna basın</div>
           </div>
           <div class="modifiers">
             <div class="modifier" id="modCtrl">Ctrl</div>
@@ -581,11 +594,11 @@
               <div class="info-value" id="infoCode">-</div>
             </div>
             <div class="info-item">
-              <div class="info-label">keyCode (废弃)</div>
+              <div class="info-label">keyCode (Terk edilmiş)</div>
               <div class="info-value" id="infoKeyCode">-</div>
             </div>
             <div class="info-item">
-              <div class="info-label">which (废弃)</div>
+              <div class="info-label">which (Terk edilmiş)</div>
               <div class="info-value" id="infoWhich">-</div>
             </div>
             <div class="info-item">
@@ -604,41 +617,42 @@
             class="card-title"
             style="display: flex; justify-content: space-between; align-items: center"
           >
-            <span>按键历史</span>
-            <button class="btn" onclick="clearHistory()">清空</button>
+            <span>Anahtar geçmişi</span>
+            <button class="btn" onclick="clearHistory()">Temizle</button>
           </div>
           <div class="history" id="history">
             <div style="text-align: center; padding: 20px; opacity: 0.6">
-              按下按键后将在此显示历史记录
+              Düğmeye bastıktan sonra geçmiş burada görüntülenecektir
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">说明</div>
+          <div class="card-title">Açıklama</div>
           <div class="tips">
             <p>
               <strong>key:</strong>
-              按键产生的字符值，如 "a", "Enter", "Shift"
+              Tuşa basıldığında oluşturulan karakter değeri, örneğin "a", "Enter", "Shift"
             </p>
             <p>
               <strong>code:</strong>
-              物理按键标识符，如 "KeyA", "Enter", "ShiftLeft"
+              Fiziksel anahtar tanımlayıcı, örneğin "KeyA", "Enter", "ShiftLeft"
             </p>
             <p>
               <strong>keyCode/which:</strong>
-              已废弃的数字键码，仅供参考
+              Yalnızca referans amaçlı eski sayısal tuş kodu
             </p>
             <p>
               <strong>location:</strong>
-              0=标准, 1=左侧, 2=右侧, 3=数字键盘
+              0=Standart, 1=sol taraf, 2=sağ taraf, 3=sayısal tuş takımı
             </p>
             <p>
               <strong>repeat:</strong>
-              是否为长按重复触发
+              Uzun basıldığında tekrar tekrar tetiklenip tetiklenmediği
             </p>
             <p style="margin-top: 10px; opacity: 0.8">
-              提示：某些系统快捷键（如 Ctrl+W）可能被浏览器拦截
+              İpucu: Bazı sistem kısayol tuşları (örneğin Ctrl+W)Tarayıcı tarafından engellenmiş
+              olabilir
             </p>
           </div>
         </div>

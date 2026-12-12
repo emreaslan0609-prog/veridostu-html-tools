@@ -1,37 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>汽车油耗计算器 - WebUtils</title>
+    <title>Araba yakıt tüketimi hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算汽车油耗" />
-    <meta name="keywords" content="油耗 汽车 加油 计算 汽车油耗计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Araba yakıt tüketimini hesaplayın" />
+    <meta
+      name="keywords"
+      content="yakıt tüketimi araba yakıt ikmali hesaplama araba yakıt tüketimi hesaplayıcısı"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/fuel-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/fuel-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="汽车油耗计算器 - WebUtils" />
-    <meta property="og:description" content="计算汽车油耗" />
+    <meta property="og:title" content="Araba yakıt tüketimi hesaplayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Araba yakıt tüketimini hesaplayın" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/fuel-calculator"
+      content="https://tools.veridostu.com/tools/calculator/fuel-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="汽车油耗计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算汽车油耗" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Araba yakıt tüketimi hesaplayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Araba yakıt tüketimini hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "汽车油耗计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/fuel-calculator"
+            "name": "Araba yakıt tüketimi hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/calculator/fuel-calculator"
           }
         ]
       }
@@ -72,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "汽车油耗计算器 - WebUtils",
+        "name": "Araba yakıt tüketimi hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -446,59 +449,61 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>⛽ 油耗计算器</h1>
+        <h1>Araba yakıt tüketimi hesaplayıcısı</h1>
         <div class="card">
           <div class="input-group">
-            <label for="input----------">行驶里程 (公里)</label>
+            <label for="input----------">Kilometre (kilometre)</label>
             <input
               type="number"
               id="distance"
               value="500"
               min="0"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="input-group">
-            <label for="input--------">加油量 (升)</label>
+            <label for="input--------">Yakıt ikmali miktarı (ben)</label>
             <input
               type="number"
               id="fuel"
               value="40"
               min="0"
               step="0.1"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="input-group">
-            <label for="input---------">油价 (元/升)</label>
+            <label for="input---------">petrol fiyatı (yuan/ben)</label>
             <input
               type="number"
               id="price"
               value="7.5"
               min="0"
               step="0.01"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="result">
             <div class="result-value" id="consumption">--</div>
-            <div class="result-label">百公里油耗 (L/100km)</div>
+            <div class="result-label">100 kilometre başına yakıt tüketimi (L/100km)</div>
           </div>
           <div class="stats">
             <div class="stat">
               <div class="stat-value" id="costPer100">--</div>
-              <div class="stat-label">百公里油费</div>
+              <div class="stat-label">100 kilometre başına yakıt maliyeti</div>
             </div>
             <div class="stat">
               <div class="stat-value" id="kmPerLiter">--</div>
-              <div class="stat-label">每升行驶里程</div>
+              <div class="stat-label">litre başına kilometre</div>
             </div>
           </div>
         </div>

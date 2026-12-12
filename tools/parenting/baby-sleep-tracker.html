@@ -1,40 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>宝宝睡眠记录 - WebUtils</title>
+    <title>bebek uyku kaydı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="记录宝宝睡眠时间，分析睡眠规律" />
-    <meta name="keywords" content="宝宝 睡眠 记录 育儿 baby sleep tracker parenting" />
-    <meta name="author" content="WebUtils" />
-    <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/parenting/baby-sleep-tracker"
+    <meta
+      name="description"
+      content="Bebeğin uyku süresini kaydedin ve uyku düzenini analiz edin"
     />
+    <meta name="keywords" content="bebek uyku kaydı ebeveynlik baby sleep tracker parenting" />
+    <meta name="author" content="Veridostu Araçlar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/parenting/baby-sleep-tracker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="宝宝睡眠记录 - WebUtils" />
-    <meta property="og:description" content="记录宝宝睡眠时间，分析睡眠规律" />
+    <meta property="og:title" content="bebek uyku kaydı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Bebeğin uyku süresini kaydedin ve uyku düzenini analiz edin"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/parenting/baby-sleep-tracker"
+      content="https://tools.veridostu.com/tools/parenting/baby-sleep-tracker"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="宝宝睡眠记录 - WebUtils" />
-    <meta name="twitter:description" content="记录宝宝睡眠时间，分析睡眠规律" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="bebek uyku kaydı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Bebeğin uyku süresini kaydedin ve uyku düzenini analiz edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "宝宝睡眠记录",
-            "item": "https://tools.realtime-ai.chat/tools/parenting/baby-sleep-tracker"
+            "name": "bebek uyku kaydı",
+            "item": "https://tools.veridostu.com/tools/parenting/baby-sleep-tracker"
           }
         ]
       }
@@ -75,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "宝宝睡眠记录 - WebUtils",
+        "name": "bebek uyku kaydı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -490,24 +496,28 @@
         color: var(--text-muted);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#parenting" data-file-href="../../index.html#parenting">育儿工具</a>
+          <a href="../..#parenting" data-file-href="../../index.html#parenting">
+            ebeveynlik araçları
+          </a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">睡眠记录</span>
+          <span class="breadcrumb-current">uyku kaydı</span>
         </nav>
-        <h1>👶 宝宝睡眠记录</h1>
-        <p class="subtitle">记录睡眠，建立规律</p>
+        <h1>bebek uyku kaydı</h1>
+        <p class="subtitle">Uykunuzu kaydedin ve bir rutin oluşturun</p>
         <div class="quick-log">
           <button class="quick-btn" onclick="toggleSleep()">
             <div class="btn-icon" id="statusIcon">💤</div>
-            <div class="btn-text" id="statusText">开始睡眠</div>
+            <div class="btn-text" id="statusText">Uyumaya başla</div>
           </button>
           <div class="quick-btn" style="cursor: default; background: var(--color-bg-surface)">
             <div class="btn-icon">⏱️</div>
@@ -515,19 +525,19 @@
           </div>
         </div>
         <div class="stats">
-          <div class="stats-title">📊 今日统计</div>
+          <div class="stats-title">📊 Bugünün istatistikleri</div>
           <p>
-            总睡眠时间：
-            <span class="stat-value" id="totalToday">0小时0分</span>
+            toplam uyku süresi:
+            <span class="stat-value" id="totalToday">0saat0puan</span>
           </p>
           <p>
-            睡眠次数：
+            Uyku sayısı:
             <span class="stat-value" id="countToday">0</span>
-            次
+            kez
           </p>
         </div>
         <div class="history">
-          <div class="history-title">📋 睡眠记录</div>
+          <div class="history-title">📋 uyku kaydı</div>
           <div id="historyList"></div>
         </div>
       </div>

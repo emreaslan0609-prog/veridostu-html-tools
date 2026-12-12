@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>GPA计算器 - WebUtils</title>
+    <title>GPAHesaplayıcılar | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算GPA绩点（中/美/英制）" />
-    <meta name="keywords" content="GPA 绩点 成绩 学分" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="HesaplaGPANot puanları (orta/güzellik/imparatorluk)" />
+    <meta name="keywords" content="GPA Not Puanları Notlar Kredi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/education/gpa-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/education/gpa-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="GPA计算器 - WebUtils" />
-    <meta property="og:description" content="计算GPA绩点（中/美/英制）" />
+    <meta property="og:title" content="GPAHesaplayıcılar - Veridostu Araçlar" />
+    <meta property="og:description" content="HesaplaGPANot puanları (orta/güzellik/imparatorluk)" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/education/gpa-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/education/gpa-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="GPA计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算GPA绩点（中/美/英制）" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="GPAHesaplayıcılar - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="HesaplaGPANot puanları (orta/güzellik/imparatorluk)"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "GPA计算器",
-            "item": "https://tools.realtime-ai.chat/tools/education/gpa-calculator"
+            "name": "GPAHesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/education/gpa-calculator"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "GPA计算器 - WebUtils",
+        "name": "GPAHesaplayıcılar - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -582,50 +582,52 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>🎓 GPA计算器</h1>
-        <p class="subtitle">支持中国、美国、英国多种GPA计算制度</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>GPAHesaplayıcılar</h1>
+        <p class="subtitle">Çin, ABD ve Birleşik Krallık'ı destekliyorGPAhesaplama sistemi</p>
 
         <div class="result-hero">
-          <div class="label">当前GPA</div>
+          <div class="label">akımGPA</div>
           <div class="big" id="gpaResult">0.00</div>
           <div class="stats">
             <div class="stat">
               <div class="value" id="totalCredits">0</div>
-              <div class="label">总学分</div>
+              <div class="label">Toplam kredi</div>
             </div>
             <div class="stat">
               <div class="value" id="totalCourses">0</div>
-              <div class="label">课程数</div>
+              <div class="label">Ders sayısı</div>
             </div>
             <div class="stat">
               <div class="value" id="gradeLevel">-</div>
-              <div class="label">等级评定</div>
+              <div class="label">derecelendirme</div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">选择GPA计算制度</div>
+          <div class="card-title">SeçGPAhesaplama sistemi</div>
           <div class="tabs" id="systemTabs">
-            <button class="tab active" data-system="china4">中国4.0制</button>
-            <button class="tab" data-system="china5">中国5.0制</button>
-            <button class="tab" data-system="us4">美国4.0制</button>
-            <button class="tab" data-system="uk">英国制</button>
+            <button class="tab active" data-system="china4">Çin4.0sistem</button>
+            <button class="tab" data-system="china5">Çin5.0sistem</button>
+            <button class="tab" data-system="us4">Amerika Birleşik Devletleri4.0sistem</button>
+            <button class="tab" data-system="uk">İngiltere'de yapıldı</button>
           </div>
           <div class="grade-scale" id="gradeScale"></div>
         </div>
 
         <div class="card">
           <div class="card-title">
-            <span>课程成绩</span>
+            <span>Ders Notları</span>
             <div class="btn-group">
-              <button class="btn btn-outline" onclick="clearAll()">清空</button>
-              <button class="btn btn-primary" onclick="addCourse()">+ 添加课程</button>
+              <button class="btn btn-outline" onclick="clearAll()">Temizle</button>
+              <button class="btn btn-primary" onclick="addCourse()">+ Kurs ekle</button>
             </div>
           </div>
           <div id="courseList"></div>

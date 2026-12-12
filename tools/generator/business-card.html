@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>名片生成器 - WebUtils</title>
+    <title>kartvizit oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="名片生成器，一键在线生成，生成器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="名片生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Kartvizit oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="kartvizit oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/business-card" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/business-card" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="名片生成器 - WebUtils" />
+    <meta property="og:title" content="kartvizit oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="名片生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Kartvizit oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/business-card"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/business-card" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="名片生成器 - WebUtils" />
+    <meta name="twitter:title" content="kartvizit oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="名片生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Kartvizit oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "名片生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/business-card"
+            "name": "kartvizit oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/business-card"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "名片生成器 - WebUtils",
+        "name": "kartvizit oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -564,82 +564,94 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>💼 名片生成器</h1>
-          <p>创建专业的个人或商务名片</p>
+          <h1>kartvizit oluşturucu</h1>
+          <p>Profesyonel kişisel veya kartvizitler oluşturun</p>
         </header>
 
         <div class="main-content">
           <div class="controls">
             <div class="tabs">
-              <button class="tab-btn active" data-tab="info">基本信息</button>
-              <button class="tab-btn" data-tab="style">样式设计</button>
+              <button class="tab-btn active" data-tab="info">Temel bilgiler</button>
+              <button class="tab-btn" data-tab="style">Şekillendirme</button>
             </div>
 
             <div id="info-tab" class="tab-content active">
               <div class="control-group">
-                <label>👤 姓名</label>
-                <input type="text" id="name" value="张三" placeholder="输入姓名" />
+                <label>👤 isim</label>
+                <input type="text" id="name" value="张三" placeholder="Ad girin" />
               </div>
 
               <div class="control-group">
-                <label>💼 职位</label>
-                <input type="text" id="title" value="高级软件工程师" placeholder="输入职位" />
+                <label>💼 Pozisyon</label>
+                <input type="text" id="title" value="高级软件工程师" placeholder="Konumu girin" />
               </div>
 
               <div class="control-group">
-                <label>🏢 公司</label>
+                <label>🏢 şirket</label>
                 <input
                   type="text"
                   id="company"
                   value="科技创新有限公司"
-                  placeholder="输入公司名称"
+                  placeholder="Şirket adını girin"
                 />
               </div>
 
               <div class="control-group">
-                <label>📧 邮箱</label>
+                <label>📧 E-posta</label>
                 <input
                   type="email"
                   id="email"
                   value="zhangsan@example.com"
-                  placeholder="输入邮箱"
+                  placeholder="E-postayı girin"
                 />
               </div>
 
               <div class="control-group">
-                <label>📱 电话</label>
-                <input type="tel" id="phone" value="+86 138 0000 0000" placeholder="输入电话" />
+                <label>📱 telefon</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  value="+86 138 0000 0000"
+                  placeholder="Telefon numarasını girin"
+                />
               </div>
 
               <div class="control-group">
-                <label>🌐 网站</label>
-                <input type="url" id="website" value="www.example.com" placeholder="输入网站" />
+                <label>🌐 web sitesi</label>
+                <input
+                  type="url"
+                  id="website"
+                  value="www.example.com"
+                  placeholder="Web sitesine girin"
+                />
               </div>
 
               <div class="control-group">
-                <label>📍 地址</label>
+                <label>📍 adres</label>
                 <input
                   type="text"
                   id="address"
                   value="北京市朝阳区科技园区"
-                  placeholder="输入地址"
+                  placeholder="Adresi girin"
                 />
               </div>
 
               <div class="control-group">
-                <label>🖼️ 头像/Logo</label>
+                <label>🖼️ avatar/Logo</label>
                 <input type="file" id="avatarUpload" accept="image/*" />
               </div>
             </div>
 
             <div id="style-tab" class="tab-content">
               <div class="control-group">
-                <label>📐 名片模板</label>
+                <label>📐 Kartvizit şablonu</label>
                 <div class="template-grid">
                   <div
                     class="template-btn active"
@@ -675,65 +687,67 @@
               </div>
 
               <div class="control-group">
-                <label>🎨 自定义颜色</label>
+                <label>🎨 Özel renk</label>
                 <div class="control-row">
                   <div class="color-input">
-                    <span>主色</span>
+                    <span>ana renk</span>
                     <input type="color" id="primaryColor" value="#1e3c72" />
                   </div>
                   <div class="color-input">
-                    <span>次色</span>
+                    <span>ikincil renk</span>
                     <input type="color" id="secondaryColor" value="#2a5298" />
                   </div>
                 </div>
                 <div class="control-row" style="margin-top: 0.5rem">
                   <div class="color-input">
-                    <span>文字</span>
+                    <span>metin</span>
                     <input type="color" id="textColor" value="#ffffff" />
                   </div>
                   <div class="color-input">
-                    <span>强调</span>
+                    <span>vurgulamak</span>
                     <input type="color" id="accentColor" value="#ffd700" />
                   </div>
                 </div>
               </div>
 
               <div class="control-group">
-                <label>📝 字体大小</label>
+                <label>📝 yazı tipi boyutu</label>
                 <div class="control-row">
                   <div>
-                    <small>姓名</small>
+                    <small>isim</small>
                     <input type="range" id="nameSize" min="16" max="40" value="28" />
                   </div>
                   <div>
-                    <small>职位</small>
+                    <small>Pozisyon</small>
                     <input type="range" id="titleSize" min="10" max="24" value="14" />
                   </div>
                 </div>
               </div>
 
               <div class="control-group">
-                <label>🔲 圆角</label>
+                <label>🔲 yuvarlatılmış köşeler</label>
                 <input type="range" id="borderRadius" min="0" max="20" value="8" />
               </div>
             </div>
 
             <div class="btn-group">
-              <button class="btn-primary" onclick="downloadCard('front')">📥 下载正面</button>
-              <button class="btn-primary" onclick="downloadCard('back')">📥 下载背面</button>
+              <button class="btn-primary" onclick="downloadCard('front')">
+                📥 Ön tarafı indir
+              </button>
+              <button class="btn-primary" onclick="downloadCard('back')">📥 Geri indir</button>
             </div>
           </div>
 
           <div class="preview-area">
-            <h3>预览</h3>
+            <h3>Önizleme</h3>
             <div class="canvas-container">
               <div>
                 <canvas id="canvasFront" class="card-preview" width="700" height="400"></canvas>
-                <p class="card-label">正面</p>
+                <p class="card-label">ön</p>
               </div>
               <div>
                 <canvas id="canvasBack" class="card-preview" width="700" height="400"></canvas>
-                <p class="card-label">背面</p>
+                <p class="card-label">geri</p>
               </div>
             </div>
           </div>

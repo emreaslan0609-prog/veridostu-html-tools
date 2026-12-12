@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>链接分析器 - WebUtils</title>
+    <title>bağlantı analizörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="链接分析器，在线分析，SEO 工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="link analyzer 链接分析器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="bağlantı analizörü, çevrimiçi analiz, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="link analyzer bağlantı analizörü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/seo/link-analyzer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/seo/link-analyzer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="链接分析器 - WebUtils" />
+    <meta property="og:title" content="bağlantı analizörü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="链接分析器，在线分析，SEO 工具，浏览器本地运行无需上传"
+      content="bağlantı analizörü, çevrimiçi analiz, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/seo/link-analyzer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/seo/link-analyzer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="链接分析器 - WebUtils" />
+    <meta name="twitter:title" content="bağlantı analizörü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="链接分析器，在线分析，SEO 工具，浏览器本地运行无需上传"
+      content="bağlantı analizörü, çevrimiçi analiz, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "SEO 工具",
-            "item": "https://tools.realtime-ai.chat/tools/seo/"
+            "name": "SEO Araçlar",
+            "item": "https://tools.veridostu.com/tools/seo/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "链接分析器",
-            "item": "https://tools.realtime-ai.chat/tools/seo/link-analyzer"
+            "name": "bağlantı analizörü",
+            "item": "https://tools.veridostu.com/tools/seo/link-analyzer"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "链接分析器 - WebUtils",
+        "name": "bağlantı analizörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -573,52 +576,56 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>🔗 链接分析器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">
+          <h1>bağlantı analizörü</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">
             <span id="theme-icon">🌙</span>
           </button>
         </header>
 
         <article>
-          <h3>输入HTML代码</h3>
+          <h3>GirdiHTMLkod</h3>
           <div class="input-row">
             <div class="field">
-              <label for="baseUrl">当前页面URL（用于判断内链/外链）</label>
+              <label for="baseUrl">
+                mevcut sayfaURL(Dahili bağlantıları belirlemek için kullanılır/harici bağlantı)
+              </label>
               <input type="text" id="baseUrl" placeholder="https://example.com" />
             </div>
           </div>
           <textarea
             id="htmlInput"
-            placeholder="在此粘贴包含链接的HTML代码...
+            placeholder="Bağlantıyı buraya yapıştırınHTMLkod...
 
-示例：
-<a href='/about'>关于我们</a>
-<a href='https://example.com/product'>产品页面</a>
-<a href='https://other-site.com' target='_blank' rel='nofollow'>外部链接</a>
-<a href='#section'>页面锚点</a>"
+Örnek:
+<a href='/about'>Hakkımızda</a>
+<a href='https://example.com/product'>ürün sayfası</a>
+<a href='https://other-site.com' target='_blank' rel='nofollow'>dış bağlantılar</a>
+<a href='#section'>sayfa çapası</a>"
           ></textarea>
-          <button onclick="analyzeLinks()">分析链接</button>
+          <button onclick="analyzeLinks()">Bağlantıları analiz edin</button>
         </article>
 
         <div id="results" style="display: none">
-          <h3>📊 统计概览</h3>
+          <h3>📊 İstatistiksel genel bakış</h3>
           <div class="stats-grid">
             <div class="stat-card">
               <h3 id="totalLinks">0</h3>
-              <p>总链接数</p>
+              <p>toplam bağlantı sayısı</p>
             </div>
             <div class="stat-card internal">
               <h3 id="internalLinks">0</h3>
-              <p>内部链接</p>
+              <p>dahili bağlantı</p>
             </div>
             <div class="stat-card external">
               <h3 id="externalLinks">0</h3>
-              <p>外部链接</p>
+              <p>dış bağlantılar</p>
             </div>
             <div class="stat-card nofollow">
               <h3 id="nofollowLinks">0</h3>
@@ -626,11 +633,11 @@
             </div>
             <div class="stat-card">
               <h3 id="uniqueDomains">0</h3>
-              <p>独立域名</p>
+              <p>Bağımsız alan adı</p>
             </div>
           </div>
 
-          <h4>📈 内外链比例</h4>
+          <h4>📈 İç ve dış bağlantıların oranı</h4>
           <article>
             <div class="ratio-bar">
               <div class="ratio-internal" id="internalBar" style="width: 50%"></div>
@@ -638,38 +645,38 @@
             </div>
             <div class="ratio-labels">
               <span>
-                内链:
+                Dahili bağlantı:
                 <span id="internalPercent">50%</span>
               </span>
               <span>
-                外链:
+                harici bağlantı:
                 <span id="externalPercent">50%</span>
               </span>
             </div>
           </article>
 
           <div class="link-section">
-            <h4>🏷️ 锚文本统计</h4>
+            <h4>🏷️ Bağlantı metni istatistikleri</h4>
             <div class="anchor-cloud" id="anchorCloud">
-              <span class="empty-message">暂无数据</span>
+              <span class="empty-message">Henüz veri yok</span>
             </div>
           </div>
 
           <div class="link-section">
-            <h4>📋 链接详情</h4>
+            <h4>📋 Bağlantı ayrıntıları</h4>
             <div class="filter-tabs">
-              <button class="active" onclick="filterLinks('all')">全部</button>
-              <button onclick="filterLinks('internal')">内链</button>
-              <button onclick="filterLinks('external')">外链</button>
+              <button class="active" onclick="filterLinks('all')">Tümü</button>
+              <button onclick="filterLinks('internal')">Dahili bağlantı</button>
+              <button onclick="filterLinks('external')">harici bağlantı</button>
               <button onclick="filterLinks('nofollow')">Nofollow</button>
             </div>
             <div style="overflow-x: auto">
               <table class="link-table">
                 <thead>
                   <tr>
-                    <th style="width: 40%">链接地址</th>
-                    <th style="width: 30%">锚文本</th>
-                    <th style="width: 30%">属性</th>
+                    <th style="width: 40%">Bağlantı adresi</th>
+                    <th style="width: 30%">bağlantı metni</th>
+                    <th style="width: 30%">Özellikler</th>
                   </tr>
                 </thead>
                 <tbody id="linkTableBody"></tbody>
@@ -678,27 +685,29 @@
           </div>
 
           <div class="tips">
-            <h4>💡 SEO建议</h4>
+            <h4>💡 SEOÖneriler</h4>
             <ul>
               <li>
-                <strong>内外链比例：</strong>
-                建议内链数量多于外链，合理比例为3:1到5:1
+                <strong>İç ve dış bağlantıların oranı:</strong>
+                İç bağlantı sayısının dış bağlantı sayısından daha fazla olması ve makul oranın bu
+                şekilde olması tavsiye edilir.3:1varış5:1
               </li>
               <li>
-                <strong>锚文本：</strong>
-                使用描述性的锚文本，避免"点击这里"等无意义文字
+                <strong>bağlantı metni:</strong>
+                Açıklayıcı bağlantı metni kullanın ve"buraya tıklayın"Anlamsız sözleri bekle
               </li>
               <li>
-                <strong>Nofollow：</strong>
-                广告链接、用户生成内容中的链接应添加nofollow
+                <strong>Nofollow:</strong>
+                Reklam bağlantıları, kullanıcı tarafından oluşturulan içeriklere bağlantılar
+                eklenmelidirnofollow
               </li>
               <li>
-                <strong>新窗口：</strong>
-                外部链接建议使用target="_blank"并添加rel="noopener"
+                <strong>yeni pencere:</strong>
+                Dış bağlantılar önerilirtarget="_blank"ve eklerel="noopener"
               </li>
               <li>
-                <strong>链接深度：</strong>
-                重要页面应该在网站首页3次点击内可达
+                <strong>Bağlantı derinliği:</strong>
+                Önemli sayfalar sitenin ana sayfasında yer almalıdır.3Tıklamalarla ulaşılabilir
               </li>
             </ul>
           </div>

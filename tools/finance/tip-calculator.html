@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>小费计算器 - WebUtils</title>
+    <title>Bahşiş Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="快速计算餐厅小费和AA账单" />
-    <meta name="keywords" content="小费 账单 AA 分摊 餐厅" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Restoran ipuçlarını hızlı bir şekilde hesaplayın veAAfatura"
+    />
+    <meta name="keywords" content="İpuçları Faturası AA restoran paylaşımı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/finance/tip-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/finance/tip-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="小费计算器 - WebUtils" />
-    <meta property="og:description" content="快速计算餐厅小费和AA账单" />
+    <meta property="og:title" content="Bahşiş Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Restoran ipuçlarını hızlı bir şekilde hesaplayın veAAfatura"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/finance/tip-calculator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/finance/tip-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="小费计算器 - WebUtils" />
-    <meta name="twitter:description" content="快速计算餐厅小费和AA账单" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Bahşiş Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Restoran ipuçlarını hızlı bir şekilde hesaplayın veAAfatura"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/tools/finance/"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/tools/finance/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "小费计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/tip-calculator"
+            "name": "Bahşiş Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/finance/tip-calculator"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "小费计算器 - WebUtils",
+        "name": "Bahşiş Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -511,28 +520,30 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>🍽️ 小费计算器</h1>
-        <p class="subtitle">快速计算餐厅小费和AA账单</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Bahşiş Hesaplayıcı</h1>
+        <p class="subtitle">Restoran ipuçlarını hızlı bir şekilde hesaplayın veAAfatura</p>
 
         <div class="card">
           <div class="form-group">
-            <label>账单金额</label>
+            <label>fatura tutarı</label>
             <input
               type="number"
               id="bill"
               value="100"
               oninput="calculate()"
-              placeholder="输入账单金额"
+              placeholder="Fatura tutarını girin"
             />
           </div>
 
           <div class="form-group">
-            <label>小费比例</label>
+            <label>Uç oranı</label>
             <div class="tip-buttons">
               <button class="tip-btn" data-tip="10" onclick="setTip(10)">10%</button>
               <button class="tip-btn active" data-tip="15" onclick="setTip(15)">15%</button>
@@ -542,14 +553,14 @@
             <input
               type="number"
               id="customTip"
-              placeholder="自定义 %"
+              placeholder="Özelleştir %"
               style="margin-top: 8px"
               oninput="setCustomTip()"
             />
           </div>
 
           <div class="form-group">
-            <label style="text-align: center">用餐人数</label>
+            <label style="text-align: center">Yemek yiyen kişi sayısı</label>
             <div class="people-control">
               <button class="people-btn" onclick="changePeople(-1)">−</button>
               <div class="people-count" id="peopleCount">2</div>
@@ -560,34 +571,34 @@
 
         <div class="card">
           <div class="result-hero">
-            <div class="label">每人支付</div>
+            <div class="label">Kişi başı ödeme</div>
             <div class="big" id="perPerson">¥0</div>
           </div>
 
           <div class="result-row">
-            <span class="label">账单金额</span>
+            <span class="label">fatura tutarı</span>
             <span class="value" id="displayBill">¥0</span>
           </div>
           <div class="result-row">
-            <span class="label">小费金额</span>
+            <span class="label">Bahşiş miktarı</span>
             <span class="value" id="tipAmount">¥0</span>
           </div>
           <div class="result-row" style="background: rgba(236, 72, 153, 0.1)">
-            <span class="label">总计</span>
+            <span class="label">toplam</span>
             <span class="value" style="color: var(--accent-cyan)" id="total">¥0</span>
           </div>
         </div>
 
         <div class="card" style="background: var(--bg-deep); border: none">
           <h4 style="margin-bottom: 12px; font-size: 0.9rem; color: var(--text-secondary)">
-            小费参考指南
+            Bahşiş Başvuru Kılavuzu
           </h4>
           <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.8">
-            <div>🇺🇸 美国：15-20% (服务员、外卖、酒吧)</div>
-            <div>🇬🇧 英国：10-15% (可选)</div>
-            <div>🇯🇵 日本：无需小费 (可能被视为不礼貌)</div>
-            <div>🇨🇳 中国：无需小费 (高端餐厅已含服务费)</div>
-            <div>🇪🇺 欧洲：5-10% (部分国家已含服务费)</div>
+            <div>🇺🇸 Amerika Birleşik Devletleri:15-20% (Garson, paket servisi, bar)</div>
+            <div>🇬🇧 Birleşik Krallık:10-15% (İsteğe bağlı)</div>
+            <div>🇯🇵 Japonya: Bahşiş gerekmez (kaba sayılabilir)</div>
+            <div>🇨🇳 Çin: Bahşiş gerekmiyor (Üst düzey restoranlara servis ücretleri dahildir)</div>
+            <div>🇪🇺 Avrupa:5-10% (Bazı ülkeler hizmet ücretlerini içerir)</div>
           </div>
         </div>
       </div>

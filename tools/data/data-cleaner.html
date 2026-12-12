@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Data Cleaner - WebUtils</title>
+    <title>Veri Temizleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Data Cleaner，在线使用，数据工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Data Cleaner, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
     <meta name="keywords" content="data cleaner" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/data-cleaner" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/data-cleaner" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Data Cleaner - WebUtils" />
+    <meta property="og:title" content="Data Cleaner - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Data Cleaner，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Data Cleaner, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/data-cleaner" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/data-cleaner" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Data Cleaner - WebUtils" />
+    <meta name="twitter:title" content="Data Cleaner - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Data Cleaner，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Data Cleaner, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Data Cleaner",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-cleaner"
+            "item": "https://tools.veridostu.com/tools/data/data-cleaner"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Data Cleaner - WebUtils",
+        "name": "Data Cleaner - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -743,6 +746,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -751,122 +756,127 @@
           <div class="tool-header">
             <div class="tool-icon">🧹</div>
             <div class="tool-info">
-              <h1>数据清洗工具</h1>
-              <p class="desc">清理和标准化文本/CSV数据，支持多种清洗操作和撤销功能</p>
+              <h1>Veri Temizleyici</h1>
+              <p class="desc">
+                Metni temizleyin ve standartlaştırın/CSVbirden fazla temizleme işlemini ve geri alma
+                işlevlerini destekleyen veriler
+              </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPaste" class="btn">粘贴</button>
-              <button id="btnClean" class="btn btn-primary">清洗</button>
-              <button id="btnUndo" class="btn" disabled="">撤销</button>
+              <button id="btnPaste" class="btn">Yapıştır</button>
+              <button id="btnClean" class="btn btn-primary">Temiz</button>
+              <button id="btnUndo" class="btn" disabled="">İptal</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopy" class="btn">复制</button>
-              <button id="btnShare" class="btn">分享</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnCopy" class="btn">Kopyala</button>
+              <button id="btnShare" class="btn">Paylaş</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
 
           <div class="options-section">
-            <div class="options-title">清洗选项</div>
+            <div class="options-title">Temizleme seçenekleri</div>
             <div class="options-grid">
               <div class="option-item">
                 <input type="checkbox" id="optRemoveEmpty" checked="" />
-                <label for="optRemoveEmpty">去除空行</label>
+                <label for="optRemoveEmpty">Boş satırları kaldır</label>
               </div>
               <div class="option-item">
                 <input type="checkbox" id="optTrimWhitespace" checked="" />
-                <label for="optTrimWhitespace">去除首尾空格</label>
+                <label for="optTrimWhitespace">Baştaki ve sondaki boşlukları kaldırın</label>
               </div>
               <div class="option-item">
                 <input type="checkbox" id="optRemoveDuplicates" />
-                <label for="optRemoveDuplicates">去除重复行</label>
+                <label for="optRemoveDuplicates">Yinelenen satırları kaldır</label>
               </div>
               <div class="option-item">
                 <input type="checkbox" id="optRemoveSpecial" />
-                <label for="optRemoveSpecial">去除特殊字符</label>
+                <label for="optRemoveSpecial">Özel karakterleri kaldır</label>
               </div>
               <div class="option-item">
                 <input type="checkbox" id="optToLowercase" />
-                <label for="optToLowercase">转换为小写</label>
+                <label for="optToLowercase">Küçük harfe dönüştür</label>
               </div>
               <div class="option-item">
                 <input type="checkbox" id="optToUppercase" />
-                <label for="optToUppercase">转换为大写</label>
+                <label for="optToUppercase">Büyük harfe dönüştür</label>
               </div>
               <div class="option-item">
                 <input type="checkbox" id="optRemoveNumbers" />
-                <label for="optRemoveNumbers">去除数字</label>
+                <label for="optRemoveNumbers">Numaraları kaldır</label>
               </div>
               <div class="option-item">
                 <input type="checkbox" id="optRemoveExtraSpaces" />
-                <label for="optRemoveExtraSpaces">去除多余空格</label>
+                <label for="optRemoveExtraSpaces">Fazladan boşlukları kaldırın</label>
               </div>
             </div>
             <div class="replace-row">
-              <span class="replace-label">替换文本:</span>
-              <input type="text" id="replaceFrom" placeholder="查找内容" />
+              <span class="replace-label">değiştirme metni:</span>
+              <input type="text" id="replaceFrom" placeholder="Bir şey bul" />
               <span class="replace-label">→</span>
-              <input type="text" id="replaceTo" placeholder="替换为" />
+              <input type="text" id="replaceTo" placeholder="Şununla değiştir:" />
             </div>
           </div>
 
           <div class="panels">
             <div class="panel">
-              <div class="panel-header"><span class="panel-label">输入 (原始数据)</span></div>
+              <div class="panel-header"><span class="panel-label">Girdi (ham veri)</span></div>
               <textarea
                 id="input"
                 class="panel-textarea"
-                placeholder="在此粘贴文本或CSV数据..."
+                placeholder="Metni buraya yapıştırın veyaCSVveri..."
                 spellcheck="false"
               ></textarea>
             </div>
             <div class="panel">
-              <div class="panel-header"><span class="panel-label">输出 (清洗后)</span></div>
+              <div class="panel-header">
+                <span class="panel-label">Çıktı (Temizledikten sonra)</span>
+              </div>
               <textarea
                 id="output"
                 class="panel-textarea"
                 readonly=""
-                placeholder="清洗结果..."
+                placeholder="Temizleme sonuçları..."
                 spellcheck="false"
               ></textarea>
             </div>
           </div>
 
           <div class="stats-bar" id="statsBar" style="display: none">
-            <div class="stats-title">清洗统计</div>
+            <div class="stats-title">Temizlik istatistikleri</div>
             <div class="stat-item">
               <span class="stat-value" id="statOriginalLines">0</span>
-              <span class="stat-label">原始行数</span>
+              <span class="stat-label">Orijinal satır sayısı</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" id="statCleanedLines">0</span>
-              <span class="stat-label">清洗后行数</span>
+              <span class="stat-label">Temizleme sonrası satır sayısı</span>
             </div>
             <div class="stat-item">
               <span class="stat-value removed" id="statRemovedLines">0</span>
-              <span class="stat-label">删除行数</span>
+              <span class="stat-label">Silinecek satır sayısı</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" id="statOriginalChars">0</span>
-              <span class="stat-label">原始字符</span>
+              <span class="stat-label">orijinal karakter</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" id="statCleanedChars">0</span>
-              <span class="stat-label">清洗后字符</span>
+              <span class="stat-label">Temizlendikten sonra karakterler</span>
             </div>
             <div class="stat-item">
               <span class="stat-value removed" id="statRemovedChars">0</span>
-              <span class="stat-label">删除字符</span>
+              <span class="stat-label">Karakterleri sil</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" id="statDuplicates">0</span>
-              <span class="stat-label">重复行</span>
+              <span class="stat-label">Yinelenen satırlar</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" id="statReplacements">0</span>
-              <span class="stat-label">替换次数</span>
+              <span class="stat-label">Değiştirme süreleri</span>
             </div>
           </div>
 
@@ -876,13 +886,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -896,20 +910,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/#data"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/#data"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数据清洗工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-cleaner"
+            "name": "Veri temizleme araçları",
+            "item": "https://tools.veridostu.com/tools/data/data-cleaner"
           }
         ]
       }

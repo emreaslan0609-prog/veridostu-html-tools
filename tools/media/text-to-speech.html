@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文字转语音 - WebUtils</title>
+    <title>metinden konuşmaya | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="使用 Web Speech API 将文字转为语音朗读" />
-    <meta name="keywords" content="tts 语音 朗读 播放 speech" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Kullanım Web Speech API Yüksek sesle okumak için metni konuşmaya dönüştürün"
+    />
+    <meta name="keywords" content="tts Sesli okuma oyunu speech" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/text-to-speech" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/text-to-speech" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文字转语音 - WebUtils" />
-    <meta property="og:description" content="使用 Web Speech API 将文字转为语音朗读" />
+    <meta property="og:title" content="metinden konuşmaya - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Kullanım Web Speech API Yüksek sesle okumak için metni konuşmaya dönüştürün"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/text-to-speech" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/text-to-speech" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文字转语音 - WebUtils" />
-    <meta name="twitter:description" content="使用 Web Speech API 将文字转为语音朗读" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="metinden konuşmaya - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Kullanım Web Speech API Yüksek sesle okumak için metni konuşmaya dönüştürün"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文字转语音",
-            "item": "https://tools.realtime-ai.chat/tools/media/text-to-speech"
+            "name": "metinden konuşmaya",
+            "item": "https://tools.veridostu.com/tools/media/text-to-speech"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文字转语音 - WebUtils",
+        "name": "metinden konuşmaya - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -646,80 +655,85 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🔊 文字转语音</h1>
-          <p class="subtitle">使用 Web Speech API 将文字转换为语音朗读</p>
+          <h1>metinden konuşmaya</h1>
+          <p class="subtitle">Kullanım Web Speech API Metni sözlü konuşmaya dönüştürün</p>
         </header>
 
         <div id="app">
           <div class="card">
-            <div class="card-title">输入文本</div>
+            <div class="card-title">Metni girin</div>
             <div class="sample-texts">
-              <button class="sample-btn" onclick="setSampleText('chinese')" aria-label="中文示例">
-                中文示例
+              <button class="sample-btn" onclick="setSampleText('chinese')" aria-label="Çin örneği">
+                Çin örneği
               </button>
               <button class="sample-btn" onclick="setSampleText('english')" aria-label="English">
                 English
               </button>
-              <button class="sample-btn" onclick="setSampleText('poem')" aria-label="古诗词">
-                古诗词
+              <button class="sample-btn" onclick="setSampleText('poem')" aria-label="antik şiir">
+                antik şiir
               </button>
-              <button class="sample-btn" onclick="setSampleText('news')" aria-label="新闻播报">
-                新闻播报
+              <button class="sample-btn" onclick="setSampleText('news')" aria-label="haber yayını">
+                haber yayını
               </button>
             </div>
-            <textarea id="textInput" placeholder="请输入要转换为语音的文字..."></textarea>
+            <textarea
+              id="textInput"
+              placeholder="Lütfen konuşmaya dönüştürmek istediğiniz metni giriniz..."
+            ></textarea>
             <div class="char-count">
               <span id="charCount">0</span>
-              字符
+              karakter
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">语音设置</div>
+            <div class="card-title">Ses ayarları</div>
             <div class="settings-grid">
               <div class="setting-item">
-                <label for="voiceSelect">选择声音</label>
+                <label for="voiceSelect">Sesi seçin</label>
                 <select id="voiceSelect">
-                  <option value="">加载声音列表...</option>
+                  <option value="">Ses listesini yükle...</option>
                 </select>
               </div>
               <div class="setting-item">
-                <label for="langSelect">语言筛选</label>
+                <label for="langSelect">Dil filtresi</label>
                 <select id="langSelect">
-                  <option value="">全部语言</option>
-                  <option value="zh">中文</option>
-                  <option value="en">英文</option>
-                  <option value="ja">日文</option>
-                  <option value="ko">韩文</option>
-                  <option value="de">德文</option>
-                  <option value="fr">法文</option>
-                  <option value="es">西班牙文</option>
+                  <option value="">Tüm diller</option>
+                  <option value="zh">Çince</option>
+                  <option value="en">İngilizce</option>
+                  <option value="ja">Japonca</option>
+                  <option value="ko">Korece</option>
+                  <option value="de">Almanca</option>
+                  <option value="fr">Fransızca</option>
+                  <option value="es">İspanyolca</option>
                 </select>
               </div>
             </div>
             <div class="settings-grid">
               <div class="slider-item">
                 <label>
-                  语速
+                  konuşma hızı
                   <span class="slider-value" id="rateValue">1.0x</span>
                 </label>
                 <input type="range" id="rateSlider" min="0.5" max="2" step="0.1" value="1" />
               </div>
               <div class="slider-item">
                 <label>
-                  音调
+                  saha
                   <span class="slider-value" id="pitchValue">1.0</span>
                 </label>
                 <input type="range" id="pitchSlider" min="0.5" max="2" step="0.1" value="1" />
               </div>
               <div class="slider-item">
                 <label>
-                  音量
+                  Hacim
                   <span class="slider-value" id="volumeValue">100%</span>
                 </label>
                 <input type="range" id="volumeSlider" min="0" max="1" step="0.1" value="1" />
@@ -727,15 +741,15 @@
             </div>
             <div class="voice-info" id="voiceInfo" style="display: none">
               <div class="voice-info-item">
-                <span>声音名称:</span>
+                <span>ses adı:</span>
                 <span id="infoName">-</span>
               </div>
               <div class="voice-info-item">
-                <span>语言:</span>
+                <span>dil:</span>
                 <span id="infoLang">-</span>
               </div>
               <div class="voice-info-item">
-                <span>类型:</span>
+                <span>Tür:</span>
                 <span id="infoType">-</span>
               </div>
             </div>
@@ -747,21 +761,21 @@
                 class="btn btn-primary"
                 id="speakBtn"
                 onclick="speak()"
-                aria-label="▶️ 开始朗读"
+                aria-label="▶️ Yüksek sesle okumaya başlayın"
               >
-                ▶️ 开始朗读
+                ▶️ Yüksek sesle okumaya başlayın
               </button>
               <button class="btn btn-secondary" id="pauseBtn" onclick="togglePause()" disabled="">
-                ⏸️ 暂停
+                ⏸️ duraklatma
               </button>
               <button
                 class="btn btn-danger"
                 id="stopBtn"
                 onclick="stop()"
                 disabled=""
-                aria-label="⏹️ 停止"
+                aria-label="⏹️ dur"
               >
-                ⏹️ 停止
+                ⏹️ dur
               </button>
             </div>
             <div class="status" id="status"></div>
@@ -771,21 +785,33 @@
           </div>
 
           <div class="card">
-            <div class="card-title">使用提示</div>
+            <div class="card-title">Kullanım ipuçları</div>
             <ul class="tips">
-              <li>本工具使用浏览器内置的 Web Speech API，无需上传数据到服务器</li>
-              <li>不同浏览器和操作系统支持的声音列表可能不同</li>
-              <li>部分声音可能需要联网才能使用（标记为非本地）</li>
-              <li>长文本朗读时，建议适当降低语速以获得更好的效果</li>
-              <li>如果没有声音，请检查系统音量和浏览器权限设置</li>
+              <li>
+                Bu araç tarayıcının yerleşik özelliğini kullanır Web Speech API, Sunucuya veri
+                yüklemeye gerek yok
+              </li>
+              <li>
+                Desteklenen seslerin listesi tarayıcılara ve işletim sistemlerine göre değişiklik
+                gösterebilir
+              </li>
+              <li>
+                Bazı seslerin kullanılması için İnternet bağlantısı gerekebilir (yerel olmayan
+                olarak işaretlenir))
+              </li>
+              <li>
+                Uzun metni yüksek sesle okurken, daha iyi sonuçlar elde etmek için konuşma hızının
+                uygun şekilde azaltılması önerilir.
+              </li>
+              <li>Ses yoksa sistem ses düzeyinizi ve tarayıcı izin ayarlarınızı kontrol edin</li>
             </ul>
           </div>
         </div>
 
         <div class="not-supported" id="notSupported" style="display: none">
-          <h2>😔 浏览器不支持</h2>
-          <p>您的浏览器不支持 Web Speech API</p>
-          <p>请尝试使用 Chrome、Edge、Safari 等现代浏览器</p>
+          <h2>😔 Tarayıcı desteklemiyor</h2>
+          <p>Tarayıcınız desteklemiyor Web Speech API</p>
+          <p>Lütfen kullanmayı deneyin Chrome, Edge, Safari Modern tarayıcıları bekleyin</p>
         </div>
       </div>
     </div>

@@ -1,49 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>50/30/20 预算规划器 - WebUtils</title>
+    <title>50/30/20 bütçe planlayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="按 50% 必要支出、30% 想要支出、20% 储蓄/还债的经典法则，输入税后收入即可自动分配并可视化。"
+      content="basın 50% Gerekli masraflar, 30% harcamak istiyorum, 20% tasarruf/Borcunuzu geri ödemenin klasik kuralı, vergi sonrası gelirinizi girin; otomatik olarak dağıtılacak ve görselleştirilecektir.."
     />
-    <meta name="keywords" content="50 30 20 预算 budget rule 储蓄 支出 理财 个人财务 法则 分配" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="50 30 20 bütçe budget rule Tasarruf Harcama Finans Kişisel Finans Kanunlar Tahsis"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/finance/budget-50-30-20-planner"
+      href="https://tools.veridostu.com/tools/finance/budget-50-30-20-planner"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="50/30/20 预算规划器 - WebUtils" />
+    <meta property="og:title" content="50/30/20 bütçe planlayıcısı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="按 50% 必要支出、30% 想要支出、20% 储蓄/还债的经典法则，输入税后收入即可自动分配并可视化。"
+      content="basın 50% Gerekli masraflar, 30% harcamak istiyorum, 20% tasarruf/Borcunuzu geri ödemenin klasik kuralı, vergi sonrası gelirinizi girin; otomatik olarak dağıtılacak ve görselleştirilecektir.."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/finance/budget-50-30-20-planner"
+      content="https://tools.veridostu.com/tools/finance/budget-50-30-20-planner"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="50/30/20 预算规划器 - WebUtils" />
+    <meta name="twitter:title" content="50/30/20 bütçe planlayıcısı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="按 50% 必要支出、30% 想要支出、20% 储蓄/还债的经典法则，输入税后收入即可自动分配并可视化。"
+      content="basın 50% Gerekli masraflar, 30% harcamak istiyorum, 20% tasarruf/Borcunuzu geri ödemenin klasik kuralı, vergi sonrası gelirinizi girin; otomatik olarak dağıtılacak ve görselleştirilecektir.."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/tools/finance/"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/tools/finance/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "50/30/20 预算规划器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/budget-50-30-20-planner"
+            "name": "50/30/20 bütçe planlayıcısı",
+            "item": "https://tools.veridostu.com/tools/finance/budget-50-30-20-planner"
           }
         ]
       }
@@ -84,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "50/30/20 预算规划器 - WebUtils",
+        "name": "50/30/20 bütçe planlayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1233,6 +1236,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1241,18 +1246,19 @@
           <div class="tool-header">
             <div class="tool-icon">💰</div>
             <div class="tool-info">
-              <h1>50/30/20 预算规划器</h1>
+              <h1>50/30/20 bütçe planlayıcısı</h1>
               <p class="desc">
-                经典个人理财法则：50% 必要支出 · 30% 想要支出 · 20% 储蓄/还债，纯本地处理
+                Klasik Kişisel Finans Kuralları:50% Gerekli masraflar · 30% harcamak istiyorum · 20%
+                tasarruf/Borç geri ödemesi, tamamen yerel işlem
               </p>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnReset" class="btn">重置默认</button>
-              <button id="btnCopy" class="btn">复制结果</button>
-              <button id="btnShare" class="btn btn-primary">分享链接</button>
+              <button id="btnReset" class="btn">varsayılanı sıfırla</button>
+              <button id="btnCopy" class="btn">Sonuçları kopyala</button>
+              <button id="btnShare" class="btn btn-primary">bağlantıyı paylaş</button>
             </div>
           </div>
 
@@ -1260,7 +1266,7 @@
             <!-- 左侧：输入区 -->
             <div class="input-section">
               <div class="input-group">
-                <label for="incomeInput">税后收入</label>
+                <label for="incomeInput">vergi gelirinden sonra</label>
                 <div class="income-input-wrap">
                   <span class="currency-prefix" id="currencyPrefix">¥</span>
                   <input
@@ -1275,37 +1281,39 @@
               </div>
 
               <div class="input-group">
-                <label>统计周期</label>
+                <label>istatistiksel dönem</label>
                 <div class="period-tabs">
                   <button class="period-tab active" id="tabMonthly" data-period="monthly">
-                    月收入
+                    aylık gelir
                   </button>
-                  <button class="period-tab" id="tabAnnual" data-period="annual">年收入</button>
+                  <button class="period-tab" id="tabAnnual" data-period="annual">
+                    yıllık gelir
+                  </button>
                 </div>
               </div>
 
               <div class="input-group">
-                <label>货币</label>
+                <label>Para birimi</label>
                 <div class="options-bar" style="margin-bottom: 0">
                   <div class="option-item">
                     <select id="currencySelect">
-                      <option value="CNY">¥ 人民币</option>
-                      <option value="USD">$ 美元</option>
-                      <option value="EUR">€ 欧元</option>
-                      <option value="GBP">£ 英镑</option>
-                      <option value="JPY">¥ 日元</option>
-                      <option value="HKD">HK$ 港币</option>
+                      <option value="CNY">¥ RMB</option>
+                      <option value="USD">$ ABD doları</option>
+                      <option value="EUR">€ Avro</option>
+                      <option value="GBP">£ pound</option>
+                      <option value="JPY">¥ yen</option>
+                      <option value="HKD">HK$ Hong Kong doları</option>
                     </select>
                   </div>
                 </div>
               </div>
 
               <div class="input-group">
-                <label>自定义比例</label>
+                <label>Özel ölçek</label>
                 <div class="ratio-group">
                   <div class="ratio-row">
                     <span class="ratio-dot needs"></span>
-                    <span class="ratio-name">必要支出（Needs）</span>
+                    <span class="ratio-name">Gerekli masraflar(Needs)</span>
                     <input
                       type="number"
                       id="ratioNeeds"
@@ -1318,7 +1326,7 @@
                   </div>
                   <div class="ratio-row">
                     <span class="ratio-dot wants"></span>
-                    <span class="ratio-name">想要支出（Wants）</span>
+                    <span class="ratio-name">harcamak istiyorum(Wants)</span>
                     <input
                       type="number"
                       id="ratioWants"
@@ -1331,7 +1339,7 @@
                   </div>
                   <div class="ratio-row">
                     <span class="ratio-dot savings"></span>
-                    <span class="ratio-name">储蓄/还债（Savings）</span>
+                    <span class="ratio-name">tasarruf/Borcunu ödemek(Savings)</span>
                     <input
                       type="number"
                       id="ratioSavings"
@@ -1343,35 +1351,41 @@
                     <span class="ratio-pct">%</span>
                   </div>
                 </div>
-                <div class="ratio-warn" id="ratioWarn">三项比例之和必须等于 100%</div>
+                <div class="ratio-warn" id="ratioWarn">Üç oranın toplamı eşit olmalıdır 100%</div>
               </div>
 
               <div class="tip-box">
-                <strong>什么是 50/30/20 法则？</strong>
+                <strong>nedir 50/30/20 kurallar?</strong>
                 <br />
-                由美国参议员伊丽莎白·沃伦在《All Your Worth》中推广，将税后收入分为：
+                ABD Senatörü Elizabeth Warren tarafından《All Your Worth》Promosyonda vergi sonrası
+                gelir aşağıdakilere bölünür::
                 <br />
                 <strong style="color: var(--color-accent-primary)">50%</strong>
-                用于房租/房贷、餐饮、交通、水电等
-                <strong>必要</strong>
-                开销；
+                kiralık/İpotek, yemek, ulaşım, su ve elektrik vb.
+                <strong>gerekli</strong>
+                genel gider;
                 <br />
                 <strong style="color: var(--color-accent-orange)">30%</strong>
-                用于娱乐、购物、旅行等
-                <strong>想要</strong>
-                消费；
+                Eğlence, alışveriş, seyahat vb. için.
+                <strong>istemek</strong>
+                tüketim;
                 <br />
                 <strong style="color: var(--color-success)">20%</strong>
-                用于紧急备用金、投资、还款等
-                <strong>储蓄</strong>
-                目标。
+                Acil durum rezervleri, yatırımlar, geri ödemeler vb. için kullanılır.
+                <strong>tasarruf</strong>
+                hedef.
               </div>
             </div>
 
             <!-- 右侧：结果区 -->
             <div class="results-section">
               <div class="donut-wrap">
-                <svg class="donut-svg" viewBox="0 0 200 200" role="img" aria-label="预算分配圆环图">
+                <svg
+                  class="donut-svg"
+                  viewBox="0 0 200 200"
+                  role="img"
+                  aria-label="bütçe tahsisi halka grafiği"
+                >
                   <circle class="donut-track" cx="100" cy="100" r="80"></circle>
                   <circle
                     class="donut-seg needs"
@@ -1402,7 +1416,7 @@
                   ></circle>
                   <g class="donut-center">
                     <text class="donut-center-text-label" x="100" y="90" id="donutLabel">
-                      月收入
+                      aylık gelir
                     </text>
                     <text class="donut-center-text-value" x="100" y="108" id="donutValue">¥ 0</text>
                   </g>
@@ -1414,13 +1428,15 @@
                   <div class="budget-card-header">
                     <span class="budget-card-title">
                       <span>🏠</span>
-                      <span>必要支出</span>
+                      <span>Gerekli masraflar</span>
                     </span>
                     <span class="budget-card-badge" id="badgeNeeds">50%</span>
                   </div>
                   <div class="budget-card-amount" id="amtNeeds">¥ 0</div>
-                  <div class="budget-card-sub" id="subNeeds">年度 ¥ 0</div>
-                  <div class="budget-card-examples">房租 · 餐饮 · 交通 · 水电 · 医疗</div>
+                  <div class="budget-card-sub" id="subNeeds">yıllık ¥ 0</div>
+                  <div class="budget-card-examples">
+                    Kira · Yemek Hizmetleri · Ulaşım · Su ve elektrik · Tıbbi bakım
+                  </div>
                   <div class="bar-wrap">
                     <div class="bar-fill" id="barNeeds" style="width: 50%"></div>
                   </div>
@@ -1430,13 +1446,15 @@
                   <div class="budget-card-header">
                     <span class="budget-card-title">
                       <span>🛍️</span>
-                      <span>想要支出</span>
+                      <span>harcamak istiyorum</span>
                     </span>
                     <span class="budget-card-badge" id="badgeWants">30%</span>
                   </div>
                   <div class="budget-card-amount" id="amtWants">¥ 0</div>
-                  <div class="budget-card-sub" id="subWants">年度 ¥ 0</div>
-                  <div class="budget-card-examples">娱乐 · 购物 · 旅行 · 订阅 · 餐厅</div>
+                  <div class="budget-card-sub" id="subWants">yıllık ¥ 0</div>
+                  <div class="budget-card-examples">
+                    Eğlence · Alışveriş · Seyahat · Abonelikler · Restoranlar
+                  </div>
                   <div class="bar-wrap">
                     <div class="bar-fill" id="barWants" style="width: 30%"></div>
                   </div>
@@ -1446,13 +1464,15 @@
                   <div class="budget-card-header">
                     <span class="budget-card-title">
                       <span>📈</span>
-                      <span>储蓄/还债</span>
+                      <span>tasarruf/Borcunu ödemek</span>
                     </span>
                     <span class="budget-card-badge" id="badgeSavings">20%</span>
                   </div>
                   <div class="budget-card-amount" id="amtSavings">¥ 0</div>
-                  <div class="budget-card-sub" id="subSavings">年度 ¥ 0</div>
-                  <div class="budget-card-examples">紧急备用金 · 投资 · 还款 · 退休储蓄</div>
+                  <div class="budget-card-sub" id="subSavings">yıllık ¥ 0</div>
+                  <div class="budget-card-examples">
+                    Acil Durum Fonu · Yatırımlar · Geri Ödemeler · Emeklilik Tasarrufları
+                  </div>
                   <div class="bar-wrap">
                     <div class="bar-fill" id="barSavings" style="width: 20%"></div>
                   </div>
@@ -1466,28 +1486,32 @@
             <div id="stats" class="stats show">
               <div class="stat-item">
                 <span class="stat-value" id="statMonthly">¥ 0</span>
-                <span class="stat-label">月收入</span>
+                <span class="stat-label">aylık gelir</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statAnnual">¥ 0</span>
-                <span class="stat-label">年收入</span>
+                <span class="stat-label">yıllık gelir</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statDaily">¥ 0</span>
-                <span class="stat-label">日均</span>
+                <span class="stat-label">Günlük ortalama</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1501,20 +1525,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/#finance"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/#finance"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "50/30/20 预算规划器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/budget-50-30-20-planner"
+            "name": "50/30/20 bütçe planlayıcısı",
+            "item": "https://tools.veridostu.com/tools/finance/budget-50-30-20-planner"
           }
         ]
       }
@@ -1729,7 +1753,7 @@
           sym +
           " " +
           ((m * ratios.s) / 100).toFixed(0) +
-          "\n生成于 tools.realtime-ai.chat";
+          "\n生成于 tools.veridostu.com";
         navigator.clipboard.writeText(text).then(
           function () {
             showStatus("已复制到剪贴板", "success");

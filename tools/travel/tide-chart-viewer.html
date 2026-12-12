@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>潮汐时刻查询 - WebUtils</title>
+    <title>Gelgit zamanı sorgusu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="基于调和分析（Harmonic Analysis）在浏览器端计算主要港口/地点的潮高曲线，展示当日高低潮时刻和潮差。"
+      content="harmonik analize dayalı(Harmonic Analysis)Tarayıcı tarafındaki ana bağlantı noktalarını hesaplayın/Günün yüksek ve alçak gelgit zamanlarını ve gelgit aralığını gösteren konumun gelgit yükseklik eğrisi."
     />
     <meta
       name="keywords"
-      content="tide chart tidal 潮汐 高潮 低潮 潮位 海边 渔业 户外 harmonic tide prediction"
+      content="tide chart tidal gelgit yüksek gelgit düşük gelgit seviyesi sahil balıkçılığı açık havada harmonic tide prediction"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/tide-chart-viewer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/tide-chart-viewer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="潮汐时刻查询 - WebUtils" />
+    <meta property="og:title" content="Gelgit zamanı sorgusu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="基于调和分析（Harmonic Analysis）在浏览器端计算主要港口/地点的潮高曲线，展示当日高低潮时刻和潮差。"
+      content="harmonik analize dayalı(Harmonic Analysis)Tarayıcı tarafındaki ana bağlantı noktalarını hesaplayın/Günün yüksek ve alçak gelgit zamanlarını ve gelgit aralığını gösteren konumun gelgit yükseklik eğrisi."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/travel/tide-chart-viewer"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/tide-chart-viewer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="潮汐时刻查询 - WebUtils" />
+    <meta name="twitter:title" content="Gelgit zamanı sorgusu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="基于调和分析（Harmonic Analysis）在浏览器端计算主要港口/地点的潮高曲线，展示当日高低潮时刻和潮差。"
+      content="harmonik analize dayalı(Harmonic Analysis)Tarayıcı tarafındaki ana bağlantı noktalarını hesaplayın/Günün yüksek ve alçak gelgit zamanlarını ve gelgit aralığını gösteren konumun gelgit yükseklik eğrisi."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "潮汐时刻查询",
-            "item": "https://tools.realtime-ai.chat/tools/travel/tide-chart-viewer"
+            "name": "Gelgit zamanı sorgusu",
+            "item": "https://tools.veridostu.com/tools/travel/tide-chart-viewer"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "潮汐时刻查询 - WebUtils",
+        "name": "Gelgit zamanı sorgusu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -905,6 +902,8 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -913,9 +912,10 @@
           <div class="tool-header">
             <div class="tool-icon">🌊</div>
             <div class="tool-info">
-              <h1>潮汐时刻查询</h1>
+              <h1>Gelgit zamanı sorgusu</h1>
               <p class="desc">
-                调和分析法（Harmonic Analysis）计算高低潮时刻，纯本地计算，无需联网
+                harmonik analiz(Harmonic Analysis)Yüksek ve alçak gelgit anlarını hesaplayın,
+                tamamen yerel hesaplama, internete bağlanmaya gerek yok
               </p>
             </div>
           </div>
@@ -923,30 +923,30 @@
           <!-- 控制栏 -->
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPrev" class="btn">← 前一天</button>
-              <button id="btnToday" class="btn btn-primary">今天</button>
-              <button id="btnNext" class="btn">后一天 →</button>
+              <button id="btnPrev" class="btn">← önceki gün</button>
+              <button id="btnToday" class="btn btn-primary">bugün</button>
+              <button id="btnNext" class="btn">ertesi gün →</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopy" class="btn">复制结果</button>
+              <button id="btnCopy" class="btn">Sonuçları kopyala</button>
             </div>
           </div>
 
           <!-- 选项栏 -->
           <div class="options-bar">
             <div class="option-item">
-              <span>地点:</span>
+              <span>konum:</span>
               <select id="locationSelect"></select>
             </div>
             <div class="option-item">
-              <span>日期:</span>
+              <span>Tarih:</span>
               <input type="date" id="dateInput" class="date-input" />
             </div>
             <div class="option-item">
-              <span>单位:</span>
+              <span>birim:</span>
               <select id="unitSelect">
-                <option value="m">米 (m)</option>
-                <option value="ft">英尺 (ft)</option>
+                <option value="m">metre (m)</option>
+                <option value="ft">ayaklar (ft)</option>
               </select>
             </div>
           </div>
@@ -954,7 +954,7 @@
           <!-- 当前潮位指示 -->
           <div class="now-indicator">
             <span class="now-dot"></span>
-            <span class="now-text" id="nowText">加载中…</span>
+            <span class="now-text" id="nowText">Yükleniyor…</span>
           </div>
 
           <!-- 潮汐曲线图 -->
@@ -964,7 +964,7 @@
 
           <!-- 高低潮列表 -->
           <div class="panel-header">
-            <span class="panel-label">当日高低潮时刻</span>
+            <span class="panel-label">Günün yüksek ve düşük anları</span>
           </div>
           <div id="extremesGrid" class="extremes-grid"></div>
 
@@ -974,32 +974,37 @@
             <div class="stat-row">
               <div class="stat-item">
                 <span class="stat-value" id="statRange">—</span>
-                <span class="stat-label">潮差</span>
+                <span class="stat-label">gelgit aralığı</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statMax">—</span>
-                <span class="stat-label">最高潮</span>
+                <span class="stat-label">doruk</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statMin">—</span>
-                <span class="stat-label">最低潮</span>
+                <span class="stat-label">en düşük gelgit</span>
               </div>
             </div>
           </div>
           <p class="notice">
-            ⚠️
-            本工具采用简化调和常数估算，结果为参考值，实际潮汐受气压、风向等影响，出行前请以当地海事部门官方预报为准。
+            ⚠️ Bu araç basitleştirilmiş harmonik sabiti tahminini kullanır ve sonuçlar referans
+            değerlerdir. Gerçek gelgit hava basıncından, rüzgar yönünden vb. etkilenir. Seyahate
+            çıkmadan önce lütfen yerel denizcilik departmanının resmi tahminlerine bakın..
           </p>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1013,20 +1018,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "潮汐时刻查询",
-            "item": "https://tools.realtime-ai.chat/tools/travel/tide-chart-viewer"
+            "name": "Gelgit zamanı sorgusu",
+            "item": "https://tools.veridostu.com/tools/travel/tide-chart-viewer"
           }
         ]
       }
@@ -1744,7 +1749,7 @@
         lines.push("最高潮: " + fmtHeight(maxH, unit) + "  最低潮: " + fmtHeight(minH, unit));
         lines.push("潮差: " + fmtHeight(maxH - minH, unit));
         lines.push("");
-        lines.push("由 WebUtils 潮汐工具生成（调和分析估算值，仅供参考）");
+        lines.push("由 Veridostu Araçlar 潮汐工具生成（调和分析估算值，仅供参考）");
         try {
           await navigator.clipboard.writeText(lines.join("\n"));
           document.getElementById("status").textContent = "已复制到剪贴板";

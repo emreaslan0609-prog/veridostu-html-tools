@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Chmod 计算器 - WebUtils</title>
+    <title>Chmod hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Linux 文件权限计算，支持数字和符号模式互转" />
-    <meta name="keywords" content="chmod 权限 linux unix 文件权限 rwx" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Linux Dosya izin hesaplaması, sayısal ve sembolik mod dönüşümünü destekler"
+    />
+    <meta name="keywords" content="chmod İzinler linux unix dosya izinleri rwx" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/chmod-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/chmod-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Chmod 计算器 - WebUtils" />
-    <meta property="og:description" content="Linux 文件权限计算，支持数字和符号模式互转" />
+    <meta property="og:title" content="Chmod Hesaplayıcılar - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Linux Dosya izin hesaplaması, sayısal ve sembolik mod dönüşümünü destekler"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/chmod-calculator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/chmod-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Chmod 计算器 - WebUtils" />
-    <meta name="twitter:description" content="Linux 文件权限计算，支持数字和符号模式互转" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Chmod Hesaplayıcılar - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Linux Dosya izin hesaplaması, sayısal ve sembolik mod dönüşümünü destekler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Chmod 计算器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/chmod-calculator"
+            "name": "Chmod Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/dev/chmod-calculator"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Chmod 计算器 - WebUtils",
+        "name": "Chmod Hesaplayıcılar - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -581,11 +590,13 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🔐 Chmod权限计算器</h1>
+        <h1>Chmod hesaplayıcı</h1>
         <div class="card">
           <div class="result">
             <div class="result-numeric" id="numeric">755</div>
@@ -593,93 +604,93 @@
           </div>
           <div class="permissions">
             <div class="perm-group">
-              <div class="perm-title owner">所有者 (Owner)</div>
+              <div class="perm-title owner">sahip (Owner)</div>
               <div class="perm-option">
                 <input type="checkbox" id="or" checked="" onchange="calc()" />
-                <label for="or">读取 (r) = 4</label>
+                <label for="or">okumak (r) = 4</label>
               </div>
               <div class="perm-option">
                 <input type="checkbox" id="ow" checked="" onchange="calc()" />
-                <label for="ow">写入 (w) = 2</label>
+                <label for="ow">yazmak (w) = 2</label>
               </div>
               <div class="perm-option">
                 <input type="checkbox" id="ox" checked="" onchange="calc()" />
-                <label for="ox">执行 (x) = 1</label>
+                <label for="ox">yürütmek (x) = 1</label>
               </div>
             </div>
             <div class="perm-group">
-              <div class="perm-title group">用户组 (Group)</div>
+              <div class="perm-title group">Kullanıcı grubu (Group)</div>
               <div class="perm-option">
                 <input type="checkbox" id="gr" checked="" onchange="calc()" />
-                <label for="gr">读取 (r) = 4</label>
+                <label for="gr">okumak (r) = 4</label>
               </div>
               <div class="perm-option">
                 <input type="checkbox" id="gw" onchange="calc()" />
-                <label for="gw">写入 (w) = 2</label>
+                <label for="gw">yazmak (w) = 2</label>
               </div>
               <div class="perm-option">
                 <input type="checkbox" id="gx" checked="" onchange="calc()" />
-                <label for="gx">执行 (x) = 1</label>
+                <label for="gx">yürütmek (x) = 1</label>
               </div>
             </div>
             <div class="perm-group">
-              <div class="perm-title other">其他人 (Other)</div>
+              <div class="perm-title other">diğerleri (Other)</div>
               <div class="perm-option">
                 <input type="checkbox" id="tr" checked="" onchange="calc()" />
-                <label for="tr">读取 (r) = 4</label>
+                <label for="tr">okumak (r) = 4</label>
               </div>
               <div class="perm-option">
                 <input type="checkbox" id="tw" onchange="calc()" />
-                <label for="tw">写入 (w) = 2</label>
+                <label for="tw">yazmak (w) = 2</label>
               </div>
               <div class="perm-option">
                 <input type="checkbox" id="tx" checked="" onchange="calc()" />
-                <label for="tx">执行 (x) = 1</label>
+                <label for="tx">yürütmek (x) = 1</label>
               </div>
             </div>
           </div>
           <div class="command">
-            <div class="command-title">Linux命令</div>
+            <div class="command-title">Linuxkomut</div>
             <div class="command-text" id="command">chmod 755 filename</div>
             <div class="action-buttons">
-              <button class="btn btn-primary" onclick="copyCommand()">📋 复制命令</button>
-              <button class="btn btn-secondary" onclick="resetPerms()">🔄 重置</button>
+              <button class="btn btn-primary" onclick="copyCommand()">📋 komutu kopyala</button>
+              <button class="btn btn-secondary" onclick="resetPerms()">🔄 Sıfırla</button>
             </div>
           </div>
           <div class="common-permissions">
-            <div class="common-title">常用权限</div>
+            <div class="common-title">Ortak izinler</div>
             <div class="common-grid">
               <div class="common-item" onclick="setPerms(7, 7, 7)">
                 <div class="common-value">777</div>
-                <div class="common-desc">完全开放</div>
+                <div class="common-desc">tamamen açık</div>
               </div>
               <div class="common-item" onclick="setPerms(7, 5, 5)">
                 <div class="common-value">755</div>
-                <div class="common-desc">可执行文件</div>
+                <div class="common-desc">yürütülebilir dosya</div>
               </div>
               <div class="common-item" onclick="setPerms(7, 4, 4)">
                 <div class="common-value">744</div>
-                <div class="common-desc">脚本文件</div>
+                <div class="common-desc">komut dosyası</div>
               </div>
               <div class="common-item" onclick="setPerms(6, 4, 4)">
                 <div class="common-value">644</div>
-                <div class="common-desc">普通文件</div>
+                <div class="common-desc">Sıradan belge</div>
               </div>
               <div class="common-item" onclick="setPerms(6, 0, 0)">
                 <div class="common-value">600</div>
-                <div class="common-desc">私密文件</div>
+                <div class="common-desc">özel dosyalar</div>
               </div>
               <div class="common-item" onclick="setPerms(7, 0, 0)">
                 <div class="common-value">700</div>
-                <div class="common-desc">私密目录</div>
+                <div class="common-desc">özel dizin</div>
               </div>
               <div class="common-item" onclick="setPerms(4, 0, 0)">
                 <div class="common-value">400</div>
-                <div class="common-desc">只读私密</div>
+                <div class="common-desc">salt okunurözel</div>
               </div>
               <div class="common-item" onclick="setPerms(0, 0, 0)">
                 <div class="common-value">000</div>
-                <div class="common-desc">无权限</div>
+                <div class="common-desc">İzin yok</div>
               </div>
             </div>
           </div>

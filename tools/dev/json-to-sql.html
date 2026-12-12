@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON 转 SQL - WebUtils</title>
+    <title>JSON SQL dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="JSON 转 SQL，在线使用，开发工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="json 转 sql" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="JSON dönüş SQL, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
+    <meta name="keywords" content="json dönüş sql" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-to-sql" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-to-sql" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON 转 SQL - WebUtils" />
+    <meta property="og:title" content="JSON dönüş SQL - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="JSON 转 SQL，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JSON dönüş SQL, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-to-sql" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-to-sql" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON 转 SQL - WebUtils" />
+    <meta name="twitter:title" content="JSON dönüş SQL - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="JSON 转 SQL，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JSON dönüş SQL, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON 转 SQL",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-to-sql"
+            "name": "JSON dönüş SQL",
+            "item": "https://tools.veridostu.com/tools/dev/json-to-sql"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON 转 SQL - WebUtils",
+        "name": "JSON dönüş SQL - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -502,23 +505,32 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>🔄 JSON 转 SQL INSERT</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" aria-label="切换主题">🌙</button>
+          <h1>JSON SQL dönüştürücü</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" aria-label="temayı değiştir">
+            🌙
+          </button>
         </header>
 
         <section class="options-panel">
           <div class="options-row">
             <label>
-              表名：
-              <input type="text" id="tableName" value="table_name" placeholder="输入表名" />
+              tablo adı:
+              <input
+                type="text"
+                id="tableName"
+                value="table_name"
+                placeholder="Tablo adını girin"
+              />
             </label>
             <label>
-              数据库类型：
+              Veritabanı türü:
               <select id="dbType">
                 <option value="mysql">MySQL</option>
                 <option value="postgresql">PostgreSQL</option>
@@ -529,7 +541,7 @@
             </label>
             <label>
               <input type="checkbox" id="optBatch" />
-              批量插入模式
+              Toplu ekleme modu
             </label>
           </div>
           <div class="options-row">
@@ -543,110 +555,118 @@
             </label>
             <label>
               <input type="checkbox" id="optPretty" checked="" />
-              格式化输出
+              Biçimlendirilmiş çıktı
             </label>
             <label>
               <input type="checkbox" id="optNullString" />
-              空字符串转 NULL
+              Boş dize dönüşümü NULL
             </label>
           </div>
         </section>
 
         <section class="controls">
           <div class="btn-group">
-            <button onclick="convertToSql()">🔄 生成 SQL</button>
-            <button class="secondary" onclick="formatJson()">📝 格式化 JSON</button>
-            <button class="secondary" onclick="clearAll()">🗑️ 清空</button>
-            <button class="outline" onclick="loadExample()">📋 加载示例</button>
+            <button onclick="convertToSql()">🔄 Oluştur SQL</button>
+            <button class="secondary" onclick="formatJson()">📝 Biçim JSON</button>
+            <button class="secondary" onclick="clearAll()">🗑️ Temizle</button>
+            <button class="outline" onclick="loadExample()">📋 Örnekler yükleniyor</button>
           </div>
         </section>
 
         <section class="editor-container">
           <div class="editor-panel">
-            <label for="jsonInput">输入 JSON 数据（对象或数组）</label>
+            <label for="jsonInput">Girdi JSON veri (nesne veya dizi)</label>
             <textarea
               id="jsonInput"
-              placeholder='[{"name": "张三", "age": 25}, {"name": "李四", "age": 30}]'
+              placeholder='[{"name": "Zhang San", "age": 25}, {"name": "John Doe", "age": 30}]'
             ></textarea>
           </div>
           <div class="editor-panel">
             <label for="sqlOutput">
-              生成的 SQL 语句
-              <button class="copy-btn outline secondary" onclick="copySql()">复制</button>
+              oluşturulan SQL beyan
+              <button class="copy-btn outline secondary" onclick="copySql()">Kopyala</button>
             </label>
-            <textarea id="sqlOutput" readonly="" placeholder="点击生成按钮查看结果"></textarea>
+            <textarea
+              id="sqlOutput"
+              readonly=""
+              placeholder="Sonuçları görmek için Oluştur düğmesine tıklayın"
+            ></textarea>
           </div>
         </section>
 
         <div class="status-bar">
-          <span id="statusText">就绪</span>
+          <span id="statusText">hazır</span>
           <span id="statsText"></span>
         </div>
 
         <section>
           <details>
-            <summary>字段映射（可选）</summary>
+            <summary>Alan eşleme (isteğe bağlı)</summary>
             <div class="field-mapping" id="fieldMapping">
-              <p style="color: var(--pico-muted-color)">解析 JSON 后显示字段列表</p>
+              <p style="color: var(--pico-muted-color)">
+                ayrıştırmak JSON Şundan sonra alan listesini göster:
+              </p>
             </div>
           </details>
         </section>
 
         <section>
           <details>
-            <summary>数据预览</summary>
+            <summary>Veri önizlemesi</summary>
             <div class="preview-table" id="previewTable">
-              <p style="color: var(--pico-muted-color)">解析 JSON 后显示数据预览</p>
+              <p style="color: var(--pico-muted-color)">
+                ayrıştırmak JSON Veri önizlemesini şu süreden sonra göster:
+              </p>
             </div>
           </details>
         </section>
 
         <section style="margin-top: 2rem">
           <details>
-            <summary>使用说明</summary>
+            <summary>Kullanım</summary>
             <article>
-              <h4>支持的输入格式</h4>
+              <h4>Desteklenen giriş formatları</h4>
               <ul>
                 <li>
-                  单个对象：
+                  tek nesne:
                   <code>{"name": "张三", "age": 25}</code>
                 </li>
                 <li>
-                  对象数组：
+                  nesne dizisi:
                   <code>[{"name": "张三"}, {"name": "李四"}]</code>
                 </li>
               </ul>
 
-              <h4>数据库差异</h4>
+              <h4>Veritabanı farklılıkları</h4>
               <ul>
                 <li>
                   <strong>MySQL</strong>
-                  ：支持 INSERT IGNORE, REPLACE INTO, 批量插入
+                  :destek INSERT IGNORE, REPLACE INTO, Toplu ekleme
                 </li>
                 <li>
                   <strong>PostgreSQL</strong>
-                  ：使用 ON CONFLICT DO NOTHING
+                  :Kullanım ON CONFLICT DO NOTHING
                 </li>
                 <li>
                   <strong>SQLite</strong>
-                  ：支持 INSERT OR IGNORE, INSERT OR REPLACE
+                  :destek INSERT OR IGNORE, INSERT OR REPLACE
                 </li>
                 <li>
                   <strong>SQL Server</strong>
-                  ：使用方括号包裹标识符
+                  :Tanımlayıcıları sarmak için köşeli parantez kullanın
                 </li>
                 <li>
                   <strong>Oracle</strong>
-                  ：使用 INSERT ALL 语法
+                  :Kullanım INSERT ALL Dilbilgisi
                 </li>
               </ul>
 
-              <h4>注意事项</h4>
+              <h4>Dikkat edilmesi gerekenler</h4>
               <ul>
-                <li>字符串值会自动转义单引号</li>
-                <li>null 值会生成 NULL</li>
-                <li>布尔值根据数据库类型转换</li>
-                <li>嵌套对象会转为 JSON 字符串</li>
+                <li>Dize değerleri otomatik olarak tek tırnaktan çıkar</li>
+                <li>null değer üretilecek NULL</li>
+                <li>Veritabanı türüne göre Boole değeri dönüşümü</li>
+                <li>İç içe geçmiş nesneler şuna dönüştürülecek: JSON dize</li>
               </ul>
             </article>
           </details>

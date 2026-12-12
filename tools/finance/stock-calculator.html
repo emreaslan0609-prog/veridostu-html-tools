@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>股票收益计算器 - WebUtils</title>
+    <title>Hisse Senedi Getirisi Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算股票投资盈亏、成本均价和收益率" />
-    <meta name="keywords" content="股票 收益 盈亏 成本价 投资 回报" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Hisse senedi yatırım kar ve zararını, ortalama maliyet fiyatını ve getiri oranını hesaplayın"
+    />
+    <meta
+      name="keywords"
+      content="Hisse senedi geliri kar ve zarar maliyet fiyatı yatırım getirisi"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/finance/stock-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/finance/stock-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="股票收益计算器 - WebUtils" />
-    <meta property="og:description" content="计算股票投资盈亏、成本均价和收益率" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hisse Senedi Getirisi Hesaplayıcı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/finance/stock-calculator"
+      property="og:description"
+      content="Hisse senedi yatırım kar ve zararını, ortalama maliyet fiyatını ve getiri oranını hesaplayın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/finance/stock-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="股票收益计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算股票投资盈亏、成本均价和收益率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Hisse Senedi Getirisi Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Hisse senedi yatırım kar ve zararını, ortalama maliyet fiyatını ve getiri oranını hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/tools/finance/"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/tools/finance/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "股票收益计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/stock-calculator"
+            "name": "Hisse Senedi Getirisi Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/finance/stock-calculator"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "股票收益计算器 - WebUtils",
+        "name": "Hisse Senedi Getirisi Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -532,19 +541,24 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📈 股票收益计算器</h1>
-        <p class="subtitle">计算股票投资盈亏、成本均价和收益率</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Hisse Senedi Getirisi Hesaplayıcı</h1>
+        <p class="subtitle">
+          Hisse senedi yatırım kar ve zararını, ortalama maliyet fiyatını ve getiri oranını
+          hesaplayın
+        </p>
 
         <div class="card">
-          <div class="card-title">买入信息</div>
+          <div class="card-title">Bilgi satın al</div>
           <div class="grid">
             <div class="form-group">
-              <label>买入价格 (元/股)</label>
+              <label>alış fiyatı (yuan/股)</label>
               <input
                 type="number"
                 id="buyPrice"
@@ -554,11 +568,11 @@
               />
             </div>
             <div class="form-group">
-              <label>买入数量 (股)</label>
+              <label>Miktarı satın al (股)</label>
               <input type="number" id="buyQty" placeholder="1000" oninput="calculate()" />
             </div>
             <div class="form-group">
-              <label>买入手续费率 (%)</label>
+              <label>Satın alma ücreti (%)</label>
               <input
                 type="number"
                 id="buyFeeRate"
@@ -571,10 +585,10 @@
         </div>
 
         <div class="card">
-          <div class="card-title">卖出信息</div>
+          <div class="card-title">bilgi satmak</div>
           <div class="grid">
             <div class="form-group">
-              <label>卖出价格 (元/股)</label>
+              <label>satış fiyatı (yuan/股)</label>
               <input
                 type="number"
                 id="sellPrice"
@@ -584,11 +598,11 @@
               />
             </div>
             <div class="form-group">
-              <label>卖出数量 (股)</label>
+              <label>Satış miktarı (股)</label>
               <input type="number" id="sellQty" placeholder="1000" oninput="calculate()" />
             </div>
             <div class="form-group">
-              <label>卖出手续费率 (%)</label>
+              <label>Satış ücreti (%)</label>
               <input
                 type="number"
                 id="sellFeeRate"
@@ -600,11 +614,11 @@
           </div>
           <div class="grid" style="margin-top: 8px">
             <div class="form-group">
-              <label>印花税率 (%)</label>
+              <label>Damga vergisi (%)</label>
               <input type="number" id="stampTax" value="0.05" step="0.01" oninput="calculate()" />
             </div>
             <div class="form-group">
-              <label>过户费率 (%)</label>
+              <label>transfer ücreti (%)</label>
               <input
                 type="number"
                 id="transferFee"
@@ -617,40 +631,48 @@
         </div>
 
         <div class="card">
-          <div class="card-title">计算结果</div>
+          <div class="card-title">Hesaplama sonucu</div>
           <div class="result-grid">
             <div class="result-item">
-              <div class="result-label">买入总成本</div>
+              <div class="result-label">Toplam satın alma maliyeti</div>
               <div class="result-value" id="totalCost">-</div>
             </div>
             <div class="result-item">
-              <div class="result-label">卖出总收入</div>
+              <div class="result-label">toplam satış geliri</div>
               <div class="result-value" id="totalRevenue">-</div>
             </div>
             <div class="result-item">
-              <div class="result-label">总手续费</div>
+              <div class="result-label">toplam işlem ücreti</div>
               <div class="result-value" id="totalFees">-</div>
             </div>
             <div class="result-item">
-              <div class="result-label">净盈亏</div>
+              <div class="result-label">Net kar ve zarar</div>
               <div class="result-value" id="netProfit">-</div>
             </div>
             <div class="result-item">
-              <div class="result-label">收益率</div>
+              <div class="result-label">Verim</div>
               <div class="result-value" id="returnRate">-</div>
             </div>
             <div class="result-item">
-              <div class="result-label">成本价</div>
+              <div class="result-label">maliyet fiyatı</div>
               <div class="result-value" id="costPrice">-</div>
             </div>
           </div>
 
           <div class="tips">
-            <h4>费用说明</h4>
+            <h4>Ücret açıklaması</h4>
             <ul>
-              <li>佣金：买卖双向收取，最低5元，一般为成交金额的0.025%</li>
-              <li>印花税：仅卖出时收取，税率为成交金额的0.05%（2023年8月下调）</li>
-              <li>过户费：买卖双向收取，按成交金额的0.001%</li>
+              <li>
+                Komisyon: Minimum alım ve satımda her iki yönde alınır.5Yuan, genellikle işlem
+                tutarı0.025%
+              </li>
+              <li>
+                Damga vergisi: yalnızca satış sırasında alınır, vergi oranı işlem
+                tutarıdır0.05%(2023yıl8Aylık indirim)
+              </li>
+              <li>
+                Transfer ücreti: İşlem tutarına göre alış ve satışta her iki yönde alınır.0.001%
+              </li>
             </ul>
           </div>
         </div>

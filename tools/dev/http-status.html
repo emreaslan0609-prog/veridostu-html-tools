@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>HTTP 状态码参考 - WebUtils</title>
+    <title>HTTP durum kodları rehberi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="HTTP 状态码速查，包含描述和使用场景" />
-    <meta name="keywords" content="http status 状态码 响应码 1xx 2xx 3xx 4xx 5xx" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="HTTP Açıklama ve kullanım senaryolarını içeren durum kodunun hızlı incelemesi"
+    />
+    <meta name="keywords" content="http status Durum kodu yanıt kodu 1xx 2xx 3xx 4xx 5xx" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/http-status" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/http-status" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="HTTP 状态码参考 - WebUtils" />
-    <meta property="og:description" content="HTTP 状态码速查，包含描述和使用场景" />
+    <meta property="og:title" content="HTTP Durum kodu referansı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="HTTP Açıklama ve kullanım senaryolarını içeren durum kodunun hızlı incelemesi"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/http-status" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/http-status" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="HTTP 状态码参考 - WebUtils" />
-    <meta name="twitter:description" content="HTTP 状态码速查，包含描述和使用场景" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="HTTP Durum kodu referansı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="HTTP Açıklama ve kullanım senaryolarını içeren durum kodunun hızlı incelemesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "HTTP 状态码参考",
-            "item": "https://tools.realtime-ai.chat/tools/dev/http-status"
+            "name": "HTTP Durum kodu referansı",
+            "item": "https://tools.veridostu.com/tools/dev/http-status"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "HTTP 状态码参考 - WebUtils",
+        "name": "HTTP Durum kodu referansı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -753,13 +762,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>📡 HTTP 状态码查询</h1>
-          <p>完整的HTTP状态码参考手册</p>
+          <h1>HTTP durum kodları rehberi</h1>
+          <p>tamamlandıHTTPDurum Kodu Referans Kılavuzu</p>
           <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
         </div>
 
@@ -769,7 +780,7 @@
               type="search"
               class="search-input"
               id="searchInput"
-              placeholder="搜索状态码或描述，如 404、Not Found、重定向..."
+              placeholder="Aşağıdaki gibi bir durum kodu veya açıklama arayın: 404, Not Found, Yönlendir..."
               oninput="filterCodes()"
             />
           </div>
@@ -787,7 +798,7 @@
             >
               <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
             </svg>
-            常用状态码
+            Ortak durum kodları
           </h3>
           <div class="quick-ref-grid">
             <div class="quick-ref-item" onclick="jumpToCode(200)">
@@ -835,27 +846,27 @@
 
         <div class="category-tabs" id="categoryTabs">
           <button class="category-tab active" data-category="all" onclick="filterByCategory('all')">
-            全部
+            Tümü
             <span class="count" id="countAll">0</span>
           </button>
           <button class="category-tab" data-category="1xx" onclick="filterByCategory('1xx')">
-            1xx 信息
+            1xx bilgi
             <span class="count" id="count1xx">0</span>
           </button>
           <button class="category-tab" data-category="2xx" onclick="filterByCategory('2xx')">
-            2xx 成功
+            2xx başarı
             <span class="count" id="count2xx">0</span>
           </button>
           <button class="category-tab" data-category="3xx" onclick="filterByCategory('3xx')">
-            3xx 重定向
+            3xx Yönlendir
             <span class="count" id="count3xx">0</span>
           </button>
           <button class="category-tab" data-category="4xx" onclick="filterByCategory('4xx')">
-            4xx 客户端错误
+            4xx istemci hatası
             <span class="count" id="count4xx">0</span>
           </button>
           <button class="category-tab" data-category="5xx" onclick="filterByCategory('5xx')">
-            5xx 服务器错误
+            5xx Sunucu hatası
             <span class="count" id="count5xx">0</span>
           </button>
         </div>
@@ -867,7 +878,7 @@
             <circle cx="11" cy="11" r="8"></circle>
             <path d="m21 21-4.35-4.35"></path>
           </svg>
-          <p>没有找到匹配的状态码</p>
+          <p>Eşleşen durum kodu bulunamadı</p>
         </div>
       </div>
     </div>

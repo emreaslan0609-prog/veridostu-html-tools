@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片拼接器 - WebUtils</title>
+    <title>Resim dikiş makinesi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="图片拼接器，在线使用，媒体工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="图片拼接器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Görüntü birleştirici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="Resim dikiş makinesi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-stitcher" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-stitcher" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片拼接器 - WebUtils" />
+    <meta property="og:title" content="Resim dikiş makinesi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="图片拼接器，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Görüntü birleştirici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-stitcher" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-stitcher" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片拼接器 - WebUtils" />
+    <meta name="twitter:title" content="Resim dikiş makinesi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="图片拼接器，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Görüntü birleştirici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片拼接器",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-stitcher"
+            "name": "Resim dikiş makinesi",
+            "item": "https://tools.veridostu.com/tools/media/image-stitcher"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片拼接器 - WebUtils",
+        "name": "Resim dikiş makinesi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -623,41 +626,43 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🖼️ 图片拼接器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()">🌓 切换主题</button>
+          <h1>Resim dikiş makinesi</h1>
+          <button class="theme-toggle" onclick="toggleTheme()">🌓 temayı değiştir</button>
         </header>
 
         <div class="main-grid">
           <aside>
             <div class="panel">
-              <h3>📁 添加图片</h3>
+              <h3>📁 resim ekle</h3>
               <div class="drop-zone" id="dropZone">
                 <input type="file" id="fileInput" multiple="" accept="image/*" />
                 <div class="icon">📷</div>
                 <p>
-                  拖放图片到这里
+                  Resmi buraya sürükleyip bırakın
                   <br />
-                  <small>或点击选择文件</small>
+                  <small>Veya bir dosya seçmek için tıklayın</small>
                 </p>
               </div>
 
               <div class="image-list" id="imageList"></div>
 
               <button class="outline" style="width: 100%; margin-top: 0.5rem" onclick="clearAll()">
-                🗑️ 清空全部
+                🗑️ Tümünü temizle
               </button>
             </div>
 
             <div class="panel" style="margin-top: 1rem">
-              <h3>⚙️ 拼接选项</h3>
+              <h3>⚙️ Dikiş seçenekleri</h3>
 
               <div class="option-group">
-                <label>拼接方向</label>
+                <label>Ekleme yönü</label>
                 <div class="radio-group">
                   <label>
                     <input
@@ -667,7 +672,7 @@
                       checked=""
                       onchange="updatePreview()"
                     />
-                    ↔️ 横向
+                    ↔️ Yatay
                   </label>
                   <label>
                     <input
@@ -676,17 +681,17 @@
                       value="vertical"
                       onchange="updatePreview()"
                     />
-                    ↕️ 纵向
+                    ↕️ portre
                   </label>
                   <label>
                     <input type="radio" name="direction" value="grid" onchange="updatePreview()" />
-                    ⊞ 网格
+                    ⊞ ızgara
                   </label>
                 </div>
               </div>
 
               <div class="option-group" id="gridOptions" style="display: none">
-                <label>网格列数</label>
+                <label>Izgara sütunlarının sayısı</label>
                 <input
                   type="number"
                   id="gridCols"
@@ -698,7 +703,7 @@
               </div>
 
               <div class="option-group">
-                <label>图片间距 (px)</label>
+                <label>Resim aralığı (px)</label>
                 <input
                   type="range"
                   id="spacing"
@@ -714,18 +719,18 @@
               </div>
 
               <div class="option-group">
-                <label>背景颜色</label>
+                <label>arka plan rengi</label>
                 <div class="color-input">
                   <input type="color" id="bgColor" value="#ffffff" onchange="updatePreview()" />
                   <label>
                     <input type="checkbox" id="transparent" onchange="updatePreview()" />
-                    透明背景
+                    Şeffaf arka plan
                   </label>
                 </div>
               </div>
 
               <div class="option-group">
-                <label>尺寸调整</label>
+                <label>boyut ayarı</label>
                 <div class="radio-group">
                   <label>
                     <input
@@ -735,30 +740,30 @@
                       checked=""
                       onchange="updatePreview()"
                     />
-                    保持原尺寸
+                    Orijinal boyutu koru
                   </label>
                   <label>
                     <input type="radio" name="resize" value="width" onchange="updatePreview()" />
-                    统一宽度
+                    düzgün genişlik
                   </label>
                   <label>
                     <input type="radio" name="resize" value="height" onchange="updatePreview()" />
-                    统一高度
+                    düzgün yükseklik
                   </label>
                 </div>
               </div>
 
               <div class="option-group">
-                <label>输出格式</label>
+                <label>Çıkış formatı</label>
                 <select id="outputFormat">
-                  <option value="png">PNG (无损)</option>
-                  <option value="jpeg">JPEG (压缩)</option>
-                  <option value="webp">WebP (高效)</option>
+                  <option value="png">PNG (Kayıpsız)</option>
+                  <option value="jpeg">JPEG (Sıkıştırma)</option>
+                  <option value="webp">WebP (Verimli)</option>
                 </select>
               </div>
 
               <div class="option-group" id="qualityGroup">
-                <label>输出质量</label>
+                <label>Çıktı kalitesi</label>
                 <input
                   type="range"
                   id="quality"
@@ -774,33 +779,33 @@
 
           <main>
             <div class="panel">
-              <h3>👁️ 预览</h3>
+              <h3>👁️ Önizleme</h3>
               <div class="preview-area" id="previewArea">
                 <div class="preview-placeholder">
                   <div class="icon">🖼️</div>
-                  <p>添加图片后预览拼接效果</p>
+                  <p>Resimleri ekledikten sonra dikiş efektini önizleyin</p>
                 </div>
               </div>
 
               <div class="stats" id="stats" style="display: none">
                 <div class="stat-item">
-                  <div class="label">图片数量</div>
+                  <div class="label">Resim sayısı</div>
                   <div class="value" id="statCount">0</div>
                 </div>
                 <div class="stat-item">
-                  <div class="label">输出尺寸</div>
+                  <div class="label">Çıkış boyutu</div>
                   <div class="value" id="statSize">0 × 0</div>
                 </div>
                 <div class="stat-item">
-                  <div class="label">预估大小</div>
+                  <div class="label">Tahmini boyut</div>
                   <div class="value" id="statFileSize">-</div>
                 </div>
               </div>
 
               <div class="action-buttons">
-                <button class="btn-primary" onclick="updatePreview()">🔄 刷新预览</button>
-                <button class="btn-success" onclick="downloadImage()">💾 下载图片</button>
-                <button onclick="copyToClipboard()">📋 复制到剪贴板</button>
+                <button class="btn-primary" onclick="updatePreview()">🔄 Önizlemeyi yenile</button>
+                <button class="btn-success" onclick="downloadImage()">💾 Resimleri indir</button>
+                <button onclick="copyToClipboard()">📋 panoya kopyala</button>
               </div>
             </div>
           </main>

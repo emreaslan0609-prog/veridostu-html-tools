@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>睡眠时间计算器 - WebUtils</title>
+    <title>uyku süresi hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="基于睡眠周期计算最佳时间" />
-    <meta name="keywords" content="睡眠 起床 入睡 睡眠周期" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Uyku döngüsüne göre optimum süreyi hesaplayın" />
+    <meta name="keywords" content="uyku uyan uyku döngüsü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/sleep-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/sleep-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="睡眠时间计算器 - WebUtils" />
-    <meta property="og:description" content="基于睡眠周期计算最佳时间" />
+    <meta property="og:title" content="uyku süresi hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Uyku döngüsüne göre optimum süreyi hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/health/sleep-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/sleep-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="睡眠时间计算器 - WebUtils" />
-    <meta name="twitter:description" content="基于睡眠周期计算最佳时间" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="uyku süresi hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Uyku döngüsüne göre optimum süreyi hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "睡眠时间计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/sleep-calculator"
+            "name": "uyku süresi hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/health/sleep-calculator"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "睡眠时间计算器 - WebUtils",
+        "name": "uyku süresi hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -630,25 +627,31 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>睡眠时间计算器</h1>
-        <p class="subtitle">基于睡眠周期计算最佳起床/入睡时间</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>uyku süresi hesaplayıcı</h1>
+        <p class="subtitle">Uyku döngüsüne göre en uygun uyanmayı hesaplayın/yatma vakti</p>
 
         <div class="tabs">
-          <div class="tab active" data-mode="wake" onclick="setMode('wake')">我想几点起床</div>
-          <div class="tab" data-mode="sleep" onclick="setMode('sleep')">我想几点睡觉</div>
-          <div class="tab" data-mode="now" onclick="setMode('now')">我现在就睡</div>
+          <div class="tab active" data-mode="wake" onclick="setMode('wake')">
+            Saat kaçta kalkmak istiyorum?
+          </div>
+          <div class="tab" data-mode="sleep" onclick="setMode('sleep')">
+            Saat kaçta yatmak istiyorum?
+          </div>
+          <div class="tab" data-mode="now" onclick="setMode('now')">şimdi uyuyacağım</div>
         </div>
 
         <div class="grid">
           <div class="card">
-            <div class="card-title" id="inputTitle">设置起床时间</div>
+            <div class="card-title" id="inputTitle">Uyanma saatini ayarla</div>
             <div class="form-group" id="timeInputGroup">
-              <label id="timeLabel">起床时间</label>
+              <label id="timeLabel">uyanma zamanı</label>
               <div class="time-input">
                 <input
                   type="number"
@@ -657,8 +660,8 @@
                   min="0"
                   max="23"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>:</span>
                 <input
@@ -668,13 +671,13 @@
                   min="0"
                   max="59"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
             <div class="form-group">
-              <label for="input-----------">入睡所需时间（分钟）</label>
+              <label for="input-----------">Uykuya dalmak için gereken süre (dakika))</label>
               <input
                 type="number"
                 id="fallAsleepTime"
@@ -682,12 +685,12 @@
                 min="1"
                 max="60"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">睡眠周期长度（分钟）</label>
+              <label for="input-----------">Uyku döngüsü uzunluğu (dakika)</label>
               <input
                 type="number"
                 id="cycleLength"
@@ -695,47 +698,48 @@
                 min="60"
                 max="120"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
 
-            <div class="card-title" style="margin-top: 24px">睡眠周期说明</div>
+            <div class="card-title" style="margin-top: 24px">Uyku Döngüsü Açıklaması</div>
             <div class="cycle-visual">
-              <div class="cycle light">浅睡</div>
-              <div class="cycle deep">深睡</div>
+              <div class="cycle light">hafif uyku</div>
+              <div class="cycle deep">derin uyku</div>
               <div class="cycle rem">REM</div>
             </div>
             <p style="font-size: 0.85rem; color: var(--text-secondary); text-align: center">
-              每个睡眠周期约90分钟，包含浅睡眠、深睡眠和REM快速眼动期。在周期结束时醒来最清醒。
+              Yaklaşık. uyku döngüsü başına90dakikalar, hafif uyku, derin uyku veREMREM dönemi.
+              Döngünün sonunda en uyanık uyanma.
             </p>
           </div>
 
           <div>
             <div class="result-hero">
-              <div class="label" id="resultLabel">建议入睡时间</div>
+              <div class="label" id="resultLabel">Önerilen uyku zamanı</div>
               <div class="big" id="resultTime">-</div>
-              <div class="sub" id="resultNote">完成完整的睡眠周期</div>
+              <div class="sub" id="resultNote">Tam bir uyku döngüsünü tamamlayın</div>
             </div>
 
             <div class="card">
-              <div class="card-title" id="timesTitle">建议入睡时间</div>
+              <div class="card-title" id="timesTitle">Önerilen uyku zamanı</div>
               <div class="wake-times" id="suggestedTimes"></div>
             </div>
 
             <div class="card">
-              <div class="card-title">睡眠信息</div>
+              <div class="card-title">uyku bilgisi</div>
               <div class="result-row">
-                <span class="label">推荐睡眠时长</span>
-                <span class="value">7-9 小时</span>
+                <span class="label">Önerilen uyku süresi</span>
+                <span class="value">7-9 saat</span>
               </div>
               <div class="result-row">
-                <span class="label">最佳睡眠周期</span>
-                <span class="value">5-6 个周期</span>
+                <span class="label">optimum uyku döngüsü</span>
+                <span class="value">5-6 döngüler</span>
               </div>
               <div class="result-row">
-                <span class="label">单个周期时长</span>
-                <span class="value" id="cycleLengthDisplay">90 分钟</span>
+                <span class="label">Tek çevrim süresi</span>
+                <span class="value" id="cycleLengthDisplay">90 dakika</span>
               </div>
             </div>
           </div>
@@ -743,68 +747,81 @@
 
         <div class="grid">
           <div class="card">
-            <div class="card-title">各年龄段推荐睡眠时长</div>
+            <div class="card-title">Her yaş grubu için önerilen uyku süresi</div>
             <div class="age-recommendation">
               <div class="age-item">
-                <span>新生儿 (0-3月)</span>
-                <span>14-17 小时</span>
+                <span>yeni doğmuş (0-3ay)</span>
+                <span>14-17 saat</span>
               </div>
               <div class="age-item">
-                <span>婴儿 (4-11月)</span>
-                <span>12-15 小时</span>
+                <span>bebeğim (4-11ay)</span>
+                <span>12-15 saat</span>
               </div>
               <div class="age-item">
-                <span>幼儿 (1-2岁)</span>
-                <span>11-14 小时</span>
+                <span>yürümeye başlayan çocuk (1-2yaşında)</span>
+                <span>11-14 saat</span>
               </div>
               <div class="age-item">
-                <span>学龄前 (3-5岁)</span>
-                <span>10-13 小时</span>
+                <span>okul öncesi (3-5yaşında)</span>
+                <span>10-13 saat</span>
               </div>
               <div class="age-item">
-                <span>学龄期 (6-13岁)</span>
-                <span>9-11 小时</span>
+                <span>okul yaşı (6-13yaşında)</span>
+                <span>9-11 saat</span>
               </div>
               <div class="age-item">
-                <span>青少年 (14-17岁)</span>
-                <span>8-10 小时</span>
+                <span>genç (14-17yaşında)</span>
+                <span>8-10 saat</span>
               </div>
               <div class="age-item">
-                <span>成人 (18-64岁)</span>
-                <span>7-9 小时</span>
+                <span>yetişkin (18-64yaşında)</span>
+                <span>7-9 saat</span>
               </div>
               <div class="age-item">
-                <span>老年人 (65+岁)</span>
-                <span>7-8 小时</span>
+                <span>yaşlı (65+yaşında)</span>
+                <span>7-8 saat</span>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">睡眠小贴士</div>
+            <div class="card-title">Uyku İpuçları</div>
             <div class="tips">
               <div class="tip">
-                <div class="tip-title">固定作息</div>
-                <div>每天同一时间睡觉和起床，包括周末，有助于调节生物钟</div>
+                <div class="tip-title">Sabit program</div>
+                <div>
+                  Hafta sonları da dahil olmak üzere her gün aynı saatte yatıp aynı saatte uyanmak
+                  vücut saatinizi düzenlemenize yardımcı olur.
+                </div>
               </div>
               <div class="tip">
-                <div class="tip-title">睡前放松</div>
-                <div>睡前1小时避免使用电子设备，可以阅读、冥想或泡澡</div>
+                <div class="tip-title">yatmadan önce rahatla</div>
+                <div>
+                  yatmadan önce1Saatlerce elektronik cihaz kullanmaktan kaçının ve bunun yerine
+                  kitap okuyun, meditasyon yapın veya banyo yapın
+                </div>
               </div>
               <div class="tip">
-                <div class="tip-title">环境优化</div>
-                <div>保持卧室安静、黑暗、凉爽（18-22°C），使用舒适的床品</div>
+                <div class="tip-title">Çevre optimizasyonu</div>
+                <div>
+                  Yatak odanızı sessiz, karanlık ve serin tutun(18-22°C), Rahat yatak takımları
+                  kullanın
+                </div>
               </div>
               <div class="tip">
-                <div class="tip-title">避免刺激</div>
-                <div>下午避免咖啡因，睡前避免大餐和酒精</div>
+                <div class="tip-title">tahrişten kaçının</div>
+                <div>
+                  Öğleden sonra kafeinden ve yatmadan önce büyük yemeklerden ve alkolden kaçının
+                </div>
               </div>
             </div>
           </div>
         </div>
 
         <div class="note">
-          睡眠周期因人而异，标准周期约90分钟。本计算器假设平均入睡时间为14分钟。如果您经常感到疲劳或睡眠问题持续，建议咨询医生。
+          Uyku döngüleri kişiden kişiye değişir, standart döngü yaklaşık90dakika. Bu hesap makinesi
+          uykuya dalmak için geçen ortalama süreyi varsayar14dakika. Sık sık yorgunluk ya da ısrarcı
+          uyku problemi yaşıyorsanız doktorunuza danışmanız tavsiye edilir..
         </div>
       </div>
     </div>

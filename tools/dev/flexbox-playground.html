@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Flexbox 可视化编辑器 - WebUtils</title>
+    <title>Flexbox görsel düzenleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="可视化调整 Flexbox 布局属性，实时预览效果" />
-    <meta name="keywords" content="flexbox css 布局 layout flex 可视化 playground" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Görsel ayarlamalar Flexbox Düzen özellikleri, gerçek zamanlı önizleme efektleri"
+    />
+    <meta name="keywords" content="flexbox css Düzen layout flex Görselleştirme playground" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/flexbox-playground" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/flexbox-playground" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Flexbox 可视化编辑器 - WebUtils" />
-    <meta property="og:description" content="可视化调整 Flexbox 布局属性，实时预览效果" />
+    <meta property="og:title" content="Flexbox görsel editör - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Görsel ayarlamalar Flexbox Düzen özellikleri, gerçek zamanlı önizleme efektleri"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/flexbox-playground" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/flexbox-playground" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Flexbox 可视化编辑器 - WebUtils" />
-    <meta name="twitter:description" content="可视化调整 Flexbox 布局属性，实时预览效果" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Flexbox görsel editör - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Görsel ayarlamalar Flexbox Düzen özellikleri, gerçek zamanlı önizleme efektleri"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Flexbox 可视化编辑器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/flexbox-playground"
+            "name": "Flexbox görsel editör",
+            "item": "https://tools.veridostu.com/tools/dev/flexbox-playground"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Flexbox 可视化编辑器 - WebUtils",
+        "name": "Flexbox görsel editör - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -605,18 +614,23 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
-        <h1>Flexbox 可视化编辑器</h1>
-        <p class="desc">可视化调整 Flexbox 布局属性，实时预览效果，一键生成 CSS 代码</p>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
+        <h1>Flexbox görsel düzenleyici</h1>
+        <p class="desc">
+          Görsel ayarlamalar Flexbox Düzen özellikleri, gerçek zamanlı önizleme efektleri, tek
+          tıklamayla oluşturma CSS kod
+        </p>
 
         <div class="main-layout">
           <div class="controls">
             <div class="control-section">
-              <h3>容器属性</h3>
+              <h3>Kapsayıcı özellikleri</h3>
               <div class="control-row">
                 <label for="flexDirection">flex-direction</label>
                 <select id="flexDirection">
@@ -673,9 +687,9 @@
             </div>
 
             <div class="control-section">
-              <h3>子项数量</h3>
+              <h3>Öğe sayısı</h3>
               <div class="control-row">
-                <label for="itemCount">数量 (1-6)</label>
+                <label for="itemCount">miktar (1-6)</label>
                 <input type="number" id="itemCount" value="4" min="1" max="6" />
               </div>
             </div>
@@ -683,10 +697,10 @@
 
           <div class="preview-area">
             <div class="preview-header">
-              <h3>预览</h3>
+              <h3>Önizleme</h3>
               <div class="preview-actions">
-                <button id="btnCopy">复制 CSS</button>
-                <button id="btnReset">重置</button>
+                <button id="btnCopy">Kopyala CSS</button>
+                <button id="btnReset">Sıfırla</button>
               </div>
             </div>
             <div class="flex-container" id="flexContainer">
@@ -704,8 +718,8 @@
           <a href="https://github.com/nicepkg/html-tools" target="_blank" rel="noreferrer">
             View source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

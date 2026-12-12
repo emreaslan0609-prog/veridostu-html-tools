@@ -1,40 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文字阴影生成器 - WebUtils</title>
+    <title>metin gölge oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="CSS text-shadow 文字阴影效果生成器" />
-    <meta name="keywords" content="text shadow 文字阴影 css" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="CSS text-shadow Metin gölge efekti oluşturucu" />
+    <meta name="keywords" content="text shadow metin gölgesi css" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/design/text-shadow-generator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/text-shadow-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文字阴影生成器 - WebUtils" />
-    <meta property="og:description" content="CSS text-shadow 文字阴影效果生成器" />
+    <meta property="og:title" content="metin gölge oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="CSS text-shadow Metin gölge efekti oluşturucu" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/text-shadow-generator"
+      content="https://tools.veridostu.com/tools/design/text-shadow-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文字阴影生成器 - WebUtils" />
-    <meta name="twitter:description" content="CSS text-shadow 文字阴影效果生成器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="metin gölge oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="CSS text-shadow Metin gölge efekti oluşturucu" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文字阴影生成器",
-            "item": "https://tools.realtime-ai.chat/tools/design/text-shadow-generator"
+            "name": "metin gölge oluşturucu",
+            "item": "https://tools.veridostu.com/tools/design/text-shadow-generator"
           }
         ]
       }
@@ -75,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文字阴影生成器 - WebUtils",
+        "name": "metin gölge oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -484,71 +481,75 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>文字阴影生成器</h1>
-        <p class="desc">可视化生成 CSS text-shadow 效果</p>
+        <h1>metin gölge oluşturucu</h1>
+        <p class="desc">Görsel nesil CSS text-shadow Etki</p>
 
         <div class="card">
           <div class="presets">
-            <button class="preset" onclick="applyPreset('simple')" aria-label="简单阴影">
-              简单阴影
+            <button class="preset" onclick="applyPreset('simple')" aria-label="basit gölge">
+              basit gölge
             </button>
-            <button class="preset" onclick="applyPreset('glow')" aria-label="发光效果">
-              发光效果
+            <button class="preset" onclick="applyPreset('glow')" aria-label="parlama efekti">
+              parlama efekti
             </button>
-            <button class="preset" onclick="applyPreset('neon')" aria-label="霓虹灯">霓虹灯</button>
-            <button class="preset" onclick="applyPreset('retro')" aria-label="复古3D">
-              复古3D
+            <button class="preset" onclick="applyPreset('neon')" aria-label="neon ışıkları">
+              neon ışıkları
             </button>
-            <button class="preset" onclick="applyPreset('outline')" aria-label="描边效果">
-              描边效果
+            <button class="preset" onclick="applyPreset('retro')" aria-label="retro3D">
+              retro3D
+            </button>
+            <button class="preset" onclick="applyPreset('outline')" aria-label="vuruş efekti">
+              vuruş efekti
             </button>
           </div>
 
           <div class="preview">
-            <div class="preview-text" id="previewText">文字阴影</div>
+            <div class="preview-text" id="previewText">metin gölgesi</div>
           </div>
 
           <div class="controls">
             <div class="control-group">
-              <label for="input-----">预览文字</label>
+              <label for="input-----">Metni önizle</label>
               <input
                 type="text"
                 id="textInput"
                 value="文字阴影"
                 oninput="updatePreview()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
             </div>
             <div class="control-group">
-              <label for="input-----">文字颜色</label>
+              <label for="input-----">metin rengi</label>
               <input
                 type="color"
                 id="textColor"
                 value="#212529"
                 oninput="updatePreview()"
-                aria-label="颜色选择器"
+                aria-label="renk seçici"
               />
             </div>
             <div class="control-group">
-              <label for="input-----">阴影颜色</label>
+              <label for="input-----">gölge rengi</label>
               <input
                 type="color"
                 id="shadowColor"
                 value="#000000"
                 oninput="updatePreview()"
-                aria-label="颜色选择器"
+                aria-label="renk seçici"
               />
             </div>
             <div class="control-group">
               <label>
-                水平偏移:
+                yatay ofset:
                 <span class="value" id="hOffsetVal">2px</span>
               </label>
               <input
@@ -562,7 +563,7 @@
             </div>
             <div class="control-group">
               <label>
-                垂直偏移:
+                dikey ofset:
                 <span class="value" id="vOffsetVal">2px</span>
               </label>
               <input
@@ -576,14 +577,14 @@
             </div>
             <div class="control-group">
               <label>
-                模糊半径:
+                bulanıklık yarıçapı:
                 <span class="value" id="blurVal">4px</span>
               </label>
               <input type="range" id="blur" min="0" max="50" value="4" oninput="updatePreview()" />
             </div>
             <div class="control-group">
               <label>
-                透明度:
+                Şeffaflık:
                 <span class="value" id="opacityVal">0.5</span>
               </label>
               <input
@@ -599,15 +600,20 @@
 
           <div class="output">
             <textarea id="output" readonly=""></textarea>
-            <button class="btn" onclick="copyCSS()" style="margin-top: 12px" aria-label="复制 CSS">
-              复制 CSS
+            <button
+              class="btn"
+              onclick="copyCSS()"
+              style="margin-top: 12px"
+              aria-label="Kopyala CSS"
+            >
+              Kopyala CSS
             </button>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Slide Notes - WebUtils</title>
+    <title>Slayt Notları | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Slide Notes，在线使用，办公效率，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Slide Notes, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="slide notes" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/slide-notes" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/slide-notes" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Slide Notes - WebUtils" />
+    <meta property="og:title" content="Slide Notes - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Slide Notes，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Slide Notes, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/slide-notes" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/slide-notes" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Slide Notes - WebUtils" />
+    <meta name="twitter:title" content="Slide Notes - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Slide Notes，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Slide Notes, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Slide Notes",
-            "item": "https://tools.realtime-ai.chat/tools/office/slide-notes"
+            "item": "https://tools.veridostu.com/tools/office/slide-notes"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Slide Notes - WebUtils",
+        "name": "Slide Notes - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -730,37 +733,36 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">演讲笔记</span>
+            <span class="breadcrumb-current">Ders Notları</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">📝</span>
-              演讲笔记
-            </h1>
-            <p>管理演讲幻灯片备注，支持导航、计时、打印</p>
+            <h1>Slayt Notları</h1>
+            <p>Ders slayt notlarını yönetin, gezinmeyi, zamanlamayı ve yazdırmayı destekleyin</p>
           </div>
         </header>
 
         <main class="main-content">
           <!-- Print Header -->
           <div class="notes-header-print">
-            <div class="print-title">演讲笔记</div>
+            <div class="print-title">Ders Notları</div>
             <div class="print-subtitle" id="printPresentationTitle"></div>
           </div>
 
           <!-- Presentation Title -->
           <div class="tool-section no-print">
             <div class="input-group">
-              <label class="input-label">演讲标题</label>
-              <input type="text" id="presentationTitle" placeholder="您的演讲标题" />
+              <label class="input-label">Konuşma başlığı</label>
+              <input type="text" id="presentationTitle" placeholder="Konuşma başlığınız" />
             </div>
           </div>
 
@@ -768,64 +770,76 @@
           <div class="timer-section no-print">
             <div class="timer-display" id="timerDisplay">00:00:00</div>
             <div class="timer-controls">
-              <button class="timer-btn" id="timerPlayBtn" onclick="toggleTimer()" title="开始/暂停">
+              <button
+                class="timer-btn"
+                id="timerPlayBtn"
+                onclick="toggleTimer()"
+                title="başlangıç/duraklatma"
+              >
                 ▶
               </button>
-              <button class="timer-btn" onclick="resetTimer()" title="重置">↺</button>
+              <button class="timer-btn" onclick="resetTimer()" title="Sıfırla">↺</button>
             </div>
           </div>
 
           <!-- Slide Navigation -->
           <div class="slide-nav no-print">
-            <button class="nav-btn" id="prevBtn" onclick="prevSlide()" title="上一页">◀</button>
+            <button class="nav-btn" id="prevBtn" onclick="prevSlide()" title="Önceki sayfa">
+              ◀
+            </button>
             <div class="slide-indicator">
               <span id="currentSlideNum">0</span>
               /
               <span id="totalSlides">0</span>
             </div>
-            <button class="nav-btn" id="nextBtn" onclick="nextSlide()" title="下一页">▶</button>
+            <button class="nav-btn" id="nextBtn" onclick="nextSlide()" title="Sonraki sayfa">
+              ▶
+            </button>
           </div>
 
           <!-- Current Slide Display -->
           <div class="current-slide no-print" id="currentSlideDisplay">
-            <div class="slide-title-display" id="slideTitle">请添加幻灯片</div>
+            <div class="slide-title-display" id="slideTitle">Lütfen slayt ekleyin</div>
             <div class="slide-notes-display" id="slideNotes">
-              点击下方"添加幻灯片"开始创建演讲笔记
+              Aşağıya tıklayın"Slayt ekle"Ders notları oluşturmaya başlayın
             </div>
           </div>
 
           <!-- Edit Section -->
           <div class="edit-section" id="editSection">
             <div class="input-group">
-              <label class="input-label">幻灯片标题</label>
-              <input type="text" id="editTitle" placeholder="幻灯片标题" />
+              <label class="input-label">slayt başlığı</label>
+              <input type="text" id="editTitle" placeholder="slayt başlığı" />
             </div>
             <div class="input-group">
-              <label class="input-label">演讲备注</label>
-              <textarea id="editNotes" placeholder="在此输入演讲备注、要点、提示..."></textarea>
+              <label class="input-label">Konuşma Notları</label>
+              <textarea
+                id="editNotes"
+                placeholder="Konuşma notlarınızı, önemli noktalarınızı ve ipuçlarınızı buraya girin..."
+              ></textarea>
             </div>
             <div class="btn-row">
-              <button class="btn btn-primary btn-sm" onclick="saveSlide()">保存</button>
-              <button class="btn btn-secondary btn-sm" onclick="cancelEdit()">取消</button>
+              <button class="btn btn-primary btn-sm" onclick="saveSlide()">kaydet</button>
+              <button class="btn btn-secondary btn-sm" onclick="cancelEdit()">İptal</button>
             </div>
           </div>
 
           <!-- Slide List -->
           <div class="tool-section">
-            <div class="section-title">幻灯片列表</div>
+            <div class="section-title">Slayt listesi</div>
             <div class="slide-list" id="slideList">
               <!-- Slides will be rendered here -->
             </div>
             <div class="btn-row no-print" style="margin-top: 16px">
-              <button class="btn btn-secondary btn-sm" onclick="addSlide()">+ 添加幻灯片</button>
+              <button class="btn btn-secondary btn-sm" onclick="addSlide()">+ Slayt ekle</button>
             </div>
           </div>
 
           <!-- Actions -->
           <div class="tool-section no-print">
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="printNotes()">🖨️ 打印笔记</button>
-              <button class="btn btn-secondary" onclick="clearAll()">🔄 清空重置</button>
+              <button class="btn btn-primary" onclick="printNotes()">🖨️ Notları yazdır</button>
+              <button class="btn btn-secondary" onclick="clearAll()">🔄 Sıfırlamayı temizle</button>
             </div>
           </div>
         </main>
@@ -840,20 +854,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "演讲笔记",
-            "item": "https://tools.realtime-ai.chat/tools/office/slide-notes"
+            "name": "Ders Notları",
+            "item": "https://tools.veridostu.com/tools/office/slide-notes"
           }
         ]
       }

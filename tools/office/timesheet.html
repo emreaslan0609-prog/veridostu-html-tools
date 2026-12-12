@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Timesheet - WebUtils</title>
+    <title>Timesheet | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Timesheet，在线使用，办公效率，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Timesheet, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="timesheet" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/timesheet" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/timesheet" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Timesheet - WebUtils" />
+    <meta property="og:title" content="Timesheet - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Timesheet，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Timesheet, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/timesheet" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/timesheet" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Timesheet - WebUtils" />
+    <meta name="twitter:title" content="Timesheet - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Timesheet，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Timesheet, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Timesheet",
-            "item": "https://tools.realtime-ai.chat/tools/office/timesheet"
+            "item": "https://tools.veridostu.com/tools/office/timesheet"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Timesheet - WebUtils",
+        "name": "Timesheet - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -703,6 +706,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <h1 class="tool-page-heading">Timesheet</h1>
@@ -711,48 +716,48 @@
         <div class="container">
           <!-- Add Entry Card -->
           <div class="card">
-            <h2 class="card-title">添加工时</h2>
+            <h2 class="card-title">Çalışma saatlerini ekle</h2>
             <div class="form-grid">
               <div class="input-group">
-                <label for="projectInput">项目/任务</label>
-                <input type="text" id="projectInput" placeholder="输入项目或任务名称" />
+                <label for="projectInput">Proje/Görev</label>
+                <input type="text" id="projectInput" placeholder="Bir proje veya görev adı girin" />
               </div>
               <div class="input-group">
-                <label for="dateInput">日期</label>
+                <label for="dateInput">Tarih</label>
                 <input type="date" id="dateInput" />
               </div>
               <div class="input-group">
-                <label for="startInput">开始时间</label>
+                <label for="startInput">başlangıç zamanı</label>
                 <input type="time" id="startInput" />
               </div>
               <div class="input-group">
-                <label for="endInput">结束时间</label>
+                <label for="endInput">bitiş zamanı</label>
                 <input type="time" id="endInput" />
               </div>
             </div>
             <div class="btn-row">
-              <button id="btnAdd" class="primary">添加记录</button>
+              <button id="btnAdd" class="primary">Kayıt ekle</button>
             </div>
             <div id="status" class="status"></div>
           </div>
 
           <!-- Entries Table Card -->
           <div class="card">
-            <h2 class="card-title">工时记录</h2>
+            <h2 class="card-title">Çalışma süresi kayıtları</h2>
             <div class="btn-row">
-              <button id="btnExport">导出 CSV</button>
-              <button id="btnClear" class="danger">清除所有</button>
+              <button id="btnExport">İhracat CSV</button>
+              <button id="btnClear" class="danger">hepsini temizle</button>
             </div>
             <div class="table-wrapper">
               <table class="data-table" id="entriesTable">
                 <thead>
                   <tr>
-                    <th>日期</th>
-                    <th>项目/任务</th>
-                    <th>开始</th>
-                    <th>结束</th>
-                    <th>工时</th>
-                    <th>操作</th>
+                    <th>Tarih</th>
+                    <th>Proje/Görev</th>
+                    <th>başlangıç</th>
+                    <th>son</th>
+                    <th>çalışma saatleri</th>
+                    <th>Operasyon</th>
                   </tr>
                 </thead>
                 <tbody id="entriesBody"></tbody>
@@ -762,47 +767,47 @@
 
           <!-- Weekly Summary Card -->
           <div class="card">
-            <h2 class="card-title">本周汇总</h2>
+            <h2 class="card-title">Bu haftanın özeti</h2>
             <div class="summary-grid" id="summaryGrid">
               <div class="summary-item">
-                <div class="label">周一</div>
+                <div class="label">Pazartesi</div>
                 <div class="value" id="sumMon">0</div>
-                <div class="sub">小时</div>
+                <div class="sub">saat</div>
               </div>
               <div class="summary-item">
-                <div class="label">周二</div>
+                <div class="label">Salı</div>
                 <div class="value" id="sumTue">0</div>
-                <div class="sub">小时</div>
+                <div class="sub">saat</div>
               </div>
               <div class="summary-item">
-                <div class="label">周三</div>
+                <div class="label">çarşamba</div>
                 <div class="value" id="sumWed">0</div>
-                <div class="sub">小时</div>
+                <div class="sub">saat</div>
               </div>
               <div class="summary-item">
-                <div class="label">周四</div>
+                <div class="label">perşembe</div>
                 <div class="value" id="sumThu">0</div>
-                <div class="sub">小时</div>
+                <div class="sub">saat</div>
               </div>
               <div class="summary-item">
-                <div class="label">周五</div>
+                <div class="label">Cuma</div>
                 <div class="value" id="sumFri">0</div>
-                <div class="sub">小时</div>
+                <div class="sub">saat</div>
               </div>
               <div class="summary-item">
-                <div class="label">周六</div>
+                <div class="label">cumartesi</div>
                 <div class="value" id="sumSat">0</div>
-                <div class="sub">小时</div>
+                <div class="sub">saat</div>
               </div>
               <div class="summary-item">
-                <div class="label">周日</div>
+                <div class="label">Pazar</div>
                 <div class="value" id="sumSun">0</div>
-                <div class="sub">小时</div>
+                <div class="sub">saat</div>
               </div>
               <div class="summary-item">
-                <div class="label">本周合计</div>
+                <div class="label">Bu haftanın toplamı</div>
                 <div class="value" id="sumTotal">0</div>
-                <div class="sub">小时</div>
+                <div class="sub">saat</div>
               </div>
             </div>
           </div>
@@ -818,20 +823,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "工时记录",
-            "item": "https://tools.realtime-ai.chat/tools/office/timesheet"
+            "name": "Çalışma süresi kayıtları",
+            "item": "https://tools.veridostu.com/tools/office/timesheet"
           }
         ]
       }

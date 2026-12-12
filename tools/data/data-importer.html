@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Data Importer - WebUtils</title>
+    <title>Veri İçe Aktarıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Data Importer，在线使用，数据工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Data Importer, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
     <meta name="keywords" content="data importer" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/data-importer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/data-importer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Data Importer - WebUtils" />
+    <meta property="og:title" content="Data Importer - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Data Importer，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Data Importer, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/data-importer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/data-importer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Data Importer - WebUtils" />
+    <meta name="twitter:title" content="Data Importer - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Data Importer，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Data Importer, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Data Importer",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-importer"
+            "item": "https://tools.veridostu.com/tools/data/data-importer"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Data Importer - WebUtils",
+        "name": "Data Importer - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -475,83 +478,86 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">数据导入</span>
+            <span class="breadcrumb-current">Veri içe aktarma</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">📥</span>
-              数据导入
-            </h1>
-            <p>解析 JSON/CSV 数据，预览并转换格式</p>
+            <h1>Veri İçe Aktarıcı</h1>
+            <p>ayrıştırmak JSON/CSV Veri, önizleme ve formatları dönüştürme</p>
           </div>
         </header>
 
         <main class="main-content">
-          <div class="section-title">数据输入</div>
+          <div class="section-title">Veri girişi</div>
           <div class="input-group">
-            <label class="input-label">粘贴数据（自动检测 JSON 或 CSV 格式）</label>
+            <label class="input-label">
+              Verileri yapıştır (otomatik olarak algıla JSON veya CSV Biçim)
+            </label>
             <textarea
               id="inputData"
-              placeholder='JSON 示例：
+              placeholder='JSON Örnek:
 [
   {"name": "Alice", "age": 30, "city": "Beijing"},
   {"name": "Bob", "age": 25, "city": "Shanghai"}
 ]
 
-CSV 示例：
+CSV Örnek:
 name,age,city
 Alice,30,Beijing
 Bob,25,Shanghai'
             ></textarea>
           </div>
           <div class="btn-row">
-            <button class="btn btn-primary" onclick="parseData()">📊 解析</button>
-            <button class="btn btn-secondary" onclick="pasteFromClipboard()">📋 粘贴</button>
-            <button class="btn btn-secondary" onclick="loadSample()">📝 示例</button>
-            <button class="btn btn-secondary" onclick="clearAll()">✕ 清空</button>
+            <button class="btn btn-primary" onclick="parseData()">📊 ayrıştırmak</button>
+            <button class="btn btn-secondary" onclick="pasteFromClipboard()">📋 Yapıştır</button>
+            <button class="btn btn-secondary" onclick="loadSample()">📝 Örnek</button>
+            <button class="btn btn-secondary" onclick="clearAll()">✕ Temizle</button>
           </div>
 
           <div class="section-title">
-            数据预览
-            <span class="format-badge unknown" id="formatBadge">未检测</span>
+            Veri önizlemesi
+            <span class="format-badge unknown" id="formatBadge">Algılanmadı</span>
           </div>
 
           <div class="info-bar" id="infoBar" style="display: none">
             <div class="info-badge">
-              行数:
+              Satır sayısı:
               <span id="rowCount">0</span>
             </div>
             <div class="info-badge">
-              列数:
+              Sütun sayısı:
               <span id="colCount">0</span>
             </div>
             <div class="info-badge">
-              字段:
+              Alan:
               <span id="fieldNames">-</span>
             </div>
           </div>
 
           <div class="table-wrapper" id="tableWrapper">
-            <div class="empty-state">粘贴数据后点击解析</div>
+            <div class="empty-state">Verileri yapıştırdıktan sonra Analiz Et'e tıklayın.</div>
           </div>
 
           <div class="convert-section">
-            <div class="section-title">格式转换</div>
+            <div class="section-title">format dönüştürme</div>
             <div class="convert-row">
               <select id="convertFormat">
                 <option value="json">JSON</option>
                 <option value="csv">CSV</option>
               </select>
-              <button class="btn btn-primary" onclick="convertAndCopy()">📋 转换并复制</button>
-              <button class="btn btn-secondary" onclick="downloadConverted()">📥 下载</button>
+              <button class="btn btn-primary" onclick="convertAndCopy()">
+                📋 Dönüştür ve kopyala
+              </button>
+              <button class="btn btn-secondary" onclick="downloadConverted()">📥 İndir</button>
             </div>
           </div>
         </main>

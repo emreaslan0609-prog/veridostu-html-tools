@@ -1,46 +1,55 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>两地距离计算器 - 经纬度公里/英里测距 | WebUtils</title>
+    <title>Mesafe hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="在线计算两座城市或两组经纬度之间的直线距离，显示公里和英里结果。支持北京、上海等常用城市，计算在浏览器本地完成。"
+      content="İki şehir arasındaki düz çizgi mesafesini veya iki enlem ve boylam kümesini çevrimiçi olarak hesaplayarak sonuçları kilometre ve mil cinsinden görüntüleyin. Pekin ve Şangay gibi yaygın olarak kullanılan şehirleri destekler ve hesaplamalar tarayıcıda yerel olarak tamamlanır."
     />
-    <meta name="keywords" content="距离计算器,两地距离,城市距离,经纬度距离,公里换算" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="mesafe hesaplayıcı,İki yer arasındaki mesafe,şehir mesafesi,Boylam ve enlem mesafesi,Kilometre dönüşümü"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/distance-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/distance-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="两地距离计算器 - 经纬度公里/英里测距 | WebUtils" />
+    <meta
+      property="og:title"
+      content="İki yer arasındaki mesafe hesaplayıcı - Boylam ve enlem kilometre/Kilometre aralığı | Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="在线计算两座城市或两组经纬度之间的直线距离，显示公里和英里结果。支持北京、上海等常用城市，计算在浏览器本地完成。"
+      content="İki şehir arasındaki düz çizgi mesafesini veya iki enlem ve boylam kümesini çevrimiçi olarak hesaplayarak sonuçları kilometre ve mil cinsinden görüntüleyin. Pekin ve Şangay gibi yaygın olarak kullanılan şehirleri destekler ve hesaplamalar tarayıcıda yerel olarak tamamlanır."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/travel/distance-calculator"
+      content="https://tools.veridostu.com/tools/travel/distance-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="两地距离计算器 - 经纬度公里/英里测距 | WebUtils" />
+    <meta
+      name="twitter:title"
+      content="İki yer arasındaki mesafe hesaplayıcı - Boylam ve enlem kilometre/Kilometre aralığı | Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="在线计算两座城市或两组经纬度之间的直线距离，显示公里和英里结果。支持北京、上海等常用城市，计算在浏览器本地完成。"
+      content="İki şehir arasındaki düz çizgi mesafesini veya iki enlem ve boylam kümesini çevrimiçi olarak hesaplayarak sonuçları kilometre ve mil cinsinden görüntüleyin. Pekin ve Şangay gibi yaygın olarak kullanılan şehirleri destekler ve hesaplamalar tarayıcıda yerel olarak tamamlanır."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +68,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "两地距离计算器",
-            "item": "https://tools.realtime-ai.chat/tools/travel/distance-calculator"
+            "name": "İki yer arasındaki mesafe hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/travel/distance-calculator"
           }
         ]
       }
@@ -81,7 +90,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "两地距离计算器 - WebUtils",
+        "name": "İki yer arasındaki mesafe hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -509,27 +518,29 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">两地距离计算器</h1>
+    <h1 class="tool-page-heading">Mesafe hesaplayıcı</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <div class="card">
-            <h2 class="card-title">计算两地距离</h2>
+            <h2 class="card-title">İki yer arasındaki mesafeyi hesaplayın</h2>
 
             <div class="location-grid">
               <div class="location-box">
-                <h3>起点</h3>
+                <h3>başlangıç noktası</h3>
                 <div class="input-group">
-                  <label for="city1">选择起点城市</label>
+                  <label for="city1">Başlangıç şehrini seçin</label>
                   <select id="city1" name="start-city" autocomplete="off" onchange="selectCity(1)">
-                    <option value="">选择城市或输入坐标…</option>
+                    <option value="">Bir şehir seçin veya koordinatları girin…</option>
                   </select>
                 </div>
                 <div class="coord-row">
                   <div class="input-group">
-                    <label for="lat1">起点纬度</label>
+                    <label for="lat1">Başlangıç noktası enlemi</label>
                     <input
                       type="number"
                       id="lat1"
@@ -543,7 +554,7 @@
                     />
                   </div>
                   <div class="input-group">
-                    <label for="lon1">起点经度</label>
+                    <label for="lon1">Başlangıç noktası boylamı</label>
                     <input
                       type="number"
                       id="lon1"
@@ -560,16 +571,16 @@
               </div>
 
               <div class="location-box">
-                <h3>终点</h3>
+                <h3>bitiş noktası</h3>
                 <div class="input-group">
-                  <label for="city2">选择终点城市</label>
+                  <label for="city2">Hedef şehri seçin</label>
                   <select id="city2" name="end-city" autocomplete="off" onchange="selectCity(2)">
-                    <option value="">选择城市或输入坐标…</option>
+                    <option value="">Bir şehir seçin veya koordinatları girin…</option>
                   </select>
                 </div>
                 <div class="coord-row">
                   <div class="input-group">
-                    <label for="lat2">终点纬度</label>
+                    <label for="lat2">enlem sonu</label>
                     <input
                       type="number"
                       id="lat2"
@@ -583,7 +594,7 @@
                     />
                   </div>
                   <div class="input-group">
-                    <label for="lon2">终点经度</label>
+                    <label for="lon2">son boylam</label>
                     <input
                       type="number"
                       id="lon2"
@@ -601,8 +612,8 @@
             </div>
 
             <div class="btn-row">
-              <button type="button" onclick="clearInputs()">清除</button>
-              <button type="button" class="primary" onclick="calculate()">计算距离</button>
+              <button type="button" onclick="clearInputs()">Temizle</button>
+              <button type="button" class="primary" onclick="calculate()">Mesafeyi hesapla</button>
             </div>
 
             <div
@@ -614,14 +625,14 @@
               tabindex="-1"
               style="display: none"
             >
-              <div class="result-distance" id="resultKm">0 公里</div>
-              <div class="result-miles" id="resultMiles">0 英里</div>
+              <div class="result-distance" id="resultKm">0 kilometre</div>
+              <div class="result-miles" id="resultMiles">0 mil</div>
               <div class="result-details" id="resultDetails"></div>
             </div>
           </div>
 
           <div class="card">
-            <h2 class="card-title">常用路线</h2>
+            <h2 class="card-title">Sık kullanılan rotalar</h2>
             <div class="city-presets" id="presets"></div>
           </div>
         </div>

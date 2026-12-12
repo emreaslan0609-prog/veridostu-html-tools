@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片加文字 - WebUtils</title>
+    <title>Resim ve metin | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="在图片上添加文字" />
-    <meta name="keywords" content="文字 水印 text watermark" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Resme metin ekle" />
+    <meta name="keywords" content="metin filigranı text watermark" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-text" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-text" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片加文字 - WebUtils" />
-    <meta property="og:description" content="在图片上添加文字" />
+    <meta property="og:title" content="Resim ve metin - Veridostu Araçlar" />
+    <meta property="og:description" content="Resme metin ekle" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-text" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-text" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片加文字 - WebUtils" />
-    <meta name="twitter:description" content="在图片上添加文字" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Resim ve metin - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Resme metin ekle" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片加文字",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-text"
+            "name": "Resim ve metin",
+            "item": "https://tools.veridostu.com/tools/media/image-text"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片加文字 - WebUtils",
+        "name": "Resim ve metin - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -534,9 +534,11 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">图片加文字</h1>
+    <h1 class="tool-page-heading">Resim ve metin</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
@@ -552,7 +554,7 @@
               onchange="handleFile(this.files[0])"
             />
             <div style="font-size: 3rem">🖼️</div>
-            <p>点击选择图片或拖放图片到此处</p>
+            <p>Bir görsel seçmek için tıklayın veya görseli buraya sürükleyip bırakın</p>
           </div>
         </div>
 
@@ -560,19 +562,23 @@
           <div class="editor-layout">
             <div class="controls">
               <div class="control-group">
-                <label>文字内容</label>
-                <textarea id="textContent" placeholder="输入要添加的文字" oninput="updatePreview()">
+                <label>Metin içeriği</label>
+                <textarea
+                  id="textContent"
+                  placeholder="Eklemek istediğiniz metni girin"
+                  oninput="updatePreview()"
+                >
 示例文字</textarea>
               </div>
 
               <div class="control-group">
-                <label>字体</label>
+                <label>yazı tipi</label>
                 <select id="fontFamily" onchange="updatePreview()">
                   <option value="Arial">Arial</option>
-                  <option value="微软雅黑">微软雅黑</option>
-                  <option value="宋体">宋体</option>
-                  <option value="黑体">黑体</option>
-                  <option value="楷体">楷体</option>
+                  <option value="微软雅黑">Microsoft Yahei</option>
+                  <option value="宋体">Şarkı Hanedanlığı</option>
+                  <option value="黑体">siyah gövde</option>
+                  <option value="楷体">normal komut dosyası</option>
                   <option value="Georgia">Georgia</option>
                   <option value="Times New Roman">Times New Roman</option>
                   <option value="Courier New">Courier New</option>
@@ -581,7 +587,7 @@
 
               <div class="row">
                 <div class="control-group">
-                  <label for="input-----">字体大小</label>
+                  <label for="input-----">yazı tipi boyutu</label>
                   <input
                     type="number"
                     id="fontSize"
@@ -589,25 +595,25 @@
                     min="12"
                     max="200"
                     onchange="updatePreview()"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
                 </div>
                 <div class="control-group">
-                  <label for="input-----">字体颜色</label>
+                  <label for="input-----">Yazı tipi rengi</label>
                   <input
                     type="color"
                     id="fontColor"
                     value="#ffffff"
                     onchange="updatePreview()"
-                    aria-label="颜色选择器"
+                    aria-label="renk seçici"
                   />
                 </div>
               </div>
 
               <div class="row">
                 <div class="control-group">
-                  <label for="input-----">描边宽度</label>
+                  <label for="input-----">kontur genişliği</label>
                   <input
                     type="number"
                     id="strokeWidth"
@@ -615,24 +621,24 @@
                     min="0"
                     max="20"
                     onchange="updatePreview()"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
                 </div>
                 <div class="control-group">
-                  <label for="input-----">描边颜色</label>
+                  <label for="input-----">kontur rengi</label>
                   <input
                     type="color"
                     id="strokeColor"
                     value="#000000"
                     onchange="updatePreview()"
-                    aria-label="颜色选择器"
+                    aria-label="renk seçici"
                   />
                 </div>
               </div>
 
               <div class="control-group">
-                <label for="input----">透明度</label>
+                <label for="input----">Şeffaflık</label>
                 <input
                   type="range"
                   id="opacity"
@@ -644,89 +650,89 @@
               </div>
 
               <div class="control-group">
-                <label>位置</label>
+                <label>konum</label>
                 <div class="position-grid">
                   <button class="pos-btn" data-pos="top-left" onclick="setPosition('top-left')">
-                    左上
+                    sol üst
                   </button>
                   <button class="pos-btn" data-pos="top-center" onclick="setPosition('top-center')">
-                    上中
+                    Şangzhong
                   </button>
                   <button class="pos-btn" data-pos="top-right" onclick="setPosition('top-right')">
-                    右上
+                    sağ üst
                   </button>
                   <button
                     class="pos-btn"
                     data-pos="middle-left"
                     onclick="setPosition('middle-left')"
                   >
-                    左中
+                    orta sol
                   </button>
                   <button
                     class="pos-btn active"
                     data-pos="middle-center"
                     onclick="setPosition('middle-center')"
                   >
-                    居中
+                    merkez
                   </button>
                   <button
                     class="pos-btn"
                     data-pos="middle-right"
                     onclick="setPosition('middle-right')"
                   >
-                    右中
+                    orta sağ
                   </button>
                   <button
                     class="pos-btn"
                     data-pos="bottom-left"
                     onclick="setPosition('bottom-left')"
                   >
-                    左下
+                    sol alt
                   </button>
                   <button
                     class="pos-btn"
                     data-pos="bottom-center"
                     onclick="setPosition('bottom-center')"
                   >
-                    下中
+                    alt orta okul
                   </button>
                   <button
                     class="pos-btn"
                     data-pos="bottom-right"
                     onclick="setPosition('bottom-right')"
                   >
-                    右下
+                    sağ alt
                   </button>
                 </div>
               </div>
 
               <div class="row">
                 <div class="control-group">
-                  <label for="input-x--">X偏移</label>
+                  <label for="input-x--">Xofset</label>
                   <input
                     type="number"
                     id="offsetX"
                     value="0"
                     onchange="updatePreview()"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
                 </div>
                 <div class="control-group">
-                  <label for="input-y--">Y偏移</label>
+                  <label for="input-y--">Yofset</label>
                   <input
                     type="number"
                     id="offsetY"
                     value="0"
                     onchange="updatePreview()"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
                 </div>
               </div>
 
-              <button class="btn btn-success" onclick="download()" aria-label="💾 下载图片">
-                💾 下载图片
+              <button class="btn btn-success" onclick="download()" aria-label="💾 Resimleri indir">
+                💾 Resimleri indir
               </button>
             </div>
 

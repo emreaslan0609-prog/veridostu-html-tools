@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>油漆用量计算 - WebUtils</title>
+    <title>Boya dozajı hesabı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="根据面积计算油漆用量" />
-    <meta name="keywords" content="油漆 用量 paint calculator area" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Alana göre boya kullanımını hesaplayın" />
+    <meta name="keywords" content="Boya dozajı paint calculator area" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/diy/paint-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/diy/paint-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="油漆用量计算 - WebUtils" />
-    <meta property="og:description" content="根据面积计算油漆用量" />
+    <meta property="og:title" content="Boya dozajı hesabı - Veridostu Araçlar" />
+    <meta property="og:description" content="Alana göre boya kullanımını hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/diy/paint-calculator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/diy/paint-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="油漆用量计算 - WebUtils" />
-    <meta name="twitter:description" content="根据面积计算油漆用量" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Boya dozajı hesabı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Alana göre boya kullanımını hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "油漆用量计算",
-            "item": "https://tools.realtime-ai.chat/tools/diy/paint-calculator"
+            "name": "Boya dozajı hesabı",
+            "item": "https://tools.veridostu.com/tools/diy/paint-calculator"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "油漆用量计算 - WebUtils",
+        "name": "Boya dozajı hesabı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -617,34 +617,36 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">油漆用量计算器</span>
+          <span class="breadcrumb-current">Boya kullanımı hesaplayıcısı</span>
         </nav>
 
-        <h1>油漆用量计算器</h1>
-        <p class="subtitle">精确计算墙面涂料用量，避免浪费</p>
+        <h1>Boya dozajı hesabı</h1>
+        <p class="subtitle">İsrafı önlemek için duvar boyası miktarını doğru hesaplayın</p>
 
         <div class="card">
-          <div class="card-title">🎨 涂料参数</div>
+          <div class="card-title">🎨 Boya parametreleri</div>
           <div class="form-row">
             <div class="form-group">
-              <label>涂刷遍数</label>
+              <label>Kat sayısı</label>
               <select id="coats" onchange="calculate()">
-                <option value="1">1遍</option>
-                <option value="2" selected="">2遍</option>
-                <option value="3">3遍</option>
+                <option value="1">1her yerde</option>
+                <option value="2" selected="">2her yerde</option>
+                <option value="3">3her yerde</option>
               </select>
             </div>
             <div class="form-group">
-              <label>涂布率 (㎡/L)</label>
+              <label>Kaplama oranı (㎡/L)</label>
               <input
                 type="number"
                 id="coverage"
@@ -656,26 +658,28 @@
               />
             </div>
             <div class="form-group">
-              <label>油漆单价 (元/L)</label>
+              <label>Boya birim fiyatı (yuan/L)</label>
               <input type="number" id="price" value="80" min="0" step="10" oninput="calculate()" />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">🏠 墙面尺寸</div>
+          <div class="card-title">🏠 duvar boyutu</div>
           <div class="walls-list" id="wallsList">
             <!-- Walls will be rendered here -->
           </div>
           <button class="add-btn" onclick="addWall()">
             <span>+</span>
-            添加墙面
+            Duvar ekle
           </button>
 
           <div class="deduct-section">
-            <div class="deduct-title">扣除区域（门窗等不涂刷区域）</div>
+            <div class="deduct-title">
+              Kesinti alanları (kapı, pencere gibi boyanmamış alanlar))
+            </div>
             <div class="deduct-row">
-              <span class="deduct-label">🚪 门</span>
+              <span class="deduct-label">🚪 kapı</span>
               <input
                 type="number"
                 class="wall-input"
@@ -684,11 +688,11 @@
                 min="0"
                 oninput="calculate()"
               />
-              <span style="font-size: 0.85rem; color: var(--text-muted)">个</span>
-              <span style="font-size: 0.85rem; color: var(--text-muted)">≈2㎡/个</span>
+              <span style="font-size: 0.85rem; color: var(--text-muted)">bir</span>
+              <span style="font-size: 0.85rem; color: var(--text-muted)">≈2㎡/bir</span>
             </div>
             <div class="deduct-row">
-              <span class="deduct-label">🪟 窗户</span>
+              <span class="deduct-label">🪟 pencereler</span>
               <input
                 type="number"
                 class="wall-input"
@@ -697,11 +701,11 @@
                 min="0"
                 oninput="calculate()"
               />
-              <span style="font-size: 0.85rem; color: var(--text-muted)">个</span>
-              <span style="font-size: 0.85rem; color: var(--text-muted)">≈1.5㎡/个</span>
+              <span style="font-size: 0.85rem; color: var(--text-muted)">bir</span>
+              <span style="font-size: 0.85rem; color: var(--text-muted)">≈1.5㎡/bir</span>
             </div>
             <div class="deduct-row">
-              <span class="deduct-label">其他扣除</span>
+              <span class="deduct-label">Diğer kesintiler</span>
               <input
                 type="number"
                 class="wall-input"
@@ -718,49 +722,51 @@
         </div>
 
         <div class="card result-card">
-          <div class="card-title">📊 计算结果</div>
+          <div class="card-title">📊 Hesaplama sonucu</div>
           <div class="result-grid">
             <div class="result-item">
-              <div class="result-label">墙面总面积</div>
+              <div class="result-label">toplam duvar alanı</div>
               <div class="result-value" id="totalArea">0</div>
-              <div class="result-unit">平方米</div>
+              <div class="result-unit">metrekare</div>
             </div>
             <div class="result-item">
-              <div class="result-label">扣除面积</div>
+              <div class="result-label">Kesinti alanı</div>
               <div class="result-value" id="deductArea">0</div>
-              <div class="result-unit">平方米</div>
+              <div class="result-unit">metrekare</div>
             </div>
             <div class="result-item">
-              <div class="result-label">实际涂刷面积</div>
+              <div class="result-label">Gerçek boyama alanı</div>
               <div class="result-value" id="paintArea">0</div>
-              <div class="result-unit">平方米</div>
+              <div class="result-unit">metrekare</div>
             </div>
             <div class="result-item">
-              <div class="result-label">涂刷总面积</div>
+              <div class="result-label">Toplam boyalı alan</div>
               <div class="result-value" id="totalPaintArea">0</div>
-              <div class="result-unit">平方米 × 遍</div>
+              <div class="result-unit">metrekare × her yerde</div>
             </div>
             <div class="result-item highlight">
-              <div class="result-label">所需油漆</div>
+              <div class="result-label">Boya gerekli</div>
               <div class="result-value" id="paintNeeded">0</div>
-              <div class="result-unit">升 (建议多备10%)</div>
+              <div class="result-unit">ben (Daha fazla hazırlanması tavsiye edilir10%)</div>
             </div>
             <div class="result-item">
-              <div class="result-label">预估费用</div>
+              <div class="result-label">Tahmini maliyet</div>
               <div class="result-value" id="totalCost">¥0</div>
-              <div class="result-unit">元</div>
+              <div class="result-unit">yuan</div>
             </div>
             <div class="result-item">
-              <div class="result-label">含备用量费用</div>
+              <div class="result-label">Yedek kapasite ücreti dahil</div>
               <div class="result-value" id="totalCostExtra">¥0</div>
-              <div class="result-unit">元 (+10%)</div>
+              <div class="result-unit">yuan (+10%)</div>
             </div>
           </div>
         </div>
 
         <div class="tips">
-          <div class="tips-title">💡 涂刷建议</div>
-          <div class="tips-content" id="tips">计算后显示涂刷建议...</div>
+          <div class="tips-title">💡 Boyama önerileri</div>
+          <div class="tips-content" id="tips">
+            Hesaplamadan sonra boyama önerilerini görüntüle...
+          </div>
         </div>
 
         <footer>

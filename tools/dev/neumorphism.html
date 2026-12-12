@@ -1,34 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Neumorphism 生成器 - WebUtils</title>
+    <title>Neumorphism Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Neumorphism 软 UI 风格 CSS 代码生成器" />
-    <meta name="keywords" content="neumorphism 新拟态 软ui soft ui css 阴影 shadow 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Neumorphism yumuşak UI stil CSS kod üreteci" />
+    <meta
+      name="keywords"
+      content="neumorphism Neomorfik Yumuşakui soft ui css gölge shadow Oluşturucular"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/neumorphism" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/neumorphism" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Neumorphism 生成器 - WebUtils" />
-    <meta property="og:description" content="Neumorphism 软 UI 风格 CSS 代码生成器" />
+    <meta property="og:title" content="Neumorphism Oluşturucular - Veridostu Araçlar" />
+    <meta property="og:description" content="Neumorphism yumuşak UI stil CSS kod üreteci" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/neumorphism" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/neumorphism" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Neumorphism 生成器 - WebUtils" />
-    <meta name="twitter:description" content="Neumorphism 软 UI 风格 CSS 代码生成器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Neumorphism Oluşturucular - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Neumorphism yumuşak UI stil CSS kod üreteci" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Neumorphism 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/neumorphism"
+            "name": "Neumorphism Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/neumorphism"
           }
         ]
       }
@@ -69,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Neumorphism 生成器 - WebUtils",
+        "name": "Neumorphism Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -590,6 +593,8 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -602,56 +607,56 @@
         </header>
 
         <main>
-          <h1>Neumorphism 生成器</h1>
-          <p>生成新拟态/软 UI 风格的 CSS 阴影效果</p>
+          <h1>Neumorphism Oluşturucular</h1>
+          <p>Yeni taklit oluştur/yumuşak UI şık CSS gölge efekti</p>
 
           <div class="main-grid">
             <div class="controls">
               <div class="control-section">
-                <div class="control-title">背景颜色</div>
+                <div class="control-title">arka plan rengi</div>
                 <div class="color-input-wrapper">
                   <input
                     type="color"
                     id="bgColor"
                     value="#e0e5ec"
                     onchange="updateFromColorPicker()"
-                    aria-label="颜色选择器"
+                    aria-label="renk seçici"
                   />
                   <input
                     type="text"
                     id="bgColorText"
                     value="#e0e5ec"
                     onchange="updateFromText()"
-                    aria-label="文本输入框"
-                    placeholder="请输入文本输入框"
+                    aria-label="Metin giriş kutusu"
+                    placeholder="Lütfen metin giriş kutusuna girin"
                   />
                 </div>
                 <div class="presets" id="colorPresets"></div>
               </div>
 
               <div class="control-section">
-                <div class="control-title">形状类型</div>
+                <div class="control-title">şekil tipi</div>
                 <div class="shape-buttons">
                   <button class="shape-btn active" data-shape="flat" onclick="setShape('flat')">
-                    平面
+                    Uçak
                   </button>
                   <button class="shape-btn" data-shape="concave" onclick="setShape('concave')">
-                    凹面
+                    içbükey
                   </button>
                   <button class="shape-btn" data-shape="convex" onclick="setShape('convex')">
-                    凸面
+                    dışbükey yüzey
                   </button>
                   <button class="shape-btn" data-shape="pressed" onclick="setShape('pressed')">
-                    按下
+                    basın
                   </button>
                 </div>
               </div>
 
               <div class="control-section">
-                <div class="control-title">参数调整</div>
+                <div class="control-title">Parametre ayarı</div>
 
                 <div class="control-group">
-                  <label>尺寸</label>
+                  <label>Boyut</label>
                   <div class="range-with-value">
                     <input
                       type="range"
@@ -666,7 +671,7 @@
                 </div>
 
                 <div class="control-group">
-                  <label>圆角</label>
+                  <label>yuvarlatılmış köşeler</label>
                   <div class="range-with-value">
                     <input
                       type="range"
@@ -681,7 +686,7 @@
                 </div>
 
                 <div class="control-group">
-                  <label>阴影距离</label>
+                  <label>gölge mesafesi</label>
                   <div class="range-with-value">
                     <input
                       type="range"
@@ -696,7 +701,7 @@
                 </div>
 
                 <div class="control-group">
-                  <label>阴影强度</label>
+                  <label>Gölge yoğunluğu</label>
                   <div class="range-with-value">
                     <input
                       type="range"
@@ -711,7 +716,7 @@
                 </div>
 
                 <div class="control-group">
-                  <label>模糊程度</label>
+                  <label>belirsizlik derecesi</label>
                   <div class="range-with-value">
                     <input
                       type="range"
@@ -729,7 +734,7 @@
 
             <div class="preview-area">
               <div class="preview-header">
-                <span class="preview-title">预览</span>
+                <span class="preview-title">Önizleme</span>
               </div>
 
               <div class="preview-container" id="previewContainer">
@@ -738,8 +743,10 @@
 
               <div class="code-section">
                 <div class="code-header">
-                  <span class="code-title">CSS 代码</span>
-                  <button class="btn-copy" onclick="copyCode()" aria-label="复制">复制</button>
+                  <span class="code-title">CSS kod</span>
+                  <button class="btn-copy" onclick="copyCode()" aria-label="Kopyala">
+                    Kopyala
+                  </button>
                 </div>
                 <pre class="code-content" id="codeContent"></pre>
               </div>

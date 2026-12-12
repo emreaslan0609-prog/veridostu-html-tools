@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>身份证号校验 - WebUtils</title>
+    <title>Kimlik numarası doğrulama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="身份证号码校验，解析籍贯、生日、性别等信息" />
-    <meta name="keywords" content="身份证 校验 验证 籍贯 生日 星座 生肖" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Kimlik kartı numarası doğrulama, menşe yeri, doğum günü, cinsiyet vb. bilgilerin ayrıştırılması."
+    />
+    <meta
+      name="keywords"
+      content="Kimlik kartı doğrulama doğrulama doğum yeri doğum günü takımyıldızı zodyak"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/id-card-validator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/id-card-validator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="身份证号校验 - WebUtils" />
-    <meta property="og:description" content="身份证号码校验，解析籍贯、生日、性别等信息" />
+    <meta property="og:title" content="Kimlik numarası doğrulama - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Kimlik kartı numarası doğrulama, menşe yeri, doğum günü, cinsiyet vb. bilgilerin ayrıştırılması."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/id-card-validator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/id-card-validator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="身份证号校验 - WebUtils" />
-    <meta name="twitter:description" content="身份证号码校验，解析籍贯、生日、性别等信息" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kimlik numarası doğrulama - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Kimlik kartı numarası doğrulama, menşe yeri, doğum günü, cinsiyet vb. bilgilerin ayrıştırılması."
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "身份证号校验",
-            "item": "https://tools.realtime-ai.chat/tools/life/id-card-validator"
+            "name": "Kimlik numarası doğrulama",
+            "item": "https://tools.veridostu.com/tools/life/id-card-validator"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "身份证号校验 - WebUtils",
+        "name": "Kimlik numarası doğrulama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -658,102 +670,107 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">身份证号校验</h1>
+    <h1 class="tool-page-heading">Kimlik numarası doğrulama</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
           <div class="input-group">
-            <label>输入18位身份证号码</label>
+            <label>Girdi18kimlik numarası</label>
             <div class="input-row">
               <input
                 type="text"
                 id="idInput"
-                placeholder="请输入身份证号码"
+                placeholder="Lütfen kimlik numaranızı giriniz"
                 maxlength="18"
                 oninput="validate()"
               />
-              <button class="btn btn-primary" onclick="validate()">🔍 校验</button>
+              <button class="btn btn-primary" onclick="validate()">🔍 Doğrulama</button>
             </div>
           </div>
 
           <div class="status-box pending" id="statusBox">
             <span class="status-icon" id="statusIcon">🔐</span>
-            <span class="status-text pending" id="statusText">请输入身份证号码进行校验</span>
+            <span class="status-text pending" id="statusText">
+              Doğrulama için lütfen kimlik numaranızı giriniz
+            </span>
           </div>
 
           <div class="format-display" id="formatDisplay" style="display: none">
-            <div class="title">号码结构解析</div>
+            <div class="title">Sayı yapısı analizi</div>
             <div class="format-row" id="formatRow"></div>
             <div class="legend">
               <div class="legend-item">
                 <span class="legend-dot region"></span>
-                地区码(1-6)
+                alan kodu(1-6)
               </div>
               <div class="legend-item">
                 <span class="legend-dot birth"></span>
-                出生日期(7-14)
+                doğum tarihi(7-14)
               </div>
               <div class="legend-item">
                 <span class="legend-dot seq"></span>
-                顺序码(15-17)
+                sıra kodu(15-17)
               </div>
               <div class="legend-item">
                 <span class="legend-dot check"></span>
-                校验码(18)
+                Kodu kontrol et(18)
               </div>
             </div>
           </div>
 
           <div class="info-grid" id="infoGrid" style="display: none">
             <div class="info-item">
-              <div class="info-label">📍 籍贯</div>
+              <div class="info-label">📍 Doğum yeri</div>
               <div class="info-value" id="infoRegion">-</div>
             </div>
             <div class="info-item">
-              <div class="info-label">🎂 出生日期</div>
+              <div class="info-label">🎂 doğum tarihi</div>
               <div class="info-value" id="infoBirth">-</div>
             </div>
             <div class="info-item">
-              <div class="info-label">👤 性别</div>
+              <div class="info-label">👤 cinsiyet</div>
               <div class="info-value highlight" id="infoGender">-</div>
             </div>
             <div class="info-item">
-              <div class="info-label">🔢 年龄</div>
+              <div class="info-label">🔢 yaş</div>
               <div class="info-value" id="infoAge">-</div>
             </div>
             <div class="info-item">
-              <div class="info-label">🐲 生肖</div>
+              <div class="info-label">🐲 burç</div>
               <div class="info-value" id="infoZodiac">-</div>
             </div>
             <div class="info-item">
-              <div class="info-label">⭐ 星座</div>
+              <div class="info-label">⭐ takımyıldızı</div>
               <div class="info-value" id="infoConstellation">-</div>
             </div>
           </div>
 
           <div class="privacy-note">
-            <strong>🔒 隐私说明：</strong>
-            所有校验均在本地浏览器完成，您的身份证号码不会上传到任何服务器。
+            <strong>🔒 Gizlilik Bildirimi:</strong>
+            Tüm doğrulama yerel tarayıcıda tamamlanır ve kimlik numaranız hiçbir sunucuya
+            yüklenmez..
           </div>
         </div>
 
         <div class="card">
           <div class="examples">
-            <h3>💡 测试示例（虚拟号码）</h3>
+            <h3>💡 Test örneği (sanal sayı)</h3>
             <div class="example-btns">
               <button class="example-btn" onclick="setExample('110101199003077758')">
-                北京市 男
+                Pekin erkek
               </button>
               <button class="example-btn" onclick="setExample('310101199505152629')">
-                上海市 女
+                Şangay kadın
               </button>
               <button class="example-btn" onclick="setExample('440305199908080014')">
-                深圳市 男
+                Shenzhen Şehri Erkek
               </button>
               <button class="example-btn" onclick="setExample('510104200001011234')">
-                成都市 (无效)
+                Chengdu Şehri (Geçersiz)
               </button>
             </div>
           </div>

@@ -1,8 +1,8 @@
-# robots.txt for WebUtils
-# https://tools.realtime-ai.chat/
+# robots.txt for Veridostu Araçlar
+# https://tools.veridostu.com/
 
 User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://tools.realtime-ai.chat/sitemap.xml
+Sitemap: https://tools.veridostu.com/sitemap.xml

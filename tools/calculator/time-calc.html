@@ -1,43 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>时间加减计算器 - WebUtils</title>
+    <title>zaman toplama ve çıkarma hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="时间加减计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Zaman toplama ve çıkarma hesaplayıcısı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="keywords" content="时间加减计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="zaman toplama ve çıkarma hesaplayıcısı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/time-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/time-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="时间加减计算器 - WebUtils" />
+    <meta
+      property="og:title"
+      content="zaman toplama ve çıkarma hesaplayıcısı - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="时间加减计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Zaman toplama ve çıkarma hesaplayıcısı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/calculator/time-calc" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/calculator/time-calc" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="时间加减计算器 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="zaman toplama ve çıkarma hesaplayıcısı - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="时间加减计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Zaman toplama ve çıkarma hesaplayıcısı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "时间加减计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/time-calc"
+            "name": "zaman toplama ve çıkarma hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/calculator/time-calc"
           }
         ]
       }
@@ -78,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "时间加减计算器 - WebUtils",
+        "name": "zaman toplama ve çıkarma hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -439,122 +445,128 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>时间加减计算器</h1>
+          <h1>zaman toplama ve çıkarma hesaplayıcısı</h1>
           <button id="themeToggle" class="outline" onclick="toggleTheme()" aria-label="🌙">
             🌙
           </button>
         </header>
 
         <div class="tabs">
-          <button class="active" onclick="showTab('datetime')" aria-label="日期时间计算">
-            日期时间计算
+          <button class="active" onclick="showTab('datetime')" aria-label="tarih saat hesaplaması">
+            tarih saat hesaplaması
           </button>
-          <button onclick="showTab('duration')" aria-label="时长计算">时长计算</button>
-          <button onclick="showTab('diff')" aria-label="日期差值">日期差值</button>
-          <button onclick="showTab('workday')" aria-label="工作日计算">工作日计算</button>
+          <button onclick="showTab('duration')" aria-label="Süre hesaplaması">
+            Süre hesaplaması
+          </button>
+          <button onclick="showTab('diff')" aria-label="tarih farkı">tarih farkı</button>
+          <button onclick="showTab('workday')" aria-label="Çalışma günü hesaplaması">
+            Çalışma günü hesaplaması
+          </button>
         </div>
 
         <div id="datetime" class="tab-content active">
           <div class="calc-box">
-            <h3>日期时间加减</h3>
-            <label for="input-------">起始日期时间</label>
+            <h3>Tarih ve saat ekleme ve çıkarma</h3>
+            <label for="input-------">başlangıç tarihi saati</label>
             <input type="datetime-local" id="startDateTime" value="" />
             <button
               class="outline"
               onclick="setNow()"
               style="margin-left: 0.5rem"
-              aria-label="现在"
+              aria-label="şimdi"
             >
-              现在
+              şimdi
             </button>
 
             <div class="op-select">
               <label>
                 <input type="radio" name="dtOp" value="add" checked="" />
-                加上
+                artı
               </label>
               <label style="margin-left: 1rem">
                 <input type="radio" name="dtOp" value="subtract" />
-                减去
+                çıkarma
               </label>
             </div>
 
             <div class="input-row">
               <div>
-                <label for="input--">年</label>
+                <label for="input--">yıl</label>
                 <input
                   type="number"
                   id="addYears"
                   value="0"
                   min="0"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input--">月</label>
+                <label for="input--">ay</label>
                 <input
                   type="number"
                   id="addMonths"
                   value="0"
                   min="0"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input--">日</label>
+                <label for="input--">gün</label>
                 <input
                   type="number"
                   id="addDays"
                   value="0"
                   min="0"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input--">时</label>
+                <label for="input--">zaman</label>
                 <input
                   type="number"
                   id="addHours"
                   value="0"
                   min="0"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input--">分</label>
+                <label for="input--">puan</label>
                 <input
                   type="number"
                   id="addMinutes"
                   value="0"
                   min="0"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input--">秒</label>
+                <label for="input--">saniye</label>
                 <input
                   type="number"
                   id="addSeconds"
                   value="0"
                   min="0"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
 
-            <button onclick="calcDateTime()" style="margin-top: 1rem" aria-label="计算">
-              计算
+            <button onclick="calcDateTime()" style="margin-top: 1rem" aria-label="Hesapla">
+              Hesapla
             </button>
 
             <div class="result-highlight" id="dtResult">-</div>
@@ -567,55 +579,55 @@
 
         <div id="duration" class="tab-content">
           <div class="calc-box">
-            <h3>时长单位转换</h3>
+            <h3>Süre birimi dönüşümü</h3>
             <div class="input-row">
               <div>
-                <label for="input---">数值</label>
+                <label for="input---">sayısal değer</label>
                 <input
                   type="number"
                   id="durationValue"
                   value="90"
                   step="any"
                   oninput="convertDuration()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label>单位</label>
+                <label>birim</label>
                 <select id="durationUnit" onchange="convertDuration()">
-                  <option value="seconds">秒</option>
-                  <option value="minutes" selected="">分钟</option>
-                  <option value="hours">小时</option>
-                  <option value="days">天</option>
-                  <option value="weeks">周</option>
+                  <option value="seconds">saniye</option>
+                  <option value="minutes" selected="">dakika</option>
+                  <option value="hours">saat</option>
+                  <option value="days">gün</option>
+                  <option value="weeks">hafta</option>
                 </select>
               </div>
             </div>
 
             <div class="result-grid" style="margin-top: 1.5rem">
               <div class="result-card">
-                <h5>秒</h5>
+                <h5>saniye</h5>
                 <div class="value" id="resSec">0</div>
               </div>
               <div class="result-card">
-                <h5>分钟</h5>
+                <h5>dakika</h5>
                 <div class="value" id="resMin">0</div>
               </div>
               <div class="result-card">
-                <h5>小时</h5>
+                <h5>saat</h5>
                 <div class="value" id="resHour">0</div>
               </div>
               <div class="result-card">
-                <h5>天</h5>
+                <h5>gün</h5>
                 <div class="value" id="resDay">0</div>
               </div>
               <div class="result-card">
-                <h5>周</h5>
+                <h5>hafta</h5>
                 <div class="value" id="resWeek">0</div>
               </div>
               <div class="result-card">
-                <h5>格式化</h5>
+                <h5>Biçimlendir</h5>
                 <div class="value" id="resFormatted">0:00:00</div>
               </div>
             </div>
@@ -624,46 +636,46 @@
 
         <div id="diff" class="tab-content">
           <div class="calc-box">
-            <h3>计算日期差值</h3>
+            <h3>Tarih farkını hesapla</h3>
             <div class="input-row">
               <div>
-                <label for="input-----">开始日期</label>
-                <input type="date" id="diffStart" aria-label="日期选择器" />
+                <label for="input-----">başlangıç tarihi</label>
+                <input type="date" id="diffStart" aria-label="tarih seçici" />
               </div>
               <div>
-                <label for="input-----">结束日期</label>
-                <input type="date" id="diffEnd" aria-label="日期选择器" />
+                <label for="input-----">bitiş tarihi</label>
+                <input type="date" id="diffEnd" aria-label="tarih seçici" />
               </div>
             </div>
-            <button onclick="calcDiff()" style="margin-top: 1rem" aria-label="计算差值">
-              计算差值
+            <button onclick="calcDiff()" style="margin-top: 1rem" aria-label="Farkı hesapla">
+              Farkı hesapla
             </button>
 
-            <div class="result-highlight" id="diffResult">0 天</div>
+            <div class="result-highlight" id="diffResult">0 gün</div>
 
             <div class="result-grid">
               <div class="result-card">
-                <h5>总天数</h5>
+                <h5>Toplam gün</h5>
                 <div class="value" id="diffDays">0</div>
               </div>
               <div class="result-card">
-                <h5>总周数</h5>
+                <h5>toplam hafta sayısı</h5>
                 <div class="value" id="diffWeeks">0</div>
               </div>
               <div class="result-card">
-                <h5>总月数</h5>
+                <h5>toplam ay sayısı</h5>
                 <div class="value" id="diffMonths">0</div>
               </div>
               <div class="result-card">
-                <h5>总年数</h5>
+                <h5>Toplam yıl</h5>
                 <div class="value" id="diffYears">0</div>
               </div>
               <div class="result-card">
-                <h5>总小时</h5>
+                <h5>toplam saat</h5>
                 <div class="value" id="diffHours">0</div>
               </div>
               <div class="result-card">
-                <h5>总分钟</h5>
+                <h5>Toplam dakika</h5>
                 <div class="value" id="diffMinutes">0</div>
               </div>
             </div>
@@ -677,53 +689,55 @@
 
         <div id="workday" class="tab-content">
           <div class="calc-box">
-            <h3>工作日计算</h3>
-            <label for="input-----">起始日期</label>
-            <input type="date" id="workdayStart" aria-label="日期选择器" />
+            <h3>Çalışma günü hesaplaması</h3>
+            <label for="input-----">başlangıç tarihi</label>
+            <input type="date" id="workdayStart" aria-label="tarih seçici" />
 
             <div class="op-select">
               <label>
                 <input type="radio" name="workdayOp" value="add" checked="" />
-                加上工作日
+                artı iş günleri
               </label>
               <label style="margin-left: 1rem">
                 <input type="radio" name="workdayOp" value="count" />
-                计算工作日数
+                Çalışma günü sayısını hesaplayın
               </label>
             </div>
 
             <div id="workdayAddSection">
-              <label for="input------">工作日数量</label>
+              <label for="input------">Çalışma günü sayısı</label>
               <input
                 type="number"
                 id="workdayCount"
                 value="10"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
 
             <div id="workdayCountSection" style="display: none">
-              <label for="input-----">结束日期</label>
-              <input type="date" id="workdayEnd" aria-label="日期选择器" />
+              <label for="input-----">bitiş tarihi</label>
+              <input type="date" id="workdayEnd" aria-label="tarih seçici" />
             </div>
 
-            <button onclick="calcWorkday()" style="margin-top: 1rem" aria-label="计算">计算</button>
+            <button onclick="calcWorkday()" style="margin-top: 1rem" aria-label="Hesapla">
+              Hesapla
+            </button>
 
             <div class="result-highlight" id="workdayResult">-</div>
 
             <div class="result-grid">
               <div class="result-card">
-                <h5>工作日</h5>
+                <h5>iş günü</h5>
                 <div class="value" id="workdays">0</div>
               </div>
               <div class="result-card">
-                <h5>周末天数</h5>
+                <h5>hafta sonu günleri</h5>
                 <div class="value" id="weekends">0</div>
               </div>
               <div class="result-card">
-                <h5>总天数</h5>
+                <h5>Toplam gün</h5>
                 <div class="value" id="totalDays">0</div>
               </div>
             </div>
@@ -731,34 +745,34 @@
         </div>
 
         <article style="margin-top: 2rem">
-          <h4>快捷参考</h4>
+          <h4>Hızlı başvuru</h4>
           <table>
             <thead>
               <tr>
-                <th>时间单位</th>
-                <th>换算</th>
+                <th>zaman birimi</th>
+                <th>Dönüşüm</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>1分钟</td>
-                <td>60秒</td>
+                <td>1dakika</td>
+                <td>60saniye</td>
               </tr>
               <tr>
-                <td>1小时</td>
-                <td>60分钟 = 3,600秒</td>
+                <td>1saat</td>
+                <td>60dakika = 3,600saniye</td>
               </tr>
               <tr>
-                <td>1天</td>
-                <td>24小时 = 1,440分钟 = 86,400秒</td>
+                <td>1gün</td>
+                <td>24saat = 1,440dakika = 86,400saniye</td>
               </tr>
               <tr>
-                <td>1周</td>
-                <td>7天 = 168小时</td>
+                <td>1hafta</td>
+                <td>7gün = 168saat</td>
               </tr>
               <tr>
-                <td>1年</td>
-                <td>365天 (闰年366天)</td>
+                <td>1yıl</td>
+                <td>365gün (artık yıl366gün)</td>
               </tr>
             </tbody>
           </table>

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Area Converter - WebUtils</title>
+    <title>Alan Dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Area Converter，在线使用，转换器，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Area Converter, Çevrimiçi kullanım, dönüştürücü, yükleme yapmadan tarayıcı yerel işlemi"
+    />
     <meta name="keywords" content="area converter" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/area-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/area-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Area Converter - WebUtils" />
+    <meta property="og:title" content="Area Converter - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Area Converter，在线使用，转换器，浏览器本地运行无需上传"
+      content="Area Converter, Çevrimiçi kullanım, dönüştürücü, yükleme yapmadan tarayıcı yerel işlemi"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/converter/area-converter"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/converter/area-converter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Area Converter - WebUtils" />
+    <meta name="twitter:title" content="Area Converter - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Area Converter，在线使用，转换器，浏览器本地运行无需上传"
+      content="Area Converter, Çevrimiçi kullanım, dönüştürücü, yükleme yapmadan tarayıcı yerel işlemi"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Area Converter",
-            "item": "https://tools.realtime-ai.chat/tools/converter/area-converter"
+            "item": "https://tools.veridostu.com/tools/converter/area-converter"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Area Converter - WebUtils",
+        "name": "Area Converter - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -483,23 +483,29 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📐 面积换算器</h1>
+        <h1>Alan Dönüştürücü</h1>
         <div class="card">
           <div class="quick-values">
-            <button class="quick-btn" onclick="setQuick(1, 'sqm')" aria-label="1平方米">
-              1平方米
+            <button class="quick-btn" onclick="setQuick(1, 'sqm')" aria-label="1metrekare">
+              1metrekare
             </button>
-            <button class="quick-btn" onclick="setQuick(1, 'mu')" aria-label="1亩">1亩</button>
-            <button class="quick-btn" onclick="setQuick(1, 'ha')" aria-label="1公顷">1公顷</button>
+            <button class="quick-btn" onclick="setQuick(1, 'mu')" aria-label="1dönüm">
+              1dönüm
+            </button>
+            <button class="quick-btn" onclick="setQuick(1, 'ha')" aria-label="1hektar">
+              1hektar
+            </button>
             <button class="quick-btn" onclick="setQuick(100, 'sqm')" aria-label="100㎡">
               100㎡
             </button>
-            <button class="quick-btn" onclick="setQuick(1, 'sqft')" aria-label="1平方英尺">
-              1平方英尺
+            <button class="quick-btn" onclick="setQuick(1, 'sqft')" aria-label="1metrekare">
+              1metrekare
             </button>
           </div>
           <div class="input-row">
@@ -508,28 +514,28 @@
               id="valueInput"
               value="1"
               oninput="convert()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
             <select id="unitSelect" onchange="convert()">
-              <option value="sqkm">平方千米 (km²)</option>
-              <option value="ha">公顷 (ha)</option>
-              <option value="sqm" selected="">平方米 (m²)</option>
-              <option value="sqcm">平方厘米 (cm²)</option>
-              <option value="sqmi">平方英里 (mi²)</option>
-              <option value="acre">英亩 (acre)</option>
-              <option value="sqft">平方英尺 (ft²)</option>
-              <option value="sqin">平方英寸 (in²)</option>
-              <option value="mu">亩</option>
-              <option value="qing">顷</option>
-              <option value="fen">分</option>
+              <option value="sqkm">kilometre kare (km²)</option>
+              <option value="ha">hektar (ha)</option>
+              <option value="sqm" selected="">metrekare (m²)</option>
+              <option value="sqcm">santimetre kare (cm²)</option>
+              <option value="sqmi">mil kare (mi²)</option>
+              <option value="acre">dönüm (acre)</option>
+              <option value="sqft">metrekare (ft²)</option>
+              <option value="sqin">inç kare (in²)</option>
+              <option value="mu">dönüm</option>
+              <option value="qing">öyle</option>
+              <option value="fen">puan</option>
             </select>
           </div>
-          <h3>公制单位</h3>
+          <h3>Metrik birimler</h3>
           <div class="results" id="metricResults"></div>
-          <h3>英制单位</h3>
+          <h3>İmparatorluk birimleri</h3>
           <div class="results" id="imperialResults"></div>
-          <h3>市制单位</h3>
+          <h3>belediye birimi</h3>
           <div class="results" id="chineseResults"></div>
         </div>
       </div>

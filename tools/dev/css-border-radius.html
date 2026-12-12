@@ -1,34 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Border Radius 生成器 - WebUtils</title>
+    <title>Border Radius oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="CSS 圆角可视化生成器" />
-    <meta name="keywords" content="css border-radius 圆角 生成器 可视化 generator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="CSS Yuvarlatılmış köşeler görsel oluşturucu" />
+    <meta
+      name="keywords"
+      content="css border-radius fileto oluşturucu görselleştirmesi generator"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-border-radius" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-border-radius" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Border Radius 生成器 - WebUtils" />
-    <meta property="og:description" content="CSS 圆角可视化生成器" />
+    <meta property="og:title" content="Border Radius Oluşturucular - Veridostu Araçlar" />
+    <meta property="og:description" content="CSS Yuvarlatılmış köşeler görsel oluşturucu" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-border-radius" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-border-radius" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Border Radius 生成器 - WebUtils" />
-    <meta name="twitter:description" content="CSS 圆角可视化生成器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Border Radius Oluşturucular - Veridostu Araçlar" />
+    <meta name="twitter:description" content="CSS Yuvarlatılmış köşeler görsel oluşturucu" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Border Radius 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-border-radius"
+            "name": "Border Radius Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/css-border-radius"
           }
         ]
       }
@@ -69,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Border Radius 生成器 - WebUtils",
+        "name": "Border Radius Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -551,40 +554,54 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📐 CSS圆角生成器</h1>
+        <h1>Border Radius oluşturucu</h1>
         <div class="card">
           <div class="presets">
-            <button class="preset" onclick="applyPreset(0, 0, 0, 0)" aria-label="方形">方形</button>
-            <button class="preset" onclick="applyPreset(8, 8, 8, 8)" aria-label="小圆角">
-              小圆角
+            <button class="preset" onclick="applyPreset(0, 0, 0, 0)" aria-label="kare">kare</button>
+            <button
+              class="preset"
+              onclick="applyPreset(8, 8, 8, 8)"
+              aria-label="küçük yuvarlak köşeler"
+            >
+              küçük yuvarlak köşeler
             </button>
-            <button class="preset" onclick="applyPreset(16, 16, 16, 16)" aria-label="中圆角">
-              中圆角
+            <button class="preset" onclick="applyPreset(16, 16, 16, 16)" aria-label="Orta fileto">
+              Orta fileto
             </button>
-            <button class="preset" onclick="applyPreset(50, 50, 50, 50)" aria-label="大圆角">
-              大圆角
+            <button
+              class="preset"
+              onclick="applyPreset(50, 50, 50, 50)"
+              aria-label="Büyük yuvarlatılmış köşeler"
+            >
+              Büyük yuvarlatılmış köşeler
             </button>
-            <button class="preset" onclick="applyPreset(100, 100, 100, 100)" aria-label="圆形">
-              圆形
+            <button class="preset" onclick="applyPreset(100, 100, 100, 100)" aria-label="yuvarlak">
+              yuvarlak
             </button>
-            <button class="preset" onclick="applyPreset(50, 0, 50, 0)" aria-label="对角">
-              对角
+            <button class="preset" onclick="applyPreset(50, 0, 50, 0)" aria-label="diyagonal">
+              diyagonal
             </button>
-            <button class="preset" onclick="applyPreset(100, 0, 100, 0)" aria-label="叶子">
-              叶子
+            <button class="preset" onclick="applyPreset(100, 0, 100, 0)" aria-label="yapraklar">
+              yapraklar
             </button>
-            <button class="preset" onclick="applyPreset(0, 100, 0, 100)" aria-label="反叶子">
-              反叶子
+            <button
+              class="preset"
+              onclick="applyPreset(0, 100, 0, 100)"
+              aria-label="Karşıt yapraklar"
+            >
+              Karşıt yapraklar
             </button>
-            <button class="preset" onclick="applyPreset(100, 100, 0, 0)" aria-label="顶部圆">
-              顶部圆
+            <button class="preset" onclick="applyPreset(100, 100, 0, 0)" aria-label="üst daire">
+              üst daire
             </button>
-            <button class="preset" onclick="applyPreset(0, 0, 100, 100)" aria-label="底部圆">
-              底部圆
+            <button class="preset" onclick="applyPreset(0, 0, 100, 100)" aria-label="alt daire">
+              alt daire
             </button>
           </div>
           <div class="preview-container">
@@ -592,13 +609,13 @@
           </div>
           <div class="link-toggle">
             <input type="checkbox" id="linked" checked="" onchange="toggleLink()" />
-            <label for="linked">🔗 同步所有圆角</label>
+            <label for="linked">🔗 Tüm filetoları senkronize et</label>
           </div>
           <div class="controls">
             <div class="corner tl">
               <h4>
                 <span class="corner-icon"></span>
-                左上角
+                sol üst köşe
               </h4>
               <div class="slider-row">
                 <label for="input-h">H</label>
@@ -628,7 +645,7 @@
             <div class="corner tr">
               <h4>
                 <span class="corner-icon"></span>
-                右上角
+                sağ üst köşe
               </h4>
               <div class="slider-row">
                 <label for="input-h">H</label>
@@ -658,7 +675,7 @@
             <div class="corner bl">
               <h4>
                 <span class="corner-icon"></span>
-                左下角
+                sol alt köşe
               </h4>
               <div class="slider-row">
                 <label for="input-h">H</label>
@@ -688,7 +705,7 @@
             <div class="corner br">
               <h4>
                 <span class="corner-icon"></span>
-                右下角
+                sağ alt köşe
               </h4>
               <div class="slider-row">
                 <label for="input-h">H</label>
@@ -717,7 +734,7 @@
             </div>
           </div>
           <div class="output" id="output">border-radius: 16px;</div>
-          <button class="btn" onclick="copyCSS()" aria-label="📋 复制CSS">📋 复制CSS</button>
+          <button class="btn" onclick="copyCSS()" aria-label="📋 KopyalaCSS">📋 KopyalaCSS</button>
         </div>
       </div>
     </div>

@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>阅读时间计算 - WebUtils</title>
+    <title>Okuma süresi hesaplaması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算文章阅读时间，预估阅读所需分钟数" />
-    <meta name="keywords" content="阅读 时间 计算 字数 reading time word count" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Makale okuma süresini hesaplayın ve okuma için gereken dakika sayısını tahmin edin"
+    />
+    <meta name="keywords" content="Okuma süresi hesaplama kelime sayısı reading time word count" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/productivity/reading-time" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/productivity/reading-time" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="阅读时间计算 - WebUtils" />
-    <meta property="og:description" content="计算文章阅读时间，预估阅读所需分钟数" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Okuma süresi hesaplaması - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/productivity/reading-time"
+      property="og:description"
+      content="Makale okuma süresini hesaplayın ve okuma için gereken dakika sayısını tahmin edin"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/productivity/reading-time" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="阅读时间计算 - WebUtils" />
-    <meta name="twitter:description" content="计算文章阅读时间，预估阅读所需分钟数" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Okuma süresi hesaplaması - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Makale okuma süresini hesaplayın ve okuma için gereken dakika sayısını tahmin edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "效率工具",
-            "item": "https://tools.realtime-ai.chat/tools/productivity/"
+            "name": "Verimlilik",
+            "item": "https://tools.veridostu.com/tools/productivity/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "阅读时间计算",
-            "item": "https://tools.realtime-ai.chat/tools/productivity/reading-time"
+            "name": "Okuma süresi hesaplaması",
+            "item": "https://tools.veridostu.com/tools/productivity/reading-time"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "阅读时间计算 - WebUtils",
+        "name": "Okuma süresi hesaplaması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -518,36 +524,38 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#productivity" data-file-href="../../index.html#productivity">生产力</a>
+          <a href="../..#productivity" data-file-href="../../index.html#productivity">Verimlilik</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">阅读时间</span>
+          <span class="breadcrumb-current">okuma zamanı</span>
         </nav>
 
-        <h1>📖 阅读时间计算</h1>
-        <p class="subtitle">预估文章阅读所需时间</p>
+        <h1>Okuma süresi hesaplaması</h1>
+        <p class="subtitle">Makaleyi okumak için gereken tahmini süre</p>
 
         <div class="input-area">
           <textarea
             id="textInput"
-            placeholder="粘贴或输入文章内容..."
+            placeholder="Makale içeriğini yapıştırın veya girin..."
             oninput="calculate()"
           ></textarea>
           <div class="settings">
-            <label>阅读速度：</label>
+            <label>okuma hızı:</label>
             <select id="speedSelect" onchange="calculate()">
-              <option value="200">慢速（200字/分）</option>
-              <option value="300" selected="">中速（300字/分）</option>
-              <option value="400">快速（400字/分）</option>
-              <option value="500">很快（500字/分）</option>
+              <option value="200">yavaş(200kelime/puan)</option>
+              <option value="300" selected="">orta hız(300kelime/puan)</option>
+              <option value="400">hızlı(400kelime/puan)</option>
+              <option value="500">yakında(500kelime/puan)</option>
             </select>
           </div>
         </div>
@@ -555,35 +563,35 @@
         <div class="result-grid">
           <div class="result-card">
             <div class="result-value" id="charCount">0</div>
-            <div class="result-label">字符数</div>
+            <div class="result-label">Karakter sayısı</div>
           </div>
           <div class="result-card">
             <div class="result-value" id="wordCount">0</div>
-            <div class="result-label">词数</div>
+            <div class="result-label">Kelime sayısı</div>
           </div>
           <div class="result-card">
-            <div class="result-value" id="readingTime">0 分钟</div>
-            <div class="result-label">阅读时间</div>
+            <div class="result-value" id="readingTime">0 dakika</div>
+            <div class="result-label">okuma zamanı</div>
           </div>
         </div>
 
         <div class="speed-comparison">
-          <div class="speed-title">📊 不同速度预估</div>
+          <div class="speed-title">📊 Farklı hız tahminleri</div>
           <div class="speed-grid" id="speedGrid">
             <div class="speed-item">
-              <span class="speed-level">慢速阅读（200字/分）</span>
+              <span class="speed-level">yavaş oku(200kelime/puan)</span>
               <span class="speed-time" id="slow">-</span>
             </div>
             <div class="speed-item">
-              <span class="speed-level">中速阅读（300字/分）</span>
+              <span class="speed-level">orta hızlı okuma(300kelime/puan)</span>
               <span class="speed-time" id="medium">-</span>
             </div>
             <div class="speed-item">
-              <span class="speed-level">快速阅读（400字/分）</span>
+              <span class="speed-level">hızlı okuma(400kelime/puan)</span>
               <span class="speed-time" id="fast">-</span>
             </div>
             <div class="speed-item">
-              <span class="speed-level">扫读（500字/分）</span>
+              <span class="speed-level">Tara ve oku(500kelime/puan)</span>
               <span class="speed-time" id="veryFast">-</span>
             </div>
           </div>

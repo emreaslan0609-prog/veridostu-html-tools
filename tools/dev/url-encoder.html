@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>URL编码 - WebUtils</title>
+    <title>URLkodlama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="URL编码解码" />
-    <meta name="keywords" content="URL编码 dev" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="URLKodlama ve kod çözme" />
+    <meta name="keywords" content="URLkodlama dev" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/url-encoder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/url-encoder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="URL编码 - WebUtils" />
-    <meta property="og:description" content="URL编码解码" />
+    <meta property="og:title" content="URLkodlama - Veridostu Araçlar" />
+    <meta property="og:description" content="URLKodlama ve kod çözme" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/url-encoder" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/url-encoder" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="URL编码 - WebUtils" />
-    <meta name="twitter:description" content="URL编码解码" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="URLkodlama - Veridostu Araçlar" />
+    <meta name="twitter:description" content="URLKodlama ve kod çözme" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "URL编码",
-            "item": "https://tools.realtime-ai.chat/tools/dev/url-encoder"
+            "name": "URLkodlama",
+            "item": "https://tools.veridostu.com/tools/dev/url-encoder"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "URL编码 - WebUtils",
+        "name": "URLkodlama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -417,20 +417,26 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🔗 URL编码</h1>
-        <label>输入</label>
-        <textarea id="input" placeholder="输入要编码或解码的文本..."></textarea>
+        <h1>URLkodlama</h1>
+        <label>Girdi</label>
+        <textarea id="input" placeholder="Kodlanacak veya kodu çözülecek metni girin..."></textarea>
         <div class="btns">
-          <button class="btn" onclick="encode()">编码</button>
-          <button class="btn secondary" onclick="decode()">解码</button>
-          <button class="btn secondary" onclick="copy()">复制结果</button>
+          <button class="btn" onclick="encode()">kodlama</button>
+          <button class="btn secondary" onclick="decode()">Kod Çöz</button>
+          <button class="btn secondary" onclick="copy()">Sonuçları kopyala</button>
         </div>
-        <label>结果</label>
-        <textarea id="output" readonly="" placeholder="结果将显示在这里..."></textarea>
+        <label>Sonuç</label>
+        <textarea
+          id="output"
+          readonly=""
+          placeholder="Sonuçlar burada görüntülenecek..."
+        ></textarea>
       </div>
     </div>
 

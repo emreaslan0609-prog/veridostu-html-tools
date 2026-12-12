@@ -1,40 +1,55 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>番茄钟计时器(高效专注) - WebUtils</title>
+    <title>pomodoro zamanlayıcı(Verimli ve odaklanmış) | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="专注工作25分钟，休息5分钟，提升工作效率" />
+    <meta
+      name="description"
+      content="İşe odaklan25dakika, dinlenme5İş verimliliğini artırmak için dakikalar"
+    />
     <meta
       name="keywords"
-      content="番茄钟 番茄工作法 计时器 专注 pomodoro timer focus productivity 番茄钟计时器(高效专注)"
+      content="pomodoro pomodoro tekniği zamanlayıcı odağı pomodoro timer focus productivity pomodoro zamanlayıcı(Verimli ve odaklanmış)"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/productivity/pomodoro-timer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/productivity/pomodoro-timer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="番茄钟计时器(高效专注) - WebUtils" />
-    <meta property="og:description" content="专注工作25分钟，休息5分钟，提升工作效率" />
+    <meta
+      property="og:title"
+      content="pomodoro zamanlayıcı(Verimli ve odaklanmış) - Veridostu Araçlar"
+    />
+    <meta
+      property="og:description"
+      content="İşe odaklan25dakika, dinlenme5İş verimliliğini artırmak için dakikalar"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/productivity/pomodoro-timer"
+      content="https://tools.veridostu.com/tools/productivity/pomodoro-timer"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="番茄钟计时器(高效专注) - WebUtils" />
-    <meta name="twitter:description" content="专注工作25分钟，休息5分钟，提升工作效率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="pomodoro zamanlayıcı(Verimli ve odaklanmış) - Veridostu Araçlar"
+    />
+    <meta
+      name="twitter:description"
+      content="İşe odaklan25dakika, dinlenme5İş verimliliğini artırmak için dakikalar"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +68,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "效率工具",
-            "item": "https://tools.realtime-ai.chat/tools/productivity/"
+            "name": "Verimlilik",
+            "item": "https://tools.veridostu.com/tools/productivity/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "番茄钟计时器(高效专注)",
-            "item": "https://tools.realtime-ai.chat/tools/productivity/pomodoro-timer"
+            "name": "pomodoro zamanlayıcı(Verimli ve odaklanmış)",
+            "item": "https://tools.veridostu.com/tools/productivity/pomodoro-timer"
           }
         ]
       }
@@ -75,7 +90,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "番茄钟计时器(高效专注) - WebUtils",
+        "name": "pomodoro zamanlayıcı(Verimli ve odaklanmış) - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -548,45 +563,57 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">番茄钟计时器</span>
+          <span class="breadcrumb-current">pomodoro zamanlayıcı</span>
         </nav>
 
-        <h1>🍅 番茄钟计时器</h1>
-        <p class="subtitle">专注25分钟，休息5分钟，提升工作效率</p>
+        <h1>pomodoro zamanlayıcı(Verimli ve odaklanmış)</h1>
+        <p class="subtitle">odak25dakika, dinlenme5İş verimliliğini artırmak için dakikalar</p>
 
         <div class="progress-bar">
           <div class="progress-fill" id="progressFill" style="width: 100%"></div>
         </div>
 
         <div class="timer-display" id="timerDisplay">
-          <div class="mode-label" id="modeLabel">工作时间</div>
+          <div class="mode-label" id="modeLabel">çalışma saatleri</div>
           <div class="timer-value" id="timerValue">25:00</div>
-          <div class="session-count" id="sessionCount">第 1 个番茄钟</div>
+          <div class="session-count" id="sessionCount">Hayır. 1 Pomodoro</div>
         </div>
 
         <div class="controls">
-          <button class="btn btn-primary" id="startBtn" onclick="startTimer()" aria-label="开始">
-            开始
+          <button
+            class="btn btn-primary"
+            id="startBtn"
+            onclick="startTimer()"
+            aria-label="başlangıç"
+          >
+            başlangıç
           </button>
-          <button class="btn" onclick="pauseTimer()" aria-label="暂停">暂停</button>
-          <button class="btn" onclick="resetTimer()" aria-label="重置">重置</button>
-          <button class="btn" onclick="skipSession()" aria-label="跳过">跳过</button>
+          <button class="btn" onclick="pauseTimer()" aria-label="duraklatma">duraklatma</button>
+          <button class="btn" onclick="resetTimer()" aria-label="Sıfırla">Sıfırla</button>
+          <button class="btn" onclick="skipSession()" aria-label="atla">atla</button>
         </div>
 
         <div class="settings">
           <div class="setting-group">
-            <label for="input----------">工作时长 (分钟)</label>
+            <label for="input----------">çalışma saatleri (dakika)</label>
             <input
               type="number"
               id="workDuration"
@@ -594,12 +621,12 @@
               min="1"
               max="60"
               onchange="updateSettings()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="setting-group">
-            <label for="input---------">短休息 (分钟)</label>
+            <label for="input---------">kısa dinlenme (dakika)</label>
             <input
               type="number"
               id="shortBreak"
@@ -607,12 +634,12 @@
               min="1"
               max="30"
               onchange="updateSettings()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="setting-group">
-            <label for="input---------">长休息 (分钟)</label>
+            <label for="input---------">uzun dinlenme (dakika)</label>
             <input
               type="number"
               id="longBreak"
@@ -620,8 +647,8 @@
               min="5"
               max="60"
               onchange="updateSettings()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
         </div>
@@ -687,7 +714,7 @@
         updateDisplay();
         updateModeDisplay();
         document.getElementById("startBtn").textContent = "开始";
-        document.title = "番茄钟计时器 - WebUtils";
+        document.title = "番茄钟计时器 - Veridostu Araçlar";
       }
 
       function skipSession() {

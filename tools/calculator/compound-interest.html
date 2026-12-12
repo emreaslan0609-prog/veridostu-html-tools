@@ -1,46 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>复利计算器 - WebUtils</title>
+    <title>Bileşik faiz hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="复利计算器，快速计算结果，计算器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="复利计算器" />
-    <meta name="author" content="WebUtils" />
-    <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/compound-interest"
+    <meta
+      name="description"
+      content="Bileşik faiz hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
+    <meta name="keywords" content="Bileşik faiz hesaplayıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/compound-interest" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="复利计算器 - WebUtils" />
+    <meta property="og:title" content="Bileşik faiz hesaplayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="复利计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Bileşik faiz hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/compound-interest"
+      content="https://tools.veridostu.com/tools/calculator/compound-interest"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="复利计算器 - WebUtils" />
+    <meta name="twitter:title" content="Bileşik faiz hesaplayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="复利计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Bileşik faiz hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "复利计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/compound-interest"
+            "name": "Bileşik faiz hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/compound-interest"
           }
         ]
       }
@@ -81,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "复利计算器 - WebUtils",
+        "name": "Bileşik faiz hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -481,66 +481,68 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>💰 复利计算器</h1>
+        <h1>Bileşik faiz hesaplayıcı</h1>
         <div class="card">
           <div class="input-group">
-            <label for="input---------">初始本金 (元)</label>
+            <label for="input---------">İlk anapara (yuan)</label>
             <input
               type="number"
               id="principal"
               value="100000"
               min="0"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="input-group">
-            <label for="input--------">年利率 (%)</label>
+            <label for="input--------">yıllık faiz oranı (%)</label>
             <input
               type="number"
               id="rate"
               value="5"
               min="0"
               step="0.1"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="input-group">
-            <label for="input-----">投资年限</label>
+            <label for="input-----">Yatırım dönemi</label>
             <input
               type="number"
               id="years"
               value="10"
               min="1"
               max="50"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="input-group">
-            <label>复利频率</label>
+            <label>bileşik faiz frekansı</label>
             <select id="frequency">
-              <option value="1">每年</option>
-              <option value="2">每半年</option>
-              <option value="4">每季度</option>
-              <option value="12" selected="">每月</option>
-              <option value="365">每天</option>
+              <option value="1">her yıl</option>
+              <option value="2">her altı ayda bir</option>
+              <option value="4">üç ayda bir</option>
+              <option value="12" selected="">aylık</option>
+              <option value="365">her gün</option>
             </select>
           </div>
           <div class="input-group">
-            <label for="input-----------">每月追加投资 (元)</label>
+            <label for="input-----------">Her ay ek yatırım (yuan)</label>
             <input
               type="number"
               id="monthly"
               value="1000"
               min="0"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="result">
@@ -548,16 +550,16 @@
             <div class="result-detail">
               <div class="detail-item">
                 <div class="detail-value" id="totalPrincipal">--</div>
-                <div class="detail-label">投入本金</div>
+                <div class="detail-label">Yatırım anapara</div>
               </div>
               <div class="detail-item">
                 <div class="detail-value" id="totalInterest">--</div>
-                <div class="detail-label">利息收益</div>
+                <div class="detail-label">faiz geliri</div>
               </div>
             </div>
           </div>
           <div class="chart">
-            <div class="chart-title">资产增长曲线</div>
+            <div class="chart-title">varlık büyüme eğrisi</div>
             <div class="bar-container" id="chart"></div>
           </div>
         </div>

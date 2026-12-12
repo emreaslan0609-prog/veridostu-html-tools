@@ -1,43 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>跨时区会议时间协调器 - WebUtils</title>
+    <title>Zaman dilimleri arası toplantı zamanı koordinatörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="跨时区会议时间协调器，在线使用，时间工具，浏览器本地运行无需上传"
+      content="Zaman dilimleri arası toplantı zamanı koordinatörü, çevrimiçi kullanım, zaman aracı, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="meeting scheduler 跨时区会议时间协调器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="meeting scheduler Zaman dilimleri arası toplantı zamanı koordinatörü"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/time/meeting-scheduler" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/time/meeting-scheduler" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="跨时区会议时间协调器 - WebUtils" />
+    <meta
+      property="og:title"
+      content="Zaman dilimleri arası toplantı zamanı koordinatörü - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="跨时区会议时间协调器，在线使用，时间工具，浏览器本地运行无需上传"
+      content="Zaman dilimleri arası toplantı zamanı koordinatörü, çevrimiçi kullanım, zaman aracı, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/time/meeting-scheduler" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/time/meeting-scheduler" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="跨时区会议时间协调器 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="Zaman dilimleri arası toplantı zamanı koordinatörü - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="跨时区会议时间协调器，在线使用，时间工具，浏览器本地运行无需上传"
+      content="Zaman dilimleri arası toplantı zamanı koordinatörü, çevrimiçi kullanım, zaman aracı, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "时间工具",
-            "item": "https://tools.realtime-ai.chat/tools/time/"
+            "name": "Zaman araçları",
+            "item": "https://tools.veridostu.com/tools/time/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "跨时区会议时间协调器",
-            "item": "https://tools.realtime-ai.chat/tools/time/meeting-scheduler"
+            "name": "Zaman dilimleri arası toplantı zamanı koordinatörü",
+            "item": "https://tools.veridostu.com/tools/time/meeting-scheduler"
           }
         ]
       }
@@ -78,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "跨时区会议时间协调器 - WebUtils",
+        "name": "Zaman dilimleri arası toplantı zamanı koordinatörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -574,88 +583,92 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>跨时区会议时间协调器</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>Zaman dilimleri arası toplantı zamanı koordinatörü</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </header>
 
         <div class="setup-section">
-          <h2>参与者设置</h2>
+          <h2>Katılımcı ayarları</h2>
           <div class="participants-list" id="participantsList"></div>
 
           <div class="add-participant">
-            <input type="text" id="participantName" placeholder="参与者名称" />
+            <input type="text" id="participantName" placeholder="Katılımcı adı" />
             <select id="participantTimezone"></select>
-            <button id="addParticipantBtn">添加</button>
+            <button id="addParticipantBtn">Ekle</button>
           </div>
 
           <div class="quick-timezones">
-            <span style="font-size: 0.85rem; color: var(--pico-muted-color)">快速添加:</span>
-            <span class="quick-tz" data-tz="Asia/Shanghai" data-name="北京">北京</span>
-            <span class="quick-tz" data-tz="Asia/Tokyo" data-name="东京">东京</span>
-            <span class="quick-tz" data-tz="America/New_York" data-name="纽约">纽约</span>
-            <span class="quick-tz" data-tz="America/Los_Angeles" data-name="洛杉矶">洛杉矶</span>
-            <span class="quick-tz" data-tz="Europe/London" data-name="伦敦">伦敦</span>
-            <span class="quick-tz" data-tz="Europe/Paris" data-name="巴黎">巴黎</span>
-            <span class="quick-tz" data-tz="Australia/Sydney" data-name="悉尼">悉尼</span>
-            <span class="quick-tz" data-tz="Asia/Singapore" data-name="新加坡">新加坡</span>
+            <span style="font-size: 0.85rem; color: var(--pico-muted-color)">Hızlı ekle:</span>
+            <span class="quick-tz" data-tz="Asia/Shanghai" data-name="北京">Pekin</span>
+            <span class="quick-tz" data-tz="Asia/Tokyo" data-name="东京">Tokyo</span>
+            <span class="quick-tz" data-tz="America/New_York" data-name="纽约">New York</span>
+            <span class="quick-tz" data-tz="America/Los_Angeles" data-name="洛杉矶">
+              Los Angeles
+            </span>
+            <span class="quick-tz" data-tz="Europe/London" data-name="伦敦">Londra</span>
+            <span class="quick-tz" data-tz="Europe/Paris" data-name="巴黎">Paris</span>
+            <span class="quick-tz" data-tz="Australia/Sydney" data-name="悉尼">Sidney</span>
+            <span class="quick-tz" data-tz="Asia/Singapore" data-name="新加坡">Singapur</span>
           </div>
 
           <div class="working-hours">
-            <strong>工作时间设置</strong>
+            <strong>Çalışma süresi ayarları</strong>
             <div class="working-hours-row" style="margin-top: 0.5rem">
               <label>
-                开始:
+                başlangıç:
                 <input type="time" id="workStart" value="09:00" style="width: 120px" />
               </label>
               <label>
-                结束:
+                son:
                 <input type="time" id="workEnd" value="18:00" style="width: 120px" />
               </label>
-              <button id="updateGridBtn" class="secondary">更新时间网格</button>
+              <button id="updateGridBtn" class="secondary">Zaman çizelgesini güncelle</button>
             </div>
           </div>
         </div>
 
         <div class="time-grid">
           <h2>
-            时间网格
+            zaman çizelgesi
             <small style="font-weight: normal; color: var(--pico-muted-color)">
-              (点击选择会议时间)
+              (Toplantı saatini seçmek için tıklayın)
             </small>
           </h2>
           <div class="grid-container" id="timeGrid"></div>
           <div class="legend">
             <div class="legend-item">
               <div class="legend-color" style="background: var(--good-time)"></div>
-              <span>工作时间 (9:00-18:00)</span>
+              <span>çalışma saatleri (9:00-18:00)</span>
             </div>
             <div class="legend-item">
               <div class="legend-color" style="background: var(--ok-time)"></div>
-              <span>可接受时间 (7:00-9:00, 18:00-21:00)</span>
+              <span>kabul edilebilir süre (7:00-9:00, 18:00-21:00)</span>
             </div>
             <div class="legend-item">
               <div class="legend-color" style="background: var(--bad-time)"></div>
-              <span>不推荐时间 (21:00-23:00, 6:00-7:00)</span>
+              <span>Tavsiye edilmeyen zaman (21:00-23:00, 6:00-7:00)</span>
             </div>
             <div class="legend-item">
               <div class="legend-color" style="background: var(--night-time)"></div>
-              <span>夜间时间 (23:00-6:00)</span>
+              <span>gece vakti (23:00-6:00)</span>
             </div>
           </div>
         </div>
 
         <div class="result-section" id="resultSection" style="display: none">
-          <h2>选定的会议时间</h2>
+          <h2>Seçilen toplantı zamanı</h2>
           <div class="selected-time" id="selectedTime"></div>
           <div class="time-breakdown" id="timeBreakdown"></div>
           <div class="action-buttons">
-            <button id="copyResultBtn">复制时间信息</button>
-            <button id="addToCalendarBtn" class="secondary">添加到日历</button>
+            <button id="copyResultBtn">Zaman bilgisini kopyala</button>
+            <button id="addToCalendarBtn" class="secondary">takvime ekle</button>
           </div>
         </div>
       </div>

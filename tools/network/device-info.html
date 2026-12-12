@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>设备信息 - WebUtils</title>
+    <title>Cihaz bilgileri | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="查看设备、浏览器和系统的详细信息" />
-    <meta name="keywords" content="设备 浏览器 系统 屏幕 device browser" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Cihaz, tarayıcı ve sistem ayrıntılarını görüntüleyin" />
+    <meta name="keywords" content="cihaz tarayıcı sistemi ekranı device browser" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/network/device-info" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/network/device-info" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="设备信息 - WebUtils" />
-    <meta property="og:description" content="查看设备、浏览器和系统的详细信息" />
+    <meta property="og:title" content="Cihaz bilgileri - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Cihaz, tarayıcı ve sistem ayrıntılarını görüntüleyin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/network/device-info" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/network/device-info" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="设备信息 - WebUtils" />
-    <meta name="twitter:description" content="查看设备、浏览器和系统的详细信息" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Cihaz bilgileri - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Cihaz, tarayıcı ve sistem ayrıntılarını görüntüleyin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "网络工具",
-            "item": "https://tools.realtime-ai.chat/tools/network/"
+            "name": "Ağ araçları",
+            "item": "https://tools.veridostu.com/tools/network/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "设备信息",
-            "item": "https://tools.realtime-ai.chat/tools/network/device-info"
+            "name": "Cihaz bilgileri",
+            "item": "https://tools.veridostu.com/tools/network/device-info"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "设备信息 - WebUtils",
+        "name": "Cihaz bilgileri - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -498,23 +504,25 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">☀️</button>
-        <h1>设备信息</h1>
-        <p class="desc">查看当前设备和浏览器的详细信息</p>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">☀️</button>
+        <h1>Cihaz bilgileri</h1>
+        <p class="desc">Mevcut cihaz ve tarayıcı ayrıntılarını görüntüleyin</p>
 
         <div class="btn-row">
-          <button id="btnRefresh" class="primary">刷新信息</button>
-          <button id="btnCopy">复制全部</button>
+          <button id="btnRefresh" class="primary">Bilgileri yenile</button>
+          <button id="btnCopy">tümünü kopyala</button>
         </div>
 
         <div class="card">
           <h2>
             <span class="icon">🖥️</span>
-            屏幕信息
+            ekran bilgisi
           </h2>
           <div class="info-grid" id="screenInfo"></div>
         </div>
@@ -522,7 +530,7 @@
         <div class="card">
           <h2>
             <span class="icon">🌐</span>
-            浏览器信息
+            Tarayıcı bilgileri
           </h2>
           <div class="info-grid" id="browserInfo"></div>
         </div>
@@ -530,7 +538,7 @@
         <div class="card">
           <h2>
             <span class="icon">💻</span>
-            系统信息
+            Sistem bilgisi
           </h2>
           <div class="info-grid" id="systemInfo"></div>
         </div>
@@ -538,7 +546,7 @@
         <div class="card">
           <h2>
             <span class="icon">🔌</span>
-            网络信息
+            Ağ bilgileri
           </h2>
           <div class="info-grid" id="networkInfo"></div>
         </div>
@@ -546,7 +554,7 @@
         <div class="card" id="batteryCard" style="display: none">
           <h2>
             <span class="icon">🔋</span>
-            电池信息
+            pil bilgisi
           </h2>
           <div class="info-grid" id="batteryInfo"></div>
           <div class="battery-bar"><div class="fill" id="batteryFill"></div></div>
@@ -555,20 +563,20 @@
         <div class="card">
           <h2>
             <span class="icon">⚡</span>
-            硬件能力
+            Donanım yetenekleri
           </h2>
           <div class="info-grid" id="hardwareInfo"></div>
         </div>
 
         <footer>
           <a
-            href="https://github.com/chicogong/html-tools/blob/main/tools/network/device-info.html"
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools/blob/main/tools/network/device-info.html"
             target="_blank"
           >
             View source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

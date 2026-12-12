@@ -1,46 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>NDJSON / JSONL 格式化器 - WebUtils</title>
+    <title>NDJSON / JSONL biçimlendirici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="格式化和验证换行分隔 JSON（NDJSON/JSONL）文件，逐行解析并高亮错误行，支持行数统计。"
+      content="Yeni satır sınırlayıcılarını biçimlendirme ve doğrulama JSON(NDJSON/JSONL)Dosya, satır satır ayrıştırma ve hata satırlarını vurgulama, satır sayısı istatistiklerini destekleme."
     />
     <meta
       name="keywords"
-      content="ndjson jsonl newline json json lines format validate 换行JSON 日志"
+      content="ndjson jsonl newline json json lines format validate yeni satırJSON Günlük"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/ndjson-formatter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/ndjson-formatter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="NDJSON / JSONL 格式化器 - WebUtils" />
+    <meta property="og:title" content="NDJSON / JSONL biçimlendirici - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="格式化和验证换行分隔 JSON（NDJSON/JSONL）文件，逐行解析并高亮错误行，支持行数统计。"
+      content="Yeni satır sınırlayıcılarını biçimlendirme ve doğrulama JSON(NDJSON/JSONL)Dosya, satır satır ayrıştırma ve hata satırlarını vurgulama, satır sayısı istatistiklerini destekleme."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/ndjson-formatter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/ndjson-formatter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="NDJSON / JSONL 格式化器 - WebUtils" />
+    <meta name="twitter:title" content="NDJSON / JSONL biçimlendirici - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="格式化和验证换行分隔 JSON（NDJSON/JSONL）文件，逐行解析并高亮错误行，支持行数统计。"
+      content="Yeni satır sınırlayıcılarını biçimlendirme ve doğrulama JSON(NDJSON/JSONL)Dosya, satır satır ayrıştırma ve hata satırlarını vurgulama, satır sayısı istatistiklerini destekleme."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "NDJSON / JSONL 格式化器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/ndjson-formatter"
+            "name": "NDJSON / JSONL biçimlendirici",
+            "item": "https://tools.veridostu.com/tools/dev/ndjson-formatter"
           }
         ]
       }
@@ -81,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "NDJSON / JSONL 格式化器 - WebUtils",
+        "name": "NDJSON / JSONL biçimlendirici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -925,6 +925,8 @@
         text-align: center;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -933,50 +935,51 @@
           <div class="tool-header">
             <div class="tool-icon">{L}</div>
             <div class="tool-info">
-              <h1>NDJSON / JSONL 格式化器</h1>
+              <h1>NDJSON / JSONL biçimlendirici</h1>
               <p class="desc">
-                逐行解析换行分隔 JSON，校验每行并高亮错误，支持格式化展开和行数统计
+                Yeni satırı satır satır ayırarak ayrıştır JSON, Her satırı doğrulayın ve hataları
+                vurgulayın, biçimlendirme genişletmeyi ve satır sayısı istatistiklerini destekleyin
               </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPaste" class="btn">粘贴</button>
-              <button id="btnParse" class="btn btn-primary">解析 / 校验</button>
-              <button id="btnFormat" class="btn btn-primary">格式化展开</button>
-              <button id="btnMinify" class="btn">压缩</button>
+              <button id="btnPaste" class="btn">Yapıştır</button>
+              <button id="btnParse" class="btn btn-primary">ayrıştırmak / Doğrulama</button>
+              <button id="btnFormat" class="btn btn-primary">Biçim genişletme</button>
+              <button id="btnMinify" class="btn">Sıkıştırma</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopy" class="btn">复制结果</button>
-              <button id="btnCopyInput" class="btn">复制输入</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnCopy" class="btn">Sonuçları kopyala</button>
+              <button id="btnCopyInput" class="btn">Girişi kopyala</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
           <div class="options-bar">
             <div class="option-item">
-              <span>缩进:</span>
+              <span>girinti:</span>
               <select id="indent">
-                <option value="2">2 空格</option>
-                <option value="4">4 空格</option>
+                <option value="2">2 uzay</option>
+                <option value="4">4 uzay</option>
                 <option value="tab">Tab</option>
               </select>
             </div>
             <div class="option-item">
               <input type="checkbox" id="skipEmpty" checked="" />
-              <label for="skipEmpty">跳过空行</label>
+              <label for="skipEmpty">Boş satırları atla</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="showValid" checked="" />
-              <label for="showValid">高亮有效行行号</label>
+              <label for="showValid">Geçerli satır numaralarını vurgula</label>
             </div>
           </div>
           <div class="panels">
             <div class="panel">
-              <div class="panel-header"><span class="panel-label">输入 NDJSON / JSONL</span></div>
+              <div class="panel-header"><span class="panel-label">Girdi NDJSON / JSONL</span></div>
               <textarea
                 id="input"
                 class="panel-textarea"
-                placeholder='每行一个 JSON 对象，例如：
+                placeholder='her satıra bir tane JSON örneğin nesne:
 {"id":1,"name":"Alice"}
 {"id":2,"name":"Bob"}
 {"id":3,"name":"Charlie"}'
@@ -985,11 +988,13 @@
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">解析结果</span>
+                <span class="panel-label">Sonuçları ayrıştır</span>
                 <span id="errorBadge" class="panel-label" style="color: var(--color-error)"></span>
               </div>
               <div id="resultArea" class="result-area">
-                <div class="empty-state">粘贴 NDJSON/JSONL 内容后点击「解析 / 校验」</div>
+                <div class="empty-state">
+                  Yapıştır NDJSON/JSONL İçerikten sonra tıklayın「ayrıştırmak / Doğrulama」
+                </div>
               </div>
             </div>
           </div>
@@ -998,36 +1003,40 @@
             <div id="stats" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="statTotal">0</span>
-                <span class="stat-label">总行数</span>
+                <span class="stat-label">Toplam satır sayısı</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statValid">0</span>
-                <span class="stat-label">有效</span>
+                <span class="stat-label">geçerli</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statErrors">0</span>
-                <span class="stat-label">错误</span>
+                <span class="stat-label">Hata</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statSkipped">0</span>
-                <span class="stat-label">跳过</span>
+                <span class="stat-label">atla</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statSize">0</span>
-                <span class="stat-label">大小</span>
+                <span class="stat-label">boyut</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1041,20 +1050,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "NDJSON / JSONL 格式化器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/ndjson-formatter"
+            "name": "NDJSON / JSONL biçimlendirici",
+            "item": "https://tools.veridostu.com/tools/dev/ndjson-formatter"
           }
         ]
       }

@@ -1,43 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>RAG 技术完全指南 - WebUtils</title>
+    <title>RAG Tam Teknoloji Rehberi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="2025年RAG技术完整指南：框架、向量库、Embedding模型详解" />
+    <meta
+      name="description"
+      content="2025yılRAGTam Teknoloji Rehberi: Çerçeveler, Vektör Kütüphaneleri, EmbeddingDetaylı model açıklaması"
+    />
     <meta
       name="keywords"
-      content="rag 检索增强 langchain llamaindex 向量数据库 embedding pinecone milvus"
+      content="rag Arama geliştirme langchain llamaindex vektör veritabanı embedding pinecone milvus"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/ai/rag-technology-2025" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/ai/rag-technology-2025" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="RAG 技术完全指南 - WebUtils" />
+    <meta property="og:title" content="RAG Tam Teknoloji Rehberi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="2025年RAG技术完整指南：框架、向量库、Embedding模型详解"
+      content="2025yılRAGTam Teknoloji Rehberi: Çerçeveler, Vektör Kütüphaneleri, EmbeddingDetaylı model açıklaması"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/ai/rag-technology-2025" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/ai/rag-technology-2025" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="RAG 技术完全指南 - WebUtils" />
+    <meta name="twitter:title" content="RAG Tam Teknoloji Rehberi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="2025年RAG技术完整指南：框架、向量库、Embedding模型详解"
+      content="2025yılRAGTam Teknoloji Rehberi: Çerçeveler, Vektör Kütüphaneleri, EmbeddingDetaylı model açıklaması"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "AI 工具",
-            "item": "https://tools.realtime-ai.chat/tools/ai/"
+            "name": "AI Araçlar",
+            "item": "https://tools.veridostu.com/tools/ai/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "RAG 技术完全指南",
-            "item": "https://tools.realtime-ai.chat/tools/ai/rag-technology-2025"
+            "name": "RAG Tam Teknoloji Rehberi",
+            "item": "https://tools.veridostu.com/tools/ai/rag-technology-2025"
           }
         ]
       }
@@ -78,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "RAG 技术完全指南 - WebUtils",
+        "name": "RAG Tam Teknoloji Rehberi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -103,150 +106,164 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
     />
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📚 RAG 技术完全指南 2025</h1>
-        <p class="subtitle">检索增强生成 (Retrieval-Augmented Generation) 技术详解</p>
+        <h1>RAG Tam Teknoloji Rehberi</h1>
+        <p class="subtitle">
+          Alma geliştirme oluşturma (Retrieval-Augmented Generation) Teknik detaylar
+        </p>
 
         <div class="intro-box">
-          <h2>什么是 RAG？</h2>
+          <h2>nedir RAG?</h2>
           <p>
-            RAG（检索增强生成）是一种将大语言模型（LLM）与外部知识库结合的技术。它通过在生成回答前先检索相关文档，让
-            AI 能够基于最新、准确的信息回答问题，有效解决 LLM 的知识截止日期问题和"幻觉"问题。RAG
-            已成为企业级 AI 应用的核心技术。
+            RAG(Erişimi geliştirilmiş nesil), geniş bir dil modelidir.(LLM)Dış bilgi tabanlarıyla
+            entegre edilecek teknoloji. İzin verir AI Soruları en son, doğru bilgilere dayanarak
+            yanıtlama ve sorunları etkili bir şekilde çözme becerisi LLM bilgi son tarihi soruları
+            ve"halüsinasyon"sorun.RAG Kurumsal düzeyde hale geldi AI Uygulama çekirdeği teknolojisi.
           </p>
         </div>
 
         <div class="stats-grid">
           <div class="stat-card">
             <div class="stat-number">80%+</div>
-            <div class="stat-label">准确率提升</div>
+            <div class="stat-label">Geliştirilmiş doğruluk</div>
           </div>
           <div class="stat-card">
             <div class="stat-number">90%</div>
-            <div class="stat-label">幻觉减少</div>
+            <div class="stat-label">daha az halüsinasyon</div>
           </div>
           <div class="stat-card">
-            <div class="stat-number">实时</div>
-            <div class="stat-label">知识更新</div>
+            <div class="stat-number">gerçek zamanlı</div>
+            <div class="stat-label">Bilgi güncellemesi</div>
           </div>
           <div class="stat-card">
             <div class="stat-number">10x</div>
-            <div class="stat-label">开发效率</div>
+            <div class="stat-label">Geliştirme verimliliği</div>
           </div>
         </div>
 
         <div class="section">
-          <h2 class="section-title">🔄 RAG 工作流程</h2>
+          <h2 class="section-title">🔄 RAG İş akışı</h2>
           <div class="architecture-flow">
             <div class="flow-step">
               <div class="flow-icon">📄</div>
-              <div class="flow-label">文档加载</div>
-              <div class="flow-desc">PDF/网页/数据库</div>
+              <div class="flow-label">Belge yükleme</div>
+              <div class="flow-desc">PDF/web sayfası/veritabanı</div>
             </div>
             <div class="flow-step">
               <div class="flow-icon">✂️</div>
-              <div class="flow-label">文本分块</div>
+              <div class="flow-label">metin parçalama</div>
               <div class="flow-desc">Chunking</div>
             </div>
             <div class="flow-step">
               <div class="flow-icon">🔢</div>
-              <div class="flow-label">向量化</div>
+              <div class="flow-label">vektörleştirme</div>
               <div class="flow-desc">Embedding</div>
             </div>
             <div class="flow-step">
               <div class="flow-icon">💾</div>
-              <div class="flow-label">存储索引</div>
+              <div class="flow-label">depolama indeksi</div>
               <div class="flow-desc">Vector DB</div>
             </div>
             <div class="flow-step">
               <div class="flow-icon">🔍</div>
-              <div class="flow-label">相似检索</div>
+              <div class="flow-label">Benzer arama</div>
               <div class="flow-desc">Retrieval</div>
             </div>
             <div class="flow-step">
               <div class="flow-icon">🤖</div>
-              <div class="flow-label">LLM 生成</div>
+              <div class="flow-label">LLM Oluştur</div>
               <div class="flow-desc">Generation</div>
             </div>
           </div>
         </div>
 
         <div class="section">
-          <h2 class="section-title">🛠️ RAG 开发框架</h2>
+          <h2 class="section-title">🛠️ RAG geliştirme çerçevesi</h2>
           <div class="tool-grid">
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">LangChain</div>
-                <span class="tool-badge badge-popular">最流行</span>
+                <span class="tool-badge badge-popular">en popüler</span>
               </div>
-              <div class="tool-category">全栈 RAG 框架</div>
+              <div class="tool-category">tam yığın RAG çerçeve</div>
               <div class="tool-desc">
-                最流行的 LLM 应用开发框架，提供完整的 RAG
-                工具链，文档加载器、分割器、向量存储、检索器一应俱全。
+                en popüler LLM Tam bir uygulama geliştirme çerçevesi sağlar RAG Belge yükleyici,
+                ayırıcı, vektör depolama ve geri getiriciyi içeren araç zinciri.
               </div>
               <div class="tool-features">
                 <span class="feature-tag">Python/JS</span>
-                <span class="feature-tag">100+ 集成</span>
+                <span class="feature-tag">100+ Entegrasyon</span>
                 <span class="feature-tag">LangSmith</span>
                 <span class="feature-tag">LangGraph</span>
               </div>
-              <a href="https://www.langchain.com/" class="tool-link" target="_blank">访问官网</a>
+              <a href="https://www.langchain.com/" class="tool-link" target="_blank">
+                Resmi web sitesini ziyaret edin
+              </a>
             </div>
 
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">LlamaIndex</div>
-                <span class="tool-badge badge-popular">RAG 专精</span>
+                <span class="tool-badge badge-popular">RAG Uzmanlaşmak</span>
               </div>
-              <div class="tool-category">数据索引框架</div>
+              <div class="tool-category">Veri indeksleme çerçevesi</div>
               <div class="tool-desc">
-                专注于 RAG
-                的数据框架，特别擅长复杂数据结构的索引和查询，支持图索引、树索引等高级检索。
+                odaklanmak RAG Veri çerçevesi özellikle karmaşık veri yapılarını indeksleme ve
+                sorgulamada iyidir ve grafik indeksi ve ağaç indeksi gibi gelişmiş erişimi
+                destekler..
               </div>
               <div class="tool-features">
-                <span class="feature-tag">数据连接器</span>
-                <span class="feature-tag">高级索引</span>
-                <span class="feature-tag">查询引擎</span>
+                <span class="feature-tag">veri bağlayıcı</span>
+                <span class="feature-tag">Gelişmiş indeksleme</span>
+                <span class="feature-tag">sorgu motoru</span>
                 <span class="feature-tag">Agent</span>
               </div>
-              <a href="https://www.llamaindex.ai/" class="tool-link" target="_blank">访问官网</a>
+              <a href="https://www.llamaindex.ai/" class="tool-link" target="_blank">
+                Resmi web sitesini ziyaret edin
+              </a>
             </div>
 
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">Haystack</div>
-                <span class="tool-badge badge-enterprise">企业级</span>
+                <span class="tool-badge badge-enterprise">Kurumsal seviye</span>
               </div>
-              <div class="tool-category">端到端 NLP 框架</div>
+              <div class="tool-category">uçtan uca NLP çerçeve</div>
               <div class="tool-desc">
-                deepset 出品的企业级 NLP 框架，Pipeline 设计灵活，支持混合检索，生产环境稳定。
+                deepset Kurumsal sınıfa göre üretilmiştir NLP çerçeve, Pipeline Esnek tasarım,
+                karışık alımı ve istikrarlı üretim ortamını destekler.
               </div>
               <div class="tool-features">
                 <span class="feature-tag">Pipeline</span>
-                <span class="feature-tag">混合检索</span>
-                <span class="feature-tag">企业支持</span>
-                <span class="feature-tag">评估工具</span>
+                <span class="feature-tag">Hibrit arama</span>
+                <span class="feature-tag">Kurumsal destek</span>
+                <span class="feature-tag">Değerlendirme Araçları</span>
               </div>
-              <a href="https://haystack.deepset.ai/" class="tool-link" target="_blank">访问官网</a>
+              <a href="https://haystack.deepset.ai/" class="tool-link" target="_blank">
+                Resmi web sitesini ziyaret edin
+              </a>
             </div>
 
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">RAGFlow</div>
-                <span class="tool-badge badge-opensource">开源</span>
+                <span class="tool-badge badge-opensource">Açık kaynak</span>
               </div>
-              <div class="tool-category">开源 RAG 引擎</div>
+              <div class="tool-category">Açık kaynak RAG motor</div>
               <div class="tool-desc">
-                国产开源 RAG 引擎，深度文档理解能力强，支持复杂格式解析，可视化知识库管理。
+                Yerli açık kaynak RAG Derinlemesine belgeleri anlama, karmaşık format ayrıştırmayı
+                destekleme ve görsel bilgi tabanı yönetimi konusunda güçlü bir yeteneğe sahip motor.
               </div>
               <div class="tool-features">
-                <span class="feature-tag">深度解析</span>
-                <span class="feature-tag">可视化</span>
-                <span class="feature-tag">多格式</span>
-                <span class="feature-tag">本地部署</span>
+                <span class="feature-tag">Derinlemesine analiz</span>
+                <span class="feature-tag">Görselleştirme</span>
+                <span class="feature-tag">çoklu formatlar</span>
+                <span class="feature-tag">yerel dağıtım</span>
               </div>
               <a href="https://github.com/infiniflow/ragflow" class="tool-link" target="_blank">
                 GitHub
@@ -256,140 +273,164 @@
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">Dify</div>
-                <span class="tool-badge badge-opensource">开源</span>
+                <span class="tool-badge badge-opensource">Açık kaynak</span>
               </div>
-              <div class="tool-category">LLMOps 平台</div>
+              <div class="tool-category">LLMOps platformu</div>
               <div class="tool-desc">
-                开源的 LLM 应用开发平台，可视化编排 RAG 流程，支持多种模型，内置知识库管理。
+                açık kaynak LLM Uygulama geliştirme platformu, görsel düzenleme RAG Süreç, birden
+                fazla modeli destekler ve yerleşik bilgi tabanı yönetimi.
               </div>
               <div class="tool-features">
-                <span class="feature-tag">可视化编排</span>
-                <span class="feature-tag">知识库</span>
-                <span class="feature-tag">多模型</span>
-                <span class="feature-tag">API 部署</span>
+                <span class="feature-tag">Görsel orkestrasyon</span>
+                <span class="feature-tag">bilgi tabanı</span>
+                <span class="feature-tag">birden fazla model</span>
+                <span class="feature-tag">API dağıtmak</span>
               </div>
-              <a href="https://dify.ai/" class="tool-link" target="_blank">访问官网</a>
+              <a href="https://dify.ai/" class="tool-link" target="_blank">
+                Resmi web sitesini ziyaret edin
+              </a>
             </div>
 
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">FastGPT</div>
-                <span class="tool-badge badge-opensource">开源</span>
+                <span class="tool-badge badge-opensource">Açık kaynak</span>
               </div>
-              <div class="tool-category">知识库问答平台</div>
+              <div class="tool-category">Bilgi tabanı Soru-Cevap platformu</div>
               <div class="tool-desc">
-                国产开源知识库问答系统，开箱即用，支持可视化流程编排，适合快速搭建企业知识库。
+                Kutudan çıktığı haliyle kullanıma hazır, yerli açık kaynak bilgi tabanı Soru-Cevap
+                sistemi, görsel süreç düzenlemeyi destekler ve hızlı bir şekilde kurumsal bilgi
+                tabanları oluşturmak için uygundur.
               </div>
               <div class="tool-features">
-                <span class="feature-tag">开箱即用</span>
-                <span class="feature-tag">流程编排</span>
-                <span class="feature-tag">多租户</span>
-                <span class="feature-tag">插件系统</span>
+                <span class="feature-tag">Kutudan çıktığı haliyle hazır</span>
+                <span class="feature-tag">Süreç orkestrasyonu</span>
+                <span class="feature-tag">çok kiracılı</span>
+                <span class="feature-tag">eklenti sistemi</span>
               </div>
-              <a href="https://fastgpt.in/" class="tool-link" target="_blank">访问官网</a>
+              <a href="https://fastgpt.in/" class="tool-link" target="_blank">
+                Resmi web sitesini ziyaret edin
+              </a>
             </div>
           </div>
         </div>
 
         <div class="section">
-          <h2 class="section-title">💾 向量数据库</h2>
+          <h2 class="section-title">💾 vektör veritabanı</h2>
           <div class="tool-grid">
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">Pinecone</div>
-                <span class="tool-badge badge-cloud">云服务</span>
+                <span class="tool-badge badge-cloud">bulut hizmetleri</span>
               </div>
-              <div class="tool-category">托管向量数据库</div>
+              <div class="tool-category">Barındırılan vektör veritabanı</div>
               <div class="tool-desc">
-                最流行的托管向量数据库，无需运维，性能优秀，企业级可靠性。
+                En popüler yönetilen vektör veritabanı, işletim ve bakım gerektirmez, mükemmel
+                performans ve kurumsal düzeyde güvenilirlik.
               </div>
               <div class="tool-features">
                 <span class="feature-tag">Serverless</span>
-                <span class="feature-tag">高性能</span>
-                <span class="feature-tag">混合搜索</span>
+                <span class="feature-tag">Yüksek performans</span>
+                <span class="feature-tag">hibrit arama</span>
               </div>
-              <a href="https://www.pinecone.io/" class="tool-link" target="_blank">访问官网</a>
+              <a href="https://www.pinecone.io/" class="tool-link" target="_blank">
+                Resmi web sitesini ziyaret edin
+              </a>
             </div>
 
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">Milvus</div>
-                <span class="tool-badge badge-opensource">开源</span>
+                <span class="tool-badge badge-opensource">Açık kaynak</span>
               </div>
-              <div class="tool-category">分布式向量数据库</div>
+              <div class="tool-category">Dağıtılmış vektör veritabanı</div>
               <div class="tool-desc">
-                云原生向量数据库，支持万亿级向量，性能卓越，Zilliz 提供云服务。
+                Bulutta yerel vektör veritabanı trilyonlarca vektörü destekler ve mükemmel
+                performansa sahiptir, Zilliz Bulut hizmetleri sağlayın.
               </div>
               <div class="tool-features">
-                <span class="feature-tag">万亿级</span>
-                <span class="feature-tag">云原生</span>
-                <span class="feature-tag">GPU 加速</span>
+                <span class="feature-tag">trilyon seviyesi</span>
+                <span class="feature-tag">bulut yerel</span>
+                <span class="feature-tag">GPU hızlandırmak</span>
               </div>
-              <a href="https://milvus.io/" class="tool-link" target="_blank">访问官网</a>
+              <a href="https://milvus.io/" class="tool-link" target="_blank">
+                Resmi web sitesini ziyaret edin
+              </a>
             </div>
 
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">Weaviate</div>
-                <span class="tool-badge badge-opensource">开源</span>
+                <span class="tool-badge badge-opensource">Açık kaynak</span>
               </div>
-              <div class="tool-category">AI 原生向量数据库</div>
+              <div class="tool-category">AI Yerel vektör veritabanı</div>
               <div class="tool-desc">
-                AI 原生设计，支持多模态，内置向量化模块，GraphQL 接口友好。
+                AI Yerel tasarım, çok modlu, yerleşik vektörleştirme modülünü destekler, GraphQL
+                Dostu arayüz.
               </div>
               <div class="tool-features">
-                <span class="feature-tag">多模态</span>
-                <span class="feature-tag">内置向量化</span>
+                <span class="feature-tag">çok modlu</span>
+                <span class="feature-tag">Yerleşik vektörleştirme</span>
                 <span class="feature-tag">GraphQL</span>
               </div>
-              <a href="https://weaviate.io/" class="tool-link" target="_blank">访问官网</a>
+              <a href="https://weaviate.io/" class="tool-link" target="_blank">
+                Resmi web sitesini ziyaret edin
+              </a>
             </div>
 
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">Qdrant</div>
-                <span class="tool-badge badge-opensource">开源</span>
+                <span class="tool-badge badge-opensource">Açık kaynak</span>
               </div>
-              <div class="tool-category">高性能向量数据库</div>
-              <div class="tool-desc">Rust 编写的高性能向量数据库，过滤功能强大，资源占用低。</div>
+              <div class="tool-category">Yüksek performanslı vektör veritabanı</div>
+              <div class="tool-desc">
+                Rust Güçlü filtreleme işlevi ve düşük kaynak kullanımıyla yazılmış, yüksek
+                performanslı bir vektör veritabanı.
+              </div>
               <div class="tool-features">
                 <span class="feature-tag">Rust</span>
-                <span class="feature-tag">高性能</span>
-                <span class="feature-tag">过滤强</span>
+                <span class="feature-tag">Yüksek performans</span>
+                <span class="feature-tag">Güçlü filtreleme</span>
               </div>
-              <a href="https://qdrant.tech/" class="tool-link" target="_blank">访问官网</a>
+              <a href="https://qdrant.tech/" class="tool-link" target="_blank">
+                Resmi web sitesini ziyaret edin
+              </a>
             </div>
 
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">Chroma</div>
-                <span class="tool-badge badge-opensource">开源</span>
+                <span class="tool-badge badge-opensource">Açık kaynak</span>
               </div>
-              <div class="tool-category">轻量向量数据库</div>
+              <div class="tool-category">Hafif vektör veritabanı</div>
               <div class="tool-desc">
-                开发者友好的嵌入式向量数据库，API 简洁，适合快速原型开发。
+                Geliştirici dostu gömülü vektör veritabanı, API Basit ve hızlı prototiplemeye uygun.
               </div>
               <div class="tool-features">
-                <span class="feature-tag">嵌入式</span>
-                <span class="feature-tag">简单易用</span>
-                <span class="feature-tag">开发友好</span>
+                <span class="feature-tag">Gömülü</span>
+                <span class="feature-tag">Basit ve kullanımı kolay</span>
+                <span class="feature-tag">Gelişim dostu</span>
               </div>
-              <a href="https://www.trychroma.com/" class="tool-link" target="_blank">访问官网</a>
+              <a href="https://www.trychroma.com/" class="tool-link" target="_blank">
+                Resmi web sitesini ziyaret edin
+              </a>
             </div>
 
             <div class="tool-card">
               <div class="tool-header">
                 <div class="tool-name">pgvector</div>
-                <span class="tool-badge badge-opensource">开源</span>
+                <span class="tool-badge badge-opensource">Açık kaynak</span>
               </div>
-              <div class="tool-category">PostgreSQL 扩展</div>
+              <div class="tool-category">PostgreSQL Genişlet</div>
               <div class="tool-desc">
-                PostgreSQL 的向量搜索扩展，无需额外数据库，适合已有 PG 基础设施的团队。
+                PostgreSQL Vektör arama uzantısı, ek veritabanı gerektirmez, mevcut uygulamalara
+                uygundur PG Altyapı Ekibi.
               </div>
               <div class="tool-features">
                 <span class="feature-tag">PostgreSQL</span>
-                <span class="feature-tag">SQL 兼容</span>
-                <span class="feature-tag">易集成</span>
+                <span class="feature-tag">SQL Uyumlu</span>
+                <span class="feature-tag">Entegre edilmesi kolay</span>
               </div>
               <a href="https://github.com/pgvector/pgvector" class="tool-link" target="_blank">
                 GitHub
@@ -399,16 +440,16 @@
         </div>
 
         <div class="section">
-          <h2 class="section-title">🔢 Embedding 模型</h2>
+          <h2 class="section-title">🔢 Embedding modeli</h2>
           <div style="overflow-x: auto">
             <table class="comparison-table">
               <thead>
                 <tr>
-                  <th>模型</th>
-                  <th>维度</th>
-                  <th>提供商</th>
-                  <th>特点</th>
-                  <th>开源</th>
+                  <th>modeli</th>
+                  <th>Boyutlar</th>
+                  <th>sağlayıcı</th>
+                  <th>Özellikler</th>
+                  <th>Açık kaynak</th>
                 </tr>
               </thead>
               <tbody>
@@ -416,42 +457,42 @@
                   <td><strong>text-embedding-3-large</strong></td>
                   <td>3072</td>
                   <td>OpenAI</td>
-                  <td>性能最佳，支持维度缩减</td>
+                  <td>En iyi performans, boyutluluğun azaltılmasını destekler</td>
                   <td class="cross">✗</td>
                 </tr>
                 <tr>
                   <td><strong>voyage-3</strong></td>
                   <td>1024</td>
                   <td>Voyage AI</td>
-                  <td>检索优化，MTEB 领先</td>
+                  <td>Arama optimizasyonu, MTEB önde gelen</td>
                   <td class="cross">✗</td>
                 </tr>
                 <tr>
                   <td><strong>bge-m3</strong></td>
                   <td>1024</td>
-                  <td>BAAI (智源)</td>
-                  <td>多语言，稀疏+稠密</td>
+                  <td>BAAI (Bilgelik)</td>
+                  <td>çok dilli, seyrek+Yoğun</td>
                   <td class="check">✓</td>
                 </tr>
                 <tr>
                   <td><strong>e5-mistral-7b</strong></td>
                   <td>4096</td>
                   <td>Microsoft</td>
-                  <td>基于 LLM，效果优秀</td>
+                  <td>dayalı LLM, Mükemmel etki</td>
                   <td class="check">✓</td>
                 </tr>
                 <tr>
                   <td><strong>jina-embeddings-v3</strong></td>
                   <td>1024</td>
                   <td>Jina AI</td>
-                  <td>8K 上下文，多任务</td>
+                  <td>8K bağlam, çoklu görev</td>
                   <td class="check">✓</td>
                 </tr>
                 <tr>
                   <td><strong>mxbai-embed-large</strong></td>
                   <td>1024</td>
                   <td>Mixedbread</td>
-                  <td>Matryoshka，二进制量化</td>
+                  <td>Matryoshka, ikili nicemleme</td>
                   <td class="check">✓</td>
                 </tr>
               </tbody>
@@ -460,54 +501,60 @@
         </div>
 
         <div class="section">
-          <h2 class="section-title">📖 核心概念</h2>
+          <h2 class="section-title">📖 temel kavramlar</h2>
           <div class="concept-grid">
             <div class="concept-card">
-              <h4>📄 Chunking 分块策略</h4>
+              <h4>📄 Chunking parçalama stratejisi</h4>
               <p>
-                将长文档切分为适合检索的小块。常用策略：固定大小、语义分块、递归分块。块大小通常
-                200-1000 tokens，需考虑重叠。
+                Uzun belgeleri geri almaya uygun daha küçük parçalara bölün. Ortak stratejiler:
+                sabit boyut, anlamsal parçalama, özyinelemeli parçalama. blok boyutu genellikle
+                200-1000 tokens, Örtüşmenin dikkate alınması gerekir.
               </p>
             </div>
             <div class="concept-card">
-              <h4>🔍 Hybrid Search 混合检索</h4>
+              <h4>🔍 Hybrid Search Hibrit arama</h4>
               <p>
-                结合向量相似度搜索（语义）和关键词搜索（BM25），兼顾语义理解和精确匹配，效果优于单一检索。
+                Vektör benzerliği aramasını (semantik) ve anahtar kelime aramasını
+                birleştirin(BM25), Hem anlamsal anlayış hem de kesin eşleştirme dikkate alındığında,
+                etki tekli erişimden daha iyidir..
               </p>
             </div>
             <div class="concept-card">
-              <h4>📊 Reranking 重排序</h4>
+              <h4>📊 Reranking Yeniden sırala</h4>
               <p>
-                使用 Cross-Encoder 对初检结果重新排序，提升召回质量。常用模型：Cohere
-                Rerank、bge-reranker。
+                Kullanım Cross-Encoder Geri çağırma kalitesini artırmak için ilk inceleme
+                sonuçlarını yeniden sıralayın. Yaygın olarak kullanılan modeller:Cohere Rerank,
+                bge-reranker.
               </p>
             </div>
             <div class="concept-card">
               <h4>🔄 Query Transformation</h4>
               <p>
-                改写用户查询以提升检索效果。技术包括：HyDE（假设文档）、Query
-                Expansion、Multi-Query。
+                Arama performansını artırmak için kullanıcı sorgularını yeniden yazın. Teknolojiler
+                şunları içerir::HyDE(Varsayım belgesi), Query Expansion, Multi-Query.
               </p>
             </div>
             <div class="concept-card">
               <h4>🧠 Contextual Retrieval</h4>
               <p>
-                Anthropic 提出，为每个 chunk 添加上下文说明，显著提升检索准确率，减少 49% 检索失败。
+                Anthropic her biri için önerilen chunk Alma doğruluğunu önemli ölçüde artırmak ve
+                azaltmayı sağlamak için bağlamsal açıklamalar ekleyin 49% Alma başarısız oldu.
               </p>
             </div>
             <div class="concept-card">
-              <h4>📈 Evaluation 评估</h4>
+              <h4>📈 Evaluation Değerlendirme</h4>
               <p>
-                关键指标：召回率、精确率、MRR、NDCG。评估框架：RAGAS、TruLens。需要构建标注数据集。
+                Temel göstergeler: geri çağırma oranı, kesinlik oranı, MRR, NDCG.Değerlendirme
+                çerçevesi:RAGAS, TruLens.Ek açıklama veri kümesi oluşturmanız gerekiyor.
               </p>
             </div>
           </div>
         </div>
 
         <div class="section">
-          <h2 class="section-title">💻 代码示例</h2>
+          <h2 class="section-title">💻 kod örneği</h2>
           <div class="code-block">
-            <span class="code-comment"># 使用 LangChain 构建简单 RAG 系统</span>
+            <span class="code-comment"># Kullanım LangChain Yapımı basit RAG sistem</span>
 
             <span class="code-keyword">from</span>
             langchain_community.document_loaders
@@ -530,7 +577,7 @@
             <span class="code-keyword">import</span>
             RetrievalQA
 
-            <span class="code-comment"># 1. 加载文档</span>
+            <span class="code-comment"># 1. Belgeyi yükle</span>
             loader =
             <span class="code-function">PyPDFLoader</span>
             (
@@ -539,7 +586,7 @@
             <span class="code-function">load</span>
             ()
 
-            <span class="code-comment"># 2. 文本分块</span>
+            <span class="code-comment"># 2. metin parçalama</span>
             text_splitter =
             <span class="code-function">RecursiveCharacterTextSplitter</span>
             ( chunk_size=
@@ -550,14 +597,14 @@
             <span class="code-function">split_documents</span>
             (documents)
 
-            <span class="code-comment"># 3. 创建向量存储</span>
+            <span class="code-comment"># 3. Vektör depolama alanı oluştur</span>
             embeddings =
             <span class="code-function">OpenAIEmbeddings</span>
             () vectorstore = Chroma.
             <span class="code-function">from_documents</span>
             (chunks, embeddings)
 
-            <span class="code-comment"># 4. 构建 RAG 链</span>
+            <span class="code-comment"># 4. inşa etmek RAG zincir</span>
             llm =
             <span class="code-function">ChatOpenAI</span>
             (model=
@@ -572,69 +619,86 @@
             <span class="code-string">3</span>
             }) )
 
-            <span class="code-comment"># 5. 查询</span>
+            <span class="code-comment"># 5. Sorgu</span>
             response = qa_chain.
             <span class="code-function">invoke</span>
             (
-            <span class="code-string">"这份文档的主要内容是什么？"</span>
+            <span class="code-string">"Bu belgenin ana içeriği nedir??"</span>
             )
           </div>
         </div>
 
         <div class="section">
-          <h2 class="section-title">⚡ 高级 RAG 技术</h2>
+          <h2 class="section-title">⚡ Gelişmiş RAG Teknoloji</h2>
           <div class="concept-grid">
             <div class="concept-card">
               <h4>🌲 Graph RAG</h4>
               <p>
-                结合知识图谱，捕获实体间关系。适合需要推理的复杂查询，Microsoft 已开源 GraphRAG。
+                Bilgi grafiğiyle birleştirildiğinde varlıklar arasındaki ilişkiler yakalanır. Akıl
+                yürütme gerektiren karmaşık sorgular için idealdir, Microsoft Zaten açık kaynak
+                GraphRAG.
               </p>
             </div>
             <div class="concept-card">
               <h4>🔄 Agentic RAG</h4>
-              <p>使用 AI Agent 动态规划检索策略，可以迭代检索、多跳推理，处理复杂问题。</p>
+              <p>
+                Kullanım AI Agent Dinamik programlama erişim stratejisi yinelemeli erişim, çok
+                atlamalı akıl yürütme ve karmaşık sorunları çözebilir.
+              </p>
             </div>
             <div class="concept-card">
               <h4>📝 Self-RAG</h4>
-              <p>模型自我反思检索需求和结果质量，决定是否需要检索、评估检索结果是否相关。</p>
+              <p>
+                Model, geri alma ihtiyaçları ve sonuç kalitesi üzerine kendi kendini yansıtır, geri
+                almanın gerekli olup olmadığına karar verir ve geri alma sonuçlarının ilgili olup
+                olmadığını değerlendirir..
+              </p>
             </div>
             <div class="concept-card">
               <h4>🎯 CRAG (Corrective RAG)</h4>
-              <p>评估检索文档相关性，触发网络搜索补充，自动纠正低质量检索结果。</p>
+              <p>
+                Alınan belgelerin alaka düzeyini değerlendirin, web arama eklerini tetikleyin ve
+                düşük kaliteli arama sonuçlarını otomatik olarak düzeltin.
+              </p>
             </div>
           </div>
         </div>
 
         <div class="tips-box">
-          <h4>💡 RAG 最佳实践</h4>
+          <h4>💡 RAG en iyi uygulamalar</h4>
           <ul>
             <li>
-              <strong>分块策略：</strong>
-              根据文档类型选择分块方式，代码用语法树，文章用语义分块
+              <strong>parçalama stratejisi:</strong>
+              Belge türüne göre parçalama yöntemini seçin, kod için sözdizimi ağacını ve makaleler
+              için anlamsal parçalamayı kullanın.
             </li>
             <li>
-              <strong>Embedding 选择：</strong>
-              多语言用 bge-m3，英文用 voyage-3 或 OpenAI
+              <strong>Embedding Seç:</strong>
+              Çok dilli kullanım için bge-m3, İngilizce için voyage-3 veya OpenAI
             </li>
             <li>
-              <strong>混合检索：</strong>
-              向量检索 + BM25 通常比单一检索效果提升 10-20%
+              <strong>Hibrit arama:</strong>
+              vektör arama + BM25 Genellikle tek arama sonuçlarından daha iyidir 10-20%
             </li>
             <li>
-              <strong>Reranking：</strong>
-              初检 top-20，重排后取 top-5，平衡召回和精度
+              <strong>Reranking:</strong>
+              İlk inceleme top-20, Yeniden düzenlemeden sonra al top-5, Hatırlama ve hassasiyeti
+              dengeleme
             </li>
             <li>
-              <strong>Prompt 工程：</strong>
-              明确指示模型只基于检索内容回答，承认不知道
+              <strong>Prompt Mühendislik:</strong>
+              Modele, bilmediğini kabul ederek yalnızca alınan içeriğe göre yanıt vermesi talimatını
+              açıkça verin.
             </li>
             <li>
-              <strong>评估先行：</strong>
-              先构建评估数据集，用数据驱动优化，避免盲目调参
+              <strong>Önce değerlendirme:</strong>
+              Öncelikle bir değerlendirme veri seti oluşturun ve kör parametre ayarlamasını önlemek
+              için veriye dayalı optimizasyonu kullanın.
             </li>
             <li>
-              <strong>监控上线：</strong>
-              记录检索日志，追踪低质量回答，持续迭代改进
+              <strong>İzleme çevrimiçi oluyor:</strong>
+              Alma günlüklerini kaydedin, düşük kaliteli yanıtları izleyin ve yinelenen
+              iyileştirmelere devam edin
             </li>
           </ul>
         </div>
@@ -648,8 +712,11 @@
             text-align: center;
           "
         >
-          <h2 style="margin-bottom: 15px">🚀 开始构建你的 RAG 应用</h2>
-          <p style="color: #94a3b8; margin-bottom: 20px">选择合适的工具栈，快速搭建智能问答系统</p>
+          <h2 style="margin-bottom: 15px">🚀 Oluşturmaya başlayın RAG Başvuru</h2>
+          <p style="color: #94a3b8; margin-bottom: 20px">
+            Hızlı bir şekilde akıllı bir soru ve cevap sistemi oluşturmak için doğru araç yığınını
+            seçin
+          </p>
           <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap">
             <a href="https://www.langchain.com/" class="tool-link" target="_blank">LangChain</a>
             <a href="https://www.llamaindex.ai/" class="tool-link" target="_blank">LlamaIndex</a>

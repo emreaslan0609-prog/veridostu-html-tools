@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>今日运势 - WebUtils</title>
+    <title>Bugünün şansı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="每日运势签文，获取今日的好运指引" />
-    <meta name="keywords" content="运势 占卜 签文 好运" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Bugünün iyi şans rehberliğini almak için günlük fal işareti"
+    />
+    <meta name="keywords" content="falcılık falcılık falcılık iyi şanslar" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fun/fortune-teller" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fun/fortune-teller" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="今日运势 - WebUtils" />
-    <meta property="og:description" content="每日运势签文，获取今日的好运指引" />
+    <meta property="og:title" content="Bugünün şansı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Bugünün iyi şans rehberliğini almak için günlük fal işareti"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fun/fortune-teller" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fun/fortune-teller" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="今日运势 - WebUtils" />
-    <meta name="twitter:description" content="每日运势签文，获取今日的好运指引" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Bugünün şansı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Bugünün iyi şans rehberliğini almak için günlük fal işareti"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "趣味工具",
-            "item": "https://tools.realtime-ai.chat/tools/fun/"
+            "name": "Eğlence",
+            "item": "https://tools.veridostu.com/tools/fun/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "今日运势",
-            "item": "https://tools.realtime-ai.chat/tools/fun/fortune-teller"
+            "name": "Bugünün şansı",
+            "item": "https://tools.veridostu.com/tools/fun/fortune-teller"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "今日运势 - WebUtils",
+        "name": "Bugünün şansı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -681,22 +690,26 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>今日运势</h1>
-        <p class="subtitle">每日一签，发现今天的好运气</p>
+        <h1>Bugünün şansı</h1>
+        <p class="subtitle">Her gün bir işaret yapın ve bugün iyi şansınızı keşfedin</p>
 
         <div class="fortune-card">
           <div class="fortune-date" id="fortuneDate"></div>
           <div class="fortune-icon" id="fortuneIcon">🔮</div>
-          <div class="fortune-level" id="fortuneLevel">点击求签</div>
-          <div class="fortune-message" id="fortuneMessage">摇动水晶球，揭示今日运势</div>
+          <div class="fortune-level" id="fortuneLevel">İmza istemek için tıklayın</div>
+          <div class="fortune-message" id="fortuneMessage">
+            Bugünün servetini ortaya çıkarmak için kristal küreyi sallayın
+          </div>
 
           <div class="fortune-details" id="fortuneDetails" style="display: none">
             <div class="detail-item">
-              <div class="detail-label">宜</div>
+              <div class="detail-label">uygun</div>
               <div class="detail-value good" id="goodThing">-</div>
             </div>
             <div class="detail-item">
@@ -707,16 +720,16 @@
 
           <div class="lucky-items" id="luckyItems" style="display: none"></div>
 
-          <button class="btn btn-primary" id="drawBtn">求签</button>
+          <button class="btn btn-primary" id="drawBtn">İmza istemek</button>
           <div class="countdown" id="countdown" style="display: none"></div>
 
           <div class="share-section" id="shareSection" style="display: none">
-            <button class="btn share-btn" id="shareBtn">复制分享文案</button>
+            <button class="btn share-btn" id="shareBtn">Kopyalayın ve paylaşın</button>
           </div>
         </div>
 
         <div class="history-section" id="historySection" style="display: none">
-          <div class="history-title">历史记录</div>
+          <div class="history-title">Tarih</div>
           <div class="history-list" id="historyList"></div>
         </div>
       </div>
@@ -1022,7 +1035,7 @@ ${lastFortune.luckyColor.emoji} 幸运色: ${lastFortune.luckyColor.name}
 🔢 幸运数: ${lastFortune.luckyNumber}
 🧭 幸运方位: ${lastFortune.luckyDirection}
 
-— 来自 WebUtils 今日运势`;
+— 来自 Veridostu Araçlar 今日运势`;
 
           navigator.clipboard.writeText(text).then(() => {
             shareBtn.textContent = "已复制!";

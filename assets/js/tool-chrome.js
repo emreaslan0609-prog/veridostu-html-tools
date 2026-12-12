@@ -202,7 +202,7 @@
   function hostSupportsCleanUrls() {
     var hostname = (window.location.hostname || '').toLowerCase();
     return (
-      hostname === 'tools.realtime-ai.chat' ||
+      hostname === 'tools.veridostu.com' ||
       hostname === 'localhost' ||
       hostname === '127.0.0.1' ||
       hostname.endsWith('.vercel.app') ||

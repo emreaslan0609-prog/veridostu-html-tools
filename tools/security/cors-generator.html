@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CORS 配置生成器 - WebUtils</title>
+    <title>CORS Yapılandırma oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CORS 配置生成器，一键在线生成，安全工具，浏览器本地运行无需上传"
+      content="CORS Yapılandırma oluşturucu, tek tıklamayla çevrimiçi oluşturma, güvenlik aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışan"
     />
-    <meta name="keywords" content="cors 配置生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="cors Yapılandırma oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/security/cors-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/security/cors-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CORS 配置生成器 - WebUtils" />
+    <meta property="og:title" content="CORS Yapılandırma oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="CORS 配置生成器，一键在线生成，安全工具，浏览器本地运行无需上传"
+      content="CORS Yapılandırma oluşturucu, tek tıklamayla çevrimiçi oluşturma, güvenlik aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/security/cors-generator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/security/cors-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CORS 配置生成器 - WebUtils" />
+    <meta name="twitter:title" content="CORS Yapılandırma oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="CORS 配置生成器，一键在线生成，安全工具，浏览器本地运行无需上传"
+      content="CORS Yapılandırma oluşturucu, tek tıklamayla çevrimiçi oluşturma, güvenlik aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "安全工具",
-            "item": "https://tools.realtime-ai.chat/tools/security/"
+            "name": "Güvenlik araçları",
+            "item": "https://tools.veridostu.com/tools/security/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CORS 配置生成器",
-            "item": "https://tools.realtime-ai.chat/tools/security/cors-generator"
+            "name": "CORS Yapılandırma oluşturucu",
+            "item": "https://tools.veridostu.com/tools/security/cors-generator"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CORS 配置生成器 - WebUtils",
+        "name": "CORS Yapılandırma oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -555,40 +552,44 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>🌐 CORS 配置生成器</h1>
-          <p>可视化配置跨域资源共享 (CORS) 策略</p>
+          <h1>CORS Yapılandırma oluşturucu</h1>
+          <p>Etki alanları arası kaynak paylaşımını görsel olarak yapılandırma (CORS) Strateji</p>
         </header>
 
         <div class="config-section">
-          <h3>🎯 允许的来源 (Origins)</h3>
+          <h3>🎯 izin verilen kaynaklar (Origins)</h3>
           <div class="form-group">
             <label>
               <input type="checkbox" id="allowAllOrigins" onchange="updateConfig()" />
-              允许所有来源 (Access-Control-Allow-Origin: *)
+              tüm kaynaklara izin ver (Access-Control-Allow-Origin: *)
             </label>
-            <small>⚠️ 不推荐在生产环境使用，可能存在安全风险</small>
+            <small>
+              ⚠️ Güvenlik riskleri olabileceğinden üretim ortamlarında kullanılması önerilmez
+            </small>
           </div>
           <div class="form-group" id="originsGroup">
-            <label>指定允许的来源</label>
+            <label>İzin verilen kaynakları belirtin</label>
             <div class="tag-input-container" id="originsContainer">
               <input
                 type="text"
                 class="tag-input"
                 id="originInput"
-                placeholder="输入域名后按回车添加，如：https://example.com"
+                placeholder="Alan adını girin ve eklemek için Enter tuşuna basın.:https://example.com"
               />
             </div>
-            <small>输入完整的 URL 包括协议，如 https://example.com</small>
+            <small>Tamamını girin URL Gibi protokolleri dahil edin https://example.com</small>
           </div>
         </div>
 
         <div class="config-section">
-          <h3>📋 允许的 HTTP 方法 (Methods)</h3>
+          <h3>📋 izin verildi HTTP yöntem (Methods)</h3>
           <div class="checkbox-group">
             <label class="checkbox-item">
               <input type="checkbox" value="GET" checked="" onchange="updateConfig()" />
@@ -622,21 +623,21 @@
         </div>
 
         <div class="config-section">
-          <h3>📨 允许的请求头 (Headers)</h3>
+          <h3>📨 İzin verilen istek başlıkları (Headers)</h3>
           <div class="form-group">
             <label>
               <input type="checkbox" id="allowAllHeaders" onchange="updateConfig()" />
-              允许所有请求头 (Access-Control-Allow-Headers: *)
+              Tüm istek başlıklarına izin ver (Access-Control-Allow-Headers: *)
             </label>
           </div>
           <div class="form-group" id="headersGroup">
-            <label>指定允许的请求头</label>
+            <label>İzin verilen istek başlıklarını belirtin</label>
             <div class="tag-input-container" id="headersContainer">
               <input
                 type="text"
                 class="tag-input"
                 id="headerInput"
-                placeholder="输入请求头后按回车添加，如：Authorization"
+                placeholder="İstek başlığını girin ve eklemek için Enter tuşuna basın.:Authorization"
               />
             </div>
           </div>
@@ -679,43 +680,52 @@
         </div>
 
         <div class="config-section">
-          <h3>📤 暴露的响应头 (Expose Headers)</h3>
+          <h3>📤 Açığa çıkan yanıt başlıkları (Expose Headers)</h3>
           <div class="form-group">
             <div class="tag-input-container" id="exposeHeadersContainer">
               <input
                 type="text"
                 class="tag-input"
                 id="exposeHeaderInput"
-                placeholder="输入要暴露给前端的响应头，如：X-Total-Count"
+                placeholder="Ön uca gösterilecek yanıt başlığını girin; örneğin:X-Total-Count"
               />
             </div>
-            <small>指定哪些响应头可以被前端 JavaScript 访问</small>
+            <small>
+              Ön uç tarafından hangi yanıt başlıklarının kullanılabileceğini belirtin JavaScript
+              ziyaret
+            </small>
           </div>
         </div>
 
         <div class="config-section">
-          <h3>⚙️ 其他选项</h3>
+          <h3>⚙️ Diğer seçenekler</h3>
           <div class="form-group">
             <label>
               <input type="checkbox" id="allowCredentials" onchange="updateConfig()" />
-              允许携带凭证 (Access-Control-Allow-Credentials: true)
+              Kuponlara izin verilir (Access-Control-Allow-Credentials: true)
             </label>
-            <small>允许跨域请求携带 Cookie 等凭证信息</small>
+            <small>
+              Etki alanları arası istek taşınabilirliğine izin ver Cookie Kupon bilgilerini
+              bekliyorum
+            </small>
           </div>
           <div class="form-group">
-            <label for="maxAge">预检请求缓存时间 (秒)</label>
+            <label for="maxAge">Ön kontrol isteği önbellek süresi (saniye)</label>
             <input type="number" id="maxAge" value="86400" min="0" onchange="updateConfig()" />
-            <small>Access-Control-Max-Age: 浏览器缓存预检请求结果的时间</small>
+            <small>
+              Access-Control-Max-Age: Tarayıcı bir ön kontrol isteğinin sonuçlarını ne kadar süreyle
+              önbelleğe alır?
+            </small>
           </div>
         </div>
 
         <div class="warning-box" id="warningBox">
-          <strong>⚠️ 安全警告：</strong>
+          <strong>⚠️ Güvenlik uyarısı:</strong>
           <span id="warningText"></span>
         </div>
 
         <div class="output-section">
-          <h3>📄 生成的配置</h3>
+          <h3>📄 Oluşturulan konfigürasyon</h3>
           <div class="output-tabs">
             <button class="output-tab active" onclick="switchTab('headers')">HTTP Headers</button>
             <button class="output-tab" onclick="switchTab('nginx')">Nginx</button>
@@ -725,29 +735,30 @@
           </div>
           <div class="output-content" id="outputContent"></div>
           <div class="btn-group">
-            <button onclick="copyOutput()">📋 复制配置</button>
-            <button class="secondary" onclick="downloadConfig()">💾 下载配置</button>
+            <button onclick="copyOutput()">📋 Yapılandırmayı kopyala</button>
+            <button class="secondary" onclick="downloadConfig()">💾 Yapılandırmayı indir</button>
           </div>
         </div>
 
         <div class="info-box">
-          <h4>💡 CORS 工作原理</h4>
+          <h4>💡 CORS Çalışma prensibi</h4>
           <ul>
             <li>
-              <strong>简单请求</strong>
-              ：GET/POST/HEAD 且只使用简单头，直接发送
+              <strong>basit istek</strong>
+              :GET/POST/HEAD Doğrudan göndermek için yalnızca basit başlıkları kullanın
             </li>
             <li>
-              <strong>预检请求</strong>
-              ：复杂请求会先发送 OPTIONS 请求进行预检
+              <strong>Ön kontrol isteği</strong>
+              :Karmaşık istekler ilk önce gönderilecek OPTIONS Ön kontrol talep edin
             </li>
             <li>
-              <strong>凭证模式</strong>
-              ：携带 Cookie 时，Origin 不能为 *
+              <strong>Kupon modu</strong>
+              :taşımak Cookie zaman, Origin olamaz *
             </li>
             <li>
-              <strong>安全建议</strong>
-              ：生产环境应明确指定允许的来源，避免使用 *
+              <strong>Güvenlik tavsiyesi</strong>
+              :Üretim ortamları, izin verilen kaynakları açıkça belirtmeli ve kullanmaktan
+              kaçınmalıdır. *
             </li>
           </ul>
         </div>

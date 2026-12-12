@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>DNS 记录查询工具 - WebUtils</title>
+    <title>DNS Sorgu aracını kaydet | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="DNS 记录查询工具，在线使用，网络工具，浏览器本地运行无需上传"
+      content="DNS Kayıt sorgulama aracı, çevrimiçi kullanım, ağ aracı, yükleme yapmadan tarayıcıda yerel olarak çalışan"
     />
-    <meta name="keywords" content="dns 记录查询工具" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="dns Sorgu aracını kaydet" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/network/dns-lookup" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/network/dns-lookup" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="DNS 记录查询工具 - WebUtils" />
+    <meta property="og:title" content="DNS Sorgu aracını kaydet - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="DNS 记录查询工具，在线使用，网络工具，浏览器本地运行无需上传"
+      content="DNS Kayıt sorgulama aracı, çevrimiçi kullanım, ağ aracı, yükleme yapmadan tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/network/dns-lookup" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/network/dns-lookup" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="DNS 记录查询工具 - WebUtils" />
+    <meta name="twitter:title" content="DNS Sorgu aracını kaydet - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="DNS 记录查询工具，在线使用，网络工具，浏览器本地运行无需上传"
+      content="DNS Kayıt sorgulama aracı, çevrimiçi kullanım, ağ aracı, yükleme yapmadan tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "网络工具",
-            "item": "https://tools.realtime-ai.chat/tools/network/"
+            "name": "Ağ araçları",
+            "item": "https://tools.veridostu.com/tools/network/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "DNS 记录查询工具",
-            "item": "https://tools.realtime-ai.chat/tools/network/dns-lookup"
+            "name": "DNS Sorgu aracını kaydet",
+            "item": "https://tools.veridostu.com/tools/network/dns-lookup"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "DNS 记录查询工具 - WebUtils",
+        "name": "DNS Sorgu aracını kaydet - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -509,20 +509,22 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🔍 DNS查询工具</h1>
+        <h1>DNS Sorgu aracını kaydet</h1>
         <div class="card">
           <div class="search-box">
             <input
               type="text"
               id="domainInput"
-              placeholder="输入域名，如 example.com"
+              placeholder="gibi alan adını girin example.com"
               value="google.com"
             />
-            <button class="btn" onclick="lookupDNS()">查询</button>
+            <button class="btn" onclick="lookupDNS()">Sorgu</button>
           </div>
           <div class="record-types">
             <button class="type-btn active" data-type="A">A</button>
@@ -535,22 +537,22 @@
           </div>
           <div class="results" id="results"></div>
           <div class="info-box">
-            <h4>📚 DNS记录类型说明</h4>
+            <h4>📚 DNSKayıt türü açıklaması</h4>
             <p>
               <strong>A</strong>
-              : IPv4地址记录 |
+              : IPv4adres kaydı |
               <strong>AAAA</strong>
-              : IPv6地址记录 |
+              : IPv6adres kaydı |
               <strong>CNAME</strong>
-              : 别名记录 |
+              : Takma ad kaydı |
               <strong>MX</strong>
-              : 邮件服务器 |
+              : posta sunucusu |
               <strong>NS</strong>
-              : 域名服务器 |
+              : alan adı sunucusu |
               <strong>TXT</strong>
-              : 文本记录 |
+              : metin kaydı |
               <strong>SOA</strong>
-              : 起始授权记录
+              : İlk yetkilendirme kaydı
             </p>
           </div>
         </div>

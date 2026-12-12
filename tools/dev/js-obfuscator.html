@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JS代码混淆 - WebUtils</title>
+    <title>JavaScript kod gizleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="混淆JavaScript代码" />
-    <meta name="keywords" content="javascript 混淆 obfuscator 加密 保护" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="karıştırJavaScriptkod" />
+    <meta name="keywords" content="javascript karıştır obfuscator şifreleme koruması" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/js-obfuscator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/js-obfuscator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JS代码混淆 - WebUtils" />
-    <meta property="og:description" content="混淆JavaScript代码" />
+    <meta property="og:title" content="JSkod karışıklığı - Veridostu Araçlar" />
+    <meta property="og:description" content="karıştırJavaScriptkod" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/js-obfuscator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/js-obfuscator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JS代码混淆 - WebUtils" />
-    <meta name="twitter:description" content="混淆JavaScript代码" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JSkod karışıklığı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="karıştırJavaScriptkod" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JS代码混淆",
-            "item": "https://tools.realtime-ai.chat/tools/dev/js-obfuscator"
+            "name": "JSkod karışıklığı",
+            "item": "https://tools.veridostu.com/tools/dev/js-obfuscator"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JS代码混淆 - WebUtils",
+        "name": "JSkod karışıklığı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -510,57 +510,60 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">JS代码混淆</h1>
+    <h1 class="tool-page-heading">JavaScript kod gizleyici</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
           <div class="warning">
-            ⚠️ 注意：代码混淆只能增加阅读难度，不能完全防止逆向。敏感逻辑应放在后端处理。
+            ⚠️ Not: Kod gizleme yalnızca okuma zorluğunu artırabilir ancak tersine mühendisliği
+            tamamen önleyemez. Arka uçta hassas mantık ele alınmalıdır.
           </div>
 
-          <h3 style="margin-bottom: 1rem">混淆选项</h3>
+          <h3 style="margin-bottom: 1rem">Kafa karıştırıcı seçenekler</h3>
           <div class="options">
             <div class="option-item">
               <input type="checkbox" id="renameVars" checked="" />
-              <label for="renameVars">重命名变量</label>
+              <label for="renameVars">Değişkenleri yeniden adlandırın</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="stringEncode" checked="" />
-              <label for="stringEncode">字符串编码</label>
+              <label for="stringEncode">Dize kodlaması</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="deadCode" />
-              <label for="deadCode">插入死代码</label>
+              <label for="deadCode">ölü kodu ekle</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="controlFlow" />
-              <label for="controlFlow">控制流扁平化</label>
+              <label for="controlFlow">kontrol akışı düzleştirme</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="hexNumbers" checked="" />
-              <label for="hexNumbers">数字转十六进制</label>
+              <label for="hexNumbers">Onaltılık sayıya kadar sayı</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="unicodeEscape" />
-              <label for="unicodeEscape">Unicode转义</label>
+              <label for="unicodeEscape">Unicodekaçış</label>
             </div>
           </div>
 
           <div class="btn-row">
-            <button class="btn btn-primary" onclick="obfuscate()">🔒 混淆代码</button>
-            <button class="btn btn-secondary" onclick="clearAll()">🗑️ 清空</button>
+            <button class="btn btn-primary" onclick="obfuscate()">🔒 karmaşık kod</button>
+            <button class="btn btn-secondary" onclick="clearAll()">🗑️ Temizle</button>
           </div>
         </div>
 
         <div class="editor-grid">
           <div class="card editor-box">
             <h3>
-              原始代码
-              <span class="stats" id="inputStats">0 字符</span>
+              orijinal kod
+              <span class="stats" id="inputStats">0 karakter</span>
             </h3>
-            <textarea id="inputCode" placeholder="粘贴JavaScript代码..." oninput="updateStats()">
+            <textarea id="inputCode" placeholder="YapıştırJavaScriptkod..." oninput="updateStats()">
 function greet(name) {
     const message = "Hello, " + name + "!";
     console.log(message);
@@ -574,17 +577,17 @@ console.log("Result:", result);</textarea>
 
           <div class="card editor-box">
             <h3>
-              混淆后代码
-              <span class="stats" id="outputStats">0 字符</span>
+              karmaşık kod
+              <span class="stats" id="outputStats">0 karakter</span>
             </h3>
             <textarea
               id="outputCode"
-              placeholder="混淆后的代码将显示在这里..."
+              placeholder="Karmaşık kod burada görünecek..."
               readonly=""
             ></textarea>
             <div class="btn-row" style="margin-top: 1rem">
-              <button class="btn btn-success" onclick="copyOutput()">📋 复制代码</button>
-              <button class="btn btn-secondary" onclick="downloadOutput()">💾 下载</button>
+              <button class="btn btn-success" onclick="copyOutput()">📋 Kodu kopyala</button>
+              <button class="btn btn-secondary" onclick="downloadOutput()">💾 İndir</button>
             </div>
           </div>
         </div>

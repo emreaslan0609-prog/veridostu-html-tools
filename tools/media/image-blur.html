@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片模糊 - WebUtils</title>
+    <title>Resim bulanık | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="给图片添加模糊效果" />
-    <meta name="keywords" content="模糊 毛玻璃 blur gaussian" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Resme bulanıklık efekti ekleme" />
+    <meta name="keywords" content="bulanık buzlu cam blur gaussian" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-blur" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-blur" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片模糊 - WebUtils" />
-    <meta property="og:description" content="给图片添加模糊效果" />
+    <meta property="og:title" content="Resim bulanık - Veridostu Araçlar" />
+    <meta property="og:description" content="Resme bulanıklık efekti ekleme" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-blur" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-blur" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片模糊 - WebUtils" />
-    <meta name="twitter:description" content="给图片添加模糊效果" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Resim bulanık - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Resme bulanıklık efekti ekleme" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片模糊",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-blur"
+            "name": "Resim bulanık",
+            "item": "https://tools.veridostu.com/tools/media/image-blur"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片模糊 - WebUtils",
+        "name": "Resim bulanık - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -511,9 +511,11 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">图片模糊</h1>
+    <h1 class="tool-page-heading">Resim bulanık</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
@@ -529,32 +531,32 @@
               onchange="handleFile(this.files[0])"
             />
             <div style="font-size: 3rem">🖼️</div>
-            <p>点击选择图片或拖放图片到此处</p>
+            <p>Bir görsel seçmek için tıklayın veya görseli buraya sürükleyip bırakın</p>
           </div>
         </div>
 
         <div class="card hidden" id="editSection">
-          <h3 style="margin-bottom: 1rem">模糊模式</h3>
+          <h3 style="margin-bottom: 1rem">bulanıklık modu</h3>
           <div class="mode-options">
             <button class="mode-btn active" data-mode="full" onclick="setMode('full')">
-              整体模糊
+              genel olarak bulanık
             </button>
             <button class="mode-btn" data-mode="background" onclick="setMode('background')">
-              背景模糊
+              Bulanık arka plan
             </button>
             <button
               class="mode-btn"
               data-mode="radial"
               onclick="setMode('radial')"
-              aria-label="径向模糊"
+              aria-label="Radyal bulanıklık"
             >
-              径向模糊
+              Radyal bulanıklık
             </button>
           </div>
 
           <div class="controls">
             <div class="control-group">
-              <label>模糊强度</label>
+              <label>Bulanıklık yoğunluğu</label>
               <div class="slider-row">
                 <input
                   type="range"
@@ -568,7 +570,7 @@
               </div>
             </div>
             <div class="control-group" id="radiusControl" style="display: none">
-              <label>清晰区域大小</label>
+              <label>alan boyutunu temizle</label>
               <div class="slider-row">
                 <input
                   type="range"
@@ -583,15 +585,17 @@
             </div>
           </div>
 
-          <div class="tip" id="modeTip">💡 整体模糊：对整张图片应用均匀的模糊效果</div>
+          <div class="tip" id="modeTip">
+            💡 Global Bulanıklaştırma: Görüntünün tamamına eşit bir bulanıklık efekti uygular
+          </div>
 
           <div class="preview-container">
             <canvas id="canvas"></canvas>
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-success" onclick="download()" aria-label="💾 下载图片">
-              💾 下载图片
+            <button class="btn btn-success" onclick="download()" aria-label="💾 Resimleri indir">
+              💾 Resimleri indir
             </button>
           </div>
         </div>

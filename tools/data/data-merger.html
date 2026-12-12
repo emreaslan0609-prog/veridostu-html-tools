@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>数据合并器 - WebUtils</title>
+    <title>veri birleşmesi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="合并多个数据集，支持追加、交错、去重、CSV列合并模式" />
-    <meta name="keywords" content="data merge 合并 join append union 去重 CSV 追加 交错" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Birden çok veri kümesini birleştirerek ekleme, serpiştirme ve veri tekilleştirmeyi destekleyin, CSVSütun birleştirme modu"
+    />
+    <meta
+      name="keywords"
+      content="data merge birleştirme join append union Yinelenenleri kaldır CSV ara sayfa ekle"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/data-merger" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/data-merger" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="数据合并器 - WebUtils" />
-    <meta property="og:description" content="合并多个数据集，支持追加、交错、去重、CSV列合并模式" />
+    <meta property="og:title" content="veri birleşmesi - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Birden çok veri kümesini birleştirerek ekleme, serpiştirme ve veri tekilleştirmeyi destekleyin, CSVSütun birleştirme modu"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/data-merger" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/data-merger" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="数据合并器 - WebUtils" />
+    <meta name="twitter:title" content="veri birleşmesi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="合并多个数据集，支持追加、交错、去重、CSV列合并模式"
+      content="Birden çok veri kümesini birleştirerek ekleme, serpiştirme ve veri tekilleştirmeyi destekleyin, CSVSütun birleştirme modu"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数据合并器",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-merger"
+            "name": "veri birleşmesi",
+            "item": "https://tools.veridostu.com/tools/data/data-merger"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "数据合并器 - WebUtils",
+        "name": "veri birleşmesi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -528,61 +537,69 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">数据合并器</span>
+            <span class="breadcrumb-current">veri birleşmesi</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">🔗</span>
-              数据合并器
-            </h1>
-            <p>合并多个数据集，支持追加、交错、去重模式</p>
+            <h1>veri birleşmesi</h1>
+            <p>
+              Ekleme, serpiştirme ve veri tekilleştirme modlarını destekleyen birden fazla veri
+              kümesini birleştirin
+            </p>
           </div>
         </header>
 
         <main class="main-content">
           <div class="tool-section">
-            <div class="section-title">数据输入</div>
+            <div class="section-title">Veri girişi</div>
             <div class="data-inputs">
               <div class="input-group">
-                <label class="input-label">数据集 A</label>
-                <textarea id="inputA" placeholder="输入第一个数据集（每行一条数据）..."></textarea>
+                <label class="input-label">Veri kümesi A</label>
+                <textarea
+                  id="inputA"
+                  placeholder="İlk veri kümesini girin (satır başına bir veri)..."
+                ></textarea>
               </div>
               <div class="input-group">
-                <label class="input-label">数据集 B</label>
-                <textarea id="inputB" placeholder="输入第二个数据集（每行一条数据）..."></textarea>
+                <label class="input-label">Veri kümesi B</label>
+                <textarea
+                  id="inputB"
+                  placeholder="İkinci veri kümesini girin (satır başına bir veri)..."
+                ></textarea>
               </div>
             </div>
           </div>
 
           <div class="tool-section">
-            <div class="section-title">合并选项</div>
+            <div class="section-title">Birleştirme seçenekleri</div>
             <div class="options-row">
               <div class="option-group">
-                <label class="input-label">合并模式</label>
+                <label class="input-label">birleştirme modu</label>
                 <div class="radio-group" id="mergeMode">
                   <label class="radio-item active">
                     <input type="radio" name="mode" value="append" checked="" />
-                    <span>追加 (A+B)</span>
+                    <span>Ekle (A+B)</span>
                   </label>
                   <label class="radio-item">
                     <input type="radio" name="mode" value="interleave" />
-                    <span>交错</span>
+                    <span>sendeleyerek</span>
                   </label>
                   <label class="radio-item">
                     <input type="radio" name="mode" value="union" />
-                    <span>去重合并</span>
+                    <span>Yinelenenleri kaldırın ve birleştirin</span>
                   </label>
                   <label class="radio-item">
                     <input type="radio" name="mode" value="csv-column" />
-                    <span>CSV列合并</span>
+                    <span>CSVSütun birleştirme</span>
                   </label>
                 </div>
               </div>
@@ -591,51 +608,51 @@
               <div class="option-group">
                 <label class="checkbox-item">
                   <input type="checkbox" id="trimLines" checked="" />
-                  <span>去除首尾空白</span>
+                  <span>Baştaki ve sondaki boşlukları kaldırın</span>
                 </label>
               </div>
               <div class="option-group">
                 <label class="checkbox-item">
                   <input type="checkbox" id="skipEmpty" checked="" />
-                  <span>跳过空行</span>
+                  <span>Boş satırları atla</span>
                 </label>
               </div>
               <div class="option-group" id="delimiterGroup" style="display: none">
-                <label class="input-label">CSV分隔符</label>
+                <label class="input-label">CSVsınırlayıcı</label>
                 <input type="text" id="delimiter" value="," style="width: 80px" />
               </div>
             </div>
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="mergeData()">🔗 合并数据</button>
-              <button class="btn btn-secondary" onclick="swapInputs()">🔄 交换A/B</button>
-              <button class="btn btn-secondary" onclick="clearAll()">🗑️ 清空</button>
+              <button class="btn btn-primary" onclick="mergeData()">🔗 Verileri birleştir</button>
+              <button class="btn btn-secondary" onclick="swapInputs()">🔄 DeğişimA/B</button>
+              <button class="btn btn-secondary" onclick="clearAll()">🗑️ Temizle</button>
             </div>
           </div>
 
           <div class="tool-section">
-            <div class="section-title">合并结果</div>
+            <div class="section-title">Sonuçları birleştir</div>
             <div class="stats-row">
               <div class="stat-item">
                 <div class="stat-value" id="countA">0</div>
-                <div class="stat-label">数据集A行数</div>
+                <div class="stat-label">Veri kümesiASatır sayısı</div>
               </div>
               <div class="stat-item">
                 <div class="stat-value" id="countB">0</div>
-                <div class="stat-label">数据集B行数</div>
+                <div class="stat-label">Veri kümesiBSatır sayısı</div>
               </div>
               <div class="stat-item">
                 <div class="stat-value" id="countResult">0</div>
-                <div class="stat-label">合并后行数</div>
+                <div class="stat-label">Birleştirmeden sonraki satır sayısı</div>
               </div>
               <div class="stat-item" id="removedStat" style="display: none">
                 <div class="stat-value" id="countRemoved">0</div>
-                <div class="stat-label">去重移除</div>
+                <div class="stat-label">Tekilleştirmeyi kaldırma</div>
               </div>
             </div>
-            <div class="result-box" id="result">合并结果将显示在这里...</div>
+            <div class="result-box" id="result">Birleştirilen sonuçlar burada görünecek...</div>
             <div class="btn-row" style="margin-top: 16px">
-              <button class="btn btn-primary" onclick="copyResult()">📋 复制结果</button>
-              <button class="btn btn-secondary" onclick="downloadResult()">💾 下载</button>
+              <button class="btn btn-primary" onclick="copyResult()">📋 Sonuçları kopyala</button>
+              <button class="btn btn-secondary" onclick="downloadResult()">💾 İndir</button>
             </div>
           </div>
         </main>
@@ -650,20 +667,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/#data"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/#data"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数据合并器",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-merger"
+            "name": "veri birleşmesi",
+            "item": "https://tools.veridostu.com/tools/data/data-merger"
           }
         ]
       }

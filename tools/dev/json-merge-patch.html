@@ -1,46 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON Merge Patch 工具 - WebUtils</title>
+    <title>JSON Merge Patch Araçlar | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="按 RFC 7396 规范对两个 JSON 文档执行 merge patch 操作，实时预览合并结果。"
+      content="basın RFC 7396 İki kişilik özellikler JSON Belge yürütme merge patch Operasyon, birleştirilmiş sonuçların gerçek zamanlı önizlemesi."
     />
     <meta
       name="keywords"
       content="json merge patch rfc 7396 json patch merge diff update partial"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-merge-patch" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-merge-patch" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON Merge Patch 工具 - WebUtils" />
+    <meta property="og:title" content="JSON Merge Patch Araçlar - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="按 RFC 7396 规范对两个 JSON 文档执行 merge patch 操作，实时预览合并结果。"
+      content="basın RFC 7396 İki kişilik özellikler JSON Belge yürütme merge patch Operasyon, birleştirilmiş sonuçların gerçek zamanlı önizlemesi."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-merge-patch" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-merge-patch" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON Merge Patch 工具 - WebUtils" />
+    <meta name="twitter:title" content="JSON Merge Patch Araçlar - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="按 RFC 7396 规范对两个 JSON 文档执行 merge patch 操作，实时预览合并结果。"
+      content="basın RFC 7396 İki kişilik özellikler JSON Belge yürütme merge patch Operasyon, birleştirilmiş sonuçların gerçek zamanlı önizlemesi."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON Merge Patch 工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-merge-patch"
+            "name": "JSON Merge Patch Araçlar",
+            "item": "https://tools.veridostu.com/tools/dev/json-merge-patch"
           }
         ]
       }
@@ -81,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON Merge Patch 工具 - WebUtils",
+        "name": "JSON Merge Patch Araçlar - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -939,6 +939,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -947,46 +949,47 @@
           <div class="tool-header">
             <div class="tool-icon">⇄</div>
             <div class="tool-info">
-              <h1>JSON Merge Patch 工具</h1>
+              <h1>JSON Merge Patch Araçlar</h1>
               <p class="desc">
-                按 RFC 7396 规范执行 merge patch，支持实时预览和变更 diff，纯本地处理
+                basın RFC 7396 Standartlaştırılmış yürütme merge patch, Gerçek zamanlı önizlemeyi ve
+                değişiklikleri destekler diff, tamamen yerel işleme
               </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnApply" class="btn btn-primary">执行 Merge</button>
-              <button id="btnSwap" class="btn">交换</button>
-              <button id="btnLoadExample" class="btn">示例</button>
+              <button id="btnApply" class="btn btn-primary">yürütmek Merge</button>
+              <button id="btnSwap" class="btn">Değişim</button>
+              <button id="btnLoadExample" class="btn">Örnek</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopyResult" class="btn">复制结果</button>
-              <button id="btnCopyPatch" class="btn">复制 Patch</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnCopyResult" class="btn">Sonuçları kopyala</button>
+              <button id="btnCopyPatch" class="btn">Kopyala Patch</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
           <div class="options-bar">
             <div class="option-item">
-              <span>缩进:</span>
+              <span>girinti:</span>
               <select id="indent">
-                <option value="2">2 空格</option>
-                <option value="4">4 空格</option>
+                <option value="2">2 uzay</option>
+                <option value="4">4 uzay</option>
                 <option value="tab">Tab</option>
               </select>
             </div>
             <div class="option-item">
               <input type="checkbox" id="autoApply" checked="" />
-              <label for="autoApply">自动执行</label>
+              <label for="autoApply">Otomatik yürütme</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="showDiff" checked="" />
-              <label for="showDiff">显示变更 Diff</label>
+              <label for="showDiff">Değişiklikleri göster Diff</label>
             </div>
           </div>
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">原始文档 (Target)</span>
+                <span class="panel-label">orijinal belge (Target)</span>
               </div>
               <textarea
                 id="inputTarget"
@@ -997,8 +1000,8 @@
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">Patch 文档 (RFC 7396)</span>
-                <span class="panel-label-rfc">null = 删除键</span>
+                <span class="panel-label">Patch Dokümantasyon (RFC 7396)</span>
+                <span class="panel-label-rfc">null = Anahtarı sil</span>
               </div>
               <textarea
                 id="inputPatch"
@@ -1009,10 +1012,12 @@
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">合并结果</span>
+                <span class="panel-label">Sonuçları birleştir</span>
               </div>
               <div id="diffView" class="diff-view">
-                <div class="diff-empty">填写左侧两栏后自动执行合并</div>
+                <div class="diff-empty">
+                  Soldaki iki sütunu doldurduktan sonra birleştirmeyi otomatik olarak yürüt
+                </div>
               </div>
             </div>
           </div>
@@ -1022,32 +1027,36 @@
             <div id="stats" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="statAdded">0</span>
-                <span class="stat-label">新增</span>
+                <span class="stat-label">Yeni</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statModified">0</span>
-                <span class="stat-label">修改</span>
+                <span class="stat-label">Değiştir</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statDeleted">0</span>
-                <span class="stat-label">删除</span>
+                <span class="stat-label">Sil</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statKeys">0</span>
-                <span class="stat-label">结果键数</span>
+                <span class="stat-label">Sonuç anahtarı sayısı</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1061,20 +1070,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON Merge Patch 工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-merge-patch"
+            "name": "JSON Merge Patch Araçlar",
+            "item": "https://tools.veridostu.com/tools/dev/json-merge-patch"
           }
         ]
       }

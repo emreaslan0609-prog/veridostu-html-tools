@@ -1,43 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>统计计算器 - WebUtils</title>
+    <title>İstatistik Hesap Makinesi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="统计计算器，快速计算结果，计算器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="统计计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="İstatistik hesap makinesi, hızlı hesaplama sonuçları, hesap makinesi, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="İstatistik Hesap Makinesi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/statistics-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/statistics-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="统计计算器 - WebUtils" />
+    <meta property="og:title" content="İstatistik Hesap Makinesi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="统计计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="İstatistik hesap makinesi, hızlı hesaplama sonuçları, hesap makinesi, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/statistics-calc"
+      content="https://tools.veridostu.com/tools/calculator/statistics-calc"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="统计计算器 - WebUtils" />
+    <meta name="twitter:title" content="İstatistik Hesap Makinesi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="统计计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="İstatistik hesap makinesi, hızlı hesaplama sonuçları, hesap makinesi, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "统计计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/statistics-calc"
+            "name": "İstatistik Hesap Makinesi",
+            "item": "https://tools.veridostu.com/tools/calculator/statistics-calc"
           }
         ]
       }
@@ -78,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "统计计算器 - WebUtils",
+        "name": "İstatistik Hesap Makinesi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -422,75 +425,79 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>统计计算器</h1>
+          <h1>İstatistik Hesap Makinesi</h1>
           <button id="themeToggle" class="outline" onclick="toggleTheme()">🌙</button>
         </header>
 
         <div class="input-section">
-          <label for="dataInput">输入数据（用逗号、空格或换行分隔）：</label>
-          <textarea id="dataInput" placeholder="例如: 1, 2, 3, 4, 5 或 1 2 3 4 5">
+          <label for="dataInput">
+            Verileri girin (virgül, boşluk veya yeni satırlarla ayırarak)):
+          </label>
+          <textarea id="dataInput" placeholder="örneğin: 1, 2, 3, 4, 5 veya 1 2 3 4 5">
 12, 15, 18, 22, 25, 28, 30, 32, 35, 38, 40, 42, 45, 48, 50</textarea>
           <div style="margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap">
-            <button onclick="calculate()">计算统计量</button>
-            <button class="outline" onclick="clearData()">清空</button>
-            <button class="outline" onclick="generateSample()">生成示例数据</button>
+            <button onclick="calculate()">İstatistikleri hesapla</button>
+            <button class="outline" onclick="clearData()">Temizle</button>
+            <button class="outline" onclick="generateSample()">Örnek veriler oluştur</button>
           </div>
         </div>
 
         <div id="results" style="display: none">
-          <h3>统计结果</h3>
+          <h3>İstatistiksel sonuçlar</h3>
           <div class="results-grid">
             <div class="result-card">
-              <h5>数据个数 (n)</h5>
+              <h5>Veri sayısı (n)</h5>
               <div class="value" id="count">-</div>
             </div>
             <div class="result-card">
-              <h5>总和 (Σx)</h5>
+              <h5>toplam (Σx)</h5>
               <div class="value" id="sum">-</div>
             </div>
             <div class="result-card">
-              <h5>平均值 (x̄)</h5>
+              <h5>ortalama (x̄)</h5>
               <div class="value" id="mean">-</div>
             </div>
             <div class="result-card">
-              <h5>中位数</h5>
+              <h5>medyan</h5>
               <div class="value" id="median">-</div>
             </div>
             <div class="result-card">
-              <h5>众数</h5>
+              <h5>mod</h5>
               <div class="value" id="mode">-</div>
             </div>
             <div class="result-card">
-              <h5>极差</h5>
+              <h5>Çok fakir</h5>
               <div class="value" id="range">-</div>
             </div>
             <div class="result-card">
-              <h5>最小值</h5>
+              <h5>minimum değer</h5>
               <div class="value" id="min">-</div>
             </div>
             <div class="result-card">
-              <h5>最大值</h5>
+              <h5>maksimum değer</h5>
               <div class="value" id="max">-</div>
             </div>
             <div class="result-card">
-              <h5>方差 (σ²)</h5>
+              <h5>varyans (σ²)</h5>
               <div class="value" id="variance">-</div>
             </div>
             <div class="result-card">
-              <h5>标准差 (σ)</h5>
+              <h5>standart sapma (σ)</h5>
               <div class="value" id="stddev">-</div>
             </div>
             <div class="result-card">
-              <h5>样本方差 (s²)</h5>
+              <h5>örnek varyans (s²)</h5>
               <div class="value" id="sampleVariance">-</div>
             </div>
             <div class="result-card">
-              <h5>样本标准差 (s)</h5>
+              <h5>örnek standart sapma (s)</h5>
               <div class="value" id="sampleStddev">-</div>
             </div>
             <div class="result-card">
@@ -502,38 +509,38 @@
               <div class="value" id="q3">-</div>
             </div>
             <div class="result-card">
-              <h5>四分位距 (IQR)</h5>
+              <h5>çeyrekler arası aralık (IQR)</h5>
               <div class="value" id="iqr">-</div>
             </div>
             <div class="result-card">
-              <h5>变异系数 (CV)</h5>
+              <h5>varyasyon katsayısı (CV)</h5>
               <div class="value" id="cv">-</div>
             </div>
             <div class="result-card">
-              <h5>偏度</h5>
+              <h5>çarpıklık</h5>
               <div class="value" id="skewness">-</div>
             </div>
             <div class="result-card">
-              <h5>峰度</h5>
+              <h5>basıklık</h5>
               <div class="value" id="kurtosis">-</div>
             </div>
           </div>
 
           <div class="chart-container">
-            <h4>直方图</h4>
+            <h4>Histogram</h4>
             <div class="histogram" id="histogram"></div>
             <div class="histogram-labels" id="histogramLabels"></div>
           </div>
 
           <div class="frequency-table">
-            <h4>频率分布表</h4>
+            <h4>frekans dağılım tablosu</h4>
             <table id="freqTable">
               <thead>
                 <tr>
-                  <th>区间</th>
-                  <th>频数</th>
-                  <th>频率</th>
-                  <th>累计频率</th>
+                  <th>aralık</th>
+                  <th>Frekans</th>
+                  <th>Frekans</th>
+                  <th>Kümülatif frekans</th>
                 </tr>
               </thead>
               <tbody></tbody>
@@ -542,27 +549,27 @@
         </div>
 
         <article style="margin-top: 2rem">
-          <h4>使用说明</h4>
+          <h4>Kullanım</h4>
           <ul>
             <li>
-              <strong>输入格式</strong>
-              ：支持逗号、空格或换行分隔的数字
+              <strong>Giriş formatı</strong>
+              :Virgül, boşluk veya yeni satırla ayrılmış sayıları destekler
             </li>
             <li>
-              <strong>基础统计</strong>
-              ：计算均值、中位数、众数、极差
+              <strong>temel istatistikler</strong>
+              :Ortalamayı, medyanı, modu ve aralığı hesaplayın
             </li>
             <li>
-              <strong>离散程度</strong>
-              ：方差、标准差、变异系数
+              <strong>Dağılım</strong>
+              :Varyans, standart sapma, varyasyon katsayısı
             </li>
             <li>
-              <strong>分位数</strong>
-              ：Q1、Q3、四分位距
+              <strong>niceliksel</strong>
+              :Q1, Q3, çeyrekler arası aralık
             </li>
             <li>
-              <strong>分布形态</strong>
-              ：偏度、峰度
+              <strong>Dağıtım modeli</strong>
+              :Çarpıklık, basıklık
             </li>
           </ul>
         </article>

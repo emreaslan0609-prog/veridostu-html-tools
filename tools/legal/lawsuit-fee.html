@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>诉讼费计算器 - WebUtils</title>
+    <title>Dava Ücreti Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算民事诉讼受理费用" />
-    <meta name="keywords" content="诉讼费 法律 lawsuit court fee" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Hukuk davası ücretlerini hesaplayın" />
+    <meta name="keywords" content="yasal ücretler yasal lawsuit court fee" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/legal/lawsuit-fee" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/legal/lawsuit-fee" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="诉讼费计算器 - WebUtils" />
-    <meta property="og:description" content="计算民事诉讼受理费用" />
+    <meta property="og:title" content="Dava Ücreti Hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Hukuk davası ücretlerini hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/legal/lawsuit-fee" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/legal/lawsuit-fee" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="诉讼费计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算民事诉讼受理费用" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Dava Ücreti Hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Hukuk davası ücretlerini hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "法律合规",
-            "item": "https://tools.realtime-ai.chat/tools/legal/"
+            "name": "Hukuk ve uyum",
+            "item": "https://tools.veridostu.com/tools/legal/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "诉讼费计算器",
-            "item": "https://tools.realtime-ai.chat/tools/legal/lawsuit-fee"
+            "name": "Dava Ücreti Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/legal/lawsuit-fee"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "诉讼费计算器 - WebUtils",
+        "name": "Dava Ücreti Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -549,95 +549,112 @@
         display: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">诉讼费计算器</span>
+          <span class="breadcrumb-current">Dava Ücreti Hesaplayıcı</span>
         </nav>
 
-        <h1>诉讼费计算器</h1>
-        <p class="subtitle">根据案件类型和标的额计算法院诉讼费用</p>
+        <h1>Dava Ücreti Hesaplayıcı</h1>
+        <p class="subtitle">Dava türüne ve konuya göre mahkeme dava maliyetlerini hesaplayın</p>
 
         <div class="card">
-          <div class="card-title">⚖️ 案件信息</div>
+          <div class="card-title">⚖️ vaka bilgisi</div>
 
           <div class="form-group">
-            <label>案件类型</label>
+            <label>Vaka türü</label>
             <select id="caseType" onchange="updateForm()">
-              <option value="property">财产案件</option>
-              <option value="divorce">离婚案件</option>
-              <option value="labor">劳动争议</option>
-              <option value="ip">知识产权</option>
-              <option value="admin">行政案件</option>
-              <option value="other">其他非财产案件</option>
+              <option value="property">mülkiyet davaları</option>
+              <option value="divorce">boşanma davası</option>
+              <option value="labor">iş anlaşmazlığı</option>
+              <option value="ip">fikri mülkiyet</option>
+              <option value="admin">idari davalar</option>
+              <option value="other">Diğer mülkiyet dışı durumlar</option>
             </select>
           </div>
 
           <div class="form-group" id="amountGroup">
-            <label>诉讼标的额 (元)</label>
-            <input type="number" id="amount" placeholder="请输入标的金额" oninput="calculate()" />
-            <div class="form-hint">标的额是指案件所涉及的财产金额或经济利益</div>
+            <label>Dava miktarı (yuan)</label>
+            <input
+              type="number"
+              id="amount"
+              placeholder="Lütfen hedef tutarı girin"
+              oninput="calculate()"
+            />
+            <div class="form-hint">
+              Söz konusu miktar, davaya dahil olan mülkün veya ekonomik çıkarların miktarını ifade
+              eder.
+            </div>
           </div>
 
           <div class="form-group hidden" id="divorceGroup">
-            <label>是否涉及财产分割</label>
+            <label>Mülkiyet bölünmesini içerip içermediği</label>
             <select id="divorceProperty" onchange="calculate()">
-              <option value="no">不涉及财产分割</option>
-              <option value="yes">涉及财产分割</option>
+              <option value="no">Mülkiyet bölünmesini içermez</option>
+              <option value="yes">Mülkiyet bölünmesini içeren</option>
             </select>
           </div>
 
           <div class="form-group hidden" id="propertyAmountGroup">
-            <label>财产分割金额 (元)</label>
+            <label>Mülkiyet bölümü tutarı (yuan)</label>
             <input
               type="number"
               id="propertyAmount"
-              placeholder="财产分割金额"
+              placeholder="Mülkiyet bölümü tutarı"
               oninput="calculate()"
             />
           </div>
 
-          <button class="btn btn-primary" onclick="calculate()">计算诉讼费</button>
+          <button class="btn btn-primary" onclick="calculate()">Yasal ücretleri hesaplayın</button>
         </div>
 
         <div class="result-card" id="resultCard" style="display: none">
-          <div class="result-label">应缴诉讼费</div>
+          <div class="result-label">Ödenecek dava ücretleri</div>
           <div class="result-value" id="resultFee">¥ 0</div>
-          <div class="result-note" id="resultNote">根据《诉讼费用交纳办法》计算</div>
+          <div class="result-note" id="resultNote">
+            "Dava Harçlarının Ödenmesine İlişkin Tedbirler"e göre hesaplanmıştır.
+          </div>
 
           <div class="breakdown" id="breakdown"></div>
         </div>
 
         <div class="info-box">
-          <div class="info-title">📋 收费标准说明</div>
+          <div class="info-title">📋 Şarj standartlarının açıklaması</div>
           <div class="info-text">
-            <p><strong>财产案件：</strong></p>
-            <p>• 1万元以下：50元</p>
-            <p>• 1万-10万：2.5% - 200元</p>
-            <p>• 10万-20万：2% + 300元</p>
-            <p>• 20万-50万：1.5% + 1300元</p>
-            <p>• 50万-100万：1% + 3800元</p>
-            <p>• 100万-200万：0.9% + 4800元</p>
-            <p>• 200万-500万：0.8% + 6800元</p>
-            <p>• 500万-1000万：0.7% + 11800元</p>
-            <p>• 1000万-2000万：0.6% + 21800元</p>
-            <p>• 2000万以上：0.5% + 41800元</p>
+            <p><strong>mülkiyet davaları:</strong></p>
+            <p>• 110.000 yuan'dan az:50yuan</p>
+            <p>• 1milyon-10milyon:2.5% - 200yuan</p>
+            <p>• 10milyon-20milyon:2% + 300yuan</p>
+            <p>• 20milyon-50milyon:1.5% + 1300yuan</p>
+            <p>• 50milyon-100milyon:1% + 3800yuan</p>
+            <p>• 100milyon-200milyon:0.9% + 4800yuan</p>
+            <p>• 200milyon-500milyon:0.8% + 6800yuan</p>
+            <p>• 500milyon-1000milyon:0.7% + 11800yuan</p>
+            <p>• 1000milyon-2000milyon:0.6% + 21800yuan</p>
+            <p>• 2000On binden fazla:0.5% + 41800yuan</p>
             <br />
-            <p><strong>非财产案件：</strong></p>
-            <p>• 离婚案件：每件50-300元，涉及财产分割另计</p>
-            <p>• 劳动争议：每件10元</p>
-            <p>• 其他案件：每件50-100元</p>
+            <p><strong>mülkiyet dışı davalar:</strong></p>
+            <p>
+              • Boşanma davaları: her biri50-300Yuan, mülk bölünmesini içeriyorsa ek ücretler tahsil
+              edilecektir
+            </p>
+            <p>• İş uyuşmazlıkları: vaka başına10yuan</p>
+            <p>• Diğer durumlar: her biri50-100yuan</p>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>

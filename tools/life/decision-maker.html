@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Decision Maker - WebUtils</title>
+    <title>Karar Verici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Decision Maker，在线使用，生活工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Decision Maker, Çevrimiçi kullanım, yaşam aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="decision maker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/decision-maker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/decision-maker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Decision Maker - WebUtils" />
+    <meta property="og:title" content="Decision Maker - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Decision Maker，在线使用，生活工具，浏览器本地运行无需上传"
+      content="Decision Maker, Çevrimiçi kullanım, yaşam aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/decision-maker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/decision-maker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Decision Maker - WebUtils" />
+    <meta name="twitter:title" content="Decision Maker - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Decision Maker，在线使用，生活工具，浏览器本地运行无需上传"
+      content="Decision Maker, Çevrimiçi kullanım, yaşam aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Decision Maker",
-            "item": "https://tools.realtime-ai.chat/tools/life/decision-maker"
+            "item": "https://tools.veridostu.com/tools/life/decision-maker"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Decision Maker - WebUtils",
+        "name": "Decision Maker - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -637,27 +640,31 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🎯 决策助手</h1>
+        <h1>Karar Verici</h1>
         <div class="card">
           <div class="tabs">
-            <button class="tab active" onclick="showSection('wheel')">🎡 转盘</button>
-            <button class="tab" onclick="showSection('coin')">🪙 抛硬币</button>
-            <button class="tab" onclick="showSection('dice')">🎲 掷骰子</button>
-            <button class="tab" onclick="showSection('random')">🔀 随机</button>
+            <button class="tab active" onclick="showSection('wheel')">🎡 döner tabla</button>
+            <button class="tab" onclick="showSection('coin')">🪙 yazı tura atmak</button>
+            <button class="tab" onclick="showSection('dice')">🎲 Zar at</button>
+            <button class="tab" onclick="showSection('random')">🔀 rastgele</button>
           </div>
 
           <div id="wheelSection" class="section active">
-            <div class="question">添加选项，让转盘帮你决定！</div>
+            <div class="question">
+              Seçenekler ekleyin ve bırakın direksiyon sizin adınıza karar versin!
+            </div>
             <div class="options" id="wheelOptions"></div>
             <div class="option-input">
               <input
                 type="text"
                 id="wheelInput"
-                placeholder="输入一个选项"
+                placeholder="Bir seçenek girin"
                 onkeypress="if (event.key === 'Enter') addWheelOption();"
               />
               <button onclick="addWheelOption()">➕</button>
@@ -666,55 +673,55 @@
               <div class="wheel-pointer">📍</div>
               <canvas id="wheelCanvas" class="wheel" width="300" height="300"></canvas>
             </div>
-            <button class="btn btn-primary" onclick="spinWheel()">🎡 开始转动</button>
+            <button class="btn btn-primary" onclick="spinWheel()">🎡 Dönmeye başla</button>
             <div id="wheelResult" class="result" style="display: none"></div>
           </div>
 
           <div id="coinSection" class="section">
-            <div class="question">正面还是反面？</div>
+            <div class="question">Baş mı kuyruk mu??</div>
             <div class="coin">
               <div class="coin-inner" id="coinInner">
                 <div class="coin-face coin-front">👑</div>
                 <div class="coin-face coin-back">🌙</div>
               </div>
             </div>
-            <button class="btn btn-primary" onclick="flipCoin()">🪙 抛硬币</button>
+            <button class="btn btn-primary" onclick="flipCoin()">🪙 yazı tura atmak</button>
             <div id="coinResult" class="result" style="display: none"></div>
           </div>
 
           <div id="diceSection" class="section">
-            <div class="question">投几个骰子？</div>
+            <div class="question">Biraz zar at?</div>
             <div style="display: flex; justify-content: center; gap: 12px; margin-bottom: 20px">
-              <button class="tab" onclick="setDiceCount(1)" id="dice1">1个</button>
-              <button class="tab active" onclick="setDiceCount(2)" id="dice2">2个</button>
-              <button class="tab" onclick="setDiceCount(3)" id="dice3">3个</button>
+              <button class="tab" onclick="setDiceCount(1)" id="dice1">1bir</button>
+              <button class="tab active" onclick="setDiceCount(2)" id="dice2">2bir</button>
+              <button class="tab" onclick="setDiceCount(3)" id="dice3">3bir</button>
             </div>
             <div class="dice-container" id="diceContainer">
               <div class="dice">⚀</div>
               <div class="dice">⚀</div>
             </div>
-            <button class="btn btn-primary" onclick="rollDice()">🎲 掷骰子</button>
+            <button class="btn btn-primary" onclick="rollDice()">🎲 Zar at</button>
             <div id="diceResult" class="result" style="display: none"></div>
           </div>
 
           <div id="randomSection" class="section">
-            <div class="question">从你的选项中随机选择</div>
+            <div class="question">Seçenekleriniz arasından rastgele seçim yapın</div>
             <div class="options" id="randomOptions"></div>
             <div class="option-input">
               <input
                 type="text"
                 id="randomInput"
-                placeholder="输入一个选项"
+                placeholder="Bir seçenek girin"
                 onkeypress="if (event.key === 'Enter') addRandomOption();"
               />
               <button onclick="addRandomOption()">➕</button>
             </div>
-            <button class="btn btn-primary" onclick="pickRandom()">🔀 随机选择</button>
+            <button class="btn btn-primary" onclick="pickRandom()">🔀 rastgele seçilmiş</button>
             <div id="randomResult" class="result" style="display: none"></div>
           </div>
 
           <div class="history" id="history">
-            <h4>历史记录</h4>
+            <h4>Tarih</h4>
             <div id="historyList"></div>
           </div>
         </div>

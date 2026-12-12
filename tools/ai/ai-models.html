@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>AI 模型对比表 - WebUtils</title>
+    <title>AI Model karşılaştırma tablosu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="AI 模型对比表，在线使用，AI 工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="ai 模型对比表" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="AI Model karşılaştırma tablosu çevrimiçi olarak mevcuttur, AI Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="ai Model karşılaştırma tablosu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/ai/ai-models" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/ai/ai-models" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="AI 模型对比表 - WebUtils" />
+    <meta property="og:title" content="AI Model karşılaştırma tablosu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="AI 模型对比表，在线使用，AI 工具，浏览器本地运行无需上传"
+      content="AI Model karşılaştırma tablosu çevrimiçi olarak mevcuttur, AI Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/ai/ai-models" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/ai/ai-models" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="AI 模型对比表 - WebUtils" />
+    <meta name="twitter:title" content="AI Model karşılaştırma tablosu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="AI 模型对比表，在线使用，AI 工具，浏览器本地运行无需上传"
+      content="AI Model karşılaştırma tablosu çevrimiçi olarak mevcuttur, AI Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "AI 工具",
-            "item": "https://tools.realtime-ai.chat/tools/ai/"
+            "name": "AI Araçlar",
+            "item": "https://tools.veridostu.com/tools/ai/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "AI 模型对比表",
-            "item": "https://tools.realtime-ai.chat/tools/ai/ai-models"
+            "name": "AI Model karşılaştırma tablosu",
+            "item": "https://tools.veridostu.com/tools/ai/ai-models"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "AI 模型对比表 - WebUtils",
+        "name": "AI Model karşılaştırma tablosu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -100,24 +103,28 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@400;500;600&amp;display=swap"
       rel="stylesheet"
     />
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
-        <h1>🤖 AI 模型对比表</h1>
-        <p class="subtitle">主流大语言模型的参数、能力和价格一览</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
+        <h1>AI Model karşılaştırma tablosu</h1>
+        <p class="subtitle">
+          Ana akım büyük dil modellerinin parametrelerinin, yeteneklerinin ve fiyatlarının listesi
+        </p>
 
         <!-- Filter -->
         <div class="filter-tabs">
-          <button class="filter-tab active" data-filter="all">全部</button>
+          <button class="filter-tab active" data-filter="all">Tümü</button>
           <button class="filter-tab" data-filter="openai">OpenAI</button>
           <button class="filter-tab" data-filter="anthropic">Anthropic</button>
           <button class="filter-tab" data-filter="google">Google</button>
           <button class="filter-tab" data-filter="deepseek">DeepSeek</button>
           <button class="filter-tab" data-filter="meta">Meta</button>
-          <button class="filter-tab" data-filter="opensource">开源模型</button>
+          <button class="filter-tab" data-filter="opensource">Açık kaynak modeli</button>
         </div>
 
         <!-- Table -->
@@ -126,26 +133,26 @@
             <table class="model-table">
               <thead>
                 <tr>
-                  <th>模型</th>
+                  <th>modeli</th>
                   <th class="sortable" data-sort="context">
-                    上下文
+                    bağlam
                     <span class="sort-icon">↕</span>
                   </th>
                   <th class="sortable" data-sort="input">
-                    价格 ($/M tokens)
+                    Fiyat ($/M tokens)
                     <span class="sort-icon">↕</span>
                   </th>
-                  <th>特点</th>
+                  <th>Özellikler</th>
                   <th class="sortable" data-sort="coding">
-                    代码能力
+                    Kodlama yeteneği
                     <span class="sort-icon">↕</span>
                   </th>
                   <th class="sortable" data-sort="reasoning">
-                    推理能力
+                    muhakeme yeteneği
                     <span class="sort-icon">↕</span>
                   </th>
-                  <th>多模态</th>
-                  <th>适用场景</th>
+                  <th>çok modlu</th>
+                  <th>Uygulanabilir senaryolar</th>
                 </tr>
               </thead>
               <tbody id="modelBody"></tbody>
@@ -153,24 +160,24 @@
           </div>
           <div class="legend">
             <div class="legend-item">
-              <span class="tag tag-flagship">旗舰</span>
-              最强性能
+              <span class="tag tag-flagship">amiral gemisi</span>
+              Maksimum performans
             </div>
             <div class="legend-item">
-              <span class="tag tag-fast">快速</span>
-              低延迟
+              <span class="tag tag-fast">hızlı</span>
+              düşük gecikme
             </div>
             <div class="legend-item">
-              <span class="tag tag-cheap">经济</span>
-              高性价比
+              <span class="tag tag-cheap">ekonomi</span>
+              Yüksek maliyet performansı
             </div>
             <div class="legend-item">
-              <span class="tag tag-reasoning">推理</span>
-              深度思考
+              <span class="tag tag-reasoning">muhakeme</span>
+              derin düşünme
             </div>
             <div class="legend-item">
-              <span class="tag tag-opensource">开源</span>
-              可自部署
+              <span class="tag tag-opensource">Açık kaynak</span>
+              Kendi kendine konuşlandırılabilir
             </div>
           </div>
         </div>
@@ -178,7 +185,7 @@
         <div
           style="margin-top: 1rem; font-size: 0.8rem; color: var(--text-muted); text-align: right"
         >
-          数据更新时间：2025年1月 · 价格和能力以官方最新公告为准
+          Veri güncelleme zamanı:2025yıl1Ay·Fiyatlar ve özellikler en son resmi duyuruya tabidir
         </div>
       </div>
     </div>

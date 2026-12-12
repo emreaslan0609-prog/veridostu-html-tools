@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON 树形查看器 - WebUtils</title>
+    <title>JSON ağaç görüntüleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="JSON 可视化树形结构查看器，支持折叠展开和路径显示" />
-    <meta name="keywords" content="json tree viewer 树形 可视化 折叠 展开 路径" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="JSON Görsel ağaç yapısı görüntüleyici, katlamayı, genişletmeyi ve yol görüntülemeyi destekler"
+    />
+    <meta name="keywords" content="json tree viewer Ağaç Görselleştirme Daralt Yolu Genişlet" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-tree" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-tree" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON 树形查看器 - WebUtils" />
-    <meta property="og:description" content="JSON 可视化树形结构查看器，支持折叠展开和路径显示" />
+    <meta property="og:title" content="JSON ağaç görüntüleyici - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="JSON Görsel ağaç yapısı görüntüleyici, katlamayı, genişletmeyi ve yol görüntülemeyi destekler"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-tree" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-tree" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON 树形查看器 - WebUtils" />
-    <meta name="twitter:description" content="JSON 可视化树形结构查看器，支持折叠展开和路径显示" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JSON ağaç görüntüleyici - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="JSON Görsel ağaç yapısı görüntüleyici, katlamayı, genişletmeyi ve yol görüntülemeyi destekler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON 树形查看器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-tree"
+            "name": "JSON ağaç görüntüleyici",
+            "item": "https://tools.veridostu.com/tools/dev/json-tree"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON 树形查看器 - WebUtils",
+        "name": "JSON ağaç görüntüleyici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -565,15 +574,17 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
           <div>
-            <h1>JSON 可视化树</h1>
+            <h1>JSON ağaç görüntüleyici</h1>
           </div>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">
             <span class="theme-icon">🌙</span>
           </button>
         </header>
@@ -581,18 +592,18 @@
         <div class="main-grid">
           <div class="panel">
             <div class="panel-header">
-              <span>JSON 输入</span>
+              <span>JSON Girdi</span>
               <div class="panel-actions">
-                <button onclick="formatInput()">格式化</button>
-                <button onclick="minifyInput()">压缩</button>
-                <button onclick="clearInput()">清空</button>
-                <button onclick="loadSample()">示例</button>
+                <button onclick="formatInput()">Biçimlendir</button>
+                <button onclick="minifyInput()">Sıkıştırma</button>
+                <button onclick="clearInput()">Temizle</button>
+                <button onclick="loadSample()">Örnek</button>
               </div>
             </div>
             <div class="panel-body">
               <textarea
                 id="jsonInput"
-                placeholder="粘贴或输入 JSON 数据..."
+                placeholder="Yapıştırın veya yazın JSON veri..."
                 spellcheck="false"
               ></textarea>
             </div>
@@ -600,25 +611,25 @@
 
           <div class="panel">
             <div class="panel-header">
-              <span>树形视图</span>
+              <span>ağaç görünümü</span>
               <div class="panel-actions">
-                <button onclick="expandAll()">全部展开</button>
-                <button onclick="collapseAll()">全部折叠</button>
-                <button onclick="copyPath()">复制路径</button>
+                <button onclick="expandAll()">Tümünü genişlet</button>
+                <button onclick="collapseAll()">Tümünü daralt</button>
+                <button onclick="copyPath()">yolu kopyala</button>
               </div>
             </div>
             <div class="toolbar">
               <input
                 type="search"
                 id="searchInput"
-                placeholder="搜索键或值..."
+                placeholder="Anahtar veya değer arayın..."
                 oninput="searchTree()"
               />
             </div>
             <div class="panel-body">
               <div class="tree-view" id="treeView"></div>
             </div>
-            <div class="tree-path" id="treePath">点击节点查看路径</div>
+            <div class="tree-path" id="treePath">Yolu görüntülemek için düğüme tıklayın</div>
             <div class="stats-bar" id="statsBar"></div>
           </div>
         </div>

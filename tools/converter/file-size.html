@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文件大小计算器 - WebUtils</title>
+    <title>Dosya boyutu hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="文件大小单位转换" />
-    <meta name="keywords" content="文件大小计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Dosya boyutu birimi dönüştürme" />
+    <meta name="keywords" content="Dosya boyutu hesaplayıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/file-size" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/file-size" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文件大小计算器 - WebUtils" />
-    <meta property="og:description" content="文件大小单位转换" />
+    <meta property="og:title" content="Dosya boyutu hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Dosya boyutu birimi dönüştürme" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/converter/file-size" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/converter/file-size" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文件大小计算器 - WebUtils" />
-    <meta name="twitter:description" content="文件大小单位转换" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Dosya boyutu hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Dosya boyutu birimi dönüştürme" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文件大小计算器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/file-size"
+            "name": "Dosya boyutu hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/converter/file-size"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文件大小计算器 - WebUtils",
+        "name": "Dosya boyutu hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -588,51 +588,61 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
-        <h1>文件大小计算器</h1>
-        <p class="desc">计算文件大小在不同单位之间的转换，支持二进制和十进制单位</p>
+        <h1>Dosya boyutu hesaplayıcı</h1>
+        <p class="desc">
+          Farklı birimler arasındaki dosya boyutu dönüşümünü hesaplayın, ikili ve ondalık birimleri
+          destekler
+        </p>
 
         <div class="card">
           <div class="conversion-form">
             <div class="form-group">
-              <label for="input---">大小</label>
+              <label for="input---">boyut</label>
               <input
                 type="number"
                 id="inputValue"
                 value="1"
                 step="any"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>单位</label>
+              <label>birim</label>
               <select id="inputUnit">
-                <option value="B">字节 (B)</option>
-                <option value="KB" selected="">千字节 (KB)</option>
-                <option value="MB">兆字节 (MB)</option>
-                <option value="GB">吉字节 (GB)</option>
-                <option value="TB">太字节 (TB)</option>
-                <option value="KiB">二进制千字节 (KiB)</option>
-                <option value="MiB">二进制兆字节 (MiB)</option>
-                <option value="GiB">二进制吉字节 (GiB)</option>
-                <option value="TiB">二进制太字节 (TiB)</option>
+                <option value="B">Bayt (B)</option>
+                <option value="KB" selected="">Kilobayt (KB)</option>
+                <option value="MB">megabayt (MB)</option>
+                <option value="GB">gigabayt (GB)</option>
+                <option value="TB">terabayt (TB)</option>
+                <option value="KiB">İkili kilobayt (KiB)</option>
+                <option value="MiB">ikili megabayt (MiB)</option>
+                <option value="GiB">ikili gigabayt (GiB)</option>
+                <option value="TiB">İkili terabayt (TiB)</option>
               </select>
             </div>
             <div class="form-group">
-              <label>转换类型</label>
+              <label>dönüşüm türü</label>
               <select id="conversionType">
-                <option value="all">所有单位</option>
-                <option value="decimal" selected="">十进制单位</option>
-                <option value="binary">二进制单位</option>
+                <option value="all">Tüm birimler</option>
+                <option value="decimal" selected="">ondalık birim</option>
+                <option value="binary">ikili birim</option>
               </select>
             </div>
           </div>
@@ -640,29 +650,31 @@
           <div class="results-grid" id="resultsGrid"></div>
 
           <div class="details">
-            <h3>单位说明</h3>
+            <h3>Ünite açıklaması</h3>
             <ul>
-              <li>1 KB (千字节) = 1000 B (十进制)</li>
-              <li>1 MB (兆字节) = 1000 KB</li>
-              <li>1 KiB (二进制千字节) = 1024 B (二进制)</li>
-              <li>1 MiB (二进制兆字节) = 1024 KiB</li>
-              <li>1 GB (吉字节) = 1000 MB (十进制)</li>
-              <li>1 GiB (二进制吉字节) = 1024 MiB (二进制)</li>
+              <li>1 KB (Kilobayt) = 1000 B (ondalık sayı)</li>
+              <li>1 MB (megabayt) = 1000 KB</li>
+              <li>1 KiB (İkili kilobayt) = 1024 B (ikili)</li>
+              <li>1 MiB (ikili megabayt) = 1024 KiB</li>
+              <li>1 GB (gigabayt) = 1000 MB (ondalık sayı)</li>
+              <li>1 GiB (ikili gigabayt) = 1024 MiB (ikili)</li>
             </ul>
           </div>
 
           <div class="actions">
-            <button id="btnCalculate" class="primary">计算</button>
-            <button id="btnClear">重置</button>
+            <button id="btnCalculate" class="primary">Hesapla</button>
+            <button id="btnClear">Sıfırla</button>
           </div>
 
           <div id="status" class="status"></div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

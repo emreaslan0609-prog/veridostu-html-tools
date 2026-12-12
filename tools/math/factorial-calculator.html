@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Factorial Calculator - WebUtils</title>
+    <title>Faktöriyel Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Factorial Calculator，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Factorial Calculator, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
     <meta name="keywords" content="factorial calculator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/math/factorial-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/math/factorial-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Factorial Calculator - WebUtils" />
+    <meta property="og:title" content="Factorial Calculator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Factorial Calculator，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Factorial Calculator, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/math/factorial-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/math/factorial-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Factorial Calculator - WebUtils" />
+    <meta name="twitter:title" content="Factorial Calculator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Factorial Calculator，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Factorial Calculator, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数学工具",
-            "item": "https://tools.realtime-ai.chat/tools/math/"
+            "name": "Matematik",
+            "item": "https://tools.veridostu.com/tools/math/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Factorial Calculator",
-            "item": "https://tools.realtime-ai.chat/tools/math/factorial-calculator"
+            "item": "https://tools.veridostu.com/tools/math/factorial-calculator"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Factorial Calculator - WebUtils",
+        "name": "Factorial Calculator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -441,17 +438,19 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>阶乘计算器</h1>
-        <p class="desc">计算阶乘、排列和组合</p>
+        <h1>Faktöriyel Hesaplayıcı</h1>
+        <p class="desc">Faktöriyelleri, permütasyonları ve kombinasyonları hesaplayın</p>
 
         <div class="card">
-          <h3>阶乘 n!</h3>
+          <h3>faktöriyel n!</h3>
           <div class="input-row">
             <input
               type="number"
@@ -460,20 +459,20 @@
               max="170"
               value="5"
               oninput="calcFactorial()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
             <span>!</span>
           </div>
           <div class="result">
-            <div class="label">结果</div>
+            <div class="label">Sonuç</div>
             <div class="value" id="factResult">120</div>
           </div>
           <div class="formula">n! = n × (n-1) × (n-2) × ... × 2 × 1</div>
         </div>
 
         <div class="card">
-          <h3>排列 P(n, r) / A(n, r)</h3>
+          <h3>düzenlemek P(n, r) / A(n, r)</h3>
           <div class="input-row">
             <span>P(</span>
             <input
@@ -483,8 +482,8 @@
               max="170"
               value="5"
               oninput="calcPermutation()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
             <span>,</span>
             <input
@@ -494,20 +493,20 @@
               max="170"
               value="3"
               oninput="calcPermutation()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
             <span>)</span>
           </div>
           <div class="result">
-            <div class="label">结果 (从n个元素中取r个的排列数)</div>
+            <div class="label">Sonuç (itibarennelemanlarrpermütasyon sayısı)</div>
             <div class="value" id="permResult">60</div>
           </div>
           <div class="formula">P(n,r) = n! / (n-r)!</div>
         </div>
 
         <div class="card">
-          <h3>组合 C(n, r)</h3>
+          <h3>kombinasyon C(n, r)</h3>
           <div class="input-row">
             <span>C(</span>
             <input
@@ -517,8 +516,8 @@
               max="170"
               value="5"
               oninput="calcCombination()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
             <span>,</span>
             <input
@@ -528,20 +527,20 @@
               max="170"
               value="3"
               oninput="calcCombination()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
             <span>)</span>
           </div>
           <div class="result">
-            <div class="label">结果 (从n个元素中取r个的组合数)</div>
+            <div class="label">Sonuç (itibarennelemanlarrkombinasyon sayısı)</div>
             <div class="value" id="combResult">10</div>
           </div>
           <div class="formula">C(n,r) = n! / (r! × (n-r)!)</div>
         </div>
 
         <div class="card">
-          <h3>双阶乘 n!!</h3>
+          <h3>çift faktöriyel n!!</h3>
           <div class="input-row">
             <input
               type="number"
@@ -550,21 +549,21 @@
               max="300"
               value="7"
               oninput="calcDoubleFactorial()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
             <span>!!</span>
           </div>
           <div class="result">
-            <div class="label">结果</div>
+            <div class="label">Sonuç</div>
             <div class="value" id="dfactResult">105</div>
           </div>
-          <div class="formula">n!! = n × (n-2) × (n-4) × ... (奇数或偶数序列)</div>
+          <div class="formula">n!! = n × (n-2) × (n-4) × ... (tek veya çift sıra)</div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

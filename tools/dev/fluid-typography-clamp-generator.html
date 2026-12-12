@@ -1,52 +1,58 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>流体排版 / CSS clamp 生成器 - WebUtils</title>
+    <title>akışkan tipografi / CSS clamp Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="根据最小/最大视口宽度和字号，自动生成 CSS clamp() 函数，实现响应式流体字体大小，无需媒体查询。"
+      content="Asgari seviyeye göre/Otomatik olarak oluşturulan maksimum görünüm genişliği ve yazı tipi boyutu CSS clamp() Medya sorguları olmadan duyarlı akıcı yazı tipi boyutlarını uygulama işlevi."
     />
     <meta
       name="keywords"
-      content="fluid typography clamp responsive font css vw viewport interpolation 流体排版"
+      content="fluid typography clamp responsive font css vw viewport interpolation akışkan tipografi"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/dev/fluid-typography-clamp-generator"
+      href="https://tools.veridostu.com/tools/dev/fluid-typography-clamp-generator"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="流体排版 / CSS clamp 生成器 - WebUtils" />
+    <meta
+      property="og:title"
+      content="akışkan tipografi / CSS clamp Oluşturucular - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="根据最小/最大视口宽度和字号，自动生成 CSS clamp() 函数，实现响应式流体字体大小，无需媒体查询。"
+      content="Asgari seviyeye göre/Otomatik olarak oluşturulan maksimum görünüm genişliği ve yazı tipi boyutu CSS clamp() Medya sorguları olmadan duyarlı akıcı yazı tipi boyutlarını uygulama işlevi."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/fluid-typography-clamp-generator"
+      content="https://tools.veridostu.com/tools/dev/fluid-typography-clamp-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="流体排版 / CSS clamp 生成器 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="akışkan tipografi / CSS clamp Oluşturucular - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="根据最小/最大视口宽度和字号，自动生成 CSS clamp() 函数，实现响应式流体字体大小，无需媒体查询。"
+      content="Asgari seviyeye göre/Otomatik olarak oluşturulan maksimum görünüm genişliği ve yazı tipi boyutu CSS clamp() Medya sorguları olmadan duyarlı akıcı yazı tipi boyutlarını uygulama işlevi."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +71,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "流体排版 / CSS clamp 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/fluid-typography-clamp-generator"
+            "name": "akışkan tipografi / CSS clamp Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/fluid-typography-clamp-generator"
           }
         ]
       }
@@ -87,7 +93,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "流体排版 / CSS clamp 生成器 - WebUtils",
+        "name": "akışkan tipografi / CSS clamp Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1085,6 +1091,8 @@
         font-size: 0.875rem;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1093,22 +1101,23 @@
           <div class="tool-header">
             <div class="tool-icon">Aa</div>
             <div class="tool-info">
-              <h1>流体排版 / CSS clamp 生成器</h1>
+              <h1>akışkan tipografi / CSS clamp Oluşturucular</h1>
               <p class="desc">
-                输入视口范围和字号范围，自动生成 CSS clamp() 流体排版函数，无需媒体查询
+                Görünüm aralığını ve yazı tipi boyutu aralığını girin ve otomatik olarak oluşturun
+                CSS clamp() Medya sorguları olmadan akıcı dizgi işlevleri
               </p>
             </div>
           </div>
 
           <!-- 预设快速套用 -->
           <div class="batch-section">
-            <div class="batch-label">快速预设</div>
+            <div class="batch-label">Hızlı ön ayar</div>
             <div class="batch-presets">
-              <button class="preset-tag" id="presetH1">H1 标题 (24→48px)</button>
-              <button class="preset-tag" id="presetH2">H2 标题 (20→36px)</button>
-              <button class="preset-tag" id="presetH3">H3 标题 (18→28px)</button>
-              <button class="preset-tag" id="presetBody">正文 (16→18px)</button>
-              <button class="preset-tag" id="presetSm">小字 (13→15px)</button>
+              <button class="preset-tag" id="presetH1">H1 Başlık (24→48px)</button>
+              <button class="preset-tag" id="presetH2">H2 Başlık (20→36px)</button>
+              <button class="preset-tag" id="presetH3">H3 Başlık (18→28px)</button>
+              <button class="preset-tag" id="presetBody">Metin (16→18px)</button>
+              <button class="preset-tag" id="presetSm">küçük baskı (13→15px)</button>
               <button class="preset-tag" id="presetHero">Hero (36→72px)</button>
             </div>
           </div>
@@ -1116,35 +1125,35 @@
           <!-- 参数输入区 -->
           <div class="clamp-inputs">
             <div class="input-group">
-              <label for="minVp">最小视口宽度</label>
+              <label for="minVp">Minimum görünüm genişliği</label>
               <div class="input-row">
                 <input type="number" id="minVp" class="num-input" value="320" min="1" step="1" />
                 <span class="unit-label">px</span>
               </div>
             </div>
             <div class="input-group">
-              <label for="maxVp">最大视口宽度</label>
+              <label for="maxVp">Maksimum görünüm genişliği</label>
               <div class="input-row">
                 <input type="number" id="maxVp" class="num-input" value="1280" min="1" step="1" />
                 <span class="unit-label">px</span>
               </div>
             </div>
             <div class="input-group">
-              <label for="minFs">最小字号</label>
+              <label for="minFs">Minimum yazı tipi boyutu</label>
               <div class="input-row">
                 <input type="number" id="minFs" class="num-input" value="16" min="1" step="0.5" />
                 <span class="unit-label">px</span>
               </div>
             </div>
             <div class="input-group">
-              <label for="maxFs">最大字号</label>
+              <label for="maxFs">Maksimum yazı tipi boyutu</label>
               <div class="input-row">
                 <input type="number" id="maxFs" class="num-input" value="24" min="1" step="0.5" />
                 <span class="unit-label">px</span>
               </div>
             </div>
             <div class="input-group">
-              <label for="rootFs">根字号 (root font-size)</label>
+              <label for="rootFs">Kök boyutu (root font-size)</label>
               <div class="input-row">
                 <input type="number" id="rootFs" class="num-input" value="16" min="1" step="1" />
                 <span class="unit-label">px</span>
@@ -1155,7 +1164,7 @@
           <!-- 选项行 -->
           <div class="opts-inline">
             <div class="option-item">
-              <span>输出单位:</span>
+              <span>Çıkış ünitesi:</span>
               <select id="outputUnit">
                 <option value="rem">rem</option>
                 <option value="px">px</option>
@@ -1163,16 +1172,16 @@
             </div>
             <div class="option-item">
               <input type="checkbox" id="useRound" />
-              <label for="useRound">保留 4 位小数</label>
+              <label for="useRound">Rezerv 4 ondalık basamaklar</label>
             </div>
           </div>
 
           <!-- 生成按钮 -->
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnGenerate" class="btn btn-primary">生成 clamp()</button>
-              <button id="btnCopyResult" class="btn">复制结果</button>
-              <button id="btnReset" class="btn">重置</button>
+              <button id="btnGenerate" class="btn btn-primary">Oluştur clamp()</button>
+              <button id="btnCopyResult" class="btn">Sonuçları kopyala</button>
+              <button id="btnReset" class="btn">Sıfırla</button>
             </div>
           </div>
 
@@ -1186,20 +1195,23 @@
           <!-- 实时预览 -->
           <div class="preview-section">
             <div class="preview-header">
-              <span class="panel-label">预览效果</span>
-              <span class="preview-vp-display" id="vpDisplay">视口: — px</span>
+              <span class="panel-label">Önizleme efekti</span>
+              <span class="preview-vp-display" id="vpDisplay">görünüm alanı: — px</span>
             </div>
             <div class="preview-body">
               <div class="preview-text" id="previewText">
-                流体排版让字体随视口平滑缩放，无需媒体查询断点。Fluid typography scales smoothly
-                with the viewport.
+                Akışkan tipografi, medya sorgusu kesme noktalarına gerek kalmadan yazı tiplerinin
+                görünüm alanıyla sorunsuz bir şekilde ölçeklenmesine olanak tanır.Fluid typography
+                scales smoothly with the viewport.
               </div>
-              <div class="preview-text-small" id="previewFsDisplay">当前字号: —</div>
+              <div class="preview-text-small" id="previewFsDisplay">
+                Geçerli yazı tipi boyutu: —
+              </div>
             </div>
             <div class="vp-slider-wrap">
               <div class="vp-slider-label">
                 <span id="sliderMin">320px</span>
-                <span>拖动滑块模拟视口宽度</span>
+                <span>Görünüm alanı genişliğini simüle etmek için kaydırıcıyı sürükleyin</span>
                 <span id="sliderMax">1280px</span>
               </div>
               <input
@@ -1219,28 +1231,32 @@
             <div id="stats" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="statSlope">—</span>
-                <span class="stat-label">斜率 (vw)</span>
+                <span class="stat-label">eğim (vw)</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statIntercept">—</span>
-                <span class="stat-label">截距</span>
+                <span class="stat-label">engellemek</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statRange">—</span>
-                <span class="stat-label">字号范围</span>
+                <span class="stat-label">Yazı tipi boyutu aralığı</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1254,20 +1270,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "流体排版 / CSS clamp 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/fluid-typography-clamp-generator"
+            "name": "akışkan tipografi / CSS clamp Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/fluid-typography-clamp-generator"
           }
         ]
       }

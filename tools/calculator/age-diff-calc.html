@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>年龄差计算器 - WebUtils</title>
+    <title>yaş farkı hesaplama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="年龄差计算器，快速计算结果，计算器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="age diff calc 年龄差计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Yaş farkı hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="age diff calc yaş farkı hesaplama" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/age-diff-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/age-diff-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="年龄差计算器 - WebUtils" />
+    <meta property="og:title" content="yaş farkı hesaplama - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="年龄差计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Yaş farkı hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/age-diff-calc"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/calculator/age-diff-calc" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="年龄差计算器 - WebUtils" />
+    <meta name="twitter:title" content="yaş farkı hesaplama - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="年龄差计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Yaş farkı hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "年龄差计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/age-diff-calc"
+            "name": "yaş farkı hesaplama",
+            "item": "https://tools.veridostu.com/tools/calculator/age-diff-calc"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "年龄差计算器 - WebUtils",
+        "name": "yaş farkı hesaplama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -451,79 +451,81 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>👥 年龄差计算器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>yaş farkı hesaplama</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </header>
 
         <div class="person-card">
-          <h3>👤 第一个人</h3>
+          <h3>👤 ilk kişi</h3>
           <label for="date1">
-            出生日期
+            doğum tarihi
             <input type="date" id="date1" onchange="calculate()" />
           </label>
           <div class="age-display">
             <div class="age-number" id="age1">--</div>
-            <div class="age-unit">周岁</div>
+            <div class="age-unit">bir yaşında</div>
           </div>
           <div class="zodiac-info">
             <div class="zodiac-item">
               <div class="zodiac-icon" id="zodiac1">--</div>
-              <div>生肖</div>
+              <div>burç</div>
             </div>
             <div class="zodiac-item">
               <div class="zodiac-icon" id="constellation1">--</div>
-              <div>星座</div>
+              <div>takımyıldızı</div>
             </div>
           </div>
         </div>
 
         <div class="person-card">
-          <h3>👤 第二个人</h3>
+          <h3>👤 ikinci kişi</h3>
           <label for="date2">
-            出生日期
+            doğum tarihi
             <input type="date" id="date2" onchange="calculate()" />
           </label>
           <div class="age-display">
             <div class="age-number" id="age2">--</div>
-            <div class="age-unit">周岁</div>
+            <div class="age-unit">bir yaşında</div>
           </div>
           <div class="zodiac-info">
             <div class="zodiac-item">
               <div class="zodiac-icon" id="zodiac2">--</div>
-              <div>生肖</div>
+              <div>burç</div>
             </div>
             <div class="zodiac-item">
               <div class="zodiac-icon" id="constellation2">--</div>
-              <div>星座</div>
+              <div>takımyıldızı</div>
             </div>
           </div>
         </div>
 
         <div class="result-card">
-          <h3>年龄差</h3>
+          <h3>yaş farkı</h3>
           <div class="diff-highlight">
             <div class="diff-number" id="diffYears">--</div>
-            <div class="diff-detail" id="diffDetail">请输入两个出生日期</div>
+            <div class="diff-detail" id="diffDetail">Lütfen iki doğum tarihi girin</div>
           </div>
           <div class="result-row">
-            <span class="result-label">相差月数</span>
+            <span class="result-label">Aylardaki fark</span>
             <span class="result-value" id="diffMonths">--</span>
           </div>
           <div class="result-row">
-            <span class="result-label">相差天数</span>
+            <span class="result-label">Gün farkı</span>
             <span class="result-value" id="diffDays">--</span>
           </div>
           <div class="result-row">
-            <span class="result-label">相差周数</span>
+            <span class="result-label">haftalardaki fark</span>
             <span class="result-value" id="diffWeeks">--</span>
           </div>
           <div class="result-row">
-            <span class="result-label">谁更年长</span>
+            <span class="result-label">kim daha yaşlı</span>
             <span class="result-value" id="whoOlder">--</span>
           </div>
         </div>

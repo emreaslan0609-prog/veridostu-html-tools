@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>去除重复行 - WebUtils</title>
+    <title>Yinelenen satırları kaldır | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="在线去除文本重复行，支持忽略大小写、空行等选项" />
-    <meta name="keywords" content="去重 重复 行 文本 过滤" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Büyük/küçük harfin göz ardı edilmesi, boş satırlar vb. gibi seçenekleri destekleyerek metnin yinelenen satırlarını çevrimiçi olarak kaldırın."
+    />
+    <meta name="keywords" content="Tekilleştirme Yinelenen Satır Metni Filtreleme" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/duplicate-remover" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/duplicate-remover" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="去除重复行 - WebUtils" />
-    <meta property="og:description" content="在线去除文本重复行，支持忽略大小写、空行等选项" />
+    <meta property="og:title" content="Yinelenen satırları kaldır - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Büyük/küçük harfin göz ardı edilmesi, boş satırlar vb. gibi seçenekleri destekleyerek metnin yinelenen satırlarını çevrimiçi olarak kaldırın."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/duplicate-remover" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/duplicate-remover" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="去除重复行 - WebUtils" />
-    <meta name="twitter:description" content="在线去除文本重复行，支持忽略大小写、空行等选项" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Yinelenen satırları kaldır - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Büyük/küçük harfin göz ardı edilmesi, boş satırlar vb. gibi seçenekleri destekleyerek metnin yinelenen satırlarını çevrimiçi olarak kaldırın."
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "去除重复行",
-            "item": "https://tools.realtime-ai.chat/tools/text/duplicate-remover"
+            "name": "Yinelenen satırları kaldır",
+            "item": "https://tools.veridostu.com/tools/text/duplicate-remover"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "去除重复行 - WebUtils",
+        "name": "Yinelenen satırları kaldır - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -595,36 +604,40 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>去除重复行</h1>
-        <p class="subtitle">快速去除文本中的重复行，保留唯一内容</p>
+        <h1>Yinelenen satırları kaldır</h1>
+        <p class="subtitle">
+          Metindeki yinelenen satırları hızla kaldırın ve benzersiz içeriği koruyun
+        </p>
 
         <div class="options-bar">
           <div class="option-group">
             <label class="checkbox-wrapper">
               <input type="checkbox" id="ignoreCase" />
-              <span>忽略大小写</span>
+              <span>Büyük/küçük harf durumunu yoksay</span>
             </label>
           </div>
           <div class="option-group">
             <label class="checkbox-wrapper">
               <input type="checkbox" id="trimWhitespace" checked="" />
-              <span>去除首尾空格</span>
+              <span>Baştaki ve sondaki boşlukları kaldırın</span>
             </label>
           </div>
           <div class="option-group">
             <label class="checkbox-wrapper">
               <input type="checkbox" id="removeEmpty" checked="" />
-              <span>移除空行</span>
+              <span>Boş satırları kaldır</span>
             </label>
           </div>
           <div class="option-group">
             <label class="checkbox-wrapper">
               <input type="checkbox" id="sortOutput" />
-              <span>排序结果</span>
+              <span>Sonuçları sırala</span>
             </label>
           </div>
         </div>
@@ -632,45 +645,48 @@
         <div class="main-grid">
           <div class="panel">
             <div class="panel-header">
-              <span class="panel-title">📥 输入文本</span>
+              <span class="panel-title">📥 Metni girin</span>
               <div class="panel-actions">
-                <button class="btn" onclick="loadSample()">示例</button>
-                <button class="btn" onclick="clearInput()">清空</button>
+                <button class="btn" onclick="loadSample()">Örnek</button>
+                <button class="btn" onclick="clearInput()">Temizle</button>
               </div>
             </div>
-            <textarea id="inputText" placeholder="在此粘贴包含重复行的文本..."></textarea>
+            <textarea
+              id="inputText"
+              placeholder="Tekrarlanan satırları içeren metni buraya yapıştırın..."
+            ></textarea>
           </div>
 
           <div class="panel">
             <div class="panel-header">
-              <span class="panel-title">📤 去重结果</span>
+              <span class="panel-title">📤 Tekilleştirme sonuçları</span>
               <div class="panel-actions">
-                <button class="btn btn-primary" onclick="copyOutput()">复制</button>
+                <button class="btn btn-primary" onclick="copyOutput()">Kopyala</button>
               </div>
             </div>
             <textarea
               id="outputText"
               readonly=""
-              placeholder="去重后的结果将显示在这里..."
+              placeholder="Tekilleştirme sonrasındaki sonuçlar burada görüntülenecektir..."
             ></textarea>
           </div>
         </div>
 
         <div class="stats-bar">
           <div class="stat-item">
-            <span class="stat-label">原始行数:</span>
+            <span class="stat-label">Orijinal satır sayısı:</span>
             <span class="stat-value" id="originalCount">0</span>
           </div>
           <div class="stat-item">
-            <span class="stat-label">去重后:</span>
+            <span class="stat-label">Tekilleştirmeden sonra:</span>
             <span class="stat-value kept" id="uniqueCount">0</span>
           </div>
           <div class="stat-item">
-            <span class="stat-label">移除行数:</span>
+            <span class="stat-label">Satırları kaldır:</span>
             <span class="stat-value removed" id="removedCount">0</span>
           </div>
           <div class="stat-item">
-            <span class="stat-label">重复率:</span>
+            <span class="stat-label">Tekrar oranı:</span>
             <span class="stat-value" id="duplicateRate">0%</span>
           </div>
         </div>

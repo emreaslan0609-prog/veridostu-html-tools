@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>杠杆计算器 - WebUtils</title>
+    <title>Kaldıraç Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算杠杆交易收益和风险" />
-    <meta name="keywords" content="杠杆 保证金 合约 交易" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Kaldıraçlı alım satım getirilerini ve risklerini hesaplayın"
+    />
+    <meta name="keywords" content="Kaldıraç Marjlı Sözleşme Ticareti" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/crypto/leverage" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/crypto/leverage" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="杠杆计算器 - WebUtils" />
-    <meta property="og:description" content="计算杠杆交易收益和风险" />
+    <meta property="og:title" content="Kaldıraç Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Kaldıraçlı alım satım getirilerini ve risklerini hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/crypto/leverage" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/crypto/leverage" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="杠杆计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算杠杆交易收益和风险" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kaldıraç Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Kaldıraçlı alım satım getirilerini ve risklerini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "加密货币",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/"
+            "name": "Kripto para",
+            "item": "https://tools.veridostu.com/tools/crypto/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "杠杆计算器",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/leverage"
+            "name": "Kaldıraç Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/crypto/leverage"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "杠杆计算器 - WebUtils",
+        "name": "Kaldıraç Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -538,49 +547,53 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>⚡ 杠杆计算器</h1>
-        <p class="subtitle">计算合约杠杆交易的盈亏和风险</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Kaldıraç Hesaplayıcı</h1>
+        <p class="subtitle">
+          Sözleşmeli kaldıraçlı ticaretin kârını, zararını ve riskini hesaplayın
+        </p>
 
         <div class="card">
-          <div class="card-title">💰 仓位设置</div>
+          <div class="card-title">💰 Konum ayarları</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input------usdt-">保证金 (USDT)</label>
+              <label for="input------usdt-">marj (USDT)</label>
               <input
                 type="number"
                 id="margin"
                 value="1000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------usdt-">开仓价格 (USDT)</label>
+              <label for="input-------usdt-">Açılış fiyatı (USDT)</label>
               <input
                 type="number"
                 id="entryPrice"
                 value="30000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>方向</label>
+              <label>yön</label>
               <select id="direction">
-                <option value="long">做多 (Long)</option>
-                <option value="short">做空 (Short)</option>
+                <option value="long">Uzun git (Long)</option>
+                <option value="short">kısa (Short)</option>
               </select>
             </div>
           </div>
           <div class="form-group">
-            <label>杠杆倍数</label>
+            <label>Birden fazla yararlanın</label>
             <div class="leverage-select" id="leverageSelect">
               <div class="leverage-btn" data-leverage="1">1x</div>
               <div class="leverage-btn" data-leverage="2">2x</div>
@@ -595,57 +608,61 @@
         </div>
 
         <div class="card">
-          <div class="card-title">📊 价格变动模拟</div>
+          <div class="card-title">📊 fiyat hareketi simülasyonu</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-------usdt-">目标价格 (USDT)</label>
+              <label for="input-------usdt-">hedef fiyat (USDT)</label>
               <input
                 type="number"
                 id="targetPrice"
                 value="33000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算盈亏">
-            计算盈亏
+          <button
+            class="btn btn-primary"
+            onclick="calculate()"
+            aria-label="Kar ve zararı hesaplayın"
+          >
+            Kar ve zararı hesaplayın
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="card">
-            <div class="card-title">📈 杠杆交易结果</div>
+            <div class="card-title">📈 Ticaret sonuçlarından yararlanın</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">仓位价值</div>
+                <div class="result-label">Konum değeri</div>
                 <div class="result-value" id="positionValue"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">仓位数量</div>
+                <div class="result-label">Pozisyon sayısı</div>
                 <div class="result-value" id="positionSize"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">价格变动</div>
+                <div class="result-label">Fiyat değişiklikleri</div>
                 <div class="result-value" id="priceChange"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">盈亏金额</div>
+                <div class="result-label">Kâr ve zarar tutarı</div>
                 <div class="result-value" id="pnl"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">收益率</div>
+                <div class="result-label">Verim</div>
                 <div class="result-value" id="returnRate"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">爆仓价格</div>
+                <div class="result-label">tasfiye fiyatı</div>
                 <div class="result-value red" id="liquidationPrice"></div>
               </div>
             </div>
 
             <div class="warning">
-              <div class="warning-title">⚠️ 风险提示</div>
+              <div class="warning-title">⚠️ Risk uyarısı</div>
               <div class="warning-text" id="riskWarning"></div>
             </div>
           </div>

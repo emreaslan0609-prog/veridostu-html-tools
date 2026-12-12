@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>阅读进度追踪 - WebUtils</title>
+    <title>Okuma ilerleme takibi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="管理书单和阅读进度" />
-    <meta name="keywords" content="阅读 读书 book reading tracker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kitap listesini ve okuma ilerlemesini yönetin" />
+    <meta name="keywords" content="okuma okuma book reading tracker" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/education/reading-tracker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/education/reading-tracker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="阅读进度追踪 - WebUtils" />
-    <meta property="og:description" content="管理书单和阅读进度" />
+    <meta property="og:title" content="Okuma ilerleme takibi - Veridostu Araçlar" />
+    <meta property="og:description" content="Kitap listesini ve okuma ilerlemesini yönetin" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/education/reading-tracker"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/education/reading-tracker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="阅读进度追踪 - WebUtils" />
-    <meta name="twitter:description" content="管理书单和阅读进度" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Okuma ilerleme takibi - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Kitap listesini ve okuma ilerlemesini yönetin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "阅读进度追踪",
-            "item": "https://tools.realtime-ai.chat/tools/education/reading-tracker"
+            "name": "Okuma ilerleme takibi",
+            "item": "https://tools.veridostu.com/tools/education/reading-tracker"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "阅读进度追踪 - WebUtils",
+        "name": "Okuma ilerleme takibi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -688,62 +685,64 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">阅读进度追踪</span>
+          <span class="breadcrumb-current">Okuma ilerleme takibi</span>
         </nav>
 
-        <h1>📚 阅读进度追踪</h1>
-        <p class="subtitle">记录阅读进度，养成读书习惯</p>
+        <h1>Okuma ilerleme takibi</h1>
+        <p class="subtitle">Okuma ilerlemesini kaydedin ve okuma alışkanlıklarını geliştirin</p>
 
         <div class="stats">
           <div class="stat-card">
             <div class="stat-value" id="totalBooks">0</div>
-            <div class="stat-label">总书籍数</div>
+            <div class="stat-label">Toplam kitap sayısı</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="readingBooks">0</div>
-            <div class="stat-label">正在阅读</div>
+            <div class="stat-label">Okuma</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="finishedBooks">0</div>
-            <div class="stat-label">已完成</div>
+            <div class="stat-label">Tamamlandı</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="totalPages">0</div>
-            <div class="stat-label">已读页数</div>
+            <div class="stat-label">Okunan sayfalar</div>
           </div>
         </div>
 
         <div class="tabs">
-          <button class="tab active" onclick="filterBooks('all')">全部书籍</button>
-          <button class="tab" onclick="filterBooks('reading')">正在阅读</button>
-          <button class="tab" onclick="filterBooks('finished')">已完成</button>
+          <button class="tab active" onclick="filterBooks('all')">Tüm kitaplar</button>
+          <button class="tab" onclick="filterBooks('reading')">Okuma</button>
+          <button class="tab" onclick="filterBooks('finished')">Tamamlandı</button>
         </div>
 
         <div class="add-form" id="addForm">
           <div class="form-group">
-            <label>书名</label>
-            <input type="text" id="bookTitle" placeholder="如：活着" />
+            <label>kitap başlığı</label>
+            <input type="text" id="bookTitle" placeholder="Mesela: canlı" />
           </div>
           <div class="form-group">
-            <label>作者</label>
-            <input type="text" id="bookAuthor" placeholder="如：余华" />
+            <label>Yazar</label>
+            <input type="text" id="bookAuthor" placeholder="Mesela: Yu Hua" />
           </div>
           <div class="form-group">
-            <label>总页数</label>
+            <label>Toplam sayfa</label>
             <input type="number" id="bookPages" placeholder="300" min="1" />
           </div>
           <div class="form-btns">
-            <button class="btn btn-secondary" onclick="hideForm()">取消</button>
-            <button class="btn btn-primary" onclick="addBook()">添加</button>
+            <button class="btn btn-secondary" onclick="hideForm()">İptal</button>
+            <button class="btn btn-primary" onclick="addBook()">Ekle</button>
           </div>
         </div>
 
@@ -753,7 +752,7 @@
 
         <button class="add-btn" onclick="showForm()">
           <span>+</span>
-          添加书籍
+          Kitap ekle
         </button>
 
         <footer>

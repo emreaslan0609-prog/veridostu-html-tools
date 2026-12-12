@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Tailwind CSS 配置生成器 - WebUtils</title>
+    <title>Tailwind CSS Yapılandırma oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Tailwind CSS 配置生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Tailwind CSS Konfigürasyon oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="tailwind css 配置生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="tailwind css Yapılandırma oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/dev/tailwind-config-generator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/tailwind-config-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Tailwind CSS 配置生成器 - WebUtils" />
+    <meta property="og:title" content="Tailwind CSS Yapılandırma oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Tailwind CSS 配置生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Tailwind CSS Konfigürasyon oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/tailwind-config-generator"
+      content="https://tools.veridostu.com/tools/dev/tailwind-config-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Tailwind CSS 配置生成器 - WebUtils" />
+    <meta name="twitter:title" content="Tailwind CSS Yapılandırma oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Tailwind CSS 配置生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Tailwind CSS Konfigürasyon oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Tailwind CSS 配置生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/tailwind-config-generator"
+            "name": "Tailwind CSS Yapılandırma oluşturucu",
+            "item": "https://tools.veridostu.com/tools/dev/tailwind-config-generator"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Tailwind CSS 配置生成器 - WebUtils",
+        "name": "Tailwind CSS Yapılandırma oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -677,66 +674,58 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>
-            <svg width="28" height="28" viewBox="0 0 54 33" fill="none">
-              <path
-                fill-rule="evenodd"
-                clip-rule="evenodd"
-                d="M27 0c-7.2 0-11.7 3.6-13.5 10.8 2.7-3.6 5.85-4.95 9.45-4.05 2.054.514 3.522 2.004 5.147 3.653C30.744 13.09 33.808 16.2 40.5 16.2c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.514-3.522-2.004-5.147-3.653C36.756 3.11 33.692 0 27 0zM13.5 16.2C6.3 16.2 1.8 19.8 0 27c2.7-3.6 5.85-4.95 9.45-4.05 2.054.514 3.522 2.004 5.147 3.653C17.244 29.29 20.308 32.4 27 32.4c7.2 0 11.7-3.6 13.5-10.8-2.7 3.6-5.85 4.95-9.45 4.05-2.054-.514-3.522-2.004-5.147-3.653C23.256 19.31 20.192 16.2 13.5 16.2z"
-                fill="#06b6d4"
-              ></path>
-            </svg>
-            Tailwind 配置生成器
-          </h1>
+          <h1>Tailwind CSS Yapılandırma oluşturucu</h1>
           <div class="header-actions">
-            <button class="theme-toggle" onclick="toggleTheme()">🌓 主题</button>
+            <button class="theme-toggle" onclick="toggleTheme()">🌓 Konu</button>
           </div>
         </header>
 
         <div class="main-grid">
           <div class="config-section">
             <div class="card">
-              <div class="card-title">⚡ 快速预设</div>
+              <div class="card-title">⚡ Hızlı ön ayar</div>
               <div class="preset-list">
                 <div class="preset-item" onclick="loadPreset('minimal')">
                   <div class="icon">📦</div>
-                  <div>最小配置</div>
+                  <div>Minimum yapılandırma</div>
                 </div>
                 <div class="preset-item" onclick="loadPreset('dashboard')">
                   <div class="icon">📊</div>
-                  <div>后台系统</div>
+                  <div>Arka uç sistemi</div>
                 </div>
                 <div class="preset-item" onclick="loadPreset('landing')">
                   <div class="icon">🚀</div>
-                  <div>落地页</div>
+                  <div>açılış sayfası</div>
                 </div>
                 <div class="preset-item" onclick="loadPreset('ecommerce')">
                   <div class="icon">🛒</div>
-                  <div>电商网站</div>
+                  <div>E-ticaret sitesi</div>
                 </div>
               </div>
             </div>
 
             <div class="card" style="margin-top: 20px">
               <div class="tabs">
-                <div class="tab active" data-tab="colors">🎨 颜色</div>
-                <div class="tab" data-tab="typography">📝 字体</div>
-                <div class="tab" data-tab="spacing">📐 间距</div>
-                <div class="tab" data-tab="screens">📱 断点</div>
-                <div class="tab" data-tab="plugins">🔌 插件</div>
+                <div class="tab active" data-tab="colors">🎨 renk</div>
+                <div class="tab" data-tab="typography">📝 yazı tipi</div>
+                <div class="tab" data-tab="spacing">📐 aralık</div>
+                <div class="tab" data-tab="screens">📱 kırılma noktası</div>
+                <div class="tab" data-tab="plugins">🔌 eklenti</div>
               </div>
 
               <div class="tab-content active" id="colors-tab">
-                <div class="card-title">自定义颜色</div>
+                <div class="card-title">Özel renk</div>
                 <div class="color-list" id="colorList">
                   <div class="color-item">
-                    <input type="text" value="primary" placeholder="名称" />
-                    <input type="text" value="#06b6d4" placeholder="色值" />
+                    <input type="text" value="primary" placeholder="İsim" />
+                    <input type="text" value="#06b6d4" placeholder="renk değeri" />
                     <input
                       type="color"
                       value="#06b6d4"
@@ -748,8 +737,8 @@
                     <button onclick="removeColor(this)">×</button>
                   </div>
                   <div class="color-item">
-                    <input type="text" value="secondary" placeholder="名称" />
-                    <input type="text" value="#8b5cf6" placeholder="色值" />
+                    <input type="text" value="secondary" placeholder="İsim" />
+                    <input type="text" value="#8b5cf6" placeholder="renk değeri" />
                     <input
                       type="color"
                       value="#8b5cf6"
@@ -761,8 +750,8 @@
                     <button onclick="removeColor(this)">×</button>
                   </div>
                   <div class="color-item">
-                    <input type="text" value="accent" placeholder="名称" />
-                    <input type="text" value="#f59e0b" placeholder="色值" />
+                    <input type="text" value="accent" placeholder="İsim" />
+                    <input type="text" value="#f59e0b" placeholder="renk değeri" />
                     <input
                       type="color"
                       value="#f59e0b"
@@ -774,33 +763,37 @@
                     <button onclick="removeColor(this)">×</button>
                   </div>
                 </div>
-                <button class="add-btn" onclick="addColor()">+ 添加颜色</button>
+                <button class="add-btn" onclick="addColor()">+ renk ekle</button>
               </div>
 
               <div class="tab-content" id="typography-tab">
                 <div class="form-group">
-                  <label>字体族</label>
+                  <label>yazı tipi ailesi</label>
                   <div class="color-list" id="fontList">
                     <div class="color-item" style="grid-template-columns: 100px 1fr 40px">
-                      <input type="text" value="sans" placeholder="名称" />
+                      <input type="text" value="sans" placeholder="İsim" />
                       <input
                         type="text"
                         value="Inter, system-ui, sans-serif"
-                        placeholder="字体值"
+                        placeholder="yazı tipi değeri"
                       />
                       <button onclick="removeFont(this)">×</button>
                     </div>
                     <div class="color-item" style="grid-template-columns: 100px 1fr 40px">
-                      <input type="text" value="mono" placeholder="名称" />
-                      <input type="text" value="JetBrains Mono, monospace" placeholder="字体值" />
+                      <input type="text" value="mono" placeholder="İsim" />
+                      <input
+                        type="text"
+                        value="JetBrains Mono, monospace"
+                        placeholder="yazı tipi değeri"
+                      />
                       <button onclick="removeFont(this)">×</button>
                     </div>
                   </div>
-                  <button class="add-btn" onclick="addFont()">+ 添加字体族</button>
+                  <button class="add-btn" onclick="addFont()">+ Yazı tipi ailesi ekle</button>
                 </div>
 
                 <div class="form-group">
-                  <label>自定义字号</label>
+                  <label>Özel yazı tipi boyutu</label>
                   <div class="checkbox-group">
                     <label class="checkbox-item">
                       <input type="checkbox" checked="" onchange="generateConfig()" />
@@ -832,7 +825,7 @@
 
               <div class="tab-content" id="spacing-tab">
                 <div class="form-group">
-                  <label>基础间距单位 (rem)</label>
+                  <label>Temel aralık birimi (rem)</label>
                   <input
                     type="number"
                     id="spacingBase"
@@ -842,7 +835,7 @@
                   />
                 </div>
                 <div class="form-group">
-                  <label>自定义间距值</label>
+                  <label>Özel aralık değeri</label>
                   <div class="spacing-grid" id="spacingGrid">
                     <div class="spacing-item">
                       <label>0</label>
@@ -882,41 +875,41 @@
 
               <div class="tab-content" id="screens-tab">
                 <div class="form-group">
-                  <label>响应式断点</label>
+                  <label>Duyarlı kesme noktaları</label>
                   <div class="color-list" id="screenList">
                     <div class="color-item" style="grid-template-columns: 80px 1fr 40px">
-                      <input type="text" value="sm" placeholder="名称" />
-                      <input type="text" value="640px" placeholder="断点值" />
+                      <input type="text" value="sm" placeholder="İsim" />
+                      <input type="text" value="640px" placeholder="kesme noktası değeri" />
                       <button onclick="removeScreen(this)">×</button>
                     </div>
                     <div class="color-item" style="grid-template-columns: 80px 1fr 40px">
-                      <input type="text" value="md" placeholder="名称" />
-                      <input type="text" value="768px" placeholder="断点值" />
+                      <input type="text" value="md" placeholder="İsim" />
+                      <input type="text" value="768px" placeholder="kesme noktası değeri" />
                       <button onclick="removeScreen(this)">×</button>
                     </div>
                     <div class="color-item" style="grid-template-columns: 80px 1fr 40px">
-                      <input type="text" value="lg" placeholder="名称" />
-                      <input type="text" value="1024px" placeholder="断点值" />
+                      <input type="text" value="lg" placeholder="İsim" />
+                      <input type="text" value="1024px" placeholder="kesme noktası değeri" />
                       <button onclick="removeScreen(this)">×</button>
                     </div>
                     <div class="color-item" style="grid-template-columns: 80px 1fr 40px">
-                      <input type="text" value="xl" placeholder="名称" />
-                      <input type="text" value="1280px" placeholder="断点值" />
+                      <input type="text" value="xl" placeholder="İsim" />
+                      <input type="text" value="1280px" placeholder="kesme noktası değeri" />
                       <button onclick="removeScreen(this)">×</button>
                     </div>
                     <div class="color-item" style="grid-template-columns: 80px 1fr 40px">
-                      <input type="text" value="2xl" placeholder="名称" />
-                      <input type="text" value="1536px" placeholder="断点值" />
+                      <input type="text" value="2xl" placeholder="İsim" />
+                      <input type="text" value="1536px" placeholder="kesme noktası değeri" />
                       <button onclick="removeScreen(this)">×</button>
                     </div>
                   </div>
-                  <button class="add-btn" onclick="addScreen()">+ 添加断点</button>
+                  <button class="add-btn" onclick="addScreen()">+ Kesme noktası ekle</button>
                 </div>
               </div>
 
               <div class="tab-content" id="plugins-tab">
                 <div class="form-group">
-                  <label>官方插件</label>
+                  <label>Resmi eklenti</label>
                   <div class="checkbox-group">
                     <label class="checkbox-item">
                       <input type="checkbox" id="pluginForms" onchange="generateConfig()" />
@@ -942,7 +935,7 @@
                 </div>
 
                 <div class="form-group">
-                  <label>功能选项</label>
+                  <label>Özellik seçenekleri</label>
                   <div class="checkbox-group">
                     <label class="checkbox-item">
                       <input type="checkbox" id="darkMode" checked="" onchange="generateConfig()" />
@@ -972,9 +965,11 @@
               <div class="card-title">📄 tailwind.config.js</div>
               <pre id="configOutput"></pre>
               <div class="output-actions">
-                <button class="btn btn-primary" onclick="copyConfig()">📋 复制配置</button>
-                <button class="btn" onclick="downloadConfig()">💾 下载文件</button>
-                <button class="btn" onclick="resetConfig()">🔄 重置</button>
+                <button class="btn btn-primary" onclick="copyConfig()">
+                  📋 Yapılandırmayı kopyala
+                </button>
+                <button class="btn" onclick="downloadConfig()">💾 Dosyayı indir</button>
+                <button class="btn" onclick="resetConfig()">🔄 Sıfırla</button>
               </div>
             </div>
           </div>

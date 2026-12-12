@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Webhook测试器 - WebUtils</title>
+    <title>Webhooktestçi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="发送HTTP请求测试Webhook" />
-    <meta name="keywords" content="webhook http 测试 请求 api" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="gönderHTTPTest talep edinWebhook" />
+    <meta name="keywords" content="webhook http test isteği api" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/webhook-tester" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/webhook-tester" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Webhook测试器 - WebUtils" />
-    <meta property="og:description" content="发送HTTP请求测试Webhook" />
+    <meta property="og:title" content="Webhooktestçi - Veridostu Araçlar" />
+    <meta property="og:description" content="gönderHTTPTest talep edinWebhook" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/webhook-tester" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/webhook-tester" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Webhook测试器 - WebUtils" />
-    <meta name="twitter:description" content="发送HTTP请求测试Webhook" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Webhooktestçi - Veridostu Araçlar" />
+    <meta name="twitter:description" content="gönderHTTPTest talep edinWebhook" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Webhook测试器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/webhook-tester"
+            "name": "Webhooktestçi",
+            "item": "https://tools.veridostu.com/tools/dev/webhook-tester"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Webhook测试器 - WebUtils",
+        "name": "Webhooktestçi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -704,14 +704,16 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Webhook测试器</h1>
+    <h1 class="tool-page-heading">Webhooktestçi</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="section">
           <div class="section-header">
-            <span>📤 请求配置</span>
+            <span>📤 Yapılandırma isteği</span>
             <div class="presets">
               <button class="preset-btn" onclick="loadPreset('json')">JSON</button>
               <button class="preset-btn" onclick="loadPreset('form')">Form</button>
@@ -721,7 +723,7 @@
           <div class="section-content">
             <div class="form-row">
               <div class="form-group" style="flex: 0 0 auto">
-                <label>请求方法</label>
+                <label>Talep yöntemi</label>
                 <div class="method-select">
                   <button class="method-btn method-get active" onclick="setMethod('GET')">
                     GET
@@ -743,42 +745,42 @@
             </div>
 
             <div class="form-group" style="margin-bottom: 1rem">
-              <label>请求头</label>
+              <label>İstek başlığı</label>
               <div class="headers-list" id="headersList">
                 <div class="header-row">
-                  <input type="text" placeholder="Header名称" value="Content-Type" />
-                  <input type="text" placeholder="Header值" value="application/json" />
+                  <input type="text" placeholder="Headerİsim" value="Content-Type" />
+                  <input type="text" placeholder="Headerdeğer" value="application/json" />
                   <button class="remove-btn" onclick="removeHeader(this)">✕</button>
                 </div>
               </div>
-              <button class="add-btn" onclick="addHeader()">+ 添加Header</button>
+              <button class="add-btn" onclick="addHeader()">+ EkleHeader</button>
             </div>
 
             <div class="form-group" id="bodyGroup">
-              <label>请求体 (Body)</label>
+              <label>Talep gövdesi (Body)</label>
               <textarea id="bodyInput" placeholder='{"key": "value"}'></textarea>
             </div>
 
             <div style="display: flex; gap: 1rem; margin-top: 1rem">
               <button class="btn" id="sendBtn" onclick="sendRequest()">
-                <span id="sendText">发送请求</span>
+                <span id="sendText">İstek gönder</span>
                 <span id="sendLoading" class="loading" style="display: none"></span>
               </button>
-              <button class="btn btn-secondary" onclick="clearAll()">清空</button>
+              <button class="btn btn-secondary" onclick="clearAll()">Temizle</button>
             </div>
           </div>
         </div>
 
         <div class="section" id="responseSection" style="display: none">
           <div class="section-header">
-            <span>📥 响应结果</span>
+            <span>📥 yanıt sonucu</span>
           </div>
           <div class="section-content">
             <div class="response-status">
               <span class="status-badge" id="statusBadge">200 OK</span>
               <div class="response-meta">
-                <span id="responseTime">响应时间: 0ms</span>
-                <span id="responseSize">大小: 0 B</span>
+                <span id="responseTime">tepki süresi: 0ms</span>
+                <span id="responseSize">boyut: 0 B</span>
               </div>
             </div>
 
@@ -802,12 +804,12 @@
 
         <div class="section">
           <div class="section-header">
-            <span>📋 历史记录</span>
-            <button class="add-btn" onclick="clearHistory()">清空历史</button>
+            <span>📋 Tarih</span>
+            <button class="add-btn" onclick="clearHistory()">Geçmişi temizle</button>
           </div>
           <div class="history-list" id="historyList">
             <div style="padding: 1rem; text-align: center; color: var(--color-text-secondary)">
-              暂无历史记录
+              Henüz geçmiş yok
             </div>
           </div>
         </div>

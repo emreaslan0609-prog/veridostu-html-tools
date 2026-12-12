@@ -1,37 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>个税计算器 2025 - WebUtils</title>
+    <title>Kişisel vergi hesaplayıcı 2025 | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="2025 个人所得税计算器，支持专项附加扣除" />
-    <meta name="keywords" content="个税 个人所得税 工资 年终奖 专项扣除 2025 税率表" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="2025 Özel ek kesintileri destekleyen kişisel gelir vergisi hesaplayıcısı"
+    />
+    <meta
+      name="keywords"
+      content="Kişisel vergi Kişisel gelir vergisi Maaş Yıl sonu ikramiyesi Özel kesinti 2025 vergi oranı tablosu"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/income-tax-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/income-tax-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="个税计算器 2025 - WebUtils" />
-    <meta property="og:description" content="2025 个人所得税计算器，支持专项附加扣除" />
+    <meta property="og:title" content="Kişisel vergi hesaplayıcı 2025 - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="2025 Özel ek kesintileri destekleyen kişisel gelir vergisi hesaplayıcısı"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/life/income-tax-calculator"
+      content="https://tools.veridostu.com/tools/life/income-tax-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="个税计算器 2025 - WebUtils" />
-    <meta name="twitter:description" content="2025 个人所得税计算器，支持专项附加扣除" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kişisel vergi hesaplayıcı 2025 - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="2025 Özel ek kesintileri destekleyen kişisel gelir vergisi hesaplayıcısı"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "个税计算器 2025",
-            "item": "https://tools.realtime-ai.chat/tools/life/income-tax-calculator"
+            "name": "Kişisel vergi hesaplayıcı 2025",
+            "item": "https://tools.veridostu.com/tools/life/income-tax-calculator"
           }
         ]
       }
@@ -72,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "个税计算器 2025 - WebUtils",
+        "name": "Kişisel vergi hesaplayıcı 2025 - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -686,21 +698,29 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">个税计算器 2025</h1>
+    <h1 class="tool-page-heading">Kişisel vergi hesaplayıcı 2025</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
-          <div class="card-title">📋 收入信息</div>
+          <div class="card-title">📋 gelir bilgisi</div>
 
           <div class="tabs">
-            <button class="tab active" onclick="setCalcType('salary')" aria-label="工资薪金">
-              工资薪金
+            <button
+              class="tab active"
+              onclick="setCalcType('salary')"
+              aria-label="Ücretler ve maaşlar"
+            >
+              Ücretler ve maaşlar
             </button>
-            <button class="tab" onclick="setCalcType('bonus')" aria-label="年终奖">年终奖</button>
-            <button class="tab" onclick="setCalcType('annual')" aria-label="年度汇算">
-              年度汇算
+            <button class="tab" onclick="setCalcType('bonus')" aria-label="Yıl sonu ikramiyesi">
+              Yıl sonu ikramiyesi
+            </button>
+            <button class="tab" onclick="setCalcType('annual')" aria-label="Yıllık hesaplar">
+              Yıllık hesaplar
             </button>
           </div>
 
@@ -708,134 +728,136 @@
           <div id="salaryPanel">
             <div class="form-grid">
               <div class="form-group">
-                <label>税前月薪</label>
+                <label>Vergi öncesi aylık maaş</label>
                 <div class="input-wrapper">
                   <input
                     type="number"
                     id="monthlySalary"
                     value="15000"
                     min="0"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="input-suffix">元</span>
+                  <span class="input-suffix">yuan</span>
                 </div>
               </div>
               <div class="form-group">
-                <label>五险一金（个人部分）</label>
+                <label>Beş sigorta ve bir konut fonu (kişisel kısım))</label>
                 <div class="input-wrapper">
                   <input
                     type="number"
                     id="socialInsurance"
                     value="2000"
                     min="0"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="input-suffix">元/月</span>
+                  <span class="input-suffix">yuan/ay</span>
                 </div>
               </div>
             </div>
 
             <div class="form-group full-width">
-              <label>专项附加扣除（点击选择，可自定义金额）</label>
+              <label>
+                Özel ek kesintiler (seçmek için tıklayın, tutarı özelleştirebilirsiniz))
+              </label>
               <div class="deduction-grid">
                 <div class="deduction-item" data-key="children" onclick="toggleDeduction(this)">
-                  <div class="name">👶 子女教育</div>
+                  <div class="name">👶 Çocuk eğitimi</div>
                   <div class="amount">
                     <input
                       type="number"
                       value="2000"
                       min="0"
                       onclick="event.stopPropagation()"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
-                    元/月
+                    yuan/ay
                   </div>
                 </div>
                 <div class="deduction-item" data-key="continuing" onclick="toggleDeduction(this)">
-                  <div class="name">📚 继续教育</div>
+                  <div class="name">📚 sürekli eğitim</div>
                   <div class="amount">
                     <input
                       type="number"
                       value="400"
                       min="0"
                       onclick="event.stopPropagation()"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
-                    元/月
+                    yuan/ay
                   </div>
                 </div>
                 <div class="deduction-item" data-key="medical" onclick="toggleDeduction(this)">
-                  <div class="name">🏥 大病医疗</div>
+                  <div class="name">🏥 Ciddi hastalık için tıbbi tedavi</div>
                   <div class="amount">
                     <input
                       type="number"
                       value="0"
                       min="0"
                       onclick="event.stopPropagation()"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
-                    元/月
+                    yuan/ay
                   </div>
                 </div>
                 <div class="deduction-item" data-key="housing" onclick="toggleDeduction(this)">
-                  <div class="name">🏠 住房贷款</div>
+                  <div class="name">🏠 ev kredisi</div>
                   <div class="amount">
                     <input
                       type="number"
                       value="1000"
                       min="0"
                       onclick="event.stopPropagation()"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
-                    元/月
+                    yuan/ay
                   </div>
                 </div>
                 <div class="deduction-item" data-key="rent" onclick="toggleDeduction(this)">
-                  <div class="name">🏢 住房租金</div>
+                  <div class="name">🏢 konut kirası</div>
                   <div class="amount">
                     <input
                       type="number"
                       value="1500"
                       min="0"
                       onclick="event.stopPropagation()"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
-                    元/月
+                    yuan/ay
                   </div>
                 </div>
                 <div class="deduction-item" data-key="elderly" onclick="toggleDeduction(this)">
-                  <div class="name">👴 赡养老人</div>
+                  <div class="name">👴 Yaşlılara destek olun</div>
                   <div class="amount">
                     <input
                       type="number"
                       value="3000"
                       min="0"
                       onclick="event.stopPropagation()"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
-                    元/月
+                    yuan/ay
                   </div>
                 </div>
                 <div class="deduction-item" data-key="baby" onclick="toggleDeduction(this)">
-                  <div class="name">👼 3岁以下婴幼儿</div>
+                  <div class="name">👼 3Yaşın altındaki bebekler ve küçük çocuklar</div>
                   <div class="amount">
                     <input
                       type="number"
                       value="2000"
                       min="0"
                       onclick="event.stopPropagation()"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
-                    元/月
+                    yuan/ay
                   </div>
                 </div>
               </div>
@@ -846,23 +868,25 @@
           <div id="bonusPanel" style="display: none">
             <div class="form-grid">
               <div class="form-group">
-                <label>年终奖金额</label>
+                <label>Yıl sonu ikramiye tutarı</label>
                 <div class="input-wrapper">
                   <input
                     type="number"
                     id="bonusAmount"
                     value="50000"
                     min="0"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="input-suffix">元</span>
+                  <span class="input-suffix">yuan</span>
                 </div>
               </div>
             </div>
             <div class="info-box">
-              <strong>📢 政策说明：</strong>
-              根据最新规定，在2027年12月31日前，年终奖可以选择单独计税或并入综合所得计税，本工具计算单独计税方式。
+              <strong>📢 Politika Beyanı:</strong>
+              Son düzenlemelere göre,2027yıl12ay31Şu anda yıl sonu ikramiyeleri ayrı olarak
+              vergilendirilebiliyor veya kapsamlı gelir vergisine dahil edilebiliyor. Bu araç ayrı
+              vergilendirme yöntemini hesaplar..
             </div>
           </div>
 
@@ -870,71 +894,75 @@
           <div id="annualPanel" style="display: none">
             <div class="form-grid">
               <div class="form-group">
-                <label>年度工资薪金总额</label>
+                <label>Toplam yıllık ücret ve maaşlar</label>
                 <div class="input-wrapper">
                   <input
                     type="number"
                     id="annualSalary"
                     value="180000"
                     min="0"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="input-suffix">元</span>
+                  <span class="input-suffix">yuan</span>
                 </div>
               </div>
               <div class="form-group">
-                <label>年度五险一金总额</label>
+                <label>Yıllık toplam beş sigorta ve bir konut fonu</label>
                 <div class="input-wrapper">
                   <input
                     type="number"
                     id="annualInsurance"
                     value="24000"
                     min="0"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="input-suffix">元</span>
+                  <span class="input-suffix">yuan</span>
                 </div>
               </div>
               <div class="form-group">
-                <label>年度专项附加扣除</label>
+                <label>Yıllık özel ek kesintiler</label>
                 <div class="input-wrapper">
                   <input
                     type="number"
                     id="annualDeduction"
                     value="24000"
                     min="0"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="input-suffix">元</span>
+                  <span class="input-suffix">yuan</span>
                 </div>
               </div>
               <div class="form-group">
-                <label>已预缴税额</label>
+                <label>Peşin ödenen vergi</label>
                 <div class="input-wrapper">
                   <input
                     type="number"
                     id="prepaidTax"
                     value="5000"
                     min="0"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="input-suffix">元</span>
+                  <span class="input-suffix">yuan</span>
                 </div>
               </div>
             </div>
           </div>
 
-          <button class="btn-calculate" onclick="calculate()" aria-label="🧮 计算个税">
-            🧮 计算个税
+          <button
+            class="btn-calculate"
+            onclick="calculate()"
+            aria-label="🧮 Kişisel vergiyi hesapla"
+          >
+            🧮 Kişisel vergiyi hesapla
           </button>
         </div>
 
         <div class="card" id="resultCard" style="display: none">
-          <div class="card-title">📊 计算结果</div>
+          <div class="card-title">📊 Hesaplama sonucu</div>
 
           <div class="result-hero" id="resultHero"></div>
 
@@ -943,41 +971,43 @@
           <div class="tax-breakdown" id="taxBreakdown"></div>
 
           <div class="tax-rate-table">
-            <div class="title">📋 2025年个人所得税税率表（综合所得）</div>
+            <div class="title">
+              📋 2025Yıllık kişisel gelir vergisi oranı tablosu (kapsamlı gelir)
+            </div>
             <div class="rate-row" data-level="1">
-              <span>不超过36,000元</span>
+              <span>en fazla36,000yuan</span>
               <span>3%</span>
-              <span>速算扣除数: 0</span>
+              <span>hızlı hesaplama kesintileri: 0</span>
             </div>
             <div class="rate-row" data-level="2">
-              <span>36,000-144,000元</span>
+              <span>36,000-144,000yuan</span>
               <span>10%</span>
-              <span>速算扣除数: 2,520</span>
+              <span>hızlı hesaplama kesintileri: 2,520</span>
             </div>
             <div class="rate-row" data-level="3">
-              <span>144,000-300,000元</span>
+              <span>144,000-300,000yuan</span>
               <span>20%</span>
-              <span>速算扣除数: 16,920</span>
+              <span>hızlı hesaplama kesintileri: 16,920</span>
             </div>
             <div class="rate-row" data-level="4">
-              <span>300,000-420,000元</span>
+              <span>300,000-420,000yuan</span>
               <span>25%</span>
-              <span>速算扣除数: 31,920</span>
+              <span>hızlı hesaplama kesintileri: 31,920</span>
             </div>
             <div class="rate-row" data-level="5">
-              <span>420,000-660,000元</span>
+              <span>420,000-660,000yuan</span>
               <span>30%</span>
-              <span>速算扣除数: 52,920</span>
+              <span>hızlı hesaplama kesintileri: 52,920</span>
             </div>
             <div class="rate-row" data-level="6">
-              <span>660,000-960,000元</span>
+              <span>660,000-960,000yuan</span>
               <span>35%</span>
-              <span>速算扣除数: 85,920</span>
+              <span>hızlı hesaplama kesintileri: 85,920</span>
             </div>
             <div class="rate-row" data-level="7">
-              <span>超过960,000元</span>
+              <span>aşmak960,000yuan</span>
               <span>45%</span>
-              <span>速算扣除数: 181,920</span>
+              <span>hızlı hesaplama kesintileri: 181,920</span>
             </div>
           </div>
         </div>

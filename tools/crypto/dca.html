@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>定投收益计算器 - WebUtils</title>
+    <title>Sabit yatırım geliri hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算定投策略收益" />
-    <meta name="keywords" content="定投 DCA 平均成本 投资" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Sabit yatırım stratejisi getirilerini hesaplayın" />
+    <meta name="keywords" content="sabit yatırım DCA ortalama maliyetli yatırım" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/crypto/dca" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/crypto/dca" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="定投收益计算器 - WebUtils" />
-    <meta property="og:description" content="计算定投策略收益" />
+    <meta property="og:title" content="Sabit yatırım geliri hesaplayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Sabit yatırım stratejisi getirilerini hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/crypto/dca" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/crypto/dca" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="定投收益计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算定投策略收益" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Sabit yatırım geliri hesaplayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Sabit yatırım stratejisi getirilerini hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "加密货币",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/"
+            "name": "Kripto para",
+            "item": "https://tools.veridostu.com/tools/crypto/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "定投收益计算器",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/dca"
+            "name": "Sabit yatırım geliri hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/crypto/dca"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "定投收益计算器 - WebUtils",
+        "name": "Sabit yatırım geliri hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -512,147 +512,149 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📈 定投收益计算器</h1>
-        <p class="subtitle">模拟DCA定投策略的收益表现</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Sabit yatırım geliri hesaplayıcısı</h1>
+        <p class="subtitle">SimülasyonDCASabit yatırım stratejisinin getiri performansı</p>
 
         <div class="card">
-          <div class="card-title">💰 定投设置</div>
+          <div class="card-title">💰 Sabit yatırım ayarları</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input---------usdt-">每期投入金额 (USDT)</label>
+              <label for="input---------usdt-">Dönem başına yatırılan tutar (USDT)</label>
               <input
                 type="number"
                 id="investAmount"
                 value="100"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>定投频率</label>
+              <label>Sabit yatırım sıklığı</label>
               <select id="frequency">
-                <option value="daily">每日</option>
-                <option value="weekly" selected="">每周</option>
-                <option value="biweekly">每两周</option>
-                <option value="monthly">每月</option>
+                <option value="daily">günlük</option>
+                <option value="weekly" selected="">haftalık</option>
+                <option value="biweekly">iki haftada bir</option>
+                <option value="monthly">aylık</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="input-----">定投期数</label>
+              <label for="input-----">Sabit yatırım dönemi sayısı</label>
               <input
                 type="number"
                 id="periods"
                 value="52"
                 min="1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">手续费率 (%)</label>
+              <label for="input---------">İşleme ücreti (%)</label>
               <input
                 type="number"
                 id="feeRate"
                 value="0.1"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📊 价格信息</div>
+          <div class="card-title">📊 fiyat bilgisi</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-------usdt-">起始价格 (USDT)</label>
+              <label for="input-------usdt-">başlangıç fiyatı (USDT)</label>
               <input
                 type="number"
                 id="startPrice"
                 value="30000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------usdt-">当前/结束价格 (USDT)</label>
+              <label for="input----------usdt-">akım/son fiyat (USDT)</label>
               <input
                 type="number"
                 id="endPrice"
                 value="40000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>价格波动模式</label>
+              <label>fiyat dalgalanma modeli</label>
               <select id="priceMode">
-                <option value="linear">线性增长</option>
-                <option value="random" selected="">随机波动</option>
-                <option value="volatile">高波动</option>
+                <option value="linear">doğrusal büyüme</option>
+                <option value="random" selected="">rastgele dalgalanmalar</option>
+                <option value="volatile">Yüksek oynaklık</option>
               </select>
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算收益">
-            计算收益
+          <button class="btn btn-primary" onclick="calculate()" aria-label="Getiriyi hesapla">
+            Getiriyi hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">持仓市值</div>
+            <div class="highlight-label">Pozisyon piyasa değeri</div>
             <div class="highlight-value" id="currentValue"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📋 定投结果</div>
+            <div class="card-title">📋 Sabit yatırım sonuçları</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">总投入</div>
+                <div class="result-label">toplam yatırım</div>
                 <div class="result-value" id="totalInvested"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">总手续费</div>
+                <div class="result-label">toplam işlem ücreti</div>
                 <div class="result-value" id="totalFees"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">持仓数量</div>
+                <div class="result-label">Pozisyon miktarı</div>
                 <div class="result-value" id="totalCoins"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">平均成本</div>
+                <div class="result-label">ortalama maliyet</div>
                 <div class="result-value" id="avgCost"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">盈亏金额</div>
+                <div class="result-label">Kâr ve zarar tutarı</div>
                 <div class="result-value" id="profitLoss"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">收益率</div>
+                <div class="result-label">Verim</div>
                 <div class="result-value" id="returnRate"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">📈 对比分析</div>
+            <div class="card-title">📈 Karşılaştırmalı analiz</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">一次性买入收益</div>
+                <div class="result-label">Bir kerelik satın alma geliri</div>
                 <div class="result-value" id="lumpSumReturn"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">定投 vs 一次性</div>
+                <div class="result-label">sabit yatırım vs Tek kullanımlık</div>
                 <div class="result-value" id="dcaVsLump"></div>
               </div>
             </div>

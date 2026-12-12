@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>PDF 压缩工具 - WebUtils</title>
+    <title>PDF Sıkıştırma aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="在线 PDF 压缩工具，纯前端处理，文件不上传服务器" />
-    <meta name="keywords" content="pdf 压缩 优化 减小 文件大小" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="çevrimiçi PDF Sıkıştırma aracı, saf ön uç işleme, dosyalar sunucuya yüklenmez"
+    />
+    <meta name="keywords" content="pdf Sıkıştırma Optimizasyonu Dosya boyutunu küçültün" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/pdf-compress" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/pdf-compress" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="PDF 压缩工具 - WebUtils" />
-    <meta property="og:description" content="在线 PDF 压缩工具，纯前端处理，文件不上传服务器" />
+    <meta property="og:title" content="PDF Sıkıştırma aracı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="çevrimiçi PDF Sıkıştırma aracı, saf ön uç işleme, dosyalar sunucuya yüklenmez"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/pdf-compress" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/pdf-compress" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="PDF 压缩工具 - WebUtils" />
-    <meta name="twitter:description" content="在线 PDF 压缩工具，纯前端处理，文件不上传服务器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="PDF Sıkıştırma aracı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="çevrimiçi PDF Sıkıştırma aracı, saf ön uç işleme, dosyalar sunucuya yüklenmez"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "PDF 压缩工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/pdf-compress"
+            "name": "PDF Sıkıştırma aracı",
+            "item": "https://tools.veridostu.com/tools/media/pdf-compress"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "PDF 压缩工具 - WebUtils",
+        "name": "PDF Sıkıştırma aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -789,20 +798,22 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>📄 PDF 压缩工具</h1>
-          <p>纯前端处理，文件不上传服务器，保护您的隐私</p>
+          <h1>PDF Sıkıştırma aracı</h1>
+          <p>Saf ön uç işleme, dosyalar sunucuya yüklenmez, gizliliğinizi korur</p>
         </div>
 
         <div class="main-card">
           <div class="upload-zone" id="uploadZone">
             <div class="icon">📁</div>
-            <h3>点击或拖拽上传 PDF 文件</h3>
-            <p>支持的格式: PDF (最大 50MB)</p>
+            <h3>Yüklemek için tıklayın veya sürükleyin PDF Dosya</h3>
+            <p>Desteklenen formatlar: PDF (maksimum 50MB)</p>
             <input type="file" id="fileInput" accept=".pdf,application/pdf" />
           </div>
 
@@ -817,17 +828,17 @@
                   <span id="pageCount">-</span>
                 </div>
               </div>
-              <button class="remove-file" id="removeFile" title="移除文件">×</button>
+              <button class="remove-file" id="removeFile" title="Dosyaları kaldır">×</button>
             </div>
 
             <div class="compression-options">
-              <h4>选择压缩级别</h4>
+              <h4>Sıkıştırma düzeyini seçin</h4>
               <div class="option-cards">
                 <div class="option-card" data-level="high" onclick="selectLevel('high')">
                   <div class="level-icon">🏆</div>
-                  <div class="level-name">高质量</div>
-                  <div class="level-desc">适合打印</div>
-                  <div class="level-ratio">约 10-20% 压缩</div>
+                  <div class="level-name">yüksek kalite</div>
+                  <div class="level-desc">Baskıya uygun</div>
+                  <div class="level-ratio">yaklaşık. 10-20% Sıkıştırma</div>
                 </div>
                 <div
                   class="option-card selected"
@@ -835,76 +846,77 @@
                   onclick="selectLevel('medium')"
                 >
                   <div class="level-icon">⚖️</div>
-                  <div class="level-name">平衡</div>
-                  <div class="level-desc">推荐选择</div>
-                  <div class="level-ratio">约 30-50% 压缩</div>
+                  <div class="level-name">denge</div>
+                  <div class="level-desc">Önerilen seçim</div>
+                  <div class="level-ratio">yaklaşık. 30-50% Sıkıştırma</div>
                 </div>
                 <div class="option-card" data-level="low" onclick="selectLevel('low')">
                   <div class="level-icon">📧</div>
-                  <div class="level-name">最小体积</div>
-                  <div class="level-desc">适合邮件</div>
-                  <div class="level-ratio">约 50-70% 压缩</div>
+                  <div class="level-name">Minimum hacim</div>
+                  <div class="level-desc">posta için uygun</div>
+                  <div class="level-ratio">yaklaşık. 50-70% Sıkıştırma</div>
                 </div>
               </div>
             </div>
 
             <button class="compress-btn" id="compressBtn" onclick="compressPDF()">
               <span>🚀</span>
-              <span>开始压缩</span>
+              <span>Sıkıştırmayı başlat</span>
             </button>
 
             <div class="progress-section" id="progressSection">
               <div class="progress-bar">
                 <div class="progress-fill" id="progressFill"></div>
               </div>
-              <div class="progress-text" id="progressText">正在处理...</div>
+              <div class="progress-text" id="progressText">İşleme...</div>
             </div>
             <div class="note-box" id="errorBox" style="display: none">
-              <h4>⚠️ 处理失败</h4>
+              <h4>⚠️ İşleme başarısız oldu</h4>
               <p id="errorMessage"></p>
             </div>
 
             <div class="result-section" id="resultSection">
               <div class="result-header">
                 <div class="result-icon">✅</div>
-                <div class="result-title">压缩完成！</div>
+                <div class="result-title">Sıkıştırma tamamlandı!</div>
               </div>
               <div class="result-stats">
                 <div class="stat-item">
                   <div class="stat-value" id="originalSize">-</div>
-                  <div class="stat-label">原始大小</div>
+                  <div class="stat-label">orijinal boyut</div>
                 </div>
                 <div class="stat-item">
                   <div class="stat-value" id="compressedSize">-</div>
-                  <div class="stat-label">压缩后</div>
+                  <div class="stat-label">Sıkıştırmadan sonra</div>
                 </div>
                 <div class="stat-item highlight">
                   <div class="stat-value" id="savedPercent">-</div>
-                  <div class="stat-label">节省空间</div>
+                  <div class="stat-label">yerden tasarruf edin</div>
                 </div>
               </div>
               <button class="download-btn" id="downloadBtn" onclick="downloadCompressed()">
                 <span>⬇️</span>
-                <span>下载压缩后的 PDF</span>
+                <span>Sıkıştırılmış indir PDF</span>
               </button>
             </div>
           </div>
 
           <div class="note-box">
-            <h4>⚠️ 技术说明</h4>
+            <h4>⚠️ Teknik açıklama</h4>
             <p>
-              由于浏览器安全限制，纯前端 PDF
-              压缩效果有限。此工具通过移除元数据、优化结构来减小文件体积。
-              如需更强压缩效果，建议使用专业桌面软件如 Adobe Acrobat 或在线服务。
+              Tarayıcı güvenlik kısıtlamaları nedeniyle saf ön uç PDF Sıkıştırma etkisi sınırlıdır.
+              Bu araç, meta verileri kaldırarak ve yapıyı optimize ederek dosya boyutunu azaltır.
+              Daha güçlü bir sıkıştırma efektine ihtiyacınız varsa, aşağıdaki gibi profesyonel
+              masaüstü yazılımlarını kullanmanız önerilir. Adobe Acrobat veya çevrimiçi hizmetler.
             </p>
           </div>
 
           <div class="privacy-note">
             <div class="icon">🔒</div>
             <div class="text">
-              <strong>隐私保护：</strong>
-              所有文件处理均在您的浏览器本地完成，
-              文件不会上传到任何服务器。关闭页面后，所有数据将被清除。
+              <strong>Gizlilik koruması:</strong>
+              Tüm dosya işlemleri tarayıcınızda yerel olarak yapılır, Dosya herhangi bir sunucuya
+              yüklenmeyecektir. Sayfayı kapattıktan sonra tüm veriler temizlenecek.
             </div>
           </div>
         </div>

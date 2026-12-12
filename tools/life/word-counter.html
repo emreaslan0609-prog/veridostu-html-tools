@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>字数统计工具 - WebUtils</title>
+    <title>kelime sayma aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="统计文本字数、字符数、行数，分析字符频率" />
-    <meta name="keywords" content="字数 统计 字符 单词 行数 频率 阅读时间" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Metindeki kelimelerin, karakterlerin ve satırların sayısını sayın ve karakter sıklığını analiz edin"
+    />
+    <meta
+      name="keywords"
+      content="Kelime Sayısı İstatistik Karakterler Kelime Satır Frekansı Okuma Süresi"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/word-counter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/word-counter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="字数统计工具 - WebUtils" />
-    <meta property="og:description" content="统计文本字数、字符数、行数，分析字符频率" />
+    <meta property="og:title" content="kelime sayma aracı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Metindeki kelimelerin, karakterlerin ve satırların sayısını sayın ve karakter sıklığını analiz edin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/word-counter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/word-counter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="字数统计工具 - WebUtils" />
-    <meta name="twitter:description" content="统计文本字数、字符数、行数，分析字符频率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="kelime sayma aracı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Metindeki kelimelerin, karakterlerin ve satırların sayısını sayın ve karakter sıklığını analiz edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "字数统计工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/word-counter"
+            "name": "kelime sayma aracı",
+            "item": "https://tools.veridostu.com/tools/life/word-counter"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "字数统计工具 - WebUtils",
+        "name": "kelime sayma aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -621,30 +633,34 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📝 字数统计工具</h1>
-        <p class="subtitle">统计字数、字符数、词数、句子数，分析文本</p>
+        <h1>kelime sayma aracı</h1>
+        <p class="subtitle">
+          Kelime, karakter, kelime ve cümle sayısını sayın ve metni analiz edin
+        </p>
 
         <div class="card">
           <div class="stats-grid">
             <div class="stat-item">
               <div class="stat-value" id="charCount">0</div>
-              <div class="stat-label">字符数</div>
+              <div class="stat-label">Karakter sayısı</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="charNoSpace">0</div>
-              <div class="stat-label">字符(不含空格)</div>
+              <div class="stat-label">karakter(Boşluk yok)</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="wordCount">0</div>
-              <div class="stat-label">词数</div>
+              <div class="stat-label">Kelime sayısı</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="lineCount">0</div>
-              <div class="stat-label">行数</div>
+              <div class="stat-label">Satır sayısı</div>
             </div>
           </div>
 
@@ -652,137 +668,156 @@
             <textarea
               class="text-input"
               id="textInput"
-              placeholder="在这里输入或粘贴文本..."
+              placeholder="Metni buraya girin veya yapıştırın..."
               oninput="analyzeText()"
             ></textarea>
           </div>
 
           <div class="toolbar">
-            <button class="tool-btn" onclick="clearText()">🗑️ 清空</button>
-            <button class="tool-btn" onclick="copyText()">📋 复制</button>
-            <button class="tool-btn" onclick="pasteText()">📥 粘贴</button>
-            <button class="tool-btn" onclick="removeSpaces()">🔧 去除空格</button>
-            <button class="tool-btn" onclick="removeLineBreaks()">📄 去除换行</button>
-            <button class="tool-btn" onclick="toUpperCase()">🔠 转大写</button>
-            <button class="tool-btn" onclick="toLowerCase()">🔡 转小写</button>
+            <button class="tool-btn" onclick="clearText()">🗑️ Temizle</button>
+            <button class="tool-btn" onclick="copyText()">📋 Kopyala</button>
+            <button class="tool-btn" onclick="pasteText()">📥 Yapıştır</button>
+            <button class="tool-btn" onclick="removeSpaces()">🔧 Boşlukları kaldır</button>
+            <button class="tool-btn" onclick="removeLineBreaks()">📄 Satır sonlarını kaldır</button>
+            <button class="tool-btn" onclick="toUpperCase()">🔠 Büyük harfe dönüştür</button>
+            <button class="tool-btn" onclick="toLowerCase()">🔡 Küçük harfe dönüştür</button>
           </div>
 
           <div class="read-time">
             <div class="read-time-item">
               <div class="read-time-value" id="readTimeNormal">0</div>
-              <div class="read-time-label">阅读时间(分钟)</div>
+              <div class="read-time-label">okuma zamanı(dakika)</div>
             </div>
             <div class="read-time-item">
               <div class="read-time-value" id="readTimeFast">0</div>
-              <div class="read-time-label">快速阅读(分钟)</div>
+              <div class="read-time-label">hızlı okuma(dakika)</div>
             </div>
             <div class="read-time-item">
               <div class="read-time-value" id="speakTime">0</div>
-              <div class="read-time-label">朗读时间(分钟)</div>
+              <div class="read-time-label">Okuma zamanı(dakika)</div>
             </div>
           </div>
         </div>
 
         <div class="card detail-section">
-          <div class="section-title">📊 详细统计</div>
+          <div class="section-title">📊 Ayrıntılı istatistikler</div>
           <div class="detail-grid">
             <div class="detail-item">
-              <span class="detail-label">中文字符</span>
+              <span class="detail-label">Çince karakterler</span>
               <span class="detail-value" id="chineseCount">0</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">英文字母</span>
+              <span class="detail-label">İngilizce harfler</span>
               <span class="detail-value" id="englishCount">0</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">数字</span>
+              <span class="detail-label">sayılar</span>
               <span class="detail-value" id="numberCount">0</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">标点符号</span>
+              <span class="detail-label">Noktalama işaretleri</span>
               <span class="detail-value" id="punctuationCount">0</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">空格</span>
+              <span class="detail-label">uzay</span>
               <span class="detail-value" id="spaceCount">0</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">换行符</span>
+              <span class="detail-label">yeni satır karakteri</span>
               <span class="detail-value" id="newlineCount">0</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">句子数</span>
+              <span class="detail-label">Cümle sayısı</span>
               <span class="detail-value" id="sentenceCount">0</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">段落数</span>
+              <span class="detail-label">Paragraf sayısı</span>
               <span class="detail-value" id="paragraphCount">0</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">英文单词</span>
+              <span class="detail-label">İngilizce kelimeler</span>
               <span class="detail-value" id="englishWordCount">0</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">平均词长</span>
+              <span class="detail-label">ortalama kelime uzunluğu</span>
               <span class="detail-value" id="avgWordLength">0</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">最长行</span>
-              <span class="detail-value" id="longestLine">0 字符</span>
+              <span class="detail-label">en uzun hat</span>
+              <span class="detail-value" id="longestLine">0 karakter</span>
             </div>
             <div class="detail-item">
-              <span class="detail-label">字节大小</span>
+              <span class="detail-label">Bayt boyutu</span>
               <span class="detail-value" id="byteSize">0 B</span>
             </div>
           </div>
         </div>
 
         <div class="card frequency-section">
-          <div class="section-title">🔤 字符频率</div>
+          <div class="section-title">🔤 karakter frekansı</div>
           <div class="frequency-tabs">
-            <button class="freq-tab active" onclick="showFrequency('all')">全部</button>
-            <button class="freq-tab" onclick="showFrequency('chinese')">中文</button>
-            <button class="freq-tab" onclick="showFrequency('english')">英文</button>
-            <button class="freq-tab" onclick="showFrequency('number')">数字</button>
+            <button class="freq-tab active" onclick="showFrequency('all')">Tümü</button>
+            <button class="freq-tab" onclick="showFrequency('chinese')">Çince</button>
+            <button class="freq-tab" onclick="showFrequency('english')">İngilizce</button>
+            <button class="freq-tab" onclick="showFrequency('number')">sayılar</button>
           </div>
           <div class="frequency-list" id="frequencyList">
-            <div class="empty-state">输入文本后显示字符频率</div>
+            <div class="empty-state">Metin girdikten sonra karakter sıklığını görüntüle</div>
           </div>
         </div>
       </div>
       <section class="faq-section container">
-        <h2>常见问题</h2>
+        <h2>SSS</h2>
         <details class="faq-item">
-          <summary>字数统计工具安全吗？输入的文本会上传服务器吗？</summary>
+          <summary>
+            Kelime sayma araçları güvenli midir? Girilen metin sunucuya yüklenecek mi??
+          </summary>
           <p>
-            完全安全。所有统计分析都在你的浏览器本地完成，输入的文本不会上传到任何服务器，也不会被记录或存储。
+            Tamamen güvenli. Tüm istatistiksel analizler yerel olarak tarayıcınızda yapılır, girilen
+            metin herhangi bir sunucuya yüklenmez, kaydedilmez veya saklanmaz..
           </p>
         </details>
         <details class="faq-item">
-          <summary>「词数」是如何计算的？中文和英文的统计方式有区别吗？</summary>
+          <summary>
+            「Kelime sayısı」Nasıl hesaplanır? Çince ve İngilizce istatistiksel yöntemler arasında
+            herhangi bir fark var mı??
+          </summary>
           <p>
-            中文以单个汉字为一词，英文以空格分隔的单词为单位。词数等于中文字符数加英文单词数，与
-            Microsoft Word 等编辑器的中文文档字数统计方式相同。
+            Çince kelime olarak tek bir Çince karakter kullanırken, İngilizce boşluklarla ayrılmış
+            kelimeleri birim olarak kullanır. Kelime sayısı, Çince karakter sayısı artı İngilizce
+            kelime sayısına eşittir ve Microsoft Word Diğer editörlerdeki Çince belgeler için kelime
+            sayma yöntemi aynıdır..
           </p>
         </details>
         <details class="faq-item">
-          <summary>阅读时间是如何估算的？</summary>
+          <summary>Okuma süresi nasıl tahmin edilir??</summary>
           <p>
-            普通阅读速度按中文 300 字/分钟、英文 200 词/分钟估算；快速阅读按中文 500 字/分钟、英文
-            350 词/分钟估算；朗读速度按中文 150 字/分钟、英文 120
-            词/分钟估算，结果四舍五入到整分钟。
+            Normal okuma hızı Çince'ye göredir 300 kelime/dakika, İngilizce 200 kelime/Dakika
+            tahmini; Çince hızlı okuma 500 kelime/dakika, İngilizce 350 kelime/Tahmini dakika;
+            Çince'ye göre okuma hızı 150 kelime/dakika, İngilizce 120 kelime/Dakika tahmini,
+            sonuçlar tam dakikaya yuvarlanır.
           </p>
         </details>
         <details class="faq-item">
-          <summary>去除空格、去除换行等操作会修改原文本吗？</summary>
+          <summary>
+            Boşlukların ve satır sonlarının kaldırılması gibi işlemler orijinal metni değiştirir
+            mi??
+          </summary>
           <p>
-            会直接修改输入框中的文本。如果需要保留原始内容，请在操作前先复制原文。操作后统计结果会立即更新，方便对比处理前后的字符数变化。
+            Giriş kutusundaki metin doğrudan değiştirilecektir. Orijinal içeriği korumanız
+            gerekiyorsa lütfen devam etmeden önce orijinal metni kopyalayın. İstatistiksel sonuçlar
+            işlemden hemen sonra güncellenecek ve bu sayede karakter sayısındaki değişikliklerin
+            işlem öncesi ve sonrası karşılaştırılması kolaylaşacaktır..
           </p>
         </details>
         <details class="faq-item">
-          <summary>字符频率分析有什么用途？</summary>
+          <summary>Karakter frekans analizi ne için kullanılır??</summary>
           <p>
-            字符频率展示文本中出现次数最多的字符，可用于文本分析、查找高频词、检测异常字符，或辅助密码学练习中的频率分析。切换「中文」「英文」「数字」标签可单独查看各类字符的频次排行。
+            Karakter frekansı bir metinde en sık tekrarlanan karakterleri görüntüler ve metin
+            analizi, yüksek frekanslı sözcüklerin bulunması, anormal karakterlerin tespit edilmesi
+            veya kriptografi alıştırmalarında frekans analizine yardımcı olmak için kullanılabilir.
+            anahtar「Çince」「İngilizce」「sayılar」Etiketler, çeşitli karakterlerin sıklık
+            sıralamasını ayrı ayrı görüntülemek için kullanılabilir.
           </p>
         </details>
       </section>
@@ -795,42 +830,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "字数统计工具安全吗？输入的文本会上传服务器吗？",
+            "name": "Kelime sayma araçları güvenli midir? Girilen metin sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有统计分析都在你的浏览器本地完成，输入的文本不会上传到任何服务器，也不会被记录或存储。"
+              "text": "Tamamen güvenli. Tüm istatistiksel analizler yerel olarak tarayıcınızda yapılır, girilen metin herhangi bir sunucuya yüklenmez, kaydedilmez veya saklanmaz.。"
             }
           },
           {
             "@type": "Question",
-            "name": "「词数」是如何计算的？中文和英文的统计方式有区别吗？",
+            "name": "「Kelime sayısı」Nasıl hesaplanır? Çince ve İngilizce istatistiksel yöntemler arasında herhangi bir fark var mı?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "中文以单个汉字为一词，英文以空格分隔的单词为单位。词数等于中文字符数加英文单词数，与 Microsoft Word 等编辑器的中文文档字数统计方式相同。"
+              "text": "Çince kelime olarak tek bir Çince karakter kullanırken, İngilizce boşluklarla ayrılmış kelimeleri birim olarak kullanır. Kelime sayısı, Çince karakter sayısı artı İngilizce kelime sayısına eşittir ve Microsoft Word Diğer editörlerdeki Çince belgeler için kelime sayma yöntemi aynıdır.。"
             }
           },
           {
             "@type": "Question",
-            "name": "阅读时间是如何估算的？",
+            "name": "Okuma süresi nasıl tahmin edilir?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "普通阅读速度按中文 300 字/分钟、英文 200 词/分钟估算；快速阅读按中文 500 字/分钟、英文 350 词/分钟估算；朗读速度按中文 150 字/分钟、英文 120 词/分钟估算，结果四舍五入到整分钟。"
+              "text": "Normal okuma hızı Çince'ye göredir 300 kelime/dakika, İngilizce 200 kelime/Dakika tahmini; Çince hızlı okuma 500 kelime/dakika, İngilizce 350 kelime/Tahmini dakika; Çince'ye göre okuma hızı 150 kelime/dakika, İngilizce 120 kelime/Dakika tahmini, sonuçlar tam dakikaya yuvarlanır。"
             }
           },
           {
             "@type": "Question",
-            "name": "去除空格、去除换行等操作会修改原文本吗？",
+            "name": "Boşlukların ve satır sonlarının kaldırılması gibi işlemler orijinal metni değiştirir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "会直接修改输入框中的文本。如果需要保留原始内容，请在操作前先复制原文。操作后统计结果会立即更新，方便对比处理前后的字符数变化。"
+              "text": "Giriş kutusundaki metin doğrudan değiştirilecektir. Orijinal içeriği korumanız gerekiyorsa lütfen devam etmeden önce orijinal metni kopyalayın. İstatistiksel sonuçlar işlemden hemen sonra güncellenecek ve bu sayede karakter sayısındaki değişikliklerin işlem öncesi ve sonrası karşılaştırılması kolaylaşacaktır.。"
             }
           },
           {
             "@type": "Question",
-            "name": "字符频率分析有什么用途？",
+            "name": "Karakter frekans analizi ne için kullanılır?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "字符频率展示文本中出现次数最多的字符，可用于文本分析、查找高频词、检测异常字符，或辅助密码学练习中的频率分析。切换「中文」「英文」「数字」标签可单独查看各类字符的频次排行。"
+              "text": "Karakter frekansı bir metinde en sık tekrarlanan karakterleri görüntüler ve metin analizi, yüksek frekanslı sözcüklerin bulunması, anormal karakterlerin tespit edilmesi veya kriptografi alıştırmalarında frekans analizine yardımcı olmak için kullanılabilir. anahtar「Çince」「İngilizce」「sayılar」Etiketler, çeşitli karakterlerin sıklık sıralamasını ayrı ayrı görüntülemek için kullanılabilir。"
             }
           }
         ]

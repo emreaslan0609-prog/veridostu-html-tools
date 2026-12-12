@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS 单位转换器 - WebUtils</title>
+    <title>CSS birim dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CSS 单位转换器，多格式互转，开发工具，浏览器本地运行无需上传"
+      content="CSS Birim dönüştürücü, çok formatlı dönüştürme, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="css 单位转换器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="css birim dönüştürücü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-unit-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-unit-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS 单位转换器 - WebUtils" />
+    <meta property="og:title" content="CSS birim dönüştürücü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="CSS 单位转换器，多格式互转，开发工具，浏览器本地运行无需上传"
+      content="CSS Birim dönüştürücü, çok formatlı dönüştürme, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-unit-converter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-unit-converter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS 单位转换器 - WebUtils" />
+    <meta name="twitter:title" content="CSS birim dönüştürücü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="CSS 单位转换器，多格式互转，开发工具，浏览器本地运行无需上传"
+      content="CSS Birim dönüştürücü, çok formatlı dönüştürme, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS 单位转换器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-unit-converter"
+            "name": "CSS birim dönüştürücü",
+            "item": "https://tools.veridostu.com/tools/dev/css-unit-converter"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS 单位转换器 - WebUtils",
+        "name": "CSS birim dönüştürücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -700,64 +700,66 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>CSS 单位转换器</h1>
-          <p class="subtitle">px、rem、em、vw、vh、%、pt 等单位互转</p>
+          <h1>CSS birim dönüştürücü</h1>
+          <p class="subtitle">px, rem, em, vw, vh, %, pt Eşit birimler arasında dönüşüm</p>
         </header>
 
         <div class="panel">
-          <h2 class="panel-title">基准设置</h2>
+          <h2 class="panel-title">Temel ayarlar</h2>
           <div class="settings-grid">
             <div class="setting-item">
-              <label for="input--------html-font-siz">根字体大小 (html font-size)</label>
+              <label for="input--------html-font-siz">kök yazı tipi boyutu (html font-size)</label>
               <input
                 type="number"
                 id="rootFontSize"
                 value="16"
                 min="1"
                 oninput="convert()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="setting-item">
-              <label for="input----------em----">父元素字体大小 (em 基准)</label>
+              <label for="input----------em----">Ana öğe yazı tipi boyutu (em kıyaslama)</label>
               <input
                 type="number"
                 id="parentFontSize"
                 value="16"
                 min="1"
                 oninput="convert()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="setting-item">
-              <label for="input-------px-">视口宽度 (px)</label>
+              <label for="input-------px-">görünüm genişliği (px)</label>
               <input
                 type="number"
                 id="viewportWidth"
                 value="1920"
                 min="1"
                 oninput="convert()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="setting-item">
-              <label for="input-------px-">视口高度 (px)</label>
+              <label for="input-------px-">görünüm yüksekliği (px)</label>
               <input
                 type="number"
                 id="viewportHeight"
                 value="1080"
                 min="1"
                 oninput="convert()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
@@ -784,10 +786,12 @@
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">单位转换</h2>
+          <h2 class="panel-title">Birim dönüştürme</h2>
           <div class="converter-section">
             <div class="input-group">
-              <label style="display: block; margin-bottom: 10px; font-weight: 500">输入值</label>
+              <label style="display: block; margin-bottom: 10px; font-weight: 500">
+                Değeri girin
+              </label>
               <div class="input-wrapper">
                 <input
                   type="number"
@@ -795,8 +799,8 @@
                   value="16"
                   step="any"
                   oninput="convert()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <select id="inputUnit" onchange="convert()">
                   <option value="px">px</option>
@@ -818,35 +822,52 @@
 
           <div class="results-grid" id="results"></div>
 
-          <div class="formula-box" id="formula">输入数值后显示转换公式</div>
+          <div class="formula-box" id="formula">
+            Değeri girdikten sonra dönüştürme formülü görüntülenir
+          </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">CSS 单位说明</h2>
+          <h2 class="panel-title">CSS Ünite açıklaması</h2>
           <div class="info-grid">
             <div class="info-card">
-              <h4>px (像素)</h4>
-              <p>绝对单位，1px = 1/96 英寸。最常用的单位，但不利于响应式设计。</p>
+              <h4>px (Piksel)</h4>
+              <p>
+                mutlak birim, 1px = 1/96 inç. En sık kullanılan birimler, ancak duyarlı tasarıma
+                elverişli değil.
+              </p>
             </div>
             <div class="info-card">
-              <h4>rem (根 em)</h4>
-              <p>相对于根元素 (html) 的 font-size。推荐用于响应式布局。</p>
+              <h4>rem (kök em)</h4>
+              <p>Kök öğeye göre (html) arasında font-size.Duyarlı düzenler için önerilir.</p>
             </div>
             <div class="info-card">
               <h4>em</h4>
-              <p>相对于父元素的 font-size。会层层继承，使用时需谨慎。</p>
+              <p>
+                Ana öğeye göre font-size.Katman katman miras alınacaktır, bu nedenle kullanırken
+                dikkatli olun..
+              </p>
             </div>
             <div class="info-card">
               <h4>vw / vh</h4>
-              <p>视口宽度/高度的 1%。适合全屏布局和响应式字体。</p>
+              <p>
+                görünüm genişliği/son derece 1%.Tam ekran düzenleri ve duyarlı yazı tipleri için
+                uygundur.
+              </p>
             </div>
             <div class="info-card">
               <h4>vmin / vmax</h4>
-              <p>视口宽高中较小/较大值的 1%。适合保持元素比例。</p>
+              <p>
+                Görüntü alanı genişliği ortadaki genişlikten daha küçüktür/daha büyük değer
+                1%.Eleman oranlarını korumak için iyi.
+              </p>
             </div>
             <div class="info-card">
-              <h4>% (百分比)</h4>
-              <p>相对于父元素的对应属性。width: 50% 表示父元素宽度的一半。</p>
+              <h4>% (Yüzde)</h4>
+              <p>
+                Ana öğeye göre karşılık gelen özellikler.width: 50% Ana öğenin genişliğinin yarısını
+                temsil eder.
+              </p>
             </div>
           </div>
         </div>

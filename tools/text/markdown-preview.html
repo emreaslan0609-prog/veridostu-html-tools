@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Markdown 预览 - WebUtils</title>
+    <title>Markdown önizleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="实时 Markdown 预览，支持 GFM 语法，可导出 HTML" />
-    <meta name="keywords" content="markdown md 预览 渲染 gfm" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="gerçek zamanlı Markdown önizleme, destek GFM sözdizimi, dışa aktarılabilir HTML"
+    />
+    <meta name="keywords" content="markdown md Oluşturmayı önizle gfm" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/markdown-preview" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/markdown-preview" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Markdown 预览 - WebUtils" />
-    <meta property="og:description" content="实时 Markdown 预览，支持 GFM 语法，可导出 HTML" />
+    <meta property="og:title" content="Markdown Önizleme - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="gerçek zamanlı Markdown önizleme, destek GFM sözdizimi, dışa aktarılabilir HTML"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/markdown-preview" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/markdown-preview" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Markdown 预览 - WebUtils" />
-    <meta name="twitter:description" content="实时 Markdown 预览，支持 GFM 语法，可导出 HTML" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Markdown Önizleme - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="gerçek zamanlı Markdown önizleme, destek GFM sözdizimi, dışa aktarılabilir HTML"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Markdown 预览",
-            "item": "https://tools.realtime-ai.chat/tools/text/markdown-preview"
+            "name": "Markdown Önizleme",
+            "item": "https://tools.veridostu.com/tools/text/markdown-preview"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Markdown 预览 - WebUtils",
+        "name": "Markdown Önizleme - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -966,20 +975,24 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Markdown 预览</h1>
+    <h1 class="tool-page-heading">Markdown önizleyici</h1>
     <div class="tool-main" role="main">
       <main class="main-container">
         <!-- Toolbar with View Toggle -->
         <div class="toolbar">
           <div class="view-toggle">
-            <button class="view-btn active" onclick="setView('split')" aria-label="分栏视图">
-              分栏
+            <button class="view-btn active" onclick="setView('split')" aria-label="Sütun görünümü">
+              Sütun
             </button>
-            <button class="view-btn" onclick="setView('edit')" aria-label="编辑视图">编辑</button>
-            <button class="view-btn" onclick="setView('preview')" aria-label="预览视图">
-              预览
+            <button class="view-btn" onclick="setView('edit')" aria-label="Görünümü düzenle">
+              Düzenle
+            </button>
+            <button class="view-btn" onclick="setView('preview')" aria-label="önizleme görünümü">
+              Önizleme
             </button>
           </div>
         </div>
@@ -989,15 +1002,15 @@
           <!-- Editor Panel -->
           <div class="panel" id="editorPanel">
             <div class="panel-header">
-              <span>Markdown 编辑器</span>
-              <span class="char-counter" id="charCount">0 字符</span>
+              <span>Markdown Editör</span>
+              <span class="char-counter" id="charCount">0 karakter</span>
             </div>
             <textarea
               class="editor"
               id="editor"
               oninput="updatePreview()"
-              placeholder="在此输入 Markdown 内容..."
-              aria-label="Markdown 编辑器"
+              placeholder="Buraya girin Markdown içerik..."
+              aria-label="Markdown Editör"
             >
 # Hello Markdown!
 
@@ -1030,7 +1043,7 @@ function greet(name) {
 
 ### 链接
 
-访问 [WebUtils](https://tools.realtime-ai.chat/) 获取更多工具。
+访问 [Veridostu Araçlar](https://tools.veridostu.com/) 获取更多工具。
 
 ---
 
@@ -1040,46 +1053,58 @@ function greet(name) {
           <!-- Preview Panel -->
           <div class="panel" id="previewPanel">
             <div class="panel-header">
-              <span>实时预览</span>
+              <span>Canlı önizleme</span>
             </div>
             <div class="panel-content preview" id="preview"></div>
           </div>
         </div>
         <section class="faq-section" style="padding: var(--space-5) var(--space-6)">
-          <h2>常见问题</h2>
+          <h2>SSS</h2>
           <details class="faq-item">
-            <summary>Markdown 预览器安全吗？我的内容会上传服务器吗？</summary>
+            <summary>Markdown Önizleyici güvenli mi? İçeriğim sunucuya yüklenecek mi??</summary>
             <p>
-              完全安全。所有 Markdown 解析与 HTML 渲染都在浏览器本地完成，并经过 DOMPurify 净化防止
-              XSS，你的内容不会上传到任何服务器，也不会被记录。
+              Tamamen güvenli. hepsi Markdown Analiz edin ve HTML Oluşturma tarayıcıda yerel olarak
+              yapılır ve devam eder DOMPurify Arıtmanın önlenmesi XSS, İçeriğiniz herhangi bir
+              sunucuya yüklenmez veya günlüğe kaydedilmez.
             </p>
           </details>
           <details class="faq-item">
-            <summary>分栏、编辑、预览三种视图有什么区别？</summary>
+            <summary>
+              Sütun, düzenleme ve önizleme görünümleri arasındaki farklar nelerdir??
+            </summary>
             <p>
-              分栏视图同时显示编辑器和预览区，方便边写边看；编辑视图只显示输入区，适合专注写作；预览视图只显示渲染结果，适合检查最终效果或全屏阅读。
+              Sütun görünümü hem düzenleyiciyi hem de yazma sırasında okumaya uygun olan önizleme
+              alanını görüntüler; düzenleme görünümü yalnızca yazmaya odaklanmaya uygun olan giriş
+              alanını görüntüler; önizleme görünümü yalnızca son efekti kontrol etmek veya tam
+              ekranda okumak için uygun olan oluşturma sonuçlarını görüntüler.
             </p>
           </details>
           <details class="faq-item">
-            <summary>这个预览器使用的是哪个 Markdown 库？支持 GFM 吗？</summary>
+            <summary>Hangi önizleyiciyi kullanıyorsunuz? Markdown Kütüphane? destek GFM ??</summary>
             <p>
-              使用 marked.js 解析 Markdown，默认支持 GitHub Flavored
-              Markdown（GFM），包括表格、任务列表、删除线（~~text~~）和自动链接等扩展语法。
+              Kullanım marked.js ayrıştırmak Markdown, Varsayılan olarak desteklenir GitHub Flavored
+              Markdown(GFM), Tabloları, görev listelerini ve üstü çizili çizgileri
+              içerir(~~text~~)ve otomatik bağlantı gibi genişletilmiş söz dizimi.
             </p>
           </details>
           <details class="faq-item">
-            <summary>预览内容安全吗？会执行 Markdown 里的 JavaScript 吗？</summary>
+            <summary>
+              İçeriği önizlemek güvenli midir? Yürütecek Markdown içeride JavaScript ??
+            </summary>
             <p>
-              不会。预览结果通过 DOMPurify 进行 XSS 净化处理，所有内嵌的 script
-              标签和危险属性都会被自动移除，可以放心粘贴来自未知来源的 Markdown。
+              Hayır. Önizleme sonucu başarılı oldu DOMPurify gerçekleştirmek XSS Arıtma tedavisi,
+              tamamı yerleşik script Etiketler ve tehlikeli özellikler otomatik olarak
+              kaldırılacaktır, böylece bilinmeyen kaynaklardan gelen dosyaları güvenle
+              yapıştırabilirsiniz. Markdown.
             </p>
           </details>
           <details class="faq-item">
-            <summary>Markdown 预览器可以离线使用吗？</summary>
+            <summary>Markdown Önizleyici çevrimdışı olarak kullanılabilir mi??</summary>
             <p>
-              可以。本工具是单文件
-              HTML，将页面保存到本地后即使断网也能正常运行，无需安装或注册。marked.js 和 DOMPurify
-              通过 CDN 加载，离线时需提前缓存。
+              Evet. Bu araç tek bir dosyadır HTML, Sayfayı yerel olarak kaydettikten sonra İnternet
+              bağlantısı kesilse bile normal şekilde çalışabilir. Kurulum veya kayıt gerekli
+              değildir..marked.js ve DOMPurify Geçmek CDN Yükleniyor, çevrimdışıyken önceden
+              önbelleğe alınması gerekiyor.
             </p>
           </details>
         </section>
@@ -1096,20 +1121,20 @@ function greet(name) {
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/#text"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/#text"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Markdown 预览器",
-            "item": "https://tools.realtime-ai.chat/tools/text/markdown-preview"
+            "name": "Markdown Önizleyici",
+            "item": "https://tools.veridostu.com/tools/text/markdown-preview"
           }
         ]
       }
@@ -1121,42 +1146,42 @@ function greet(name) {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Markdown 预览器安全吗？我的内容会上传服务器吗？",
+            "name": "Markdown Önizleyici güvenli mi? İçeriğim sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有 Markdown 解析与 HTML 渲染都在浏览器本地完成，并经过 DOMPurify 净化防止 XSS，你的内容不会上传到任何服务器，也不会被记录。"
+              "text": "Tamamen güvenli. hepsi Markdown Analiz edin ve HTML Oluşturma tarayıcıda yerel olarak yapılır ve devam eder DOMPurify Arıtmanın önlenmesi XSS，İçeriğiniz herhangi bir sunucuya yüklenmez veya günlüğe kaydedilmez。"
             }
           },
           {
             "@type": "Question",
-            "name": "分栏、编辑、预览三种视图有什么区别？",
+            "name": "Sütun, düzenleme ve önizleme görünümleri arasındaki farklar nelerdir?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "分栏视图同时显示编辑器和预览区，方便边写边看；编辑视图只显示输入区，适合专注写作；预览视图只显示渲染结果，适合检查最终效果或全屏阅读。"
+              "text": "Sütun görünümü hem düzenleyiciyi hem de yazma sırasında okumaya uygun olan önizleme alanını görüntüler; düzenleme görünümü yalnızca yazmaya odaklanmaya uygun olan giriş alanını görüntüler; önizleme görünümü yalnızca son efekti kontrol etmek veya tam ekranda okumak için uygun olan oluşturma sonuçlarını görüntüler。"
             }
           },
           {
             "@type": "Question",
-            "name": "这个预览器使用的是哪个 Markdown 库？支持 GFM 吗？",
+            "name": "Hangi önizleyiciyi kullanıyorsunuz? Markdown Kütüphane? destek GFM ?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "使用 marked.js 解析 Markdown，默认支持 GitHub Flavored Markdown（GFM），包括表格、任务列表、删除线（~~text~~）和自动链接等扩展语法。"
+              "text": "Kullanım marked.js ayrıştırmak Markdown，Varsayılan olarak desteklenir GitHub Flavored Markdown（GFM），Tabloları, görev listelerini ve üstü çizili çizgileri içerir（~~text~~）ve otomatik bağlantı gibi genişletilmiş söz dizimi。"
             }
           },
           {
             "@type": "Question",
-            "name": "预览内容安全吗？会执行 Markdown 里的 JavaScript 吗？",
+            "name": "İçeriği önizlemek güvenli midir? Yürütecek Markdown içeride JavaScript ?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "不会。预览结果通过 DOMPurify 进行 XSS 净化处理，所有内嵌的 script 标签和危险属性都会被自动移除，可以放心粘贴来自未知来源的 Markdown。"
+              "text": "Hayır. Önizleme sonucu başarılı oldu DOMPurify gerçekleştirmek XSS Arıtma tedavisi, tamamı yerleşik script Etiketler ve tehlikeli özellikler otomatik olarak kaldırılacaktır, böylece bilinmeyen kaynaklardan gelen dosyaları güvenle yapıştırabilirsiniz. Markdown。"
             }
           },
           {
             "@type": "Question",
-            "name": "Markdown 预览器可以离线使用吗？",
+            "name": "Markdown Önizleyici çevrimdışı olarak kullanılabilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。本工具是单文件 HTML，将页面保存到本地后即使断网也能正常运行，无需安装或注册。marked.js 和 DOMPurify 通过 CDN 加载，离线时需提前缓存。"
+              "text": "Evet. Bu araç tek bir dosyadır HTML，Sayfayı yerel olarak kaydettikten sonra İnternet bağlantısı kesilse bile normal şekilde çalışabilir. Kurulum veya kayıt gerekli değildir.。marked.js ve DOMPurify Geçmek CDN Yükleniyor, çevrimdışıyken önceden önbelleğe alınması gerekiyor。"
             }
           }
         ]

@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>组合贷款计算器 - WebUtils</title>
+    <title>Portföy Kredisi Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算公积金+商贷组合月供" />
-    <meta name="keywords" content="组合贷 公积金 商业贷款 混合贷" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="İhtiyat Fonu Hesapla+Ticari kredi portföyü aylık ödemesi" />
+    <meta name="keywords" content="Portföy kredisi İhtiyat fonu Ticari kredi Hibrit kredi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/realestate/combo-loan" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/realestate/combo-loan" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="组合贷款计算器 - WebUtils" />
-    <meta property="og:description" content="计算公积金+商贷组合月供" />
+    <meta property="og:title" content="Portföy Kredisi Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="İhtiyat Fonu Hesapla+Ticari kredi portföyü aylık ödemesi"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/realestate/combo-loan" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/realestate/combo-loan" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="组合贷款计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算公积金+商贷组合月供" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Portföy Kredisi Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="İhtiyat Fonu Hesapla+Ticari kredi portföyü aylık ödemesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "房产工具",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/"
+            "name": "Gayrimenkul",
+            "item": "https://tools.veridostu.com/tools/realestate/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "组合贷款计算器",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/combo-loan"
+            "name": "Portföy Kredisi Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/realestate/combo-loan"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "组合贷款计算器 - WebUtils",
+        "name": "Portföy Kredisi Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -662,22 +668,24 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🏦 组合贷款计算器</h1>
-        <p class="subtitle">商业贷款 + 公积金贷款组合计算</p>
+        <h1>Portföy Kredisi Hesaplayıcı</h1>
+        <p class="subtitle">işletme kredisi + İhtiyat Fonu Kredi Portföy Hesaplaması</p>
 
         <div class="grid">
           <div>
             <div class="card commercial">
               <div class="card-title">
-                <span class="icon commercial">商</span>
-                商业贷款
+                <span class="icon commercial">iş</span>
+                işletme kredisi
               </div>
               <div class="form-group">
-                <label>贷款金额</label>
+                <label>kredi tutarı</label>
                 <div class="input-group">
                   <input
                     type="number"
@@ -685,25 +693,25 @@
                     value="70"
                     min="0"
                     step="1"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="unit">万元</span>
+                  <span class="unit">On bin yuan</span>
                 </div>
                 <div class="quick-btns">
                   <button class="quick-btn" data-field="commercialAmount" data-value="50">
-                    50万
+                    50milyon
                   </button>
                   <button class="quick-btn" data-field="commercialAmount" data-value="70">
-                    70万
+                    70milyon
                   </button>
                   <button class="quick-btn" data-field="commercialAmount" data-value="100">
-                    100万
+                    100milyon
                   </button>
                 </div>
               </div>
               <div class="form-group">
-                <label>贷款年限</label>
+                <label>Kredi vadesi</label>
                 <div class="input-group">
                   <input
                     type="number"
@@ -712,14 +720,14 @@
                     min="1"
                     max="30"
                     step="1"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="unit">年</span>
+                  <span class="unit">yıl</span>
                 </div>
               </div>
               <div class="form-group">
-                <label>年利率</label>
+                <label>yıllık faiz oranı</label>
                 <div class="input-group">
                   <input
                     type="number"
@@ -728,20 +736,20 @@
                     min="0"
                     max="20"
                     step="0.01"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
                   <span class="unit">%</span>
                 </div>
                 <div class="quick-btns">
                   <button class="quick-btn" data-field="commercialRate" data-value="2.85">
-                    首套2.85%
+                    ilk set2.85%
                   </button>
                   <button class="quick-btn" data-field="commercialRate" data-value="3.1">
-                    基准3.1%
+                    kıyaslama3.1%
                   </button>
                   <button class="quick-btn" data-field="commercialRate" data-value="3.55">
-                    二套3.55%
+                    İkinci set3.55%
                   </button>
                 </div>
               </div>
@@ -749,11 +757,11 @@
 
             <div class="card fund">
               <div class="card-title">
-                <span class="icon fund">公</span>
-                公积金贷款
+                <span class="icon fund">kamu</span>
+                İhtiyat Fonu Kredisi
               </div>
               <div class="form-group">
-                <label>贷款金额</label>
+                <label>kredi tutarı</label>
                 <div class="input-group">
                   <input
                     type="number"
@@ -761,19 +769,25 @@
                     value="30"
                     min="0"
                     step="1"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="unit">万元</span>
+                  <span class="unit">On bin yuan</span>
                 </div>
                 <div class="quick-btns">
-                  <button class="quick-btn" data-field="fundAmount" data-value="20">20万</button>
-                  <button class="quick-btn" data-field="fundAmount" data-value="30">30万</button>
-                  <button class="quick-btn" data-field="fundAmount" data-value="50">50万</button>
+                  <button class="quick-btn" data-field="fundAmount" data-value="20">
+                    20milyon
+                  </button>
+                  <button class="quick-btn" data-field="fundAmount" data-value="30">
+                    30milyon
+                  </button>
+                  <button class="quick-btn" data-field="fundAmount" data-value="50">
+                    50milyon
+                  </button>
                 </div>
               </div>
               <div class="form-group">
-                <label>贷款年限</label>
+                <label>Kredi vadesi</label>
                 <div class="input-group">
                   <input
                     type="number"
@@ -782,14 +796,14 @@
                     min="1"
                     max="30"
                     step="1"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span class="unit">年</span>
+                  <span class="unit">yıl</span>
                 </div>
               </div>
               <div class="form-group">
-                <label>年利率</label>
+                <label>yıllık faiz oranı</label>
                 <div class="input-group">
                   <input
                     type="number"
@@ -798,48 +812,54 @@
                     min="0"
                     max="20"
                     step="0.01"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
                   <span class="unit">%</span>
                 </div>
                 <div class="quick-btns">
-                  <button class="quick-btn" data-field="fundRate" data-value="2.6">首套2.6%</button>
+                  <button class="quick-btn" data-field="fundRate" data-value="2.6">
+                    ilk set2.6%
+                  </button>
                   <button class="quick-btn" data-field="fundRate" data-value="2.85">
-                    基准2.85%
+                    kıyaslama2.85%
                   </button>
                   <button class="quick-btn" data-field="fundRate" data-value="3.025">
-                    二套3.025%
+                    İkinci set3.025%
                   </button>
                 </div>
               </div>
             </div>
 
             <div class="card">
-              <div class="card-title">还款方式</div>
+              <div class="card-title">Geri ödeme yöntemi</div>
               <div class="toggle-container">
-                <button class="toggle-btn active" data-type="equal-payment">等额本息</button>
-                <button class="toggle-btn" data-type="equal-principal">等额本金</button>
+                <button class="toggle-btn active" data-type="equal-payment">
+                  Anapara ve faizin eşit olması
+                </button>
+                <button class="toggle-btn" data-type="equal-principal">
+                  Eşit miktarda ana para
+                </button>
               </div>
             </div>
           </div>
 
           <div>
             <div class="result-hero">
-              <div class="label">组合月供</div>
+              <div class="label">Kombine aylık ödeme</div>
               <div class="big" id="totalMonthly">¥0.00</div>
-              <div class="note" id="monthlyNote">每月固定还款</div>
+              <div class="note" id="monthlyNote">Sabit aylık geri ödeme</div>
             </div>
 
             <div class="card">
-              <div class="card-title">月供构成</div>
+              <div class="card-title">Aylık ödeme kompozisyonu</div>
               <div class="breakdown-grid">
                 <div class="breakdown-card commercial">
-                  <div class="title">商贷月供</div>
+                  <div class="title">Ticari kredi aylık ödemesi</div>
                   <div class="value" id="commercialMonthly">¥0.00</div>
                 </div>
                 <div class="breakdown-card fund">
-                  <div class="title">公积金月供</div>
+                  <div class="title">Yardım fonu aylık ödemesi</div>
                   <div class="value" id="fundMonthly">¥0.00</div>
                 </div>
               </div>
@@ -849,53 +869,55 @@
                 <div class="pie-legend">
                   <div class="legend-item">
                     <div class="legend-dot" style="background: var(--commercial)"></div>
-                    <span>商贷本金</span>
-                    <span class="legend-value" id="legendCommercialPrincipal">¥0万</span>
+                    <span>Ticari kredi anaparası</span>
+                    <span class="legend-value" id="legendCommercialPrincipal">¥0milyon</span>
                   </div>
                   <div class="legend-item">
                     <div class="legend-dot" style="background: #818cf8"></div>
-                    <span>商贷利息</span>
-                    <span class="legend-value" id="legendCommercialInterest">¥0万</span>
+                    <span>Ticari kredi faizi</span>
+                    <span class="legend-value" id="legendCommercialInterest">¥0milyon</span>
                   </div>
                   <div class="legend-item">
                     <div class="legend-dot" style="background: var(--fund)"></div>
-                    <span>公积金本金</span>
-                    <span class="legend-value" id="legendFundPrincipal">¥0万</span>
+                    <span>Yardım fonu müdürü</span>
+                    <span class="legend-value" id="legendFundPrincipal">¥0milyon</span>
                   </div>
                   <div class="legend-item">
                     <div class="legend-dot" style="background: #6ee7b7"></div>
-                    <span>公积金利息</span>
-                    <span class="legend-value" id="legendFundInterest">¥0万</span>
+                    <span>İhtiyat fonu faizi</span>
+                    <span class="legend-value" id="legendFundInterest">¥0milyon</span>
                   </div>
                 </div>
               </div>
 
-              <div class="section-title">还款汇总</div>
+              <div class="section-title">Geri Ödeme Özeti</div>
               <div class="result-row">
-                <span class="label">贷款总额</span>
-                <span class="value" id="totalLoan">¥0.00万</span>
+                <span class="label">toplam kredi tutarı</span>
+                <span class="value" id="totalLoan">¥0.00milyon</span>
               </div>
               <div class="result-row">
-                <span class="label">还款总额</span>
-                <span class="value" id="totalPayment">¥0.00万</span>
+                <span class="label">Toplam geri ödeme</span>
+                <span class="value" id="totalPayment">¥0.00milyon</span>
               </div>
               <div class="result-row highlight">
-                <span class="label">支付利息</span>
-                <span class="value" id="totalInterest">¥0.00万</span>
+                <span class="label">Faiz öde</span>
+                <span class="value" id="totalInterest">¥0.00milyon</span>
               </div>
 
-              <div class="section-title">分项明细</div>
+              <div class="section-title">Ürün ayrıntıları</div>
               <div class="result-row">
-                <span class="label">商贷总利息</span>
-                <span class="value" id="commercialInterest">¥0.00万</span>
+                <span class="label">Ticari kredi toplam faizi</span>
+                <span class="value" id="commercialInterest">¥0.00milyon</span>
               </div>
               <div class="result-row">
-                <span class="label">公积金总利息</span>
-                <span class="value" id="fundInterest">¥0.00万</span>
+                <span class="label">Toplam yardım fonu faizi</span>
+                <span class="value" id="fundInterest">¥0.00milyon</span>
               </div>
 
               <div class="tip-box">
-                提示：公积金贷款额度受限于个人公积金账户余额和当地政策，建议咨询当地公积金管理中心。
+                İpucu: Yardım fonu kredi limiti, bireysel yardım fonu hesap bakiyesi ve yerel
+                politikalarla sınırlıdır. Yerel ihtiyat fonu yönetim merkezine danışmanız tavsiye
+                edilir..
               </div>
             </div>
           </div>

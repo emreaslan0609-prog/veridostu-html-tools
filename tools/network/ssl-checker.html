@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>SSL证书检查 - WebUtils</title>
+    <title>SSLSertifika kontrolü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="检查网站SSL证书" />
-    <meta name="keywords" content="SSL 证书 HTTPS 安全" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Web sitesini kontrol edinSSLSertifika" />
+    <meta name="keywords" content="SSL Sertifika HTTPS güvenli" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/network/ssl-checker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/network/ssl-checker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="SSL证书检查 - WebUtils" />
-    <meta property="og:description" content="检查网站SSL证书" />
+    <meta property="og:title" content="SSLSertifika kontrolü - Veridostu Araçlar" />
+    <meta property="og:description" content="Web sitesini kontrol edinSSLSertifika" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/network/ssl-checker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/network/ssl-checker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="SSL证书检查 - WebUtils" />
-    <meta name="twitter:description" content="检查网站SSL证书" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="SSLSertifika kontrolü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Web sitesini kontrol edinSSLSertifika" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "网络工具",
-            "item": "https://tools.realtime-ai.chat/tools/network/"
+            "name": "Ağ araçları",
+            "item": "https://tools.veridostu.com/tools/network/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SSL证书检查",
-            "item": "https://tools.realtime-ai.chat/tools/network/ssl-checker"
+            "name": "SSLSertifika kontrolü",
+            "item": "https://tools.veridostu.com/tools/network/ssl-checker"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "SSL证书检查 - WebUtils",
+        "name": "SSLSertifika kontrolü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -453,29 +453,36 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🔒 SSL证书检查</h1>
+        <h1>SSLSertifika kontrolü</h1>
         <div class="card">
           <div class="search-box">
             <input
               type="text"
               id="url"
-              placeholder="输入网址，如 https://example.com"
+              placeholder="URL'yi girin, örneğin https://example.com"
               onkeypress="if (event.key === 'Enter') check();"
             />
-            <button onclick="check()">检查</button>
+            <button onclick="check()">Kontrol et</button>
           </div>
           <div class="status valid" id="status" style="display: none">
             <div class="status-icon">✓</div>
-            <div>SSL证书有效</div>
+            <div>SSLSertifika geçerlidir</div>
           </div>
           <div class="result" id="result">
-            <p style="text-align: center; color: #999; padding: 40px">输入网址检查SSL证书</p>
+            <p style="text-align: center; color: #999; padding: 40px">
+              Kontrol edilecek URL'yi girinSSLSertifika
+            </p>
           </div>
-          <div class="info">💡 注意：此工具显示模拟数据用于演示。实际SSL检查需要服务器端支持。</div>
+          <div class="info">
+            💡 Not: Bu araç, gösterim amacıyla simüle edilmiş verileri görüntüler. gerçekSSLKontrol,
+            sunucu tarafı desteği gerektirir.
+          </div>
         </div>
       </div>
     </div>

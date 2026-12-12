@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>长度单位转换器 - WebUtils</title>
+    <title>uzunluk birimi dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="长度单位转换器，多格式互转，转换器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="长度单位转换器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Uzunluk birimi dönüştürücü, çok formatlı dönüştürme, dönüştürücü, yüklemeden tarayıcıda yerel olarak çalıştırma"
+    />
+    <meta name="keywords" content="uzunluk birimi dönüştürücü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/length" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/length" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="长度单位转换器 - WebUtils" />
+    <meta property="og:title" content="uzunluk birimi dönüştürücü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="长度单位转换器，多格式互转，转换器，浏览器本地运行无需上传"
+      content="Uzunluk birimi dönüştürücü, çok formatlı dönüştürme, dönüştürücü, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/converter/length" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/converter/length" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="长度单位转换器 - WebUtils" />
+    <meta name="twitter:title" content="uzunluk birimi dönüştürücü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="长度单位转换器，多格式互转，转换器，浏览器本地运行无需上传"
+      content="Uzunluk birimi dönüştürücü, çok formatlı dönüştürme, dönüştürücü, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "长度单位转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/length"
+            "name": "uzunluk birimi dönüştürücü",
+            "item": "https://tools.veridostu.com/tools/converter/length"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "长度单位转换器 - WebUtils",
+        "name": "uzunluk birimi dönüştürücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -510,14 +513,16 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">长度单位转换器</h1>
+    <h1 class="tool-page-heading">uzunluk birimi dönüştürücü</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
           <div class="input-group">
-            <label>输入数值和单位</label>
+            <label>Değeri ve birimi girin</label>
             <div class="input-row">
               <input
                 type="number"
@@ -525,39 +530,39 @@
                 value="1"
                 step="any"
                 oninput="convert()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
               <select id="inputUnit" onchange="convert()">
-                <option value="m">米 (m)</option>
-                <option value="km">千米 (km)</option>
-                <option value="cm">厘米 (cm)</option>
-                <option value="mm">毫米 (mm)</option>
-                <option value="um">微米 (μm)</option>
-                <option value="nm">纳米 (nm)</option>
-                <option value="mi">英里 (mi)</option>
-                <option value="yd">码 (yd)</option>
-                <option value="ft">英尺 (ft)</option>
-                <option value="in">英寸 (in)</option>
-                <option value="nmi">海里 (nmi)</option>
-                <option value="ly">光年 (ly)</option>
-                <option value="au">天文单位 (AU)</option>
-                <option value="li">里</option>
-                <option value="zhang">丈</option>
-                <option value="chi">尺</option>
-                <option value="cun">寸</option>
+                <option value="m">metre (m)</option>
+                <option value="km">kilometre (km)</option>
+                <option value="cm">santimetre (cm)</option>
+                <option value="mm">mm (mm)</option>
+                <option value="um">Mikron (μm)</option>
+                <option value="nm">nano (nm)</option>
+                <option value="mi">mil (mi)</option>
+                <option value="yd">kod (yd)</option>
+                <option value="ft">ayaklar (ft)</option>
+                <option value="in">inç (in)</option>
+                <option value="nmi">deniz mili (nmi)</option>
+                <option value="ly">ışık yılı (ly)</option>
+                <option value="au">astronomik birim (AU)</option>
+                <option value="li">içeride</option>
+                <option value="zhang">Zhang</option>
+                <option value="chi">cetvel</option>
+                <option value="cun">inç</option>
               </select>
             </div>
           </div>
         </div>
         <div class="card">
-          <h3 class="category-title">公制单位</h3>
+          <h3 class="category-title">Metrik birimler</h3>
           <div class="results-grid" id="metricResults"></div>
-          <h3 class="category-title">英制单位</h3>
+          <h3 class="category-title">İmparatorluk birimleri</h3>
           <div class="results-grid" id="imperialResults"></div>
-          <h3 class="category-title">天文单位</h3>
+          <h3 class="category-title">astronomik birim</h3>
           <div class="results-grid" id="astroResults"></div>
-          <h3 class="category-title">中国传统单位</h3>
+          <h3 class="category-title">Çin geleneksel birimi</h3>
           <div class="results-grid" id="chineseResults"></div>
         </div>
       </div>

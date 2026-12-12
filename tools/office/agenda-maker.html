@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Agenda Maker - WebUtils</title>
+    <title>Gündem Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Agenda Maker，在线使用，办公效率，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Agenda Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="agenda maker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/agenda-maker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/agenda-maker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Agenda Maker - WebUtils" />
+    <meta property="og:title" content="Agenda Maker - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Agenda Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Agenda Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/agenda-maker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/agenda-maker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Agenda Maker - WebUtils" />
+    <meta name="twitter:title" content="Agenda Maker - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Agenda Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Agenda Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Agenda Maker",
-            "item": "https://tools.realtime-ai.chat/tools/office/agenda-maker"
+            "item": "https://tools.veridostu.com/tools/office/agenda-maker"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Agenda Maker - WebUtils",
+        "name": "Agenda Maker - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -805,6 +808,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -833,75 +838,85 @@
               </svg>
             </div>
             <div class="tool-info">
-              <h1>会议议程</h1>
-              <p class="desc">创建会议议程，管理议题和时间，可打印和复制</p>
+              <h1>Gündem Oluşturucu</h1>
+              <p class="desc">
+                Toplantı gündemi oluşturun, konuları ve zamanı yönetin, yazdırın ve kopyalayın
+              </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPrint" class="btn btn-primary">打印</button>
-              <button id="btnCopy" class="btn">复制文本</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnPrint" class="btn btn-primary">Yazdır</button>
+              <button id="btnCopy" class="btn">metni kopyala</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
 
           <div class="section">
-            <div class="section-title">会议信息</div>
+            <div class="section-title">Toplantı bilgileri</div>
             <div class="form-row">
               <div class="form-group">
-                <label for="meetingTitle">会议主题</label>
-                <input type="text" id="meetingTitle" placeholder="输入会议主题" />
+                <label for="meetingTitle">Konferans teması</label>
+                <input type="text" id="meetingTitle" placeholder="Toplantı konusunu girin" />
               </div>
               <div class="form-group">
-                <label for="meetingDate">日期</label>
+                <label for="meetingDate">Tarih</label>
                 <input type="date" id="meetingDate" />
               </div>
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label for="meetingTime">开始时间</label>
+                <label for="meetingTime">başlangıç zamanı</label>
                 <input type="time" id="meetingTime" />
               </div>
               <div class="form-group">
-                <label for="meetingLocation">地点</label>
-                <input type="text" id="meetingLocation" placeholder="会议室/线上链接" />
+                <label for="meetingLocation">konum</label>
+                <input
+                  type="text"
+                  id="meetingLocation"
+                  placeholder="konferans odası/çevrimiçi bağlantı"
+                />
               </div>
             </div>
           </div>
 
           <div class="section">
-            <div class="section-title">与会人员</div>
+            <div class="section-title">Katılımcılar</div>
             <div class="form-group">
               <div class="input-with-btn">
-                <input type="text" id="attendeeInput" placeholder="输入姓名，按回车添加" />
-                <button id="btnAddAttendee" class="btn btn-primary">添加</button>
+                <input
+                  type="text"
+                  id="attendeeInput"
+                  placeholder="Adı girin ve eklemek için Enter tuşuna basın"
+                />
+                <button id="btnAddAttendee" class="btn btn-primary">Ekle</button>
               </div>
             </div>
             <div id="attendeesContainer" class="tags-container"></div>
           </div>
 
           <div class="section">
-            <div class="section-title">议程项目</div>
+            <div class="section-title">gündem maddeleri</div>
             <div class="add-item-form">
               <div class="form-group">
-                <label for="agendaTopic">议题</label>
-                <input type="text" id="agendaTopic" placeholder="输入议题内容" />
+                <label for="agendaTopic">Sorun</label>
+                <input type="text" id="agendaTopic" placeholder="Konu içeriğini girin" />
               </div>
               <div class="form-group duration">
-                <label for="agendaDuration">时长(分钟)</label>
+                <label for="agendaDuration">süre(dakika)</label>
                 <input type="number" id="agendaDuration" min="1" value="15" />
               </div>
-              <button id="btnAddAgenda" class="btn btn-primary">添加议题</button>
+              <button id="btnAddAgenda" class="btn btn-primary">Sorun ekle</button>
             </div>
             <div id="agendaList" class="agenda-list"></div>
             <div id="timeSummary" class="time-summary" style="display: none">
               <div class="time-summary-item">
                 <span id="totalDuration" class="time-summary-value">0</span>
-                <span class="time-summary-label">总时长(分钟)</span>
+                <span class="time-summary-label">toplam süre(dakika)</span>
               </div>
               <div class="time-summary-item">
                 <span id="endTime" class="time-summary-value">--:--</span>
-                <span class="time-summary-label">预计结束</span>
+                <span class="time-summary-label">bitmesi bekleniyor</span>
               </div>
             </div>
           </div>
@@ -912,13 +927,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -932,20 +951,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "会议议程",
-            "item": "https://tools.realtime-ai.chat/tools/office/agenda-maker"
+            "name": "toplantı gündemi",
+            "item": "https://tools.veridostu.com/tools/office/agenda-maker"
           }
         ]
       }

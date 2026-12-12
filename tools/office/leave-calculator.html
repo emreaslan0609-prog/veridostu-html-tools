@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Leave Calculator - WebUtils</title>
+    <title>Hesap Makinesinden Çık | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Leave Calculator，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Leave Calculator, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta name="keywords" content="leave calculator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/leave-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/leave-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Leave Calculator - WebUtils" />
+    <meta property="og:title" content="Leave Calculator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Leave Calculator，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Leave Calculator, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/office/leave-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/leave-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Leave Calculator - WebUtils" />
+    <meta name="twitter:title" content="Leave Calculator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Leave Calculator，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Leave Calculator, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Leave Calculator",
-            "item": "https://tools.realtime-ai.chat/tools/office/leave-calculator"
+            "item": "https://tools.veridostu.com/tools/office/leave-calculator"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Leave Calculator - WebUtils",
+        "name": "Leave Calculator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -733,28 +730,30 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Leave Calculator</h1>
+    <h1 class="tool-page-heading">Hesap Makinesinden Çık</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- Input Card -->
           <div class="card">
-            <h2 class="card-title">选择日期范围</h2>
+            <h2 class="card-title">Tarih aralığını seçin</h2>
             <div class="form-grid">
               <div class="input-group">
-                <label for="startDate">开始日期</label>
+                <label for="startDate">başlangıç tarihi</label>
                 <input type="date" id="startDate" />
               </div>
               <div class="input-group">
-                <label for="endDate">结束日期</label>
+                <label for="endDate">bitiş tarihi</label>
                 <input type="date" id="endDate" />
               </div>
               <div class="input-group full-width">
                 <div class="checkbox-group">
                   <input type="checkbox" id="excludeWeekends" checked="" />
-                  <label for="excludeWeekends">排除周末 (周六、周日)</label>
+                  <label for="excludeWeekends">hafta sonlarını hariç tut (Cumartesi, Pazar)</label>
                 </div>
               </div>
             </div>
@@ -762,46 +761,46 @@
             <!-- Holidays Section -->
             <div class="holidays-section">
               <div class="holidays-header">
-                <h3>自定义节假日</h3>
+                <h3>Özelleştirilmiş tatiller</h3>
               </div>
               <div class="add-holiday-row">
                 <input type="date" id="holidayInput" />
-                <button id="btnAddHoliday" class="small">添加</button>
+                <button id="btnAddHoliday" class="small">Ekle</button>
               </div>
               <div class="holidays-list" id="holidaysList">
-                <span class="empty-holidays">暂无节假日</span>
+                <span class="empty-holidays">Henüz tatil yok</span>
               </div>
             </div>
 
             <div class="btn-row">
-              <button id="btnCalculate" class="primary">计算</button>
-              <button id="btnClear">清除</button>
+              <button id="btnCalculate" class="primary">Hesapla</button>
+              <button id="btnClear">Temizle</button>
             </div>
           </div>
 
           <!-- Results Card -->
           <div class="card" id="resultsCard" style="display: none">
-            <h2 class="card-title">计算结果</h2>
+            <h2 class="card-title">Hesaplama sonucu</h2>
             <div class="results-grid">
               <div class="result-item">
-                <div class="label">总天数</div>
+                <div class="label">Toplam gün</div>
                 <div class="value" id="totalDays">0</div>
-                <div class="unit">天</div>
+                <div class="unit">gün</div>
               </div>
               <div class="result-item">
-                <div class="label">周末天数</div>
+                <div class="label">hafta sonu günleri</div>
                 <div class="value" id="weekendDays">0</div>
-                <div class="unit">天</div>
+                <div class="unit">gün</div>
               </div>
               <div class="result-item">
-                <div class="label">节假日</div>
+                <div class="label">tatiller</div>
                 <div class="value" id="holidayDays">0</div>
-                <div class="unit">天</div>
+                <div class="unit">gün</div>
               </div>
               <div class="result-item highlight">
-                <div class="label">需请假工作日</div>
+                <div class="label">İzin günleri gerekli</div>
                 <div class="value" id="workingDays">0</div>
-                <div class="unit">天</div>
+                <div class="unit">gün</div>
               </div>
             </div>
           </div>
@@ -817,20 +816,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "休假天数计算",
-            "item": "https://tools.realtime-ai.chat/tools/office/leave-calculator"
+            "name": "Tatil günlerinin hesaplanması",
+            "item": "https://tools.veridostu.com/tools/office/leave-calculator"
           }
         ]
       }

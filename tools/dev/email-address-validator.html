@@ -1,49 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>邮箱地址格式验证器 - WebUtils</title>
+    <title>E-posta adresi biçimi doğrulayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="验证邮箱地址语法是否符合 RFC 5321/5322 规范，检查域名部分格式，并批量处理多行输入。"
+      content="E-posta adresi sözdiziminin eşleştiğini doğrulayın RFC 5321/5322 Alan adının kısmi biçimini standartlaştırın, kontrol edin ve çok satırlı girişi toplu olarak işleyin."
     />
     <meta
       name="keywords"
-      content="email validator email address validate rfc 5321 5322 syntax check 邮箱验证 批量验证"
+      content="email validator email address validate rfc 5321 5322 syntax check E-posta Doğrulaması Toplu Doğrulaması"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/email-address-validator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/email-address-validator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="邮箱地址格式验证器 - WebUtils" />
+    <meta property="og:title" content="E-posta adresi biçimi doğrulayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="验证邮箱地址语法是否符合 RFC 5321/5322 规范，检查域名部分格式，并批量处理多行输入。"
+      content="E-posta adresi sözdiziminin eşleştiğini doğrulayın RFC 5321/5322 Alan adının kısmi biçimini standartlaştırın, kontrol edin ve çok satırlı girişi toplu olarak işleyin."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/email-address-validator"
+      content="https://tools.veridostu.com/tools/dev/email-address-validator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="邮箱地址格式验证器 - WebUtils" />
+    <meta name="twitter:title" content="E-posta adresi biçimi doğrulayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="验证邮箱地址语法是否符合 RFC 5321/5322 规范，检查域名部分格式，并批量处理多行输入。"
+      content="E-posta adresi sözdiziminin eşleştiğini doğrulayın RFC 5321/5322 Alan adının kısmi biçimini standartlaştırın, kontrol edin ve çok satırlı girişi toplu olarak işleyin."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "邮箱地址格式验证器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/email-address-validator"
+            "name": "E-posta adresi biçimi doğrulayıcı",
+            "item": "https://tools.veridostu.com/tools/dev/email-address-validator"
           }
         ]
       }
@@ -84,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "邮箱地址格式验证器 - WebUtils",
+        "name": "E-posta adresi biçimi doğrulayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -937,6 +937,8 @@
         font-size: 0.875rem;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -945,46 +947,49 @@
           <div class="tool-header">
             <div class="tool-icon">@</div>
             <div class="tool-info">
-              <h1>邮箱地址格式验证器</h1>
-              <p class="desc">RFC 5321/5322 语法验证，支持批量多行输入，纯本地处理</p>
+              <h1>E-posta adresi biçimi doğrulayıcı</h1>
+              <p class="desc">
+                RFC 5321/5322 Sözdizimi doğrulaması, toplu çok satırlı girişi destekler, tamamen
+                yerel işleme
+              </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPaste" class="btn">粘贴</button>
-              <button id="btnValidate" class="btn btn-primary">验证</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnPaste" class="btn">Yapıştır</button>
+              <button id="btnValidate" class="btn btn-primary">Doğrula</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopyValid" class="btn">复制有效地址</button>
-              <button id="btnCopyInvalid" class="btn">复制无效地址</button>
+              <button id="btnCopyValid" class="btn">Geçerli adresi kopyala</button>
+              <button id="btnCopyInvalid" class="btn">Geçersiz adresi kopyala</button>
             </div>
           </div>
           <div class="options-bar">
             <div class="option-item">
               <input type="checkbox" id="optSkipEmpty" checked="" />
-              <label for="optSkipEmpty">跳过空行</label>
+              <label for="optSkipEmpty">Boş satırları atla</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="optTrim" checked="" />
-              <label for="optTrim">自动去除空格</label>
+              <label for="optTrim">Boşlukları otomatik olarak kaldır</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="optShowParts" />
-              <label for="optShowParts">显示解析部分（本地/域名）</label>
+              <label for="optShowParts">Ayrıştırma bölümünü göster (yerel/alan adı)</label>
             </div>
           </div>
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">输入（每行一个邮箱）</span>
+                <span class="panel-label">Girin (her satıra bir e-posta)</span>
               </div>
               <textarea
                 id="input"
                 class="panel-textarea"
-                placeholder="每行粘贴一个邮箱地址，支持批量处理
+                placeholder="Toplu işlemeyi desteklemek için her satıra bir e-posta adresi yapıştırın
 
-示例：
+Örnek:
 user@example.com
 invalid-email
 test.name+alias@sub.domain.org"
@@ -993,10 +998,12 @@ test.name+alias@sub.domain.org"
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">验证结果</span>
+                <span class="panel-label">Doğrulama sonuçları</span>
               </div>
               <div id="resultList" class="result-list">
-                <div class="empty-hint">在左侧输入邮箱地址后，点击「验证」按钮</div>
+                <div class="empty-hint">
+                  Sol tarafa e-posta adresinizi girdikten sonra tıklayın.「Doğrula」düğme
+                </div>
               </div>
             </div>
           </div>
@@ -1005,32 +1012,36 @@ test.name+alias@sub.domain.org"
             <div id="stats" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="statTotal">0</span>
-                <span class="stat-label">总计</span>
+                <span class="stat-label">toplam</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statValid">0</span>
-                <span class="stat-label">有效</span>
+                <span class="stat-label">geçerli</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statInvalid">0</span>
-                <span class="stat-label">无效</span>
+                <span class="stat-label">Geçersiz</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statSkipped">0</span>
-                <span class="stat-label">跳过</span>
+                <span class="stat-label">atla</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1044,20 +1055,20 @@ test.name+alias@sub.domain.org"
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "邮箱地址格式验证器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/email-address-validator"
+            "name": "E-posta adresi biçimi doğrulayıcı",
+            "item": "https://tools.veridostu.com/tools/dev/email-address-validator"
           }
         ]
       }

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Logo 文字生成器 - WebUtils</title>
+    <title>Logo metin oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Logo 文字生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Logo Metin oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="logo 文字生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="logo metin oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/logo-text" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/logo-text" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Logo 文字生成器 - WebUtils" />
+    <meta property="og:title" content="Logo metin oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Logo 文字生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Logo Metin oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/logo-text" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/logo-text" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Logo 文字生成器 - WebUtils" />
+    <meta name="twitter:title" content="Logo metin oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Logo 文字生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Logo Metin oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Logo 文字生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/logo-text"
+            "name": "Logo metin oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/logo-text"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Logo 文字生成器 - WebUtils",
+        "name": "Logo metin oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -482,13 +482,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>Logo 文字生成器</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>Logo metin oluşturucu</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </header>
 
         <div class="preview-area">
@@ -497,16 +499,18 @@
 
         <div class="controls">
           <div class="control-group">
-            <label>Logo 文字</label>
-            <input type="text" id="logoText" value="Logo" placeholder="输入 Logo 文字" />
+            <label>Logo metin</label>
+            <input type="text" id="logoText" value="Logo" placeholder="Girdi Logo metin" />
           </div>
 
           <div class="control-group">
-            <label>字体预设</label>
+            <label>Yazı tipi ön ayarları</label>
             <div class="font-presets">
-              <div class="font-preset active" data-font="Arial Black, sans-serif">粗黑体</div>
-              <div class="font-preset" data-font="Georgia, serif">衬线体</div>
-              <div class="font-preset" data-font="Courier New, monospace">等宽体</div>
+              <div class="font-preset active" data-font="Arial Black, sans-serif">Kalın kalın</div>
+              <div class="font-preset" data-font="Georgia, serif">Serif</div>
+              <div class="font-preset" data-font="Courier New, monospace">
+                Sabit genişlikte gövde
+              </div>
               <div class="font-preset" data-font="Impact, sans-serif">Impact</div>
               <div class="font-preset" data-font="Trebuchet MS, sans-serif">Trebuchet</div>
               <div class="font-preset" data-font="Verdana, sans-serif">Verdana</div>
@@ -514,14 +518,14 @@
           </div>
 
           <div class="control-group">
-            <label>文字颜色</label>
+            <label>metin rengi</label>
             <div class="color-inputs">
               <input type="color" id="textColor" value="#4F46E5" />
               <input type="text" id="textColorText" value="#4F46E5" maxlength="7" />
             </div>
             <label style="margin-top: 0.5rem">
               <input type="checkbox" id="useGradient" />
-              使用渐变
+              Degradeleri kullan
             </label>
             <div id="gradientColors" style="display: none; margin-top: 0.5rem">
               <div class="color-inputs">
@@ -533,7 +537,7 @@
 
           <div class="control-group">
             <label>
-              字体大小:
+              yazı tipi boyutu:
               <span class="range-value" id="fontSizeValue">72</span>
               px
             </label>
@@ -542,7 +546,7 @@
 
           <div class="control-group">
             <label>
-              字母间距:
+              harf aralığı:
               <span class="range-value" id="letterSpacingValue">0</span>
               px
             </label>
@@ -550,37 +554,37 @@
           </div>
 
           <div class="control-group">
-            <label>文字效果</label>
+            <label>metin efekti</label>
             <div class="effect-options">
               <label class="effect-option">
                 <input type="checkbox" id="effectBold" checked="" />
-                粗体
+                Kalın
               </label>
               <label class="effect-option">
                 <input type="checkbox" id="effectItalic" />
-                斜体
+                italik
               </label>
               <label class="effect-option">
                 <input type="checkbox" id="effectUppercase" />
-                大写
+                büyük harf
               </label>
               <label class="effect-option">
                 <input type="checkbox" id="effectShadow" />
-                阴影
+                gölge
               </label>
               <label class="effect-option">
                 <input type="checkbox" id="effectOutline" />
-                描边
+                İnme
               </label>
               <label class="effect-option">
                 <input type="checkbox" id="effect3D" />
-                3D 效果
+                3D Etki
               </label>
             </div>
           </div>
 
           <div class="control-group">
-            <label>阴影颜色</label>
+            <label>gölge rengi</label>
             <div class="color-inputs">
               <input type="color" id="shadowColor" value="#000000" />
               <input type="text" id="shadowColorText" value="#000000" maxlength="7" />
@@ -588,7 +592,7 @@
           </div>
 
           <div class="control-group">
-            <label>描边颜色</label>
+            <label>kontur rengi</label>
             <div class="color-inputs">
               <input type="color" id="outlineColor" value="#ffffff" />
               <input type="text" id="outlineColorText" value="#ffffff" maxlength="7" />
@@ -597,7 +601,7 @@
 
           <div class="control-group">
             <label>
-              描边粗细:
+              Strok ağırlığı:
               <span class="range-value" id="outlineWidthValue">2</span>
               px
             </label>
@@ -606,7 +610,7 @@
 
           <div class="control-group">
             <label>
-              旋转角度:
+              dönme açısı:
               <span class="range-value" id="rotateValue">0</span>
               deg
             </label>
@@ -615,11 +619,11 @@
         </div>
 
         <div class="btn-group">
-          <button id="generateBtn">应用效果</button>
-          <button id="randomBtn" class="secondary">随机样式</button>
-          <button id="downloadPng" class="outline">下载 PNG</button>
-          <button id="downloadSvg" class="outline">下载 SVG</button>
-          <button id="copyCSS" class="outline">复制 CSS</button>
+          <button id="generateBtn">Uygulama etkisi</button>
+          <button id="randomBtn" class="secondary">Rastgele stil</button>
+          <button id="downloadPng" class="outline">İndir PNG</button>
+          <button id="downloadSvg" class="outline">İndir SVG</button>
+          <button id="copyCSS" class="outline">Kopyala CSS</button>
         </div>
       </div>
     </div>

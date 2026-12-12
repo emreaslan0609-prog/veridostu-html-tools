@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文本重复工具 - WebUtils</title>
+    <title>Metin Tekrarlama Aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="将文本重复指定次数，支持自定义分隔符" />
-    <meta name="keywords" content="text repeat 文本 重复 复制 循环" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Özel ayırıcıları destekleyerek metni belirtilen sayıda yineleyin"
+    />
+    <meta name="keywords" content="text repeat metin tekrarı kopyalama döngüsü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/text-repeat" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/text-repeat" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文本重复工具 - WebUtils" />
-    <meta property="og:description" content="将文本重复指定次数，支持自定义分隔符" />
+    <meta property="og:title" content="Metin Tekrarlama Aracı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Özel ayırıcıları destekleyerek metni belirtilen sayıda yineleyin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/text-repeat" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/text-repeat" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文本重复工具 - WebUtils" />
-    <meta name="twitter:description" content="将文本重复指定次数，支持自定义分隔符" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Metin Tekrarlama Aracı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Özel ayırıcıları destekleyerek metni belirtilen sayıda yineleyin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本重复工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/text-repeat"
+            "name": "Metin Tekrarlama Aracı",
+            "item": "https://tools.veridostu.com/tools/text/text-repeat"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文本重复工具 - WebUtils",
+        "name": "Metin Tekrarlama Aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -539,55 +548,57 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>🔁 文本重复工具</h1>
-          <p>快速重复文本内容</p>
+          <h1>Metin Tekrarlama Aracı</h1>
+          <p>Metin içeriğini hızla tekrarlayın</p>
           <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
         </div>
 
         <div class="card">
           <div class="form-group">
-            <label>输入文本</label>
-            <textarea id="input" placeholder="输入要重复的文本...">Hello World</textarea>
+            <label>Metni girin</label>
+            <textarea id="input" placeholder="Tekrarlanacak metni girin...">Hello World</textarea>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label>重复次数</label>
+              <label>Tekrar süreleri</label>
               <input type="number" id="count" value="5" min="1" max="10000" />
             </div>
             <div class="form-group">
-              <label>分隔符</label>
+              <label>sınırlayıcı</label>
               <select id="separator">
-                <option value="\n">换行</option>
-                <option value=" ">空格</option>
-                <option value=", ">逗号</option>
-                <option value="">无分隔符</option>
-                <option value="custom">自定义</option>
+                <option value="\n">yeni satır</option>
+                <option value=" ">uzay</option>
+                <option value=", ">virgül</option>
+                <option value="">ayırıcı yok</option>
+                <option value="custom">Özelleştir</option>
               </select>
             </div>
             <div class="form-group" id="customSepGroup" style="display: none">
-              <label>自定义分隔符</label>
-              <input type="text" id="customSep" placeholder="输入分隔符" />
+              <label>Özel ayırıcı</label>
+              <input type="text" id="customSep" placeholder="giriş ayırıcı" />
             </div>
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="repeatText()">🔁 重复文本</button>
-            <button class="btn btn-secondary" onclick="copyResult()">📋 复制结果</button>
-            <button class="btn btn-secondary" onclick="clearAll()">🗑️ 清空</button>
+            <button class="btn btn-primary" onclick="repeatText()">🔁 Metni tekrarla</button>
+            <button class="btn btn-secondary" onclick="copyResult()">📋 Sonuçları kopyala</button>
+            <button class="btn btn-secondary" onclick="clearAll()">🗑️ Temizle</button>
           </div>
 
           <div class="form-group">
-            <label>输出结果</label>
+            <label>Çıktı sonuçları</label>
             <textarea
               id="output"
               readonly=""
-              placeholder="结果将显示在这里..."
+              placeholder="Sonuçlar burada görüntülenecek..."
               style="height: 200px"
             ></textarea>
           </div>
@@ -595,15 +606,15 @@
           <div class="output-stats">
             <div class="stat-item">
               <div class="stat-value" id="totalChars">0</div>
-              <div class="stat-label">总字符数</div>
+              <div class="stat-label">Toplam karakter</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="totalLines">0</div>
-              <div class="stat-label">总行数</div>
+              <div class="stat-label">Toplam satır sayısı</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="totalSize">0 B</div>
-              <div class="stat-label">估计大小</div>
+              <div class="stat-label">tahmini boyut</div>
             </div>
           </div>
         </div>

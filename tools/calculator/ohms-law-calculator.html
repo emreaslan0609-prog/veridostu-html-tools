@@ -1,52 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>欧姆定律 / 电路计算器 - WebUtils</title>
+    <title>Ohm kanunu / devre hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="基于欧姆定律（V=IR）计算电压、电流、电阻、功率，支持串并联电阻、分压器、LED 限流电阻等常用电路计算。"
+      content="Ohm kanununa göre(V=IR)Gerilimi, akımı, direnci, gücü, destek seri ve paralel dirençlerini ve gerilim bölücüyü hesaplayın, LED Akım sınırlama dirençleri gibi ortak devrelerin hesaplanması."
     />
     <meta
       name="keywords"
-      content="ohm ohms law voltage current resistance watt 欧姆定律 电路 电压 电流 电阻 功率 LED限流"
+      content="ohm ohms law voltage current resistance watt Ohm Kanunu Devre Gerilimi Akım Direnç Gücü LEDAkım sınırlama"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/ohms-law-calculator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/ohms-law-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="欧姆定律 / 电路计算器 - WebUtils" />
+    <meta property="og:title" content="Ohm kanunu / devre hesaplayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="基于欧姆定律（V=IR）计算电压、电流、电阻、功率，支持串并联电阻、分压器、LED 限流电阻等常用电路计算。"
+      content="Ohm kanununa göre(V=IR)Gerilimi, akımı, direnci, gücü, destek seri ve paralel dirençlerini ve gerilim bölücüyü hesaplayın, LED Akım sınırlama dirençleri gibi ortak devrelerin hesaplanması."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/ohms-law-calculator"
+      content="https://tools.veridostu.com/tools/calculator/ohms-law-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="欧姆定律 / 电路计算器 - WebUtils" />
+    <meta name="twitter:title" content="Ohm kanunu / devre hesaplayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="基于欧姆定律（V=IR）计算电压、电流、电阻、功率，支持串并联电阻、分压器、LED 限流电阻等常用电路计算。"
+      content="Ohm kanununa göre(V=IR)Gerilimi, akımı, direnci, gücü, destek seri ve paralel dirençlerini ve gerilim bölücüyü hesaplayın, LED Akım sınırlama dirençleri gibi ortak devrelerin hesaplanması."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "欧姆定律 / 电路计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/ohms-law-calculator"
+            "name": "Ohm kanunu / devre hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/ohms-law-calculator"
           }
         ]
       }
@@ -87,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "欧姆定律 / 电路计算器 - WebUtils",
+        "name": "Ohm kanunu / devre hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1177,6 +1174,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1185,56 +1184,63 @@
           <div class="tool-header">
             <div class="tool-icon">⚡</div>
             <div class="tool-info">
-              <h1>欧姆定律 / 电路计算器</h1>
-              <p class="desc">V=IR · 欧姆定律、串并联、分压器、LED 限流电阻</p>
+              <h1>Ohm kanunu / devre hesaplayıcı</h1>
+              <p class="desc">
+                V=IR · Ohm kanunu, seri ve paralel bağlantı, gerilim bölücü, LED Akım sınırlama
+                direnci
+              </p>
             </div>
           </div>
 
           <!-- 模式标签 -->
           <div class="mode-tabs" role="tablist">
             <button id="tab-ohm" class="mode-tab active" role="tab" aria-selected="true">
-              欧姆定律
+              Ohm kanunu
             </button>
             <button id="tab-series" class="mode-tab" role="tab" aria-selected="false">
-              串联电阻
+              Seri direnç
             </button>
             <button id="tab-parallel" class="mode-tab" role="tab" aria-selected="false">
-              并联电阻
+              Paralel direnç
             </button>
             <button id="tab-divider" class="mode-tab" role="tab" aria-selected="false">
-              分压器
+              gerilim bölücü
             </button>
-            <button id="tab-led" class="mode-tab" role="tab" aria-selected="false">LED 限流</button>
+            <button id="tab-led" class="mode-tab" role="tab" aria-selected="false">
+              LED Akım sınırlama
+            </button>
           </div>
 
           <!-- ===== 欧姆定律 ===== -->
           <div id="panel-ohm" class="mode-panel active">
-            <p class="section-title">输入任意两个已知量，自动计算其余两个</p>
+            <p class="section-title">
+              Bilinen herhangi iki miktarı girin ve kalan ikisini otomatik olarak hesaplayın
+            </p>
 
             <div class="formula-box">
               <div class="formula-item">
-                <div class="formula-name">电压</div>
+                <div class="formula-name">Gerilim</div>
                 <div class="formula-eq">
                   <span class="highlight">V</span>
                   = I × R
                 </div>
               </div>
               <div class="formula-item">
-                <div class="formula-name">电流</div>
+                <div class="formula-name">akım</div>
                 <div class="formula-eq">
                   <span class="highlight">I</span>
                   = V / R
                 </div>
               </div>
               <div class="formula-item">
-                <div class="formula-name">电阻</div>
+                <div class="formula-name">direnç</div>
                 <div class="formula-eq">
                   <span class="highlight">R</span>
                   = V / I
                 </div>
               </div>
               <div class="formula-item">
-                <div class="formula-name">功率</div>
+                <div class="formula-name">Güç</div>
                 <div class="formula-eq">
                   <span class="highlight">P</span>
                   = V × I
@@ -1246,7 +1252,7 @@
               <div class="ohm-field">
                 <div class="ohm-label">
                   <span class="sym">V</span>
-                  电压（Voltage）
+                  Gerilim(Voltage)
                 </div>
                 <div class="ohm-input-wrap">
                   <input
@@ -1255,7 +1261,7 @@
                     type="number"
                     step="any"
                     min="0"
-                    placeholder="例: 12"
+                    placeholder="Örnek: 12"
                   />
                   <span class="ohm-unit">V</span>
                 </div>
@@ -1263,7 +1269,7 @@
               <div class="ohm-field">
                 <div class="ohm-label">
                   <span class="sym">I</span>
-                  电流（Current）
+                  akım(Current)
                 </div>
                 <div class="ohm-input-wrap">
                   <input
@@ -1272,7 +1278,7 @@
                     type="number"
                     step="any"
                     min="0"
-                    placeholder="例: 0.5"
+                    placeholder="Örnek: 0.5"
                   />
                   <span class="ohm-unit">A</span>
                 </div>
@@ -1280,7 +1286,7 @@
               <div class="ohm-field">
                 <div class="ohm-label">
                   <span class="sym">R</span>
-                  电阻（Resistance）
+                  direnç(Resistance)
                 </div>
                 <div class="ohm-input-wrap">
                   <input
@@ -1289,7 +1295,7 @@
                     type="number"
                     step="any"
                     min="0"
-                    placeholder="例: 24"
+                    placeholder="Örnek: 24"
                   />
                   <span class="ohm-unit">Ω</span>
                 </div>
@@ -1297,7 +1303,7 @@
               <div class="ohm-field">
                 <div class="ohm-label">
                   <span class="sym">P</span>
-                  功率（Power）
+                  Güç(Power)
                 </div>
                 <div class="ohm-input-wrap">
                   <input
@@ -1306,7 +1312,7 @@
                     type="number"
                     step="any"
                     min="0"
-                    placeholder="例: 6"
+                    placeholder="Örnek: 6"
                   />
                   <span class="ohm-unit">W</span>
                 </div>
@@ -1315,31 +1321,31 @@
 
             <div class="toolbar">
               <div class="btn-group">
-                <button id="btn-ohm-calc" class="btn btn-primary">计算</button>
-                <button id="btn-ohm-clear" class="btn">清空</button>
+                <button id="btn-ohm-calc" class="btn btn-primary">Hesapla</button>
+                <button id="btn-ohm-clear" class="btn">Temizle</button>
               </div>
             </div>
 
             <div class="result-grid" id="ohm-result-grid" style="display: none">
               <div class="result-card" id="rc-v">
-                <div class="result-card-label">电压</div>
+                <div class="result-card-label">Gerilim</div>
                 <div class="result-card-value" id="rc-v-val">—</div>
-                <div class="result-card-unit">V（伏特）</div>
+                <div class="result-card-unit">V(Volt)</div>
               </div>
               <div class="result-card" id="rc-i">
-                <div class="result-card-label">电流</div>
+                <div class="result-card-label">akım</div>
                 <div class="result-card-value" id="rc-i-val">—</div>
-                <div class="result-card-unit">A（安培）</div>
+                <div class="result-card-unit">A(Amper)</div>
               </div>
               <div class="result-card" id="rc-r">
-                <div class="result-card-label">电阻</div>
+                <div class="result-card-label">direnç</div>
                 <div class="result-card-value" id="rc-r-val">—</div>
-                <div class="result-card-unit">Ω（欧姆）</div>
+                <div class="result-card-unit">Ω(Ohm)</div>
               </div>
               <div class="result-card" id="rc-p">
-                <div class="result-card-label">功率</div>
+                <div class="result-card-label">Güç</div>
                 <div class="result-card-value" id="rc-p-val">—</div>
-                <div class="result-card-unit">W（瓦特）</div>
+                <div class="result-card-unit">W(Watt)</div>
               </div>
             </div>
 
@@ -1350,17 +1356,17 @@
 
           <!-- ===== 串联电阻 ===== -->
           <div id="panel-series" class="mode-panel">
-            <p class="section-title">串联总阻 = R₁ + R₂ + … + Rₙ</p>
+            <p class="section-title">Toplam seri direnç = R₁ + R₂ + … + Rₙ</p>
             <div id="series-list" class="resistors-list"></div>
             <div class="toolbar">
               <div class="btn-group">
-                <button id="btn-series-add" class="btn">+ 添加电阻</button>
-                <button id="btn-series-calc" class="btn btn-primary">计算</button>
-                <button id="btn-series-clear" class="btn">清空</button>
+                <button id="btn-series-add" class="btn">+ direnç ekle</button>
+                <button id="btn-series-calc" class="btn btn-primary">Hesapla</button>
+                <button id="btn-series-clear" class="btn">Temizle</button>
               </div>
             </div>
             <div id="series-result" class="resistor-result" style="display: none">
-              <div class="resistor-result-label">串联总电阻</div>
+              <div class="resistor-result-label">Toplam seri direnç</div>
               <div class="resistor-result-value" id="series-result-val">—</div>
             </div>
             <div class="status-bar">
@@ -1370,17 +1376,17 @@
 
           <!-- ===== 并联电阻 ===== -->
           <div id="panel-parallel" class="mode-panel">
-            <p class="section-title">并联总阻：1/R = 1/R₁ + 1/R₂ + … + 1/Rₙ</p>
+            <p class="section-title">Toplam paralel direnç:1/R = 1/R₁ + 1/R₂ + … + 1/Rₙ</p>
             <div id="parallel-list" class="resistors-list"></div>
             <div class="toolbar">
               <div class="btn-group">
-                <button id="btn-parallel-add" class="btn">+ 添加电阻</button>
-                <button id="btn-parallel-calc" class="btn btn-primary">计算</button>
-                <button id="btn-parallel-clear" class="btn">清空</button>
+                <button id="btn-parallel-add" class="btn">+ direnç ekle</button>
+                <button id="btn-parallel-calc" class="btn btn-primary">Hesapla</button>
+                <button id="btn-parallel-clear" class="btn">Temizle</button>
               </div>
             </div>
             <div id="parallel-result" class="resistor-result" style="display: none">
-              <div class="resistor-result-label">并联等效电阻</div>
+              <div class="resistor-result-label">Paralel eşdeğer direnç</div>
               <div class="resistor-result-value" id="parallel-result-val">—</div>
             </div>
             <div class="status-bar">
@@ -1390,7 +1396,7 @@
 
           <!-- ===== 分压器 ===== -->
           <div id="panel-divider" class="mode-panel">
-            <p class="section-title">分压器：Vout = Vin × R2 / (R1 + R2)</p>
+            <p class="section-title">gerilim bölücü:Vout = Vin × R2 / (R1 + R2)</p>
             <div class="divider-diagram">
               <div class="divider-node">Vin</div>
               <div class="divider-wire"></div>
@@ -1405,7 +1411,7 @@
             </div>
             <div class="divider-grid">
               <div class="ohm-field">
-                <div class="ohm-label">Vin 输入电压</div>
+                <div class="ohm-label">Vin giriş voltajı</div>
                 <div class="ohm-input-wrap">
                   <input
                     id="div-vin"
@@ -1413,13 +1419,13 @@
                     type="number"
                     step="any"
                     min="0"
-                    placeholder="例: 12"
+                    placeholder="Örnek: 12"
                   />
                   <span class="ohm-unit">V</span>
                 </div>
               </div>
               <div class="ohm-field">
-                <div class="ohm-label">R1 上分压电阻</div>
+                <div class="ohm-label">R1 üst gerilim bölücü direnci</div>
                 <div class="ohm-input-wrap">
                   <input
                     id="div-r1"
@@ -1427,13 +1433,13 @@
                     type="number"
                     step="any"
                     min="0"
-                    placeholder="例: 10000"
+                    placeholder="Örnek: 10000"
                   />
                   <span class="ohm-unit">Ω</span>
                 </div>
               </div>
               <div class="ohm-field">
-                <div class="ohm-label">R2 下分压电阻</div>
+                <div class="ohm-label">R2 Düşük voltaj bölücü direnci</div>
                 <div class="ohm-input-wrap">
                   <input
                     id="div-r2"
@@ -1441,7 +1447,7 @@
                     type="number"
                     step="any"
                     min="0"
-                    placeholder="例: 4700"
+                    placeholder="Örnek: 4700"
                   />
                   <span class="ohm-unit">Ω</span>
                 </div>
@@ -1449,28 +1455,28 @@
             </div>
             <div class="toolbar">
               <div class="btn-group">
-                <button id="btn-div-calc" class="btn btn-primary">计算</button>
-                <button id="btn-div-clear" class="btn">清空</button>
+                <button id="btn-div-calc" class="btn btn-primary">Hesapla</button>
+                <button id="btn-div-clear" class="btn">Temizle</button>
               </div>
             </div>
             <div class="result-grid" id="div-result-grid" style="display: none">
               <div class="result-card highlight">
-                <div class="result-card-label">输出电压 Vout</div>
+                <div class="result-card-label">Çıkış voltajı Vout</div>
                 <div class="result-card-value" id="div-vout">—</div>
                 <div class="result-card-unit">V</div>
               </div>
               <div class="result-card">
-                <div class="result-card-label">分压比</div>
+                <div class="result-card-label">kısmi basınç oranı</div>
                 <div class="result-card-value" id="div-ratio">—</div>
                 <div class="result-card-unit">Vout / Vin</div>
               </div>
               <div class="result-card">
-                <div class="result-card-label">电路电流</div>
+                <div class="result-card-label">devre akımı</div>
                 <div class="result-card-value" id="div-current">—</div>
                 <div class="result-card-unit">mA</div>
               </div>
               <div class="result-card">
-                <div class="result-card-label">功耗</div>
+                <div class="result-card-label">Güç tüketimi</div>
                 <div class="result-card-value" id="div-power">—</div>
                 <div class="result-card-unit">mW</div>
               </div>
@@ -1482,7 +1488,7 @@
 
           <!-- ===== LED 限流 ===== -->
           <div id="panel-led" class="mode-panel">
-            <p class="section-title">限流电阻 R = (Vs - Vf) / If</p>
+            <p class="section-title">Akım sınırlama direnci R = (Vs - Vf) / If</p>
             <p
               style="
                 font-size: 0.8125rem;
@@ -1491,21 +1497,23 @@
                 font-family: var(--font-mono);
               "
             >
-              预设 LED 类型：
+              Varsayılan LED Tür:
             </p>
             <div class="led-preset-list">
-              <button class="led-preset" data-vf="2.0" data-if="20">红色 (2.0V, 20mA)</button>
-              <button class="led-preset" data-vf="2.1" data-if="20">橙色 (2.1V, 20mA)</button>
-              <button class="led-preset" data-vf="2.2" data-if="20">黄色 (2.2V, 20mA)</button>
-              <button class="led-preset" data-vf="3.2" data-if="20">绿色 (3.2V, 20mA)</button>
-              <button class="led-preset" data-vf="3.3" data-if="20">蓝色 (3.3V, 20mA)</button>
-              <button class="led-preset" data-vf="3.3" data-if="20">白色 (3.3V, 20mA)</button>
-              <button class="led-preset" data-vf="3.4" data-if="30">高亮白 (3.4V, 30mA)</button>
-              <button class="led-preset" data-vf="1.8" data-if="10">红外 (1.8V, 10mA)</button>
+              <button class="led-preset" data-vf="2.0" data-if="20">kırmızı (2.0V, 20mA)</button>
+              <button class="led-preset" data-vf="2.1" data-if="20">turuncu (2.1V, 20mA)</button>
+              <button class="led-preset" data-vf="2.2" data-if="20">sarı (2.2V, 20mA)</button>
+              <button class="led-preset" data-vf="3.2" data-if="20">yeşil (3.2V, 20mA)</button>
+              <button class="led-preset" data-vf="3.3" data-if="20">mavi (3.3V, 20mA)</button>
+              <button class="led-preset" data-vf="3.3" data-if="20">beyaz (3.3V, 20mA)</button>
+              <button class="led-preset" data-vf="3.4" data-if="30">
+                parlak beyaz (3.4V, 30mA)
+              </button>
+              <button class="led-preset" data-vf="1.8" data-if="10">kızılötesi (1.8V, 10mA)</button>
             </div>
             <div class="led-grid">
               <div class="ohm-field">
-                <div class="ohm-label">Vs 电源电压</div>
+                <div class="ohm-label">Vs Besleme gerilimi</div>
                 <div class="ohm-input-wrap">
                   <input
                     id="led-vs"
@@ -1513,13 +1521,13 @@
                     type="number"
                     step="any"
                     min="0"
-                    placeholder="例: 5"
+                    placeholder="Örnek: 5"
                   />
                   <span class="ohm-unit">V</span>
                 </div>
               </div>
               <div class="ohm-field">
-                <div class="ohm-label">Vf LED 正向电压</div>
+                <div class="ohm-label">Vf LED ileri gerilim</div>
                 <div class="ohm-input-wrap">
                   <input
                     id="led-vf"
@@ -1527,13 +1535,13 @@
                     type="number"
                     step="any"
                     min="0"
-                    placeholder="例: 2.0"
+                    placeholder="Örnek: 2.0"
                   />
                   <span class="ohm-unit">V</span>
                 </div>
               </div>
               <div class="ohm-field">
-                <div class="ohm-label">If 额定电流</div>
+                <div class="ohm-label">If Nominal akım</div>
                 <div class="ohm-input-wrap">
                   <input
                     id="led-if"
@@ -1541,13 +1549,13 @@
                     type="number"
                     step="any"
                     min="0"
-                    placeholder="例: 20"
+                    placeholder="Örnek: 20"
                   />
                   <span class="ohm-unit">mA</span>
                 </div>
               </div>
               <div class="ohm-field">
-                <div class="ohm-label">并联 LED 数量</div>
+                <div class="ohm-label">Paralel bağlantı LED miktar</div>
                 <div class="ohm-input-wrap">
                   <input
                     id="led-n"
@@ -1558,34 +1566,34 @@
                     value="1"
                     placeholder="1"
                   />
-                  <span class="ohm-unit">个</span>
+                  <span class="ohm-unit">bir</span>
                 </div>
               </div>
             </div>
             <div class="toolbar">
               <div class="btn-group">
-                <button id="btn-led-calc" class="btn btn-primary">计算</button>
-                <button id="btn-led-clear" class="btn">清空</button>
+                <button id="btn-led-calc" class="btn btn-primary">Hesapla</button>
+                <button id="btn-led-clear" class="btn">Temizle</button>
               </div>
             </div>
             <div class="result-grid" id="led-result-grid" style="display: none">
               <div class="result-card highlight">
-                <div class="result-card-label">限流电阻</div>
+                <div class="result-card-label">Akım sınırlama direnci</div>
                 <div class="result-card-value" id="led-r-exact">—</div>
-                <div class="result-card-unit">Ω（精确值）</div>
+                <div class="result-card-unit">Ω(kesin değer)</div>
               </div>
               <div class="result-card highlight">
-                <div class="result-card-label">推荐标准阻值</div>
+                <div class="result-card-label">Önerilen standart direnç değeri</div>
                 <div class="result-card-value" id="led-r-std">—</div>
-                <div class="result-card-unit">Ω（E24 系列）</div>
+                <div class="result-card-unit">Ω(E24 Serisi)</div>
               </div>
               <div class="result-card">
-                <div class="result-card-label">实际电流</div>
+                <div class="result-card-label">gerçek akım</div>
                 <div class="result-card-value" id="led-i-real">—</div>
-                <div class="result-card-unit">mA（使用标准阻值）</div>
+                <div class="result-card-unit">mA(Standart direnç değerlerini kullanın)</div>
               </div>
               <div class="result-card">
-                <div class="result-card-label">电阻功耗</div>
+                <div class="result-card-label">Direnç güç tüketimi</div>
                 <div class="result-card-value" id="led-p-r">—</div>
                 <div class="result-card-unit">mW</div>
               </div>
@@ -1597,13 +1605,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1617,20 +1629,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/#calculator"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/#calculator"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "欧姆定律 / 电路计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/ohms-law-calculator"
+            "name": "Ohm kanunu / devre hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/ohms-law-calculator"
           }
         ]
       }

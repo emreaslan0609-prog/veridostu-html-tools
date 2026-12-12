@@ -1,43 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS Grid 生成器 | 在线工具 - WebUtils</title>
+    <title>CSS Grid tasarım aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CSS Grid 生成器 | 在线工具，在线使用，开发工具，浏览器本地运行无需上传"
+      content="CSS Grid Oluşturucular | Çevrimiçi araçlar, çevrimiçi kullanım, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="css grid 生成器 | 在线工具" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="css grid Oluşturucular | Çevrimiçi araçlar" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-grid-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-grid-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS Grid 生成器 | 在线工具 - WebUtils" />
+    <meta
+      property="og:title"
+      content="CSS Grid Oluşturucular | Çevrimiçi araçlar - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="CSS Grid 生成器 | 在线工具，在线使用，开发工具，浏览器本地运行无需上传"
+      content="CSS Grid Oluşturucular | Çevrimiçi araçlar, çevrimiçi kullanım, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-grid-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-grid-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS Grid 生成器 | 在线工具 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="CSS Grid Oluşturucular | Çevrimiçi araçlar - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="CSS Grid 生成器 | 在线工具，在线使用，开发工具，浏览器本地运行无需上传"
+      content="CSS Grid Oluşturucular | Çevrimiçi araçlar, çevrimiçi kullanım, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS Grid 生成器 | 在线工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-grid-generator"
+            "name": "CSS Grid Oluşturucular | Çevrimiçi araçlar",
+            "item": "https://tools.veridostu.com/tools/dev/css-grid-generator"
           }
         ]
       }
@@ -78,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS Grid 生成器 | 在线工具 - WebUtils",
+        "name": "CSS Grid Oluşturucular | Çevrimiçi araçlar - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -565,78 +571,92 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>📐 CSS Grid 生成器</h1>
+          <h1>CSS Grid tasarım aracı</h1>
           <button id="themeToggle" class="outline" style="padding: 0.5rem">🌓</button>
         </header>
 
         <div class="presets">
-          <span style="line-height: 2">预设布局：</span>
-          <button class="outline" onclick="applyPreset('2col')" aria-label="两栏布局">
-            两栏布局
+          <span style="line-height: 2">Varsayılan düzen:</span>
+          <button class="outline" onclick="applyPreset('2col')" aria-label="iki sütun düzeni">
+            iki sütun düzeni
           </button>
-          <button class="outline" onclick="applyPreset('3col')" aria-label="三栏等宽">
-            三栏等宽
+          <button
+            class="outline"
+            onclick="applyPreset('3col')"
+            aria-label="Eşit genişlikte üç sütun"
+          >
+            Eşit genişlikte üç sütun
           </button>
-          <button class="outline" onclick="applyPreset('holy')" aria-label="圣杯布局">
-            圣杯布局
+          <button class="outline" onclick="applyPreset('holy')" aria-label="kutsal kase düzeni">
+            kutsal kase düzeni
           </button>
-          <button class="outline" onclick="applyPreset('sidebar')" aria-label="侧边栏">
-            侧边栏
+          <button class="outline" onclick="applyPreset('sidebar')" aria-label="kenar çubuğu">
+            kenar çubuğu
           </button>
-          <button class="outline" onclick="applyPreset('gallery')" aria-label="图片画廊">
-            图片画廊
+          <button class="outline" onclick="applyPreset('gallery')" aria-label="Resim galerisi">
+            Resim galerisi
           </button>
-          <button class="outline" onclick="applyPreset('dashboard')" aria-label="仪表盘">
-            仪表盘
+          <button class="outline" onclick="applyPreset('dashboard')" aria-label="Kontrol Paneli">
+            Kontrol Paneli
           </button>
         </div>
 
         <div class="main-layout">
           <div class="controls-panel">
-            <h3>容器属性</h3>
+            <h3>Kapsayıcı özellikleri</h3>
 
             <div class="control-group">
-              <label>列定义 (grid-template-columns)</label>
+              <label>Sütun tanımı (grid-template-columns)</label>
               <div class="track-list" id="colTracks"></div>
-              <button class="outline add-track-btn" onclick="addTrack('col')" aria-label="+ 添加列">
-                + 添加列
+              <button
+                class="outline add-track-btn"
+                onclick="addTrack('col')"
+                aria-label="+ Sütun ekle"
+              >
+                + Sütun ekle
               </button>
             </div>
 
             <div class="control-group">
-              <label>行定义 (grid-template-rows)</label>
+              <label>satır tanımı (grid-template-rows)</label>
               <div class="track-list" id="rowTracks"></div>
-              <button class="outline add-track-btn" onclick="addTrack('row')" aria-label="+ 添加行">
-                + 添加行
+              <button
+                class="outline add-track-btn"
+                onclick="addTrack('row')"
+                aria-label="+ Satır ekle"
+              >
+                + Satır ekle
               </button>
             </div>
 
             <div class="control-group">
-              <label for="input------column-gap-">列间距 (column-gap)</label>
+              <label for="input------column-gap-">sütun aralığı (column-gap)</label>
               <input
                 type="text"
                 id="columnGap"
                 value="10px"
                 oninput="updateGrid()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
             </div>
 
             <div class="control-group">
-              <label for="input------row-gap-">行间距 (row-gap)</label>
+              <label for="input------row-gap-">satır aralığı (row-gap)</label>
               <input
                 type="text"
                 id="rowGap"
                 value="10px"
                 oninput="updateGrid()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
             </div>
 
@@ -661,7 +681,7 @@
             </div>
 
             <div class="control-group">
-              <label for="input-----">子项数量</label>
+              <label for="input-----">Öğe sayısı</label>
               <input
                 type="number"
                 id="itemCount"
@@ -669,14 +689,14 @@
                 min="1"
                 max="20"
                 onchange="updateItemCount()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
 
             <div class="item-editor" id="itemEditor">
               <h4>
-                编辑子项 #
+                Alt anahtarları düzenle #
                 <span id="editingItemNum"></span>
               </h4>
               <div class="control-group">
@@ -685,16 +705,16 @@
                   <input
                     type="text"
                     id="itemColStart"
-                    placeholder="起始"
+                    placeholder="başlangıç"
                     oninput="updateItemStyle()"
-                    aria-label="文本输入框"
+                    aria-label="Metin giriş kutusu"
                   />
                   <input
                     type="text"
                     id="itemColEnd"
-                    placeholder="结束"
+                    placeholder="son"
                     oninput="updateItemStyle()"
-                    aria-label="文本输入框"
+                    aria-label="Metin giriş kutusu"
                   />
                 </div>
               </div>
@@ -704,36 +724,40 @@
                   <input
                     type="text"
                     id="itemRowStart"
-                    placeholder="起始"
+                    placeholder="başlangıç"
                     oninput="updateItemStyle()"
-                    aria-label="文本输入框"
+                    aria-label="Metin giriş kutusu"
                   />
                   <input
                     type="text"
                     id="itemRowEnd"
-                    placeholder="结束"
+                    placeholder="son"
                     oninput="updateItemStyle()"
-                    aria-label="文本输入框"
+                    aria-label="Metin giriş kutusu"
                   />
                 </div>
               </div>
               <div class="btn-group">
-                <button class="outline" onclick="resetItemStyle()" aria-label="重置">重置</button>
-                <button class="outline" onclick="closeItemEditor()" aria-label="关闭">关闭</button>
+                <button class="outline" onclick="resetItemStyle()" aria-label="Sıfırla">
+                  Sıfırla
+                </button>
+                <button class="outline" onclick="closeItemEditor()" aria-label="kapat">
+                  kapat
+                </button>
               </div>
             </div>
           </div>
 
           <div class="preview-panel">
-            <h3>预览</h3>
+            <h3>Önizleme</h3>
             <div class="grid-preview" id="gridPreview"></div>
 
             <div class="code-panel">
-              <h3>生成的 CSS</h3>
+              <h3>oluşturulan CSS</h3>
               <div class="code-output">
                 <pre id="cssCode"></pre>
-                <button class="outline copy-btn" onclick="copyCode()" aria-label="复制">
-                  复制
+                <button class="outline copy-btn" onclick="copyCode()" aria-label="Kopyala">
+                  Kopyala
                 </button>
               </div>
             </div>

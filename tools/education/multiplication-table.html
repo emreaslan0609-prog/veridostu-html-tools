@@ -1,43 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>乘法口诀表 - WebUtils</title>
+    <title>Çarpım tabloları | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="交互式乘法口诀表，支持练习模式和测验模式" />
+    <meta
+      name="description"
+      content="Etkileşimli çarpım tablosu, pratik modunu ve test modunu destekler"
+    />
     <meta
       name="keywords"
-      content="乘法 口诀表 九九表 数学 学习 multiplication table math practice"
+      content="Çarpım tablosu, dokuz-dokuz tablosu, matematik öğrenimi multiplication table math practice"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/education/multiplication-table"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/education/multiplication-table" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="乘法口诀表 - WebUtils" />
-    <meta property="og:description" content="交互式乘法口诀表，支持练习模式和测验模式" />
+    <meta property="og:title" content="Çarpım tabloları - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Etkileşimli çarpım tablosu, pratik modunu ve test modunu destekler"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/education/multiplication-table"
+      content="https://tools.veridostu.com/tools/education/multiplication-table"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="乘法口诀表 - WebUtils" />
-    <meta name="twitter:description" content="交互式乘法口诀表，支持练习模式和测验模式" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Çarpım tabloları - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Etkileşimli çarpım tablosu, pratik modunu ve test modunu destekler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "乘法口诀表",
-            "item": "https://tools.realtime-ai.chat/tools/education/multiplication-table"
+            "name": "Çarpım tabloları",
+            "item": "https://tools.veridostu.com/tools/education/multiplication-table"
           }
         ]
       }
@@ -78,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "乘法口诀表 - WebUtils",
+        "name": "Çarpım tabloları - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -604,26 +610,30 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#education" data-file-href="../../index.html#education">教育学习</a>
+          <a href="../..#education" data-file-href="../../index.html#education">Eğitim</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">乘法口诀表</span>
+          <span class="breadcrumb-current">Çarpım tabloları</span>
         </nav>
 
-        <h1>✖️ 乘法口诀表</h1>
-        <p class="subtitle">交互式学习乘法口诀</p>
+        <h1>Çarpım tabloları</h1>
+        <p class="subtitle">Çarpım tablosunu etkileşimli olarak öğrenin</p>
 
         <div class="modes">
-          <button class="mode-btn active" onclick="switchMode('table')">查看口诀表</button>
-          <button class="mode-btn" onclick="switchMode('quiz')">练习模式</button>
+          <button class="mode-btn active" onclick="switchMode('table')">
+            Formül tablosunu görüntüle
+          </button>
+          <button class="mode-btn" onclick="switchMode('quiz')">pratik modu</button>
         </div>
 
         <div class="table-view active" id="tableView">
@@ -645,23 +655,23 @@
           </div>
 
           <div class="quiz-controls">
-            <button class="quiz-btn primary" onclick="checkAnswer()">检查答案</button>
-            <button class="quiz-btn secondary" onclick="nextQuestion()">下一题</button>
-            <button class="quiz-btn secondary" onclick="resetQuiz()">重新开始</button>
+            <button class="quiz-btn primary" onclick="checkAnswer()">cevabı kontrol et</button>
+            <button class="quiz-btn secondary" onclick="nextQuestion()">Sonraki soru</button>
+            <button class="quiz-btn secondary" onclick="resetQuiz()">Yeniden başla</button>
           </div>
 
           <div class="stats">
             <div class="stat-item">
               <div class="stat-value" id="totalQuestions">0</div>
-              <div class="stat-label">总题数</div>
+              <div class="stat-label">Toplam soru sayısı</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="correctAnswers">0</div>
-              <div class="stat-label">正确</div>
+              <div class="stat-label">Doğru</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="accuracy">0%</div>
-              <div class="stat-label">正确率</div>
+              <div class="stat-label">Doğru oran</div>
             </div>
           </div>
         </div>

@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JWT 解码器 - WebUtils</title>
+    <title>JWT çözücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="解码 JWT Token，查看 Header、Payload 和签名信息" />
-    <meta name="keywords" content="jwt token 解码 decode header payload 认证" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Kod Çöz JWT Token, Görüntüle Header, Payload ve imza bilgileri"
+    />
+    <meta name="keywords" content="jwt token Kod Çöz decode header payload Sertifikasyon" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/jwt-decoder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/jwt-decoder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JWT 解码器 - WebUtils" />
-    <meta property="og:description" content="解码 JWT Token，查看 Header、Payload 和签名信息" />
+    <meta property="og:title" content="JWT şifre çözücü - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Kod Çöz JWT Token, Görüntüle Header, Payload ve imza bilgileri"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/jwt-decoder" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/jwt-decoder" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JWT 解码器 - WebUtils" />
-    <meta name="twitter:description" content="解码 JWT Token，查看 Header、Payload 和签名信息" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JWT şifre çözücü - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Kod Çöz JWT Token, Görüntüle Header, Payload ve imza bilgileri"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JWT 解码器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/jwt-decoder"
+            "name": "JWT şifre çözücü",
+            "item": "https://tools.veridostu.com/tools/dev/jwt-decoder"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JWT 解码器 - WebUtils",
+        "name": "JWT şifre çözücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -803,21 +812,23 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">JWT 解码器</h1>
+    <h1 class="tool-page-heading">JWT çözücü</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- JWT Input Card -->
           <div class="card">
-            <h2 class="card-title">粘贴 JWT 令牌</h2>
+            <h2 class="card-title">Yapıştır JWT jeton</h2>
             <div class="input-group">
-              <label>输入 JWT</label>
+              <label>Girdi JWT</label>
               <textarea
                 id="jwt"
-                placeholder="粘贴你的 JWT 令牌...
-例如: header.payload.signature"
+                placeholder="yapıştır JWT jeton...
+örneğin: header.payload.signature"
                 oninput="decode()"
               ></textarea>
               <div id="status" class="status"></div>
@@ -827,55 +838,63 @@
           <!-- JWT Parts Display -->
           <div class="parts">
             <div class="part header">
-              <div class="part-title">Header (头部)</div>
+              <div class="part-title">Header (kafa)</div>
               <pre id="header">-</pre>
             </div>
             <div class="part payload">
-              <div class="part-title">Payload (负载)</div>
+              <div class="part-title">Payload (yük)</div>
               <pre id="payload">-</pre>
             </div>
             <div class="part signature">
-              <div class="part-title">Signature (签名)</div>
+              <div class="part-title">Signature (imza)</div>
               <pre id="signature">-</pre>
             </div>
           </div>
         </div>
         <section class="faq-section">
-          <h2>常见问题</h2>
+          <h2>SSS</h2>
           <details class="faq-item">
-            <summary>JWT 解码器安全吗？令牌内容会上传服务器吗？</summary>
+            <summary>
+              JWT Kod çözücüler güvenli midir? Token içeriği sunucuya yüklenecek mi??
+            </summary>
             <p>
-              完全安全。所有 JWT
-              解码都在你的浏览器本地完成，粘贴的令牌内容不会上传到任何服务器，也不会被记录。
+              Tamamen güvenli. hepsi JWT Kod çözme, tarayıcınızda yerel olarak yapılır ve
+              yapıştırılan jeton içeriği herhangi bir sunucuya yüklenmez veya kaydedilmez..
             </p>
           </details>
           <details class="faq-item">
-            <summary>JWT 由哪三部分组成？</summary>
+            <summary>JWT Hangi üç bölümden oluşur??</summary>
             <p>
-              JWT
-              由三部分组成，用点（.）分隔：Header（头部）包含算法类型和令牌类型；Payload（负载）包含声明数据，如用户
-              ID、权限、过期时间等；Signature（签名）由前两部分和密钥生成，用于验证令牌未被篡改。
+              JWT Üç parçadan oluşur, kullanım noktaları(.)ayrı:Header(başlık) algoritma türünü ve
+              belirteç türünü içerir;Payload(yük) kullanıcı gibi talep verilerini içerir ID,
+              İzinler, sona erme süresi vb.;Signature(İmza) ilk iki bölümden ve gizli anahtardan
+              oluşturulur ve belirtecin tahrif edilmediğini doğrulamak için kullanılır..
             </p>
           </details>
           <details class="faq-item">
-            <summary>这个工具可以验证 JWT 签名吗？</summary>
+            <summary>Bu araç doğrulayabilir JWT İmzala??</summary>
             <p>
-              本工具仅支持解码 JWT 的 Header 和 Payload 部分（Base64URL
-              解码），不验证签名真实性。签名验证需要服务端私钥，建议在服务端进行。工具会显示 Payload
-              中的 exp 字段并提示令牌是否已过期。
+              Bu araç yalnızca kod çözmeyi destekler JWT arasında Header ve Payload kısım(Base64URL
+              kod çözme) ve imzanın gerçekliğini doğrulamaz. İmza doğrulaması sunucunun özel
+              anahtarını gerektirir ve sunucu üzerinde yapılması tavsiye edilir. Araç
+              görüntülenecektir Payload içinde exp alanı ve belirtecin süresinin dolup dolmadığını
+              sor.
             </p>
           </details>
           <details class="faq-item">
-            <summary>如何查看 JWT 的过期时间？</summary>
+            <summary>Nasıl görüntülenir? JWT son kullanma süresi?</summary>
             <p>
-              粘贴 JWT 后，若 Payload 中包含 exp 字段（Unix
-              时间戳格式），工具会自动将其转换为可读的本地时间，并显示当前令牌是「有效」还是「已过期」。
+              Yapıştır JWT daha sonra eğer Payload İçerir exp Alan(Unix zaman damgası biçimi), araç
+              otomatik olarak bunu okunabilir yerel saate dönüştürür ve geçerli
+              belirtecin「geçerli」Hala「Süresi dolmuş」.
             </p>
           </details>
           <details class="faq-item">
-            <summary>JWT 解码器可以离线使用吗？</summary>
+            <summary>JWT Kod çözücü çevrimdışı olarak kullanılabilir mi??</summary>
             <p>
-              可以。本工具是单文件 HTML，把页面保存到本地后即使断网也能正常使用，无需安装或注册。
+              Evet. Bu araç tek bir dosyadır HTML, Sayfayı yerel olarak kaydettikten sonra İnternet
+              bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli
+              değildir..
             </p>
           </details>
         </section>
@@ -890,20 +909,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JWT 解码器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/jwt-decoder"
+            "name": "JWT şifre çözücü",
+            "item": "https://tools.veridostu.com/tools/dev/jwt-decoder"
           }
         ]
       }
@@ -915,42 +934,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "JWT 解码器安全吗？令牌内容会上传服务器吗？",
+            "name": "JWT Kod çözücüler güvenli midir? Token içeriği sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有 JWT 解码都在你的浏览器本地完成，粘贴的令牌内容不会上传到任何服务器，也不会被记录。"
+              "text": "Tamamen güvenli. hepsi JWT Kod çözme, tarayıcınızda yerel olarak yapılır ve yapıştırılan jeton içeriği herhangi bir sunucuya yüklenmez veya kaydedilmez.。"
             }
           },
           {
             "@type": "Question",
-            "name": "JWT 由哪三部分组成？",
+            "name": "JWT Hangi üç bölümden oluşur?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "JWT 由三部分组成，用点（.）分隔：Header（头部）包含算法类型和令牌类型；Payload（负载）包含声明数据，如用户 ID、权限、过期时间等；Signature（签名）由前两部分和密钥生成，用于验证令牌未被篡改。"
+              "text": "JWT Üç parçadan oluşur, kullanım noktaları（.）ayrı：Header（başlık) algoritma türünü ve belirteç türünü içerir；Payload（yük) kullanıcı gibi talep verilerini içerir ID、İzinler, sona erme süresi vb.；Signature（İmza) ilk iki bölümden ve gizli anahtardan oluşturulur ve belirtecin tahrif edilmediğini doğrulamak için kullanılır.。"
             }
           },
           {
             "@type": "Question",
-            "name": "这个工具可以验证 JWT 签名吗？",
+            "name": "Bu araç doğrulayabilir JWT İmzala?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "本工具仅支持解码 JWT 的 Header 和 Payload 部分（Base64URL 解码），不验证签名真实性。签名验证需要服务端私钥，建议在服务端进行。工具会显示 Payload 中的 exp 字段并提示令牌是否已过期。"
+              "text": "Bu araç yalnızca kod çözmeyi destekler JWT arasında Header ve Payload kısım（Base64URL kod çözme) ve imzanın gerçekliğini doğrulamaz. İmza doğrulaması sunucunun özel anahtarını gerektirir ve sunucu üzerinde yapılması tavsiye edilir. Araç görüntülenecektir Payload içinde exp alanı ve belirtecin süresinin dolup dolmadığını sor。"
             }
           },
           {
             "@type": "Question",
-            "name": "如何查看 JWT 的过期时间？",
+            "name": "Nasıl görüntülenir? JWT son kullanma süresi？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "粘贴 JWT 后，若 Payload 中包含 exp 字段（Unix 时间戳格式），工具会自动将其转换为可读的本地时间，并显示当前令牌是「有效」还是「已过期」。"
+              "text": "Yapıştır JWT daha sonra eğer Payload İçerir exp Alan（Unix zaman damgası biçimi), araç otomatik olarak bunu okunabilir yerel saate dönüştürür ve geçerli belirtecin「geçerli」Hala「Süresi dolmuş」。"
             }
           },
           {
             "@type": "Question",
-            "name": "JWT 解码器可以离线使用吗？",
+            "name": "JWT Kod çözücü çevrimdışı olarak kullanılabilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。本工具是单文件 HTML，把页面保存到本地后即使断网也能正常使用，无需安装或注册。"
+              "text": "Evet. Bu araç tek bir dosyadır HTML，Sayfayı yerel olarak kaydettikten sonra İnternet bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli değildir.。"
             }
           }
         ]

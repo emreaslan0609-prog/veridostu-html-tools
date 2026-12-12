@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>行车方向指南 - WebUtils</title>
+    <title>Arabayla yol tarifi kılavuzu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="各国驾驶方向查询" />
-    <meta name="keywords" content="driving side 行车 方向" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Ülkeye göre yol tarifi sorgulaması" />
+    <meta name="keywords" content="driving side Sürüş yönü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/driving-side" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/driving-side" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="行车方向指南 - WebUtils" />
-    <meta property="og:description" content="各国驾驶方向查询" />
+    <meta property="og:title" content="Arabayla yol tarifi kılavuzu - Veridostu Araçlar" />
+    <meta property="og:description" content="Ülkeye göre yol tarifi sorgulaması" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/driving-side" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/driving-side" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="行车方向指南 - WebUtils" />
-    <meta name="twitter:description" content="各国驾驶方向查询" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Arabayla yol tarifi kılavuzu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Ülkeye göre yol tarifi sorgulaması" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "行车方向指南",
-            "item": "https://tools.realtime-ai.chat/tools/travel/driving-side"
+            "name": "Arabayla yol tarifi kılavuzu",
+            "item": "https://tools.veridostu.com/tools/travel/driving-side"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "行车方向指南 - WebUtils",
+        "name": "Arabayla yol tarifi kılavuzu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -605,19 +605,24 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">驾驶方向查询</span>
+            <span class="breadcrumb-current">Sürüş yönü sorgusu</span>
           </nav>
           <div class="title-section">
-            <h1>🚗 驾驶方向查询</h1>
-            <p>查询各国靠左还是靠右行驶，租车出行必备信息</p>
+            <h1>Arabayla yol tarifi kılavuzu</h1>
+            <p>
+              Ülkelerin soldan mı yoksa sağdan mı araç kullandığını kontrol edin, araç kiralamak
+              için gerekli bilgiler
+            </p>
           </div>
         </header>
 
@@ -625,19 +630,19 @@
         <div class="stats-grid">
           <div class="stat-card left-drive">
             <div class="stat-number" id="leftCount">--</div>
-            <div class="stat-label">靠左行驶国家/地区</div>
+            <div class="stat-label">Soldan giden ülkeler/alan</div>
           </div>
           <div class="stat-card right-drive">
             <div class="stat-number" id="rightCount">--</div>
-            <div class="stat-label">靠右行驶国家/地区</div>
+            <div class="stat-label">Sağdan giden ülkeler/alan</div>
           </div>
         </div>
 
         <main class="main-content">
-          <div class="section-title">选择国家</div>
+          <div class="section-title">Ülke seçin</div>
 
           <div class="input-group">
-            <label class="input-label">搜索或选择国家</label>
+            <label class="input-label">Ülkeyi arayın veya seçin</label>
             <div class="search-wrapper">
               <svg
                 class="search-icon"
@@ -655,12 +660,12 @@
                 type="text"
                 class="search-input"
                 id="searchInput"
-                placeholder="输入国家名称搜索..."
+                placeholder="Aranacak ülke adını girin..."
                 autocomplete="off"
               />
             </div>
             <select id="countrySelect" onchange="updateResult()">
-              <option value="">-- 请选择国家 --</option>
+              <option value="">-- Lütfen bir ülke seçin --</option>
             </select>
           </div>
 
@@ -679,7 +684,7 @@
 
             <!-- Car Visual -->
             <div class="car-visual">
-              <div class="road-label">道路行驶示意图</div>
+              <div class="road-label">Yol sürüş diyagramı</div>
               <div class="road">
                 <div class="lane">
                   <span class="car-icon" id="carIcon">🚗</span>
@@ -689,7 +694,7 @@
             </div>
 
             <div class="steering-info">
-              <div class="steering-label">方向盘位置</div>
+              <div class="steering-label">direksiyon konumu</div>
               <div class="steering-value" id="steeringPosition">-</div>
             </div>
           </div>
@@ -697,11 +702,11 @@
           <!-- Filter Section -->
           <div class="filter-section">
             <div class="filter-header">
-              <div class="filter-title">国家/地区列表</div>
+              <div class="filter-title">ülke/Alan listesi</div>
               <div class="filter-tabs">
-                <button class="filter-tab active" data-filter="all">全部</button>
-                <button class="filter-tab" data-filter="left">靠左行驶</button>
-                <button class="filter-tab" data-filter="right">靠右行驶</button>
+                <button class="filter-tab active" data-filter="all">Tümü</button>
+                <button class="filter-tab" data-filter="left">soldan sür</button>
+                <button class="filter-tab" data-filter="right">Sağdan devam et</button>
               </div>
             </div>
             <div class="country-list" id="countryList"></div>

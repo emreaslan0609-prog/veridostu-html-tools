@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Bar Chart - WebUtils</title>
+    <title>Çubuk Grafik | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Bar Chart，在线使用，数据工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Bar Chart, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
     <meta name="keywords" content="bar chart" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/bar-chart" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/bar-chart" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Bar Chart - WebUtils" />
+    <meta property="og:title" content="Bar Chart - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Bar Chart，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Bar Chart, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/bar-chart" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/bar-chart" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Bar Chart - WebUtils" />
+    <meta name="twitter:title" content="Bar Chart - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Bar Chart，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Bar Chart, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Bar Chart",
-            "item": "https://tools.realtime-ai.chat/tools/data/bar-chart"
+            "item": "https://tools.veridostu.com/tools/data/bar-chart"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Bar Chart - WebUtils",
+        "name": "Bar Chart - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -488,22 +491,24 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">柱状图生成器</span>
+            <span class="breadcrumb-current">Histogram Oluşturucu</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">📊</span>
-              柱状图生成器
-            </h1>
-            <p>创建柱状图和条形图，支持自定义样式和导出PNG</p>
+            <h1>Çubuk Grafik</h1>
+            <p>
+              Histogramlar ve çubuk grafikler oluşturun, özel stilleri destekleyin ve dışa
+              aktarınPNG
+            </p>
           </div>
         </header>
 
@@ -512,54 +517,64 @@
             <!-- Left Panel: Input & Settings -->
             <div class="input-panel">
               <div class="tool-section">
-                <div class="section-title">数据输入</div>
+                <div class="section-title">Veri girişi</div>
                 <div class="input-group">
-                  <label class="input-label">数据 (每行一条: 标签,数值)</label>
+                  <label class="input-label">
+                    veri (her satıra bir tane: etiket,sayısal değer)
+                  </label>
                   <textarea
                     id="dataInput"
-                    placeholder="苹果,120
-香蕉,85
-橙子,95
-葡萄,70
-西瓜,150"
+                    placeholder="elma,120
+muz,85
+turuncu,95
+üzüm,70
+karpuz,150"
                   ></textarea>
                   <div class="example-data">
-                    示例格式: 标签,数值 或 CSV格式（第一列为标签，第二列为数值）
+                    Örnek format: etiket,Sayısal değer veya CSVBiçim (ilk sütun bir etiket, ikinci
+                    sütun bir değerdir))
                   </div>
                 </div>
               </div>
 
               <div class="tool-section">
-                <div class="section-title">图表设置</div>
+                <div class="section-title">Grafik ayarları</div>
                 <div class="input-group">
-                  <label class="input-label">图表标题</label>
-                  <input type="text" id="chartTitle" placeholder="柱状图标题" value="销售数据" />
+                  <label class="input-label">Grafik başlığı</label>
+                  <input
+                    type="text"
+                    id="chartTitle"
+                    placeholder="Çubuk grafik başlığı"
+                    value="销售数据"
+                  />
                 </div>
                 <div class="inline-group">
                   <div class="input-group">
-                    <label class="input-label">X轴标签</label>
-                    <input type="text" id="xAxisLabel" placeholder="X轴" value="类别" />
+                    <label class="input-label">Xeksen etiketleri</label>
+                    <input type="text" id="xAxisLabel" placeholder="Xeksen" value="类别" />
                   </div>
                   <div class="input-group">
-                    <label class="input-label">Y轴标签</label>
-                    <input type="text" id="yAxisLabel" placeholder="Y轴" value="数量" />
+                    <label class="input-label">Yeksen etiketleri</label>
+                    <input type="text" id="yAxisLabel" placeholder="Yeksen" value="数量" />
                   </div>
                 </div>
                 <div class="inline-group" style="margin-top: 16px">
                   <div class="input-group">
-                    <label class="input-label">图表类型</label>
+                    <label class="input-label">grafik türü</label>
                     <select id="chartType">
-                      <option value="vertical">垂直柱状图</option>
-                      <option value="horizontal">水平条形图</option>
+                      <option value="vertical">dikey çubuk grafiği</option>
+                      <option value="horizontal">yatay çubuk grafiği</option>
                     </select>
                   </div>
                 </div>
               </div>
 
               <div class="tool-section">
-                <div class="section-title">颜色设置</div>
+                <div class="section-title">Renk ayarları</div>
                 <div class="input-group">
-                  <label class="input-label">柱状颜色 (可添加多个，循环使用)</label>
+                  <label class="input-label">
+                    sütun rengi (Birden fazla eklenebilir ve tekrar tekrar kullanılabilir)
+                  </label>
                   <div class="color-inputs" id="colorInputs">
                     <div class="color-input-wrap">
                       <input type="color" class="bar-color" value="#00f5d4" />
@@ -586,25 +601,25 @@
               </div>
 
               <div class="btn-row">
-                <button class="btn btn-primary" onclick="generateChart()">📊 生成图表</button>
-                <button class="btn btn-secondary" onclick="clearAll()">🔄 清空</button>
+                <button class="btn btn-primary" onclick="generateChart()">📊 Grafik oluştur</button>
+                <button class="btn btn-secondary" onclick="clearAll()">🔄 Temizle</button>
               </div>
             </div>
 
             <!-- Right Panel: Chart Output -->
             <div class="output-panel">
               <div class="tool-section">
-                <div class="section-title">图表预览</div>
+                <div class="section-title">Grafik önizlemesi</div>
                 <div class="chart-container" id="chartContainer">
                   <canvas id="chartCanvas"></canvas>
                   <div class="chart-placeholder" id="chartPlaceholder">
-                    输入数据后点击"生成图表"
+                    Verileri girdikten sonra tıklayın"Grafik oluştur"
                   </div>
                 </div>
               </div>
               <div class="btn-row" style="margin-top: 16px">
-                <button class="btn btn-primary" onclick="exportPNG()">📥 导出PNG</button>
-                <button class="btn btn-secondary" onclick="shareChart()">🔗 分享</button>
+                <button class="btn btn-primary" onclick="exportPNG()">📥 İhracatPNG</button>
+                <button class="btn btn-secondary" onclick="shareChart()">🔗 Paylaş</button>
               </div>
             </div>
           </div>
@@ -621,20 +636,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/#data"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/#data"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "柱状图生成器",
-            "item": "https://tools.realtime-ai.chat/tools/data/bar-chart"
+            "name": "Histogram Oluşturucu",
+            "item": "https://tools.veridostu.com/tools/data/bar-chart"
           }
         ]
       }

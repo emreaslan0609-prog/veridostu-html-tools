@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>UTM 链接生成器 - WebUtils</title>
+    <title>UTM bağlantı oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="快速生成带 UTM 参数的营销追踪链接" />
-    <meta name="keywords" content="utm 链接 营销 追踪 google analytics" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Hızlı bir şekilde şeritler oluşturun UTM Parametrik pazarlama izleme bağlantısı"
+    />
+    <meta name="keywords" content="utm bağlantı pazarlama takibi google analytics" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/utm-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/utm-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="UTM 链接生成器 - WebUtils" />
-    <meta property="og:description" content="快速生成带 UTM 参数的营销追踪链接" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="UTM bağlantı oluşturucu - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/utm-generator"
+      property="og:description"
+      content="Hızlı bir şekilde şeritler oluşturun UTM Parametrik pazarlama izleme bağlantısı"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/utm-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="UTM 链接生成器 - WebUtils" />
-    <meta name="twitter:description" content="快速生成带 UTM 参数的营销追踪链接" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="UTM bağlantı oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Hızlı bir şekilde şeritler oluşturun UTM Parametrik pazarlama izleme bağlantısı"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "UTM 链接生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/utm-generator"
+            "name": "UTM bağlantı oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/utm-generator"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "UTM 链接生成器 - WebUtils",
+        "name": "UTM bağlantı oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -671,21 +677,23 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>UTM 链接生成器</h1>
-        <p class="subtitle">为营销活动创建可追踪的 UTM 参数链接</p>
+        <h1>UTM bağlantı oluşturucu</h1>
+        <p class="subtitle">İzlenebilir oluştur UTM Parametre bağlantısı</p>
 
         <div class="card">
           <div class="form-group">
             <label class="form-label">
-              网站 URL
+              web sitesi URL
               <span class="required">*</span>
             </label>
             <input type="url" id="websiteUrl" placeholder="https://example.com/page" />
-            <div class="form-hint">输入要追踪的完整网页地址</div>
+            <div class="form-hint">İzlemek istediğiniz web adresinin tamamını girin</div>
           </div>
 
           <div class="form-group">
@@ -694,7 +702,7 @@
               <span class="required">*</span>
             </label>
             <input type="text" id="utmSource" placeholder="google, facebook, newsletter" />
-            <div class="form-hint">流量来源，如: google, facebook, twitter</div>
+            <div class="form-hint">Trafik kaynakları gibi: google, facebook, twitter</div>
             <div class="preset-buttons">
               <button class="preset-btn" onclick="setPreset('utmSource', 'google')">Google</button>
               <button class="preset-btn" onclick="setPreset('utmSource', 'facebook')">
@@ -718,7 +726,7 @@
               <span class="required">*</span>
             </label>
             <input type="text" id="utmMedium" placeholder="cpc, email, social" />
-            <div class="form-hint">营销媒介，如: cpc, email, social, banner</div>
+            <div class="form-hint">gibi pazarlama medyası: cpc, email, social, banner</div>
             <div class="preset-buttons">
               <button class="preset-btn" onclick="setPreset('utmMedium', 'cpc')">CPC</button>
               <button class="preset-btn" onclick="setPreset('utmMedium', 'email')">Email</button>
@@ -736,28 +744,28 @@
               <span class="required">*</span>
             </label>
             <input type="text" id="utmCampaign" placeholder="spring_sale, product_launch" />
-            <div class="form-hint">活动名称，如: spring_sale, black_friday</div>
+            <div class="form-hint">Etkinlik adı, örneğin: spring_sale, black_friday</div>
           </div>
 
           <div class="form-group">
             <label class="form-label">utm_term</label>
             <input type="text" id="utmTerm" placeholder="running+shoes" />
-            <div class="form-hint">付费搜索关键词 (可选)</div>
+            <div class="form-hint">Ücretli arama anahtar kelimeleri (İsteğe bağlı)</div>
           </div>
 
           <div class="form-group">
             <label class="form-label">utm_content</label>
             <input type="text" id="utmContent" placeholder="logolink, textlink" />
-            <div class="form-hint">用于 A/B 测试和内容定向广告 (可选)</div>
+            <div class="form-hint">için kullanılır A/B Test ve içerik hedefleme (İsteğe bağlı)</div>
           </div>
         </div>
 
         <div class="output-section">
           <div class="output-header">
-            <span class="output-title">生成的链接</span>
+            <span class="output-title">oluşturulan bağlantı</span>
             <div class="output-actions">
-              <button class="btn btn-secondary" onclick="clearForm()">清空</button>
-              <button class="btn btn-primary" onclick="copyUrl()">复制链接</button>
+              <button class="btn btn-secondary" onclick="clearForm()">Temizle</button>
+              <button class="btn btn-primary" onclick="copyUrl()">Bağlantıyı kopyala</button>
             </div>
           </div>
           <div class="output-content">
@@ -765,47 +773,47 @@
               class="output-url"
               id="outputUrl"
               readonly=""
-              placeholder="填写上方信息后，链接将自动生成..."
+              placeholder="Yukarıdaki bilgileri doldurduktan sonra bağlantı otomatik olarak oluşturulacaktır...."
             ></textarea>
             <div class="params-preview" id="paramsPreview">
-              <h4>UTM 参数预览</h4>
+              <h4>UTM Parametre önizlemesi</h4>
               <div id="paramsList"></div>
             </div>
           </div>
         </div>
 
         <div class="info-section">
-          <h3>UTM 参数说明</h3>
+          <h3>UTM Parametre açıklaması</h3>
           <table class="info-table">
             <tbody>
               <tr>
-                <th>参数</th>
-                <th>说明</th>
-                <th>示例</th>
+                <th>parametreler</th>
+                <th>Açıklama</th>
+                <th>Örnek</th>
               </tr>
               <tr>
                 <td>utm_source</td>
-                <td>标识流量来源</td>
+                <td>Trafik kaynaklarını tanımlayın</td>
                 <td>google, facebook, newsletter</td>
               </tr>
               <tr>
                 <td>utm_medium</td>
-                <td>标识营销媒介类型</td>
+                <td>Pazarlama medyası türlerini tanımlama</td>
                 <td>cpc, email, social, banner</td>
               </tr>
               <tr>
                 <td>utm_campaign</td>
-                <td>标识具体的营销活动</td>
+                <td>Belirli pazarlama kampanyalarını tanımlayın</td>
                 <td>spring_sale, product_launch</td>
               </tr>
               <tr>
                 <td>utm_term</td>
-                <td>标识付费搜索关键词</td>
+                <td>Ücretli arama anahtar kelimelerini belirleyin</td>
                 <td>running+shoes</td>
               </tr>
               <tr>
                 <td>utm_content</td>
-                <td>区分相似内容或同一广告的不同版本</td>
+                <td>Benzer içerik veya aynı reklamın farklı versiyonları arasında ayrım yapın</td>
                 <td>logolink, textlink</td>
               </tr>
             </tbody>

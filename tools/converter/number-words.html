@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>数字转大写 - WebUtils</title>
+    <title>Sayıları büyük harfe dönüştür | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="数字转大写，在线使用，转换器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="数字转大写" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Sayıları büyük harfe dönüştürün, çevrimiçi kullanın, dönüştürün, yüklemeden tarayıcıda yerel olarak çalıştırın"
+    />
+    <meta name="keywords" content="Sayıları büyük harfe dönüştür" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/number-words" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/number-words" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="数字转大写 - WebUtils" />
+    <meta property="og:title" content="Sayıları büyük harfe dönüştür - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="数字转大写，在线使用，转换器，浏览器本地运行无需上传"
+      content="Sayıları büyük harfe dönüştürün, çevrimiçi kullanın, dönüştürün, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/converter/number-words" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/converter/number-words" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="数字转大写 - WebUtils" />
+    <meta name="twitter:title" content="Sayıları büyük harfe dönüştür - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="数字转大写，在线使用，转换器，浏览器本地运行无需上传"
+      content="Sayıları büyük harfe dönüştürün, çevrimiçi kullanın, dönüştürün, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数字转大写",
-            "item": "https://tools.realtime-ai.chat/tools/converter/number-words"
+            "name": "Sayıları büyük harfe dönüştür",
+            "item": "https://tools.veridostu.com/tools/converter/number-words"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "数字转大写 - WebUtils",
+        "name": "Sayıları büyük harfe dönüştür - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -532,23 +535,25 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>数字金额大写转换</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>Sayıları büyük harfe dönüştür</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </header>
 
         <section class="input-section">
           <div class="input-row">
             <div class="input-group">
-              <label for="numberInput">输入金额数字</label>
+              <label for="numberInput">Tutar numarasını girin</label>
               <input
                 type="text"
                 id="numberInput"
-                placeholder="例如：12345.67"
+                placeholder="örneğin:12345.67"
                 inputmode="decimal"
                 autocomplete="off"
               />
@@ -558,170 +563,172 @@
             <button class="secondary outline" onclick="appendNumber('0')">0</button>
             <button class="secondary outline" onclick="appendNumber('00')">00</button>
             <button class="secondary outline" onclick="appendNumber('000')">000</button>
-            <button class="secondary outline" onclick="appendNumber('0000')">万</button>
-            <button class="secondary outline" onclick="appendNumber('00000000')">亿</button>
+            <button class="secondary outline" onclick="appendNumber('0000')">milyon</button>
+            <button class="secondary outline" onclick="appendNumber('00000000')">milyar</button>
             <button class="secondary outline" onclick="appendNumber('.')">.</button>
-            <button class="secondary outline" onclick="clearInput()">清空</button>
-            <button class="secondary outline" onclick="backspace()">退格</button>
+            <button class="secondary outline" onclick="clearInput()">Temizle</button>
+            <button class="secondary outline" onclick="backspace()">Geri tuşu</button>
           </div>
         </section>
 
         <section class="options-section">
-          <h3>转换选项</h3>
+          <h3>Dönüşüm seçenekleri</h3>
           <div class="option-group">
             <label>
               <input type="checkbox" id="optCurrency" checked="" />
-              添加货币单位（元）
+              Para birimi ekle (yuan)
             </label>
             <label>
               <input type="checkbox" id="optZheng" checked="" />
-              整数添加"整"
+              Tamsayı toplama"bütün"
             </label>
             <label>
               <input type="checkbox" id="optPrefix" checked="" />
-              添加人民币前缀
+              RMB öneki ekle
             </label>
             <label>
               <input type="checkbox" id="optNegative" />
-              支持负数
+              Negatif sayıları destekleyin
             </label>
           </div>
         </section>
 
         <section class="result-section">
           <div class="result-box">
-            <div class="result-label">中文大写金额</div>
-            <div class="result-value" id="resultValue">请输入金额</div>
+            <div class="result-label">Çin büyük harfleriyle tutar</div>
+            <div class="result-value" id="resultValue">Lütfen tutarı girin</div>
           </div>
         </section>
 
         <div class="btn-group">
-          <button onclick="convert()">转换</button>
-          <button class="secondary" onclick="copyResult()">复制结果</button>
+          <button onclick="convert()">Dönüştür</button>
+          <button class="secondary" onclick="copyResult()">Sonuçları kopyala</button>
         </div>
 
         <div id="message"></div>
 
         <section class="formats">
-          <h3>其他格式</h3>
+          <h3>diğer formatlar</h3>
           <div class="format-result" id="formatResult">
             <div class="format-item">
               <div>
-                <div class="label">千分位格式</div>
+                <div class="label">binde biri formatı</div>
                 <div class="value" id="formatThousands">-</div>
               </div>
               <button class="secondary outline" onclick="copyFormat('formatThousands')">
-                复制
+                Kopyala
               </button>
             </div>
             <div class="format-item">
               <div>
-                <div class="label">会计格式</div>
+                <div class="label">muhasebe formatı</div>
                 <div class="value" id="formatAccounting">-</div>
               </div>
               <button class="secondary outline" onclick="copyFormat('formatAccounting')">
-                复制
+                Kopyala
               </button>
             </div>
             <div class="format-item">
               <div>
-                <div class="label">中文小写</div>
+                <div class="label">Çince küçük harf</div>
                 <div class="value" id="formatChineseSmall">-</div>
               </div>
               <button class="secondary outline" onclick="copyFormat('formatChineseSmall')">
-                复制
+                Kopyala
               </button>
             </div>
           </div>
         </section>
 
         <section class="examples">
-          <h3>常用示例（点击使用）</h3>
+          <h3>Yaygın olarak kullanılan örnekler (kullanmak için tıklayın))</h3>
           <div class="example-grid">
             <div class="example-item" onclick="useExample('100')">
               <div class="example-number">100</div>
-              <div class="example-chinese">壹佰元整</div>
+              <div class="example-chinese">Yüz yuan</div>
             </div>
             <div class="example-item" onclick="useExample('1000')">
               <div class="example-number">1,000</div>
-              <div class="example-chinese">壹仟元整</div>
+              <div class="example-chinese">Bin yuan</div>
             </div>
             <div class="example-item" onclick="useExample('10000')">
               <div class="example-number">10,000</div>
-              <div class="example-chinese">壹万元整</div>
+              <div class="example-chinese">Bin yuan</div>
             </div>
             <div class="example-item" onclick="useExample('100000')">
               <div class="example-number">100,000</div>
-              <div class="example-chinese">壹拾万元整</div>
+              <div class="example-chinese">Yüz bin yuan</div>
             </div>
             <div class="example-item" onclick="useExample('1000000')">
               <div class="example-number">1,000,000</div>
-              <div class="example-chinese">壹佰万元整</div>
+              <div class="example-chinese">Bir milyon yuan</div>
             </div>
             <div class="example-item" onclick="useExample('10000000')">
               <div class="example-number">10,000,000</div>
-              <div class="example-chinese">壹仟万元整</div>
+              <div class="example-chinese">Bir milyon yuan</div>
             </div>
             <div class="example-item" onclick="useExample('100000000')">
               <div class="example-number">100,000,000</div>
-              <div class="example-chinese">壹亿元整</div>
+              <div class="example-chinese">Yüz milyon yuan</div>
             </div>
             <div class="example-item" onclick="useExample('12345.67')">
               <div class="example-number">12,345.67</div>
-              <div class="example-chinese">壹万贰仟叁佰肆拾伍元陆角柒分</div>
+              <div class="example-chinese">
+                Bin, iki bin, üç yüz dört yüz, beş yuan, yedi puanlık arazi
+              </div>
             </div>
             <div class="example-item" onclick="useExample('1001.01')">
               <div class="example-number">1,001.01</div>
-              <div class="example-chinese">壹仟零壹元零壹分</div>
+              <div class="example-chinese">Bin, bir dolar ve bir sent</div>
             </div>
             <div class="example-item" onclick="useExample('10001000.10')">
               <div class="example-number">10,001,000.10</div>
-              <div class="example-chinese">壹仟万零壹仟元壹角</div>
+              <div class="example-chinese">Bir milyon ve bin yuan ve bir kuruş</div>
             </div>
             <div class="example-item" onclick="useExample('0.50')">
               <div class="example-number">0.50</div>
-              <div class="example-chinese">伍角</div>
+              <div class="example-chinese">Wujiao</div>
             </div>
             <div class="example-item" onclick="useExample('100.05')">
               <div class="example-number">100.05</div>
-              <div class="example-chinese">壹佰元零伍分</div>
+              <div class="example-chinese">Yüz yuan ve beş sent</div>
             </div>
           </div>
         </section>
 
         <details class="info-cards" style="margin-top: 2rem">
-          <summary>中文大写数字对照表</summary>
+          <summary>Çince büyük harfli sayıların karşılaştırma tablosu</summary>
           <div class="info-cards" style="margin-top: 1rem">
             <div class="info-card">
-              <h4>数字对照</h4>
+              <h4>dijital karşılaştırma</h4>
               <p>
-                0-零 1-壹 2-贰 3-叁 4-肆
+                0-sıfır 1-Bir 2-iki 3-üç 4-Dört
                 <br />
-                5-伍 6-陆 7-柒 8-捌 9-玖
+                5-Wu 6-arazi 7-yedi 8-sekiz 9-Jiu
               </p>
             </div>
             <div class="info-card">
-              <h4>单位对照</h4>
+              <h4>birim kontrolü</h4>
               <p>
-                拾 佰 仟 万 亿
+                Yüz Bin Bir Trilyon
                 <br />
-                元 角 分
+                Yuan jiao sent
               </p>
             </div>
             <div class="info-card">
-              <h4>使用规范</h4>
+              <h4>Kullanım talimatları</h4>
               <p>
-                金额数字前加"人民币"字样
+                Tutarı sayıdan önce ekleyin"RMB"kelimeler
                 <br />
-                大写金额数字到元为止加"整"
+                Büyük harflerle yazılan tutarı dolara ekleyin"bütün"
               </p>
             </div>
             <div class="info-card">
-              <h4>适用范围</h4>
+              <h4>Uygulama kapsamı</h4>
               <p>
-                银行票据、合同、发票
+                Banknotlar, sözleşmeler, faturalar
                 <br />
-                财务报表、收据等正式文件
+                Mali tablolar ve makbuzlar gibi resmi belgeler
               </p>
             </div>
           </div>

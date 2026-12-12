@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>ICO/IDO收益计算器 - WebUtils</title>
+    <title>ICO/IDOGelir Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算ICO/IDO投资收益" />
-    <meta name="keywords" content="ICO IDO 众筹 收益 投资" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="HesaplaICO/IDOyatırım geliri" />
+    <meta name="keywords" content="ICO IDO kitle fonlaması gelir yatırımı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/crypto/ico-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/crypto/ico-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="ICO/IDO收益计算器 - WebUtils" />
-    <meta property="og:description" content="计算ICO/IDO投资收益" />
+    <meta property="og:title" content="ICO/IDOGelir Hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="HesaplaICO/IDOyatırım geliri" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/crypto/ico-calculator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/crypto/ico-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="ICO/IDO收益计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算ICO/IDO投资收益" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="ICO/IDOGelir Hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="HesaplaICO/IDOyatırım geliri" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "加密货币",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/"
+            "name": "Kripto para",
+            "item": "https://tools.veridostu.com/tools/crypto/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "ICO/IDO收益计算器",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/ico-calculator"
+            "name": "ICO/IDOGelir Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/crypto/ico-calculator"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "ICO/IDO收益计算器 - WebUtils",
+        "name": "ICO/IDOGelir Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -507,107 +507,109 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>🚀 ICO/IDO收益计算器</h1>
-        <p class="subtitle">计算新币发行的投资收益</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>ICO/IDOGelir Hesaplayıcı</h1>
+        <p class="subtitle">Yeni para birimi ihracından elde edilen yatırım gelirini hesaplayın</p>
 
         <div class="card">
-          <div class="card-title">💰 投资信息</div>
+          <div class="card-title">💰 yatırım bilgileri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-------usdt-">投资金额 (USDT)</label>
+              <label for="input-------usdt-">Yatırım tutarı (USDT)</label>
               <input
                 type="number"
                 id="investment"
                 value="1000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------usdt-">发行价格 (USDT)</label>
+              <label for="input-------usdt-">ihraç fiyatı (USDT)</label>
               <input
                 type="number"
                 id="icoPrice"
                 value="0.01"
                 min="0"
                 step="0.0001"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📈 市场表现</div>
+          <div class="card-title">📈 pazar performansı</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-------usdt-">上市价格 (USDT)</label>
+              <label for="input-------usdt-">Liste fiyatı (USDT)</label>
               <input
                 type="number"
                 id="listPrice"
                 value="0.05"
                 min="0"
                 step="0.0001"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------usdt-">当前价格 (USDT)</label>
+              <label for="input-------usdt-">güncel fiyat (USDT)</label>
               <input
                 type="number"
                 id="currentPrice"
                 value="0.08"
                 min="0"
                 step="0.0001"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算收益">
-            计算收益
+          <button class="btn btn-primary" onclick="calculate()" aria-label="Getiriyi hesapla">
+            Getiriyi hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">当前收益</div>
+            <div class="highlight-label">Mevcut kazançlar</div>
             <div class="highlight-value" id="totalProfit"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📊 收益分析</div>
+            <div class="card-title">📊 Gelir analizi</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">获得代币数</div>
+                <div class="result-label">Elde edilen jeton sayısı</div>
                 <div class="result-value" id="tokenAmount"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">上市价值</div>
+                <div class="result-label">liste değeri</div>
                 <div class="result-value" id="listValue"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">当前价值</div>
+                <div class="result-label">mevcut değer</div>
                 <div class="result-value green" id="currentValue"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">上市涨幅</div>
+                <div class="result-label">Listeleme kazancı</div>
                 <div class="result-value" id="listGain"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">总涨幅</div>
+                <div class="result-label">Toplam artış</div>
                 <div class="result-value" id="totalGain"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">投资回报率</div>
+                <div class="result-label">yatırım getirisi</div>
                 <div class="result-value" id="roi"></div>
               </div>
             </div>

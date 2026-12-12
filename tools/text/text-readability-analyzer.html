@@ -1,52 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文本可读性分析器 - WebUtils</title>
+    <title>Metin okunabilirliği analizörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="计算英文文本的 Flesch-Kincaid、Gunning Fog、SMOG 等可读性指数，指出平均句长、音节数和阅读年级。"
+      content="İngilizce metni say Flesch-Kincaid, Gunning Fog, SMOG ve ortalama cümle uzunluğunu, hece sayısını ve okuma notu seviyesini gösteren diğer okunabilirlik endeksleri."
     />
     <meta
       name="keywords"
-      content="readability flesch kincaid gunning fog smog grade level reading ease 可读性 英文分析"
+      content="readability flesch kincaid gunning fog smog grade level reading ease Okunabilirlik İngilizce Analizi"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/text/text-readability-analyzer"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/text-readability-analyzer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文本可读性分析器 - WebUtils" />
+    <meta property="og:title" content="Metin okunabilirliği analizörü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="计算英文文本的 Flesch-Kincaid、Gunning Fog、SMOG 等可读性指数，指出平均句长、音节数和阅读年级。"
+      content="İngilizce metni say Flesch-Kincaid, Gunning Fog, SMOG ve ortalama cümle uzunluğunu, hece sayısını ve okuma notu seviyesini gösteren diğer okunabilirlik endeksleri."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/text/text-readability-analyzer"
+      content="https://tools.veridostu.com/tools/text/text-readability-analyzer"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文本可读性分析器 - WebUtils" />
+    <meta name="twitter:title" content="Metin okunabilirliği analizörü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="计算英文文本的 Flesch-Kincaid、Gunning Fog、SMOG 等可读性指数，指出平均句长、音节数和阅读年级。"
+      content="İngilizce metni say Flesch-Kincaid, Gunning Fog, SMOG ve ortalama cümle uzunluğunu, hece sayısını ve okuma notu seviyesini gösteren diğer okunabilirlik endeksleri."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本可读性分析器",
-            "item": "https://tools.realtime-ai.chat/tools/text/text-readability-analyzer"
+            "name": "Metin okunabilirliği analizörü",
+            "item": "https://tools.veridostu.com/tools/text/text-readability-analyzer"
           }
         ]
       }
@@ -87,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文本可读性分析器 - WebUtils",
+        "name": "Metin okunabilirliği analizörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -940,6 +937,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -948,41 +947,42 @@
           <div class="tool-header">
             <div class="tool-icon">📖</div>
             <div class="tool-info">
-              <h1>文本可读性分析器</h1>
+              <h1>Metin okunabilirliği analizörü</h1>
               <p class="desc">
-                计算 Flesch-Kincaid、Gunning Fog、SMOG 等可读性指数，分析平均句长、音节数和阅读年级
+                Hesapla Flesch-Kincaid, Gunning Fog, SMOG ve diğer okunabilirlik indeksleri,
+                ortalama cümle uzunluğunu, hece sayısını ve okuma notu seviyesini analiz eder
               </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPaste" class="btn">粘贴</button>
-              <button id="btnAnalyze" class="btn btn-primary">分析</button>
-              <button id="btnSample" class="btn">示例文本</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnPaste" class="btn">Yapıştır</button>
+              <button id="btnAnalyze" class="btn btn-primary">analiz</button>
+              <button id="btnSample" class="btn">örnek metin</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopyReport" class="btn">复制报告</button>
+              <button id="btnCopyReport" class="btn">Raporu kopyala</button>
             </div>
           </div>
           <div class="ra-layout">
             <div class="ra-input-panel">
               <div class="panel-header">
-                <span class="panel-label">输入英文文本</span>
+                <span class="panel-label">İngilizce metni girin</span>
                 <span id="wordCountLabel" class="panel-label"></span>
               </div>
               <textarea
                 id="inputText"
                 class="panel-textarea"
-                placeholder="在此粘贴英文文本，建议 100 词以上以获得准确结果..."
+                placeholder="İngilizce metni buraya yapıştırın, öneriler 100 Doğru sonuçlar almak için yukarıdaki kelimeler..."
                 spellcheck="false"
               ></textarea>
             </div>
             <div class="ra-results-panel" id="resultsPanel">
               <div class="ra-placeholder" id="resultsPlaceholder">
-                粘贴英文文本后点击「分析」
+                İngilizce metni yapıştırın ve tıklayın「analiz」
                 <br />
-                查看可读性指数
+                Okunabilirlik indeksini görüntüle
               </div>
             </div>
           </div>
@@ -992,13 +992,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1012,20 +1016,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/#text"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/#text"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本可读性分析器",
-            "item": "https://tools.realtime-ai.chat/tools/text/text-readability-analyzer"
+            "name": "Metin okunabilirliği analizörü",
+            "item": "https://tools.veridostu.com/tools/text/text-readability-analyzer"
           }
         ]
       }

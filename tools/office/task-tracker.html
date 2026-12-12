@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Task Tracker - WebUtils</title>
+    <title>Görev Takipçisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Task Tracker，在线使用，办公效率，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Task Tracker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="task tracker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/task-tracker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/task-tracker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Task Tracker - WebUtils" />
+    <meta property="og:title" content="Task Tracker - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Task Tracker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Task Tracker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/task-tracker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/task-tracker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Task Tracker - WebUtils" />
+    <meta name="twitter:title" content="Task Tracker - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Task Tracker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Task Tracker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Task Tracker",
-            "item": "https://tools.realtime-ai.chat/tools/office/task-tracker"
+            "item": "https://tools.veridostu.com/tools/office/task-tracker"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Task Tracker - WebUtils",
+        "name": "Task Tracker - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -672,22 +675,21 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">任务跟踪器</span>
+            <span class="breadcrumb-current">görev izleyici</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">✅</span>
-              任务跟踪器
-            </h1>
-            <p>管理待办事项，支持优先级和筛选</p>
+            <h1>Görev Takipçisi</h1>
+            <p>Önceliklendirme ve filtreleme desteğiyle yapılacak iş öğelerini yönetin</p>
           </div>
         </header>
 
@@ -698,34 +700,34 @@
               type="text"
               id="taskInput"
               class="task-input"
-              placeholder="添加新任务..."
+              placeholder="Yeni görev ekle..."
               autocomplete="off"
             />
             <select id="prioritySelect" class="priority-select">
-              <option value="medium">中优先级</option>
-              <option value="high">高优先级</option>
-              <option value="low">低优先级</option>
+              <option value="medium">orta öncelik</option>
+              <option value="high">yüksek öncelik</option>
+              <option value="low">düşük öncelik</option>
             </select>
-            <button type="submit" class="btn btn-primary">➕ 添加</button>
+            <button type="submit" class="btn btn-primary">➕ Ekle</button>
           </form>
 
           <!-- Filters -->
           <div class="filters">
             <div>
-              <span class="filter-label">状态:</span>
+              <span class="filter-label">Durum:</span>
               <div class="filter-group" id="statusFilter">
-                <button class="filter-btn active" data-filter="all">全部</button>
-                <button class="filter-btn" data-filter="active">进行中</button>
-                <button class="filter-btn" data-filter="completed">已完成</button>
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="active">Devam ediyor</button>
+                <button class="filter-btn" data-filter="completed">Tamamlandı</button>
               </div>
             </div>
             <div>
-              <span class="filter-label">优先级:</span>
+              <span class="filter-label">öncelik:</span>
               <div class="filter-group" id="priorityFilter">
-                <button class="filter-btn active" data-filter="all">全部</button>
-                <button class="filter-btn" data-filter="high">高</button>
-                <button class="filter-btn" data-filter="medium">中</button>
-                <button class="filter-btn" data-filter="low">低</button>
+                <button class="filter-btn active" data-filter="all">Tümü</button>
+                <button class="filter-btn" data-filter="high">yüksek</button>
+                <button class="filter-btn" data-filter="medium">içinde</button>
+                <button class="filter-btn" data-filter="low">düşük</button>
               </div>
             </div>
           </div>
@@ -734,15 +736,15 @@
           <div class="task-stats">
             <div class="stat-item">
               <span class="stat-value" id="totalCount">0</span>
-              <span class="stat-label">总任务</span>
+              <span class="stat-label">genel görev</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" id="activeCount">0</span>
-              <span class="stat-label">进行中</span>
+              <span class="stat-label">Devam ediyor</span>
             </div>
             <div class="stat-item">
               <span class="stat-value" id="completedCount">0</span>
-              <span class="stat-label">已完成</span>
+              <span class="stat-label">Tamamlandı</span>
             </div>
           </div>
 
@@ -751,8 +753,8 @@
 
           <!-- Actions -->
           <div class="actions">
-            <button class="btn btn-danger" id="clearCompletedBtn">🗑️ 清除已完成</button>
-            <button class="btn btn-secondary" id="clearAllBtn">🔄 清空全部</button>
+            <button class="btn btn-danger" id="clearCompletedBtn">🗑️ Temizleme tamamlandı</button>
+            <button class="btn btn-secondary" id="clearAllBtn">🔄 Tümünü temizle</button>
           </div>
         </main>
       </div>
@@ -766,20 +768,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "任务跟踪器",
-            "item": "https://tools.realtime-ai.chat/tools/office/task-tracker"
+            "name": "görev izleyici",
+            "item": "https://tools.veridostu.com/tools/office/task-tracker"
           }
         ]
       }

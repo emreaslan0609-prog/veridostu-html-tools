@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>破冰游戏生成器 - WebUtils</title>
+    <title>Buzkıran Oyun Jeneratörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成团队破冰游戏和问题" />
-    <meta name="keywords" content="破冰 团建 游戏 团队活动" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Takım buzkıran oyunları ve soruları oluşturun" />
+    <meta name="keywords" content="buzkıran takım oluşturma oyunları takım aktiviteleri" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/team-tools/icebreaker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/team-tools/icebreaker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="破冰游戏生成器 - WebUtils" />
-    <meta property="og:description" content="生成团队破冰游戏和问题" />
+    <meta property="og:title" content="Buzkıran Oyun Jeneratörü - Veridostu Araçlar" />
+    <meta property="og:description" content="Takım buzkıran oyunları ve soruları oluşturun" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/team-tools/icebreaker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/team-tools/icebreaker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="破冰游戏生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成团队破冰游戏和问题" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Buzkıran Oyun Jeneratörü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Takım buzkıran oyunları ve soruları oluşturun" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "团队协作",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/"
+            "name": "Ekip çalışması",
+            "item": "https://tools.veridostu.com/tools/team-tools/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "破冰游戏生成器",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/icebreaker"
+            "name": "Buzkıran Oyun Jeneratörü",
+            "item": "https://tools.veridostu.com/tools/team-tools/icebreaker"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "破冰游戏生成器 - WebUtils",
+        "name": "Buzkıran Oyun Jeneratörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -675,54 +675,64 @@
         color: var(--text-color);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-          <h1>破冰游戏生成器</h1>
-          <p>让团队活动更有趣</p>
-          <button class="theme-toggle" onclick="toggleTheme()">🌓 切换主题</button>
+          <a href="../.." data-file-href="../../index.html" class="back-link">
+            ← Araç listesine dön
+          </a>
+          <h1>Buzkıran Oyun Jeneratörü</h1>
+          <p>Ekip etkinliklerini daha eğlenceli hale getirin</p>
+          <button class="theme-toggle" onclick="toggleTheme()">🌓 temayı değiştir</button>
         </div>
 
         <div class="panel">
-          <div class="panel-title">🎯 选择类别</div>
+          <div class="panel-title">🎯 Kategori seç</div>
           <div class="category-grid" id="categoryGrid"></div>
 
-          <div class="panel-title">⚡ 难度选择</div>
+          <div class="panel-title">⚡ Zorluk seçimi</div>
           <div class="difficulty-selector">
             <button class="difficulty-btn active" onclick="setDifficulty('easy', this)">
-              😊 轻松
+              😊 Kolay
             </button>
-            <button class="difficulty-btn" onclick="setDifficulty('medium', this)">🤔 中等</button>
-            <button class="difficulty-btn" onclick="setDifficulty('hard', this)">🔥 挑战</button>
+            <button class="difficulty-btn" onclick="setDifficulty('medium', this)">🤔 orta</button>
+            <button class="difficulty-btn" onclick="setDifficulty('hard', this)">
+              🔥 meydan okuma
+            </button>
           </div>
         </div>
 
         <div class="panel">
           <div class="result-card" id="resultCard">
             <div class="result-emoji" id="resultEmoji">🎲</div>
-            <div class="result-text" id="resultText">点击下方按钮生成破冰问题</div>
+            <div class="result-text" id="resultText">
+              Buz kırıcı bir soru oluşturmak için aşağıdaki düğmeyi tıklayın
+            </div>
             <div class="result-category" id="resultCategory" style="display: none"></div>
           </div>
-          <button class="btn btn-primary generate-btn" onclick="generate()">🎲 随机生成</button>
+          <button class="btn btn-primary generate-btn" onclick="generate()">
+            🎲 rastgele oluşturulmuş
+          </button>
           <div class="stats-row">
             <span>
-              已生成:
+              Oluşturuldu:
               <strong id="generatedCount">0</strong>
-              次
+              kez
             </span>
             <span>
-              收藏:
+              Favoriler:
               <strong id="favoriteCount">0</strong>
-              个
+              bir
             </span>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">⏱️ 回答计时器</div>
+          <div class="panel-title">⏱️ cevap zamanlayıcısı</div>
           <div class="timer-display" id="timerDisplay">01:00</div>
           <div class="timer-controls">
             <button class="timer-btn play" id="timerPlayBtn" onclick="toggleTimer()">▶</button>
@@ -730,7 +740,7 @@
           </div>
           <div style="text-align: center; margin-top: 15px">
             <label style="font-size: 13px">
-              时长:
+              süre:
               <select
                 id="timerDuration"
                 onchange="updateTimerDuration()"
@@ -742,37 +752,39 @@
                   color: var(--text-color);
                 "
               >
-                <option value="30">30秒</option>
-                <option value="60" selected="">1分钟</option>
-                <option value="90">1分30秒</option>
-                <option value="120">2分钟</option>
+                <option value="30">30saniye</option>
+                <option value="60" selected="">1dakika</option>
+                <option value="90">1puan30saniye</option>
+                <option value="120">2dakika</option>
               </select>
             </label>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">➕ 自定义问题</div>
+          <div class="panel-title">➕ Özel sorular</div>
           <div class="form-group">
             <input
               type="text"
               id="customInput"
-              placeholder="输入自定义的破冰问题"
+              placeholder="Buz kırıcı özel soruları girin"
               onkeypress="handleCustomKeypress(event)"
             />
           </div>
           <div class="btn-group" style="justify-content: flex-start">
-            <button class="btn btn-secondary" onclick="addCustomQuestion()">添加问题</button>
+            <button class="btn btn-secondary" onclick="addCustomQuestion()">Soru ekle</button>
           </div>
           <div class="custom-questions" id="customQuestions"></div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📜 历史记录</div>
+          <div class="panel-title">📜 Tarih</div>
           <div class="history-list" id="historyList"></div>
           <div class="btn-group" style="margin-top: 15px">
-            <button class="btn btn-secondary" onclick="clearHistory()">清空历史</button>
-            <button class="btn btn-secondary" onclick="exportHistory()">导出收藏</button>
+            <button class="btn btn-secondary" onclick="clearHistory()">Geçmişi temizle</button>
+            <button class="btn btn-secondary" onclick="exportHistory()">
+              Koleksiyonu dışa aktar
+            </button>
           </div>
         </div>
       </div>

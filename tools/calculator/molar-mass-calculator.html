@@ -1,49 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>摩尔质量计算器 - WebUtils</title>
+    <title>Molar kütle hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="输入化学式（如 H₂SO₄、C₆H₁₂O₆），即时解析并计算摩尔质量，显示各元素质量占比。"
+      content="Kimyasal bir formül girin (ör. H₂SO₄, C₆H₁₂O₆), Her elementin kütle oranını görüntüleyerek molar kütleyi anında analiz edin ve hesaplayın."
     />
-    <meta name="keywords" content="摩尔质量 molar mass 分子量 化学式 元素 分子 化学 计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="Molar kütle molar mass Molekül Ağırlığı Kimyasal Formül Elemanları Molekül Kimyası Hesaplayıcı"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/molar-mass-calculator"
+      href="https://tools.veridostu.com/tools/calculator/molar-mass-calculator"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="摩尔质量计算器 - WebUtils" />
+    <meta property="og:title" content="Molar kütle hesaplayıcısı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="输入化学式（如 H₂SO₄、C₆H₁₂O₆），即时解析并计算摩尔质量，显示各元素质量占比。"
+      content="Kimyasal bir formül girin (ör. H₂SO₄, C₆H₁₂O₆), Her elementin kütle oranını görüntüleyerek molar kütleyi anında analiz edin ve hesaplayın."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/molar-mass-calculator"
+      content="https://tools.veridostu.com/tools/calculator/molar-mass-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="摩尔质量计算器 - WebUtils" />
+    <meta name="twitter:title" content="Molar kütle hesaplayıcısı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="输入化学式（如 H₂SO₄、C₆H₁₂O₆），即时解析并计算摩尔质量，显示各元素质量占比。"
+      content="Kimyasal bir formül girin (ör. H₂SO₄, C₆H₁₂O₆), Her elementin kütle oranını görüntüleyerek molar kütleyi anında analiz edin ve hesaplayın."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "摩尔质量计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/molar-mass-calculator"
+            "name": "Molar kütle hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/calculator/molar-mass-calculator"
           }
         ]
       }
@@ -84,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "摩尔质量计算器 - WebUtils",
+        "name": "Molar kütle hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1115,6 +1118,8 @@
         min-width: 120px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1123,13 +1128,16 @@
           <div class="tool-header">
             <div class="tool-icon">⚗️</div>
             <div class="tool-info">
-              <h1>摩尔质量计算器</h1>
-              <p class="desc">输入化学式，即时解析各元素组成并计算摩尔质量，显示质量占比</p>
+              <h1>Molar kütle hesaplayıcısı</h1>
+              <p class="desc">
+                Kimyasal formülü girin, her elementin bileşimini anında analiz edin, molar kütleyi
+                hesaplayın ve kütle oranını görüntüleyin.
+              </p>
             </div>
           </div>
 
           <div class="examples-bar" id="examplesBar">
-            <span class="panel-label" style="align-self: center">示例：</span>
+            <span class="panel-label" style="align-self: center">Örnek:</span>
           </div>
 
           <div class="formula-input-wrap">
@@ -1137,13 +1145,13 @@
               id="formulaInput"
               class="formula-input"
               type="text"
-              placeholder="输入化学式，如 H2SO4、C6H12O6、NaCl、Ca(OH)2..."
+              placeholder="Gibi kimyasal formülü girin H2SO4, C6H12O6, NaCl, Ca(OH)2..."
               autocomplete="off"
               spellcheck="false"
             />
             <div class="btn-group">
-              <button id="btnCalc" class="btn btn-primary">计算</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnCalc" class="btn btn-primary">Hesapla</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
 
@@ -1159,15 +1167,15 @@
             </div>
 
             <div>
-              <div class="breakdown-label">元素组成明细</div>
+              <div class="breakdown-label">Element bileşimi ayrıntıları</div>
               <table class="breakdown-table">
                 <thead>
                   <tr>
-                    <th>元素</th>
-                    <th>原子数</th>
-                    <th>相对原子质量</th>
-                    <th>小计 (g/mol)</th>
-                    <th class="bar-cell">质量占比</th>
+                    <th>eleman</th>
+                    <th>atom sayısı</th>
+                    <th>bağıl atom kütlesi</th>
+                    <th>Ara toplam (g/mol)</th>
+                    <th class="bar-cell">Kalite oranı</th>
                   </tr>
                 </thead>
                 <tbody id="breakdownBody"></tbody>
@@ -1175,14 +1183,14 @@
             </div>
 
             <div class="moles-section">
-              <div class="moles-title">质量 ↔ 摩尔数换算</div>
+              <div class="moles-title">kalite ↔ mol dönüşümü</div>
               <div class="moles-row">
                 <div class="moles-input-wrap">
                   <input
                     id="massInput"
                     class="moles-input"
                     type="number"
-                    placeholder="质量"
+                    placeholder="kalite"
                     min="0"
                     step="any"
                   />
@@ -1197,7 +1205,7 @@
                     id="molesInput"
                     class="moles-input"
                     type="number"
-                    placeholder="摩尔数"
+                    placeholder="mol sayısı"
                     min="0"
                     step="any"
                   />
@@ -1218,24 +1226,28 @@
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statAtoms">-</span>
-                <span class="stat-label">总原子数</span>
+                <span class="stat-label">toplam atom sayısı</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statElems">-</span>
-                <span class="stat-label">元素种数</span>
+                <span class="stat-label">Eleman sayısı</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1249,20 +1261,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/#calculator"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/#calculator"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "摩尔质量计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/molar-mass-calculator"
+            "name": "Molar kütle hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/calculator/molar-mass-calculator"
           }
         ]
       }

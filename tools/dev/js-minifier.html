@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JavaScript 代码压缩器 - WebUtils</title>
+    <title>JavaScript kod sıkıştırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="JavaScript 代码压缩器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JavaScript Kod sıkıştırıcı, çevrimiçi kullanım, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="js minifier javascript 代码压缩器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="js minifier javascript kod kompresörü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/js-minifier" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/js-minifier" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JavaScript 代码压缩器 - WebUtils" />
+    <meta property="og:title" content="JavaScript kod kompresörü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="JavaScript 代码压缩器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JavaScript Kod sıkıştırıcı, çevrimiçi kullanım, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/js-minifier" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/js-minifier" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JavaScript 代码压缩器 - WebUtils" />
+    <meta name="twitter:title" content="JavaScript kod kompresörü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="JavaScript 代码压缩器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JavaScript Kod sıkıştırıcı, çevrimiçi kullanım, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JavaScript 代码压缩器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/js-minifier"
+            "name": "JavaScript kod kompresörü",
+            "item": "https://tools.veridostu.com/tools/dev/js-minifier"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JavaScript 代码压缩器 - WebUtils",
+        "name": "JavaScript kod kompresörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -462,47 +462,49 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>JavaScript 代码压缩器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <h1>JavaScript kod sıkıştırıcı</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
         </header>
 
         <div class="options-panel">
           <label>
             <input type="checkbox" id="opt-mangle" checked="" />
-            混淆变量名
+            Karışık değişken adları
           </label>
           <label>
             <input type="checkbox" id="opt-compress" checked="" />
-            压缩代码
+            Sıkıştırılmış kod
           </label>
           <label>
             <input type="checkbox" id="opt-dead-code" checked="" />
-            移除死代码
+            Ölü kodu kaldır
           </label>
           <label>
             <input type="checkbox" id="opt-drop-console" />
-            移除 console
+            Kaldır console
           </label>
           <label>
             <input type="checkbox" id="opt-drop-debugger" checked="" />
-            移除 debugger
+            Kaldır debugger
           </label>
           <label>
             <input type="checkbox" id="opt-keep-fnames" />
-            保留函数名
+            Rezerv işlev adı
           </label>
           <label>
             <input type="checkbox" id="opt-keep-classnames" />
-            保留类名
+            Ayrılmış sınıf adı
           </label>
           <label>
             <input type="checkbox" id="opt-sourcemap" />
-            生成 Source Map
+            Oluştur Source Map
           </label>
         </div>
 
@@ -511,26 +513,26 @@
         <div class="compression-info">
           <div class="info-item">
             <div class="value" id="original-size">0</div>
-            <div class="label">原始大小 (bytes)</div>
+            <div class="label">orijinal boyut (bytes)</div>
           </div>
           <div class="info-item">
             <div class="value" id="minified-size">0</div>
-            <div class="label">压缩后 (bytes)</div>
+            <div class="label">Sıkıştırmadan sonra (bytes)</div>
           </div>
           <div class="info-item">
             <div class="value savings-positive" id="savings">0%</div>
-            <div class="label">节省空间</div>
+            <div class="label">yerden tasarruf edin</div>
           </div>
           <div class="info-item">
             <div class="value" id="gzip-estimate">0</div>
-            <div class="label">Gzip 估算 (bytes)</div>
+            <div class="label">Gzip tahmin (bytes)</div>
           </div>
         </div>
 
         <div class="editor-container">
           <div class="editor-panel">
-            <label for="js-input">JavaScript 输入</label>
-            <textarea id="js-input" placeholder="在此输入 JavaScript 代码...">
+            <label for="js-input">JavaScript Girdi</label>
+            <textarea id="js-input" placeholder="Buraya girin JavaScript kod...">
 // 示例 JavaScript 代码
 class Calculator {
     constructor(initialValue = 0) {
@@ -618,63 +620,64 @@ const utils = {
     const result = main();
     console.log('最终结果:', utils.formatNumber(result));
 })();</textarea>
-            <div class="stats" id="input-stats">行数: 0 | 函数: 0 | 变量: 0</div>
+            <div class="stats" id="input-stats">Satır sayısı: 0 | işlev: 0 | değişken: 0</div>
           </div>
 
           <div class="editor-panel">
-            <label for="js-output">压缩后的 JavaScript</label>
+            <label for="js-output">sıkıştırılmış JavaScript</label>
             <textarea
               id="js-output"
               readonly=""
-              placeholder="压缩后的 JavaScript 将显示在这里..."
+              placeholder="sıkıştırılmış JavaScript burada gösterilecek..."
             ></textarea>
-            <div class="stats" id="output-stats">行数: 0</div>
+            <div class="stats" id="output-stats">Satır sayısı: 0</div>
           </div>
         </div>
 
         <div class="button-group">
-          <button onclick="minifyJS()">压缩</button>
-          <button class="secondary" onclick="validateJS()">验证语法</button>
-          <button class="secondary" onclick="copyJS()">复制结果</button>
-          <button class="secondary" onclick="downloadJS()">下载文件</button>
-          <button class="secondary" onclick="clearAll()">清空</button>
-          <button class="secondary" onclick="loadSample()">加载示例</button>
+          <button onclick="minifyJS()">Sıkıştırma</button>
+          <button class="secondary" onclick="validateJS()">Söz dizimini doğrula</button>
+          <button class="secondary" onclick="copyJS()">Sonuçları kopyala</button>
+          <button class="secondary" onclick="downloadJS()">Dosyayı indir</button>
+          <button class="secondary" onclick="clearAll()">Temizle</button>
+          <button class="secondary" onclick="loadSample()">Örnekler yükleniyor</button>
         </div>
 
         <details>
-          <summary>压缩选项说明</summary>
+          <summary>Sıkıştırma seçeneği açıklaması</summary>
           <ul>
             <li>
-              <strong>混淆变量名</strong>
-              - 将变量名和函数名替换为短名称 (a, b, c...)
+              <strong>Karışık değişken adları</strong>
+              - Değişken ve işlev adlarını kısa adlarla değiştirin (a, b, c...)
             </li>
             <li>
-              <strong>压缩代码</strong>
-              - 应用各种代码优化 (简化表达式、内联函数等)
+              <strong>Sıkıştırılmış kod</strong>
+              - Çeşitli kod optimizasyonlarını uygulayın (İfadeleri, satır içi işlevleri vb.
+              basitleştirin.)
             </li>
             <li>
-              <strong>移除死代码</strong>
-              - 删除永远不会执行的代码
+              <strong>Ölü kodu kaldır</strong>
+              - Asla yürütülmeyecek kodu kaldırın
             </li>
             <li>
-              <strong>移除 console</strong>
-              - 删除所有 console.log/warn/error 等调用
+              <strong>Kaldır console</strong>
+              - Tümünü sil console.log/warn/error Çağrı bekleniyor
             </li>
             <li>
-              <strong>移除 debugger</strong>
-              - 删除所有 debugger 语句
+              <strong>Kaldır debugger</strong>
+              - Tümünü sil debugger beyan
             </li>
             <li>
-              <strong>保留函数名</strong>
-              - 在混淆时保留原始函数名
+              <strong>Rezerv işlev adı</strong>
+              - Şaşırtırken orijinal işlev adlarını koruyun
             </li>
             <li>
-              <strong>保留类名</strong>
-              - 在混淆时保留原始类名
+              <strong>Ayrılmış sınıf adı</strong>
+              - Şaşırtma sırasında orijinal sınıf adını koru
             </li>
             <li>
-              <strong>生成 Source Map</strong>
-              - 生成用于调试的源码映射
+              <strong>Oluştur Source Map</strong>
+              - Hata ayıklama için kaynak kodu haritaları oluşturun
             </li>
           </ul>
         </details>

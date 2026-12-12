@@ -1,52 +1,58 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>行星 / 太阳系信息查询 - WebUtils</title>
+    <title>gezegen / Güneş sistemi bilgi sorgulama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="交互式浏览太阳系各行星的物理参数（质量、半径、公转周期、卫星数等），支持单位换算和星球对比。"
+      content="Güneş sistemindeki her gezegenin fiziksel parametrelerine (kütle, yarıçap, dönüş periyodu, uydu sayısı vb.) etkileşimli olarak göz atın ve birim dönüştürmeyi ve gezegen karşılaştırmasını destekler.."
     />
     <meta
       name="keywords"
-      content="planet solar system 行星 太阳系 天文 astronomy 物理参数 质量 公转 卫星"
+      content="planet solar system gezegen güneş sistemi astronomi astronomy Fiziksel Parametreler Kütle Devrimi Uydusu"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/education/solar-system-explorer"
+      href="https://tools.veridostu.com/tools/education/solar-system-explorer"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="行星 / 太阳系信息查询 - WebUtils" />
+    <meta
+      property="og:title"
+      content="gezegen / Güneş sistemi bilgi sorgulama - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="交互式浏览太阳系各行星的物理参数（质量、半径、公转周期、卫星数等），支持单位换算和星球对比。"
+      content="Güneş sistemindeki her gezegenin fiziksel parametrelerine (kütle, yarıçap, dönüş periyodu, uydu sayısı vb.) etkileşimli olarak göz atın ve birim dönüştürmeyi ve gezegen karşılaştırmasını destekler.."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/education/solar-system-explorer"
+      content="https://tools.veridostu.com/tools/education/solar-system-explorer"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="行星 / 太阳系信息查询 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="gezegen / Güneş sistemi bilgi sorgulama - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="交互式浏览太阳系各行星的物理参数（质量、半径、公转周期、卫星数等），支持单位换算和星球对比。"
+      content="Güneş sistemindeki her gezegenin fiziksel parametrelerine (kütle, yarıçap, dönüş periyodu, uydu sayısı vb.) etkileşimli olarak göz atın ve birim dönüştürmeyi ve gezegen karşılaştırmasını destekler.."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +71,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "行星 / 太阳系信息查询",
-            "item": "https://tools.realtime-ai.chat/tools/education/solar-system-explorer"
+            "name": "gezegen / Güneş sistemi bilgi sorgulama",
+            "item": "https://tools.veridostu.com/tools/education/solar-system-explorer"
           }
         ]
       }
@@ -87,7 +93,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "行星 / 太阳系信息查询 - WebUtils",
+        "name": "gezegen / Güneş sistemi bilgi sorgulama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1070,6 +1076,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1078,17 +1086,19 @@
           <div class="tool-header">
             <div class="tool-icon">🪐</div>
             <div class="tool-info">
-              <h1>行星 / 太阳系信息查询</h1>
+              <h1>gezegen / Güneş sistemi bilgi sorgulama</h1>
               <p class="desc">
-                交互式浏览太阳系各天体的物理参数，支持单位换算和星球对比，纯本地处理
+                Güneş sistemindeki her gök cisminin fiziksel parametrelerine etkileşimli olarak göz
+                atın, birim dönüştürmeyi ve gezegen karşılaştırmasını destekleyin, tamamen yerel
+                işleme
               </p>
             </div>
           </div>
 
           <div class="sse-mode-tabs">
-            <button id="tabDetail" class="sse-mode-tab active">详情查询</button>
-            <button id="tabCompare" class="sse-mode-tab">星球对比</button>
-            <button id="tabConvert" class="sse-mode-tab">单位换算</button>
+            <button id="tabDetail" class="sse-mode-tab active">Detaylı sorgulama</button>
+            <button id="tabCompare" class="sse-mode-tab">Gezegen karşılaştırması</button>
+            <button id="tabConvert" class="sse-mode-tab">Birim dönüştürme</button>
           </div>
 
           <div id="modeDetail">
@@ -1101,13 +1111,13 @@
           <div id="modeCompare" style="display: none">
             <div class="options-bar">
               <div class="option-item">
-                <span>排序:</span>
+                <span>sıralama:</span>
                 <select id="compareSort">
-                  <option value="order">轨道顺序</option>
-                  <option value="mass">质量</option>
-                  <option value="radius">半径</option>
-                  <option value="period">公转周期</option>
-                  <option value="moons">卫星数</option>
+                  <option value="order">Yörünge dizisi</option>
+                  <option value="mass">kalite</option>
+                  <option value="radius">yarıçap</option>
+                  <option value="period">devrim dönemi</option>
+                  <option value="moons">Uydu sayısı</option>
                 </select>
               </div>
             </div>
@@ -1116,13 +1126,13 @@
 
           <div id="modeConvert" style="display: none">
             <div class="sse-converter">
-              <p class="sse-section-title">天文单位换算</p>
+              <p class="sse-section-title">Astronomik birim dönüşümü</p>
               <div class="sse-converter-row">
                 <input
                   type="number"
                   id="convInput"
                   class="sse-conv-input"
-                  placeholder="输入数值"
+                  placeholder="Değeri girin"
                   value="1"
                   step="any"
                 />
@@ -1134,24 +1144,30 @@
               <div id="convExtra"></div>
             </div>
             <div style="margin-top: var(--space-5)">
-              <p class="sse-section-title">行星间距参考（1 AU = 1.496 × 10⁸ km）</p>
+              <p class="sse-section-title">Gezegensel mesafe referansı(1 AU = 1.496 × 10⁸ km)</p>
               <div id="distanceTable" style="overflow-x: auto"></div>
             </div>
           </div>
 
           <div class="status-bar">
-            <div id="statusMsg" class="status">点击左侧天体查看详情</div>
+            <div id="statusMsg" class="status">
+              Ayrıntıları görmek için soldaki gök cismine tıklayın
+            </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1165,20 +1181,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/#education"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/#education"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "行星 / 太阳系信息查询",
-            "item": "https://tools.realtime-ai.chat/tools/education/solar-system-explorer"
+            "name": "gezegen / Güneş sistemi bilgi sorgulama",
+            "item": "https://tools.veridostu.com/tools/education/solar-system-explorer"
           }
         ]
       }

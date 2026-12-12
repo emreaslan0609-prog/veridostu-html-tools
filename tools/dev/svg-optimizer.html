@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>SVG优化器 - WebUtils</title>
+    <title>SVGoptimize edici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="优化压缩SVG文件" />
-    <meta name="keywords" content="svg 优化 压缩 optimizer svgo" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Sıkıştırmayı optimize edinSVGDosya" />
+    <meta name="keywords" content="svg Sıkıştırmayı optimize edin optimizer svgo" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/svg-optimizer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/svg-optimizer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="SVG优化器 - WebUtils" />
-    <meta property="og:description" content="优化压缩SVG文件" />
+    <meta property="og:title" content="SVGoptimize edici - Veridostu Araçlar" />
+    <meta property="og:description" content="Sıkıştırmayı optimize edinSVGDosya" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/svg-optimizer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/svg-optimizer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="SVG优化器 - WebUtils" />
-    <meta name="twitter:description" content="优化压缩SVG文件" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="SVGoptimize edici - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Sıkıştırmayı optimize edinSVGDosya" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SVG优化器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/svg-optimizer"
+            "name": "SVGoptimize edici",
+            "item": "https://tools.veridostu.com/tools/dev/svg-optimizer"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "SVG优化器 - WebUtils",
+        "name": "SVGoptimize edici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -530,9 +530,11 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">SVG优化器</h1>
+    <h1 class="tool-page-heading">SVGoptimize edici</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
@@ -543,90 +545,90 @@
           >
             <input type="file" id="fileInput" accept=".svg" onchange="handleFile(this.files[0])" />
             <div style="font-size: 3rem">📄</div>
-            <p>点击选择SVG文件或拖放到此处</p>
+            <p>Seçmek için tıklayınSVGdosyalayın veya buraya sürükleyip bırakın</p>
             <p style="font-size: 0.85rem; color: var(--color-text-secondary)">
-              或直接在下方粘贴SVG代码
+              Veya doğrudan aşağıya yapıştırınSVGkod
             </p>
           </div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 1rem">优化选项</h3>
+          <h3 style="margin-bottom: 1rem">Optimizasyon seçenekleri</h3>
           <div class="options">
             <div class="option-item">
               <input type="checkbox" id="removeComments" checked="" />
-              <label for="removeComments">移除注释</label>
+              <label for="removeComments">Yorumları kaldır</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="removeMetadata" checked="" />
-              <label for="removeMetadata">移除元数据</label>
+              <label for="removeMetadata">Meta verileri kaldır</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="removeEmptyAttrs" checked="" />
-              <label for="removeEmptyAttrs">移除空属性</label>
+              <label for="removeEmptyAttrs">Boş özellikleri kaldır</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="removeEmptyGroups" checked="" />
-              <label for="removeEmptyGroups">移除空组</label>
+              <label for="removeEmptyGroups">Boş grubu kaldır</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="cleanupIds" />
-              <label for="cleanupIds">简化ID</label>
+              <label for="cleanupIds">BasitleştirID</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="removeDefaultAttrs" checked="" />
-              <label for="removeDefaultAttrs">移除默认属性</label>
+              <label for="removeDefaultAttrs">Varsayılan özellikleri kaldır</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="prettify" />
-              <label for="prettify">格式化输出</label>
+              <label for="prettify">Biçimlendirilmiş çıktı</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="minify" checked="" />
-              <label for="minify">压缩输出</label>
+              <label for="minify">Sıkıştırılmış çıktı</label>
             </div>
           </div>
 
           <div class="btn-row">
-            <button class="btn btn-primary" onclick="optimize()">🚀 优化SVG</button>
+            <button class="btn btn-primary" onclick="optimize()">🚀 Optimize etSVG</button>
           </div>
         </div>
 
         <div class="editor-grid">
           <div class="card editor-box">
             <h3>
-              原始SVG
-              <span class="stats" id="inputStats">0 字节</span>
+              orijinalSVG
+              <span class="stats" id="inputStats">0 Bayt</span>
             </h3>
             <textarea
               id="inputSvg"
-              placeholder="粘贴SVG代码..."
+              placeholder="YapıştırSVGkod..."
               oninput="updatePreview('input')"
             ></textarea>
             <div class="preview-box" id="inputPreview">
-              <span style="color: var(--color-text-secondary)">预览区域</span>
+              <span style="color: var(--color-text-secondary)">önizleme alanı</span>
             </div>
           </div>
 
           <div class="card editor-box">
             <h3>
-              优化后SVG
+              Optimizasyondan sonraSVG
               <span class="stats" id="outputStats">
-                0 字节
+                0 Bayt
                 <span class="saved"></span>
               </span>
             </h3>
             <textarea
               id="outputSvg"
-              placeholder="优化后的SVG将显示在这里..."
+              placeholder="Optimize edilmişSVGburada gösterilecek..."
               readonly=""
             ></textarea>
             <div class="preview-box" id="outputPreview">
-              <span style="color: var(--color-text-secondary)">预览区域</span>
+              <span style="color: var(--color-text-secondary)">önizleme alanı</span>
             </div>
             <div class="btn-row" style="margin-top: 1rem">
-              <button class="btn btn-success" onclick="copySvg()">📋 复制代码</button>
-              <button class="btn btn-secondary" onclick="downloadSvg()">💾 下载文件</button>
+              <button class="btn btn-success" onclick="copySvg()">📋 Kodu kopyala</button>
+              <button class="btn btn-secondary" onclick="downloadSvg()">💾 Dosyayı indir</button>
             </div>
           </div>
         </div>

@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>血液酒精浓度计算器 - WebUtils</title>
+    <title>kandaki alkol konsantrasyonu hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算血液酒精浓度" />
-    <meta name="keywords" content="BAC 血液酒精 酒驾 饮酒" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kandaki alkol konsantrasyonunu hesaplayın" />
+    <meta name="keywords" content="BAC kan alkol sarhoş araba kullanmak içki içmek" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/bac-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/bac-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="血液酒精浓度计算器 - WebUtils" />
-    <meta property="og:description" content="计算血液酒精浓度" />
+    <meta
+      property="og:title"
+      content="kandaki alkol konsantrasyonu hesaplayıcısı - Veridostu Araçlar"
+    />
+    <meta property="og:description" content="Kandaki alkol konsantrasyonunu hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/health/bac-calculator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/bac-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="血液酒精浓度计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算血液酒精浓度" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="kandaki alkol konsantrasyonu hesaplayıcısı - Veridostu Araçlar"
+    />
+    <meta name="twitter:description" content="Kandaki alkol konsantrasyonunu hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "血液酒精浓度计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/bac-calculator"
+            "name": "kandaki alkol konsantrasyonu hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/health/bac-calculator"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "血液酒精浓度计算器 - WebUtils",
+        "name": "kandaki alkol konsantrasyonu hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -967,17 +973,22 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">血液酒精浓度计算器</h1>
+    <h1 class="tool-page-heading">kandaki alkol konsantrasyonu hesaplayıcısı</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- Warning -->
           <div class="warning">
-            <div class="warning-title">安全警告</div>
+            <div class="warning-title">Güvenlik uyarısı</div>
             <div class="warning-text">
-              任何程度的饮酒都会影响驾驶能力。请勿酒后驾车，为自己和他人的安全负责。本计算器仅供参考，实际BAC因个体差异可能不同。
+              Herhangi bir düzeyde alkol tüketimi, araç kullanma yeteneğinizi olumsuz etkileyebilir.
+              Alkollüyken araç kullanmayın, kendi güvenliğiniz ve başkalarının güvenliğinin
+              sorumluluğunu üstlenin. Bu hesap makinesi yalnızca referans amaçlıdır,
+              gerçekBACBireysel farklılıklardan dolayı değişiklik gösterebilir.
             </div>
           </div>
 
@@ -985,22 +996,22 @@
           <div class="grid">
             <!-- Personal Info -->
             <div class="card">
-              <h2 class="card-title">个人信息</h2>
+              <h2 class="card-title">kişisel bilgiler</h2>
 
               <div class="input-group">
-                <label>性别</label>
+                <label>cinsiyet</label>
                 <div class="radio-group" id="genderGroup">
                   <div class="radio-btn active" data-value="male" onclick="setGender('male')">
-                    男性
+                    erkek
                   </div>
                   <div class="radio-btn" data-value="female" onclick="setGender('female')">
-                    女性
+                    kadınlar
                   </div>
                 </div>
               </div>
 
               <div class="input-group">
-                <label for="input-----kg-">体重 (kg)</label>
+                <label for="input-----kg-">ağırlık (kg)</label>
                 <input
                   type="number"
                   id="weight"
@@ -1008,13 +1019,13 @@
                   min="30"
                   max="200"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
 
               <div class="input-group">
-                <label for="input-----------">饮酒时间（已过小时）</label>
+                <label for="input-----------">İçme zamanı (saatlerden sonra))</label>
                 <input
                   type="number"
                   id="hours"
@@ -1023,17 +1034,17 @@
                   max="24"
                   step="0.5"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
 
               <div class="input-group">
-                <label>是否空腹</label>
+                <label>Oruçlu olup olmadığı</label>
                 <div class="radio-group" id="stomachGroup">
-                  <div class="radio-btn" data-value="empty" onclick="setStomach('empty')">空腹</div>
+                  <div class="radio-btn" data-value="empty" onclick="setStomach('empty')">oruç</div>
                   <div class="radio-btn active" data-value="full" onclick="setStomach('full')">
-                    饱腹
+                    tok mide
                   </div>
                 </div>
               </div>
@@ -1041,22 +1052,22 @@
 
             <!-- Alcohol Intake -->
             <div class="card">
-              <h2 class="card-title">酒精摄入</h2>
+              <h2 class="card-title">alkol alımı</h2>
 
               <div class="input-group">
-                <label>酒精饮品类型</label>
+                <label>Alkollü içecek türleri</label>
                 <select id="drinkType" onchange="updateDrinkInfo()">
-                  <option value="beer">啤酒 (5%)</option>
-                  <option value="wine">红酒 (12%)</option>
-                  <option value="baijiu">白酒 (52%)</option>
-                  <option value="whisky">威士忌 (40%)</option>
-                  <option value="cocktail">鸡尾酒 (15%)</option>
-                  <option value="custom">自定义</option>
+                  <option value="beer">bira (5%)</option>
+                  <option value="wine">kırmızı şarap (12%)</option>
+                  <option value="baijiu">Likör (52%)</option>
+                  <option value="whisky">viski (40%)</option>
+                  <option value="cocktail">kokteyl (15%)</option>
+                  <option value="custom">Özelleştir</option>
                 </select>
               </div>
 
               <div class="input-group">
-                <label for="input------ml-">饮用量 (ml)</label>
+                <label for="input------ml-">İçme miktarı (ml)</label>
                 <input
                   type="number"
                   id="amount"
@@ -1064,13 +1075,13 @@
                   min="0"
                   max="5000"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
 
               <div class="input-group" id="customAbvGroup" style="display: none">
-                <label for="input--------">酒精度 (%)</label>
+                <label for="input--------">Alkol içeriği (%)</label>
                 <input
                   type="number"
                   id="customAbv"
@@ -1079,8 +1090,8 @@
                   max="100"
                   step="0.1"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
 
@@ -1093,20 +1104,20 @@
                     display: block;
                   "
                 >
-                  快速添加
+                  Hızlı ekle
                 </label>
                 <div class="quick-drinks">
                   <div class="quick-drink" onclick="addQuickDrink('beer', 330)">
                     <div class="icon">🍺</div>
-                    <div class="name">啤酒 330ml</div>
+                    <div class="name">bira 330ml</div>
                   </div>
                   <div class="quick-drink" onclick="addQuickDrink('wine', 150)">
                     <div class="icon">🍷</div>
-                    <div class="name">红酒 150ml</div>
+                    <div class="name">kırmızı şarap 150ml</div>
                   </div>
                   <div class="quick-drink" onclick="addQuickDrink('baijiu', 50)">
                     <div class="icon">🥃</div>
-                    <div class="name">白酒 50ml</div>
+                    <div class="name">Likör 50ml</div>
                   </div>
                 </div>
               </div>
@@ -1115,24 +1126,24 @@
 
           <!-- Result Hero -->
           <div class="result-hero safe" id="resultHero">
-            <div class="label">血液酒精浓度 (BAC)</div>
+            <div class="label">kandaki alkol konsantrasyonu (BAC)</div>
             <div class="big">
               <span id="bacValue">0.000</span>
               <span class="unit">%</span>
             </div>
-            <div class="status" id="statusText">安全</div>
+            <div class="status" id="statusText">güvenli</div>
           </div>
 
           <!-- BAC Meter -->
           <div class="card">
-            <h2 class="card-title">BAC量表</h2>
+            <h2 class="card-title">BACölçek</h2>
             <div class="bac-meter">
               <div class="bac-fill" id="bacFill" style="width: 0%"></div>
             </div>
             <div class="bac-markers">
               <span>0%</span>
-              <span>0.02% 酒驾</span>
-              <span>0.08% 醉驾</span>
+              <span>0.02% Sarhoş araba kullanmak</span>
+              <span>0.08% Sarhoş araba kullanmak</span>
               <span>0.15%</span>
               <span>0.30%+</span>
             </div>
@@ -1142,62 +1153,62 @@
           <div class="grid">
             <!-- Detailed Data -->
             <div class="card">
-              <h2 class="card-title">详细数据</h2>
+              <h2 class="card-title">detaylı veriler</h2>
               <div class="result-row">
-                <span class="label">摄入酒精量</span>
+                <span class="label">Tüketilen alkol miktarı</span>
                 <span class="value" id="alcoholGrams">0 g</span>
               </div>
               <div class="result-row">
-                <span class="label">标准饮酒单位</span>
-                <span class="value" id="standardDrinks">0 杯</span>
+                <span class="label">standart içme ünitesi</span>
+                <span class="value" id="standardDrinks">0 fincan</span>
               </div>
               <div class="result-row">
-                <span class="label">峰值BAC</span>
+                <span class="label">zirveBAC</span>
                 <span class="value" id="peakBac">0.000%</span>
               </div>
               <div class="result-row">
-                <span class="label">代谢后BAC</span>
+                <span class="label">Metabolizma sonrasıBAC</span>
                 <span class="value" id="currentBac">0.000%</span>
               </div>
               <div class="result-row">
-                <span class="label">完全清醒需要</span>
-                <span class="value" id="soberTime">0 小时</span>
+                <span class="label">Tam ayıklık gerekli</span>
+                <span class="value" id="soberTime">0 saat</span>
               </div>
               <div class="result-row">
-                <span class="label">可驾驶需要</span>
-                <span class="value" id="driveTime">0 小时</span>
+                <span class="label">Sürüş gereksinimleri</span>
+                <span class="value" id="driveTime">0 saat</span>
               </div>
             </div>
 
             <!-- Effects & Symptoms -->
             <div class="card">
-              <h2 class="card-title">影响与症状</h2>
+              <h2 class="card-title">Etkiler ve belirtiler</h2>
               <div class="effects-list" id="effects"></div>
             </div>
           </div>
 
           <!-- Legal Limits -->
           <div class="card">
-            <h2 class="card-title">各国驾驶法定限值</h2>
+            <h2 class="card-title">Ülkeye göre yasal sürüş sınırları</h2>
             <div class="legal-limits">
               <div class="limit-item">
-                <span>中国 - 饮酒驾驶</span>
+                <span>Çin - İçmek ve araba kullanmak</span>
                 <span style="color: var(--color-warning)">≥0.02% (20mg/100ml)</span>
               </div>
               <div class="limit-item">
-                <span>中国 - 醉酒驾驶</span>
+                <span>Çin - alkollü araç kullanmak</span>
                 <span style="color: var(--color-error)">≥0.08% (80mg/100ml)</span>
               </div>
               <div class="limit-item">
-                <span>美国/英国</span>
+                <span>Amerika Birleşik Devletleri/Birleşik Krallık</span>
                 <span>0.08%</span>
               </div>
               <div class="limit-item">
-                <span>日本/瑞典</span>
+                <span>Japonya/İsveç</span>
                 <span>0.03%</span>
               </div>
               <div class="limit-item">
-                <span>德国/法国</span>
+                <span>Almanya/Fransa</span>
                 <span>0.05%</span>
               </div>
             </div>
@@ -1205,7 +1216,10 @@
 
           <!-- Note -->
           <div class="note">
-            BAC计算基于Widmark公式，考虑了性别、体重等因素。实际BAC受年龄、肝功能、药物、疲劳等多种因素影响，个体差异较大。即使BAC低于法定限值，酒精也会影响判断力和反应速度。
+            BACTemel alınarak hesaplanmıştırWidmarkFormül cinsiyet ve kilo gibi faktörleri dikkate
+            alır. gerçekBACYaş, karaciğer fonksiyonu, ilaçlar, yorgunluk gibi birçok faktörden
+            etkilenen bireysel farklılıklar büyüktür. Olsa bileBACYasal sınırların altında alkol
+            aynı zamanda karar verme ve reaksiyon hızını da olumsuz etkileyebilir..
           </div>
         </div>
       </main>
@@ -1219,20 +1233,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "健康工具",
-            "item": "https://tools.realtime-ai.chat/#health"
+            "name": "sağlık araçları",
+            "item": "https://tools.veridostu.com/#health"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "血液酒精浓度计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/bac-calculator"
+            "name": "kandaki alkol konsantrasyonu hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/health/bac-calculator"
           }
         ]
       }

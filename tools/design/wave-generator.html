@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>波浪 SVG 生成器 - WebUtils</title>
+    <title>dalga SVG Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="SVG 波浪背景图案生成器" />
-    <meta name="keywords" content="wave 波浪 svg background 波浪 SVG 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="SVG Dalgalı arka plan deseni oluşturucu" />
+    <meta name="keywords" content="wave dalga svg background dalga SVG Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/design/wave-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/wave-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="波浪 SVG 生成器 - WebUtils" />
-    <meta property="og:description" content="SVG 波浪背景图案生成器" />
+    <meta property="og:title" content="dalga SVG Oluşturucular - Veridostu Araçlar" />
+    <meta property="og:description" content="SVG Dalgalı arka plan deseni oluşturucu" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/design/wave-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/design/wave-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="波浪 SVG 生成器 - WebUtils" />
-    <meta name="twitter:description" content="SVG 波浪背景图案生成器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="dalga SVG Oluşturucular - Veridostu Araçlar" />
+    <meta name="twitter:description" content="SVG Dalgalı arka plan deseni oluşturucu" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "波浪 SVG 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/design/wave-generator"
+            "name": "dalga SVG Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/design/wave-generator"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "波浪 SVG 生成器 - WebUtils",
+        "name": "dalga SVG Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -476,49 +476,59 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>SVG 波浪生成器</h1>
-        <p class="desc">生成漂亮的 SVG 波浪分割线</p>
+        <h1>dalga SVG Oluşturucular</h1>
+        <p class="desc">güzel yaratmak SVG dalgalı bölme çizgisi</p>
 
         <div class="card">
           <div class="presets">
-            <button class="preset" onclick="applyPreset('gentle')" aria-label="柔和">柔和</button>
-            <button class="preset" onclick="applyPreset('sharp')" aria-label="锐利">锐利</button>
-            <button class="preset" onclick="applyPreset('multi')" aria-label="多层">多层</button>
-            <button class="preset" onclick="applyPreset('random')" aria-label="随机">随机</button>
+            <button class="preset" onclick="applyPreset('gentle')" aria-label="Yumuşak">
+              Yumuşak
+            </button>
+            <button class="preset" onclick="applyPreset('sharp')" aria-label="keskin">
+              keskin
+            </button>
+            <button class="preset" onclick="applyPreset('multi')" aria-label="çok katmanlı">
+              çok katmanlı
+            </button>
+            <button class="preset" onclick="applyPreset('random')" aria-label="rastgele">
+              rastgele
+            </button>
           </div>
 
           <div class="preview" id="preview"></div>
 
           <div class="controls">
             <div class="control-group">
-              <label for="input-----">波浪颜色</label>
+              <label for="input-----">dalga rengi</label>
               <input
                 type="color"
                 id="waveColor"
                 value="#667eea"
                 oninput="updateWave()"
-                aria-label="颜色选择器"
+                aria-label="renk seçici"
               />
             </div>
             <div class="control-group">
-              <label for="input-----">背景颜色</label>
+              <label for="input-----">arka plan rengi</label>
               <input
                 type="color"
                 id="bgColor"
                 value="#ffffff"
                 oninput="updateWave()"
-                aria-label="颜色选择器"
+                aria-label="renk seçici"
               />
             </div>
             <div class="control-group">
               <label>
-                高度:
+                yükseklik:
                 <span id="heightVal">100</span>
                 px
               </label>
@@ -533,14 +543,14 @@
             </div>
             <div class="control-group">
               <label>
-                波峰数:
+                Pik sayısı:
                 <span id="wavesVal">2</span>
               </label>
               <input type="range" id="waves" min="1" max="5" value="2" oninput="updateWave()" />
             </div>
             <div class="control-group">
               <label>
-                振幅:
+                Genlik:
                 <span id="amplitudeVal">30</span>
               </label>
               <input
@@ -553,10 +563,10 @@
               />
             </div>
             <div class="control-group">
-              <label>方向</label>
+              <label>yön</label>
               <select id="direction" onchange="updateWave()">
-                <option value="bottom">向下</option>
-                <option value="top">向上</option>
+                <option value="bottom">aşağı</option>
+                <option value="top">yukarı</option>
               </select>
             </div>
           </div>
@@ -564,18 +574,18 @@
           <div class="output">
             <textarea id="svgOutput" readonly=""></textarea>
             <div class="btn-row">
-              <button class="btn primary" onclick="copySVG()" aria-label="复制 SVG">
-                复制 SVG
+              <button class="btn primary" onclick="copySVG()" aria-label="Kopyala SVG">
+                Kopyala SVG
               </button>
-              <button class="btn" onclick="downloadSVG()" aria-label="下载 SVG">下载 SVG</button>
+              <button class="btn" onclick="downloadSVG()" aria-label="İndir SVG">İndir SVG</button>
             </div>
             <div class="status" id="status"></div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

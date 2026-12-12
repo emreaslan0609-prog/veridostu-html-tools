@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片 Base64 转换器 - WebUtils</title>
+    <title>Görsel ve Base64 dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="图片 Base64 转换器，多格式互转，媒体工具，浏览器本地运行无需上传"
+      content="resimler Base64 Dönüştürücü, çoklu format dönüştürme, medya araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="图片 base64 转换器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="resimler base64 Dönüştürücüler" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-base64" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-base64" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片 Base64 转换器 - WebUtils" />
+    <meta property="og:title" content="resimler Base64 Dönüştürücüler - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="图片 Base64 转换器，多格式互转，媒体工具，浏览器本地运行无需上传"
+      content="resimler Base64 Dönüştürücü, çoklu format dönüştürme, medya araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-base64" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-base64" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片 Base64 转换器 - WebUtils" />
+    <meta name="twitter:title" content="resimler Base64 Dönüştürücüler - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="图片 Base64 转换器，多格式互转，媒体工具，浏览器本地运行无需上传"
+      content="resimler Base64 Dönüştürücü, çoklu format dönüştürme, medya araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片 Base64 转换器",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-base64"
+            "name": "resimler Base64 Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/media/image-base64"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片 Base64 转换器 - WebUtils",
+        "name": "resimler Base64 Dönüştürücüler - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -595,18 +595,20 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>🔄 图片 Base64 转换器</h1>
-          <p>图片转 Base64 编码，或 Base64 转图片</p>
+          <h1>Görsel ve Base64 dönüştürücü</h1>
+          <p>Resim aktarımı Base64 kodlama veya Base64 Resimleri aktar</p>
         </div>
 
         <div class="tabs">
-          <button class="tab-btn active" onclick="switchTab('encode')">🖼️ 图片 → Base64</button>
-          <button class="tab-btn" onclick="switchTab('decode')">📝 Base64 → 图片</button>
+          <button class="tab-btn active" onclick="switchTab('encode')">🖼️ resimler → Base64</button>
+          <button class="tab-btn" onclick="switchTab('decode')">📝 Base64 → resimler</button>
         </div>
 
         <!-- Encode Tab -->
@@ -617,14 +619,14 @@
             onclick="document.getElementById('imageInput').click()"
           >
             <div class="upload-icon">📷</div>
-            <div class="upload-text">点击或拖拽图片到这里</div>
-            <div class="upload-hint">支持 JPG、PNG、GIF、WebP、SVG 等格式</div>
+            <div class="upload-text">Resmi buraya tıklayın veya sürükleyin</div>
+            <div class="upload-hint">destek JPG, PNG, GIF, WebP, SVG vb formatı</div>
             <input type="file" id="imageInput" accept="image/*" />
           </div>
 
           <div class="result-section" id="encodeResult" style="display: none">
             <div class="result-header">
-              <h3>🖼️ 图片预览</h3>
+              <h3>🖼️ Resim önizlemesi</h3>
               <div class="result-info">
                 <span id="imageInfo"></span>
               </div>
@@ -643,7 +645,7 @@
                   checked=""
                   onchange="updateOutput()"
                 />
-                <label for="formatDataUri">Data URI (完整)</label>
+                <label for="formatDataUri">Data URI (tamamlandı)</label>
               </div>
               <div class="format-option">
                 <input
@@ -653,7 +655,7 @@
                   value="base64"
                   onchange="updateOutput()"
                 />
-                <label for="formatBase64">仅 Base64</label>
+                <label for="formatBase64">sadece Base64</label>
               </div>
               <div class="format-option">
                 <input
@@ -663,7 +665,7 @@
                   value="html"
                   onchange="updateOutput()"
                 />
-                <label for="formatHtml">HTML &lt;img&gt; 标签</label>
+                <label for="formatHtml">HTML &lt;img&gt; etiket</label>
               </div>
               <div class="format-option">
                 <input
@@ -680,8 +682,8 @@
             <div class="code-output" id="encodeOutput"></div>
 
             <div class="btn-group">
-              <button class="btn btn-primary" onclick="copyOutput()">📋 复制</button>
-              <button class="btn" onclick="downloadText()">💾 下载为文本</button>
+              <button class="btn btn-primary" onclick="copyOutput()">📋 Kopyala</button>
+              <button class="btn" onclick="downloadText()">💾 Metin olarak indir</button>
             </div>
           </div>
         </div>
@@ -689,30 +691,30 @@
         <!-- Decode Tab -->
         <div class="tab-content" id="decodeTab">
           <div class="result-section">
-            <h3 style="margin-bottom: 15px">📝 粘贴 Base64 或 Data URI</h3>
+            <h3 style="margin-bottom: 15px">📝 Yapıştır Base64 veya Data URI</h3>
             <textarea
               class="base64-input"
               id="base64Input"
-              placeholder="粘贴 Base64 编码或完整的 Data URI...
+              placeholder="Yapıştır Base64 kodlanmış veya tamamlanmış Data URI...
 
-例如:
+örneğin:
 data:image/png;base64,iVBORw0KGgo...
-或
+veya
 iVBORw0KGgo..."
               oninput="decodeBase64()"
             ></textarea>
 
             <div class="btn-group" style="margin-bottom: 20px">
               <button class="btn btn-primary" onclick="pasteFromClipboard()">
-                📋 从剪贴板粘贴
+                📋 Panodan yapıştır
               </button>
-              <button class="btn" onclick="clearInput()">🗑️ 清空</button>
+              <button class="btn" onclick="clearInput()">🗑️ Temizle</button>
             </div>
           </div>
 
           <div class="result-section" id="decodeResult" style="display: none">
             <div class="result-header">
-              <h3>🖼️ 解码结果</h3>
+              <h3>🖼️ Kod çözme sonucu</h3>
               <div class="result-info">
                 <span id="decodeInfo"></span>
               </div>
@@ -722,7 +724,7 @@ iVBORw0KGgo..."
             </div>
 
             <div class="btn-group">
-              <button class="btn btn-primary" onclick="downloadImage()">💾 下载图片</button>
+              <button class="btn btn-primary" onclick="downloadImage()">💾 Resimleri indir</button>
             </div>
           </div>
         </div>

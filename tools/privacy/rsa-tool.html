@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>RSA 加密解密 - WebUtils</title>
+    <title>RSA Şifreleme ve şifre çözme | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="RSA 加密解密，安全加解密，隐私安全，浏览器本地运行无需上传" />
-    <meta name="keywords" content="rsa 加密解密" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="RSA Şifreleme ve şifre çözme, güvenli şifreleme ve şifre çözme, gizlilik ve güvenlik, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
+    <meta name="keywords" content="rsa Şifreleme ve şifre çözme" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/privacy/rsa-tool" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/privacy/rsa-tool" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="RSA 加密解密 - WebUtils" />
+    <meta property="og:title" content="RSA Şifreleme ve şifre çözme - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="RSA 加密解密，安全加解密，隐私安全，浏览器本地运行无需上传"
+      content="RSA Şifreleme ve şifre çözme, güvenli şifreleme ve şifre çözme, gizlilik ve güvenlik, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/privacy/rsa-tool" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/privacy/rsa-tool" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="RSA 加密解密 - WebUtils" />
+    <meta name="twitter:title" content="RSA Şifreleme ve şifre çözme - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="RSA 加密解密，安全加解密，隐私安全，浏览器本地运行无需上传"
+      content="RSA Şifreleme ve şifre çözme, güvenli şifreleme ve şifre çözme, gizlilik ve güvenlik, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "隐私安全",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/"
+            "name": "Gizlilik",
+            "item": "https://tools.veridostu.com/tools/privacy/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "RSA 加密解密",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/rsa-tool"
+            "name": "RSA Şifreleme ve şifre çözme",
+            "item": "https://tools.veridostu.com/tools/privacy/rsa-tool"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "RSA 加密解密 - WebUtils",
+        "name": "RSA Şifreleme ve şifre çözme - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -477,62 +480,80 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>RSA 加密解密</h1>
-        <p class="desc">在浏览器中生成 RSA 密钥对，使用公钥加密和私钥解密</p>
+        <h1>RSA Şifreleme ve şifre çözme</h1>
+        <p class="desc">
+          tarayıcıda oluşturuldu RSA Genel anahtar şifrelemeyi ve özel anahtar şifre çözmeyi
+          kullanan anahtar çifti
+        </p>
 
         <div class="card">
-          <h2>1. 生成密钥对</h2>
+          <h2>1. Anahtar çifti oluştur</h2>
           <div class="actions">
-            <button class="btn btn-primary" onclick="generateKeys()">生成 RSA 密钥对</button>
+            <button class="btn btn-primary" onclick="generateKeys()">
+              Oluştur RSA anahtar çifti
+            </button>
           </div>
           <div class="row">
             <div class="form-group">
-              <label>公钥 (用于加密)</label>
-              <textarea id="publicKey" placeholder="点击上方按钮生成密钥对"></textarea>
+              <label>genel anahtar (şifreleme için kullanılır)</label>
+              <textarea
+                id="publicKey"
+                placeholder="Anahtar çifti oluşturmak için yukarıdaki düğmeye tıklayın"
+              ></textarea>
             </div>
             <div class="form-group">
-              <label>私钥 (用于解密)</label>
-              <textarea id="privateKey" placeholder="点击上方按钮生成密钥对"></textarea>
+              <label>özel anahtar (şifre çözme için)</label>
+              <textarea
+                id="privateKey"
+                placeholder="Anahtar çifti oluşturmak için yukarıdaki düğmeye tıklayın"
+              ></textarea>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h2>2. 加密</h2>
+          <h2>2. Şifreleme</h2>
           <div class="form-group">
-            <label>明文</label>
-            <textarea id="plaintext" placeholder="输入要加密的文本"></textarea>
+            <label>düz metin</label>
+            <textarea id="plaintext" placeholder="Şifrelenecek metni girin"></textarea>
           </div>
           <div class="actions">
-            <button class="btn btn-primary" onclick="encryptText()">加密</button>
+            <button class="btn btn-primary" onclick="encryptText()">Şifreleme</button>
           </div>
           <div class="form-group">
-            <label>密文 (Base64)</label>
+            <label>şifre metni (Base64)</label>
             <textarea id="ciphertext" readonly=""></textarea>
           </div>
         </div>
 
         <div class="card">
-          <h2>3. 解密</h2>
+          <h2>3. Şifreyi çöz</h2>
           <div class="form-group">
-            <label>密文 (Base64)</label>
-            <textarea id="encryptedInput" placeholder="粘贴要解密的密文"></textarea>
+            <label>şifre metni (Base64)</label>
+            <textarea
+              id="encryptedInput"
+              placeholder="Şifresi çözülecek şifreli metni yapıştırın"
+            ></textarea>
           </div>
           <div class="actions">
-            <button class="btn btn-primary" onclick="decryptText()">解密</button>
+            <button class="btn btn-primary" onclick="decryptText()">Şifreyi çöz</button>
           </div>
           <div class="form-group">
-            <label>解密结果</label>
+            <label>Şifre çözme sonucu</label>
             <textarea id="decryptedOutput" readonly=""></textarea>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>

@@ -1,37 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>无常损失计算器 - WebUtils</title>
+    <title>Kalıcı Kayıp Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算流动性提供者的无常损失" />
-    <meta name="keywords" content="无常损失 LP 流动性挖矿 AMM" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Likidite sağlayıcıları için kalıcı zararları hesaplayın" />
+    <meta name="keywords" content="kalıcı kayıp LP Likidite madenciliği AMM" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/crypto/impermanent-loss" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/crypto/impermanent-loss" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="无常损失计算器 - WebUtils" />
-    <meta property="og:description" content="计算流动性提供者的无常损失" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kalıcı Kayıp Hesaplayıcı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/crypto/impermanent-loss"
+      property="og:description"
+      content="Likidite sağlayıcıları için kalıcı zararları hesaplayın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/crypto/impermanent-loss" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="无常损失计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算流动性提供者的无常损失" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kalıcı Kayıp Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Likidite sağlayıcıları için kalıcı zararları hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "加密货币",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/"
+            "name": "Kripto para",
+            "item": "https://tools.veridostu.com/tools/crypto/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "无常损失计算器",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/impermanent-loss"
+            "name": "Kalıcı Kayıp Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/crypto/impermanent-loss"
           }
         ]
       }
@@ -72,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "无常损失计算器 - WebUtils",
+        "name": "Kalıcı Kayıp Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -525,145 +528,151 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📉 无常损失计算器</h1>
-        <p class="subtitle">计算流动性挖矿的无常损失</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Kalıcı Kayıp Hesaplayıcı</h1>
+        <p class="subtitle">Kalıcı likidite madenciliği kaybının hesaplanması</p>
 
         <div class="card">
-          <div class="card-title">💰 初始投入</div>
+          <div class="card-title">💰 ilk yatırım</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-token-a-------usdt-">Token A 初始价格 (USDT)</label>
+              <label for="input-token-a-------usdt-">Token A başlangıç fiyatı (USDT)</label>
               <input
                 type="number"
                 id="priceA1"
                 value="2000"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-token-b-------usdt-">Token B 初始价格 (USDT)</label>
+              <label for="input-token-b-------usdt-">Token B başlangıç fiyatı (USDT)</label>
               <input
                 type="number"
                 id="priceB1"
                 value="1"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input--------usdt-">总投入价值 (USDT)</label>
+              <label for="input--------usdt-">Toplam yatırım değeri (USDT)</label>
               <input
                 type="number"
                 id="totalValue"
                 value="10000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📈 当前价格</div>
+          <div class="card-title">📈 güncel fiyat</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-token-a-------usdt-">Token A 当前价格 (USDT)</label>
+              <label for="input-token-a-------usdt-">Token A güncel fiyat (USDT)</label>
               <input
                 type="number"
                 id="priceA2"
                 value="3000"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-token-b-------usdt-">Token B 当前价格 (USDT)</label>
+              <label for="input-token-b-------usdt-">Token B güncel fiyat (USDT)</label>
               <input
                 type="number"
                 id="priceB2"
                 value="1"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算无常损失">
-            计算无常损失
+          <button
+            class="btn btn-primary"
+            onclick="calculate()"
+            aria-label="Kalıcı kaybı hesaplayın"
+          >
+            Kalıcı kaybı hesaplayın
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">无常损失</div>
+            <div class="highlight-label">kalıcı kayıp</div>
             <div class="highlight-value" id="ilPercent"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📊 价值对比</div>
+            <div class="card-title">📊 Değer karşılaştırması</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">LP持有价值</div>
+                <div class="result-label">LPtutma değeri</div>
                 <div class="result-value" id="lpValue"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">HODL价值</div>
+                <div class="result-label">HODLdeğer</div>
                 <div class="result-value" id="hodlValue"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">无常损失金额</div>
+                <div class="result-label">Kalıcı kayıp miktarı</div>
                 <div class="result-value red" id="ilAmount"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">价格变化比率</div>
+                <div class="result-label">fiyat değişim oranı</div>
                 <div class="result-value" id="priceRatio"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">📋 无常损失参考表</div>
+            <div class="card-title">📋 Kalıcı kayıp referans tablosu</div>
             <div class="il-table">
               <div class="il-row" style="font-weight: 600">
-                <span>价格变化</span>
-                <span>无常损失</span>
+                <span>Fiyat değişiklikleri</span>
+                <span>kalıcı kayıp</span>
               </div>
               <div class="il-row">
-                <span>1.25x (25%上涨)</span>
+                <span>1.25x (25%yükseliş)</span>
                 <span>0.6%</span>
               </div>
               <div class="il-row">
-                <span>1.5x (50%上涨)</span>
+                <span>1.5x (50%yükseliş)</span>
                 <span>2.0%</span>
               </div>
               <div class="il-row">
-                <span>2x (100%上涨)</span>
+                <span>2x (100%yükseliş)</span>
                 <span>5.7%</span>
               </div>
               <div class="il-row">
-                <span>3x (200%上涨)</span>
+                <span>3x (200%yükseliş)</span>
                 <span>13.4%</span>
               </div>
               <div class="il-row">
-                <span>4x (300%上涨)</span>
+                <span>4x (300%yükseliş)</span>
                 <span>20.0%</span>
               </div>
               <div class="il-row">
-                <span>5x (400%上涨)</span>
+                <span>5x (400%yükseliş)</span>
                 <span>25.5%</span>
               </div>
             </div>

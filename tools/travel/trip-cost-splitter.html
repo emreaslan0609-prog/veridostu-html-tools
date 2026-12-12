@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Trip Cost Splitter - WebUtils</title>
+    <title>Seyahat Maliyeti Ayırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Trip Cost Splitter，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Trip Cost Splitter, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="trip cost splitter" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/trip-cost-splitter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/trip-cost-splitter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Trip Cost Splitter - WebUtils" />
+    <meta property="og:title" content="Trip Cost Splitter - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Trip Cost Splitter，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Trip Cost Splitter, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/travel/trip-cost-splitter"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/trip-cost-splitter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Trip Cost Splitter - WebUtils" />
+    <meta name="twitter:title" content="Trip Cost Splitter - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Trip Cost Splitter，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Trip Cost Splitter, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Trip Cost Splitter",
-            "item": "https://tools.realtime-ai.chat/tools/travel/trip-cost-splitter"
+            "item": "https://tools.veridostu.com/tools/travel/trip-cost-splitter"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Trip Cost Splitter - WebUtils",
+        "name": "Trip Cost Splitter - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -586,97 +583,105 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">旅行费用分摊</span>
+            <span class="breadcrumb-current">seyahat masrafı paylaşımı</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">💰</span>
-              旅行费用分摊
-            </h1>
-            <p>多人旅行费用分摊计算，自动计算每人应付金额和结算方案</p>
+            <h1>Seyahat Maliyeti Ayırıcı</h1>
+            <p>
+              Çok kişili seyahat masrafı paylaşımı hesaplaması, kişi başına ödenecek tutarı ve ödeme
+              planını otomatik olarak hesaplar
+            </p>
           </div>
         </header>
         <main class="main-content">
           <div class="panel">
             <div class="section-title">
-              👥 旅行者
+              👥 gezgin
               <span class="count" id="travelerCount">0</span>
             </div>
             <div class="input-row">
               <input
                 type="text"
                 id="travelerName"
-                placeholder="输入旅行者姓名"
+                placeholder="Gezgin adını girin"
                 onkeypress="if (event.key === 'Enter') addTraveler();"
               />
-              <button class="btn btn-primary" onclick="addTraveler()">+ 添加</button>
+              <button class="btn btn-primary" onclick="addTraveler()">+ Ekle</button>
             </div>
             <div class="list-container" id="travelerList">
               <div class="empty-state">
                 <div class="icon">👤</div>
-                <div>还没有添加旅行者</div>
+                <div>Henüz gezgin eklenmedi</div>
               </div>
             </div>
           </div>
           <div class="panel">
             <div class="section-title">
-              📝 费用记录
+              📝 Gider kayıtları
               <span class="count" id="expenseCount">0</span>
             </div>
             <div class="expense-form">
-              <input type="text" id="expenseDesc" placeholder="费用描述（如：酒店、机票、餐饮）" />
+              <input
+                type="text"
+                id="expenseDesc"
+                placeholder="Harcamaların açıklaması (örneğin oteller, uçak biletleri, yemekler)"
+              />
               <div class="row">
-                <input type="number" id="expenseAmount" placeholder="金额" min="0" step="0.01" />
+                <input type="number" id="expenseAmount" placeholder="Tutar" min="0" step="0.01" />
                 <select id="expensePayer">
-                  <option value="">谁付的钱</option>
+                  <option value="">kim öder</option>
                 </select>
               </div>
-              <button class="btn btn-primary" onclick="addExpense()">+ 添加费用</button>
+              <button class="btn btn-primary" onclick="addExpense()">+ ücret ekle</button>
             </div>
             <div class="list-container" id="expenseList">
               <div class="empty-state">
                 <div class="icon">📋</div>
-                <div>还没有添加费用</div>
+                <div>Henüz ücret eklenmedi</div>
               </div>
             </div>
           </div>
           <div class="panel summary-panel">
-            <div class="section-title">📊 费用汇总</div>
+            <div class="section-title">📊 Maliyet özeti</div>
             <div class="summary-grid">
               <div class="summary-card">
-                <div class="label">总费用</div>
+                <div class="label">toplam maliyet</div>
                 <div class="value" id="totalAmount">¥0.00</div>
               </div>
               <div class="summary-card">
-                <div class="label">人均费用</div>
+                <div class="label">Kişi başı maliyet</div>
                 <div class="value cyan" id="perPersonAmount">¥0.00</div>
               </div>
               <div class="summary-card">
-                <div class="label">参与人数</div>
+                <div class="label">Katılımcı sayısı</div>
                 <div class="value yellow" id="participantCount">0</div>
               </div>
             </div>
             <div class="settlement-list">
-              <h3>💸 结算方案（谁应该给谁多少钱）</h3>
+              <h3>💸 Yerleşim planı (kim kime ne kadar vermeli))</h3>
               <div id="settlementList">
                 <div class="empty-state" style="padding: 20px">
-                  <div>添加旅行者和费用后自动计算</div>
+                  <div>Yolcular ve ücretler eklendikten sonra otomatik olarak hesaplanır</div>
                 </div>
               </div>
             </div>
             <div class="balance-list" id="balanceList"></div>
             <div class="btn-row" style="margin-top: 20px">
-              <button class="btn btn-secondary" onclick="copySettlement()">📋 复制结算</button>
-              <button class="btn btn-secondary" onclick="shareData()">🔗 分享</button>
-              <button class="btn btn-danger" onclick="clearAll()">🗑️ 清空全部</button>
+              <button class="btn btn-secondary" onclick="copySettlement()">
+                📋 Anlaşmayı kopyala
+              </button>
+              <button class="btn btn-secondary" onclick="shareData()">🔗 Paylaş</button>
+              <button class="btn btn-danger" onclick="clearAll()">🗑️ Tümünü temizle</button>
             </div>
           </div>
         </main>
@@ -691,20 +696,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "旅行费用分摊",
-            "item": "https://tools.realtime-ai.chat/tools/travel/trip-cost-splitter"
+            "name": "seyahat masrafı paylaşımı",
+            "item": "https://tools.veridostu.com/tools/travel/trip-cost-splitter"
           }
         ]
       }

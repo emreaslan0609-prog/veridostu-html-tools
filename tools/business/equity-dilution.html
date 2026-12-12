@@ -1,37 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>股权稀释计算器 - WebUtils</title>
+    <title>Hisse Seyreltme Hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算融资后的股权稀释比例" />
-    <meta name="keywords" content="股权稀释 融资 估值 股份" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Finansmandan sonra özsermaye seyreltme oranını hesaplayın" />
+    <meta name="keywords" content="Seyreltme Finansmanı Değerleme Payları" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/business/equity-dilution" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/business/equity-dilution" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="股权稀释计算器 - WebUtils" />
-    <meta property="og:description" content="计算融资后的股权稀释比例" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hisse Seyreltme Hesaplayıcısı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/business/equity-dilution"
+      property="og:description"
+      content="Finansmandan sonra özsermaye seyreltme oranını hesaplayın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/business/equity-dilution" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="股权稀释计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算融资后的股权稀释比例" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Hisse Seyreltme Hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Finansmandan sonra özsermaye seyreltme oranını hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "商业工具",
-            "item": "https://tools.realtime-ai.chat/tools/business/"
+            "name": "İş araçları",
+            "item": "https://tools.veridostu.com/tools/business/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "股权稀释计算器",
-            "item": "https://tools.realtime-ai.chat/tools/business/equity-dilution"
+            "name": "Hisse Seyreltme Hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/business/equity-dilution"
           }
         ]
       }
@@ -72,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "股权稀释计算器 - WebUtils",
+        "name": "Hisse Seyreltme Hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -527,166 +530,175 @@
         z-index: 100;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌓"
+        >
           🌓
         </button>
-        <h1>📊 股权稀释计算器</h1>
-        <p class="subtitle">计算融资后的股权变化和稀释比例</p>
+        <h1>Hisse Seyreltme Hesaplayıcısı</h1>
+        <p class="subtitle">
+          Finansman sonrası özsermaye değişimlerini ve seyreltme oranını hesaplayın
+        </p>
 
         <div class="card">
-          <div class="card-title">🏢 融资前信息</div>
+          <div class="card-title">🏢 Ön finansman bilgileri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----------">投前估值 (万元)</label>
+              <label for="input----------">Ön para değerlemesi (On bin yuan)</label>
               <input
                 type="number"
                 id="preValuation"
                 value="1000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input------------">创始人持股比例 (%)</label>
+              <label for="input------------">Kurucunun ortaklık oranı (%)</label>
               <input
                 type="number"
                 id="founderShares"
                 value="70"
                 min="0"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------------">其他股东持股比例 (%)</label>
+              <label for="input-------------">Diğer hissedarların ortaklık oranı (%)</label>
               <input
                 type="number"
                 id="otherShares"
                 value="20"
                 min="0"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">期权池比例 (%)</label>
+              <label for="input----------">Opsiyon havuzu oranı (%)</label>
               <input
                 type="number"
                 id="optionPool"
                 value="10"
                 min="0"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">💰 融资信息</div>
+          <div class="card-title">💰 Finansman bilgileri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----------">融资金额 (万元)</label>
+              <label for="input----------">Finansman tutarı (On bin yuan)</label>
               <input
                 type="number"
                 id="investmentAmount"
                 value="200"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">新增期权池 (%)</label>
+              <label for="input----------">Seçenek havuzu ekle (%)</label>
               <input
                 type="number"
                 id="newOptionPool"
                 value="5"
                 min="0"
                 max="50"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算稀释">
-            计算稀释
+          <button class="btn btn-primary" onclick="calculate()" aria-label="Seyreltmeyi hesapla">
+            Seyreltmeyi hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="card">
-            <div class="card-title">📈 估值变化</div>
+            <div class="card-title">📈 Değerleme değişiklikleri</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">投前估值</div>
+                <div class="result-label">Ön para değerlemesi</div>
                 <div class="result-value" id="preVal"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">融资金额</div>
+                <div class="result-label">Finansman tutarı</div>
                 <div class="result-value" id="investment"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">投后估值</div>
+                <div class="result-label">para sonrası değerleme</div>
                 <div class="result-value green" id="postVal"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">投资人获得股份</div>
+                <div class="result-label">Yatırımcılar hisse alıyor</div>
                 <div class="result-value" id="investorShares"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">👤 创始人股权变化</div>
+            <div class="card-title">👤 Kurucu sermayesindeki değişiklikler</div>
             <div class="compare-grid">
               <div class="compare-card before">
-                <div class="compare-title">融资前持股</div>
+                <div class="compare-title">Ön para tutma</div>
                 <div class="compare-value" id="founderBefore"></div>
               </div>
               <div class="compare-card after">
-                <div class="compare-title">融资后持股</div>
+                <div class="compare-title">Finansman sonrası hissedarlık</div>
                 <div class="compare-value" id="founderAfter"></div>
               </div>
             </div>
             <div class="result-grid" style="margin-top: 16px">
               <div class="result-item">
-                <div class="result-label">稀释比例</div>
+                <div class="result-label">seyreltme oranı</div>
                 <div class="result-value red" id="dilutionRate"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">股权价值变化</div>
+                <div class="result-label">Özsermaye değer değişimi</div>
                 <div class="result-value green" id="valueChange"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">🥧 股权结构对比</div>
+            <div class="card-title">🥧 Özsermaye yapısı karşılaştırması</div>
             <div class="pie-container">
               <div>
                 <div class="pie-chart" id="pieBefore"></div>
-                <div class="pie-label">融资前</div>
+                <div class="pie-label">Finansmandan önce</div>
               </div>
               <div>
                 <div class="pie-chart" id="pieAfter"></div>
-                <div class="pie-label">融资后</div>
+                <div class="pie-label">Finansmandan sonra</div>
               </div>
             </div>
             <div class="legend" id="legend"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📋 详细股权结构</div>
+            <div class="card-title">📋 Ayrıntılı ortaklık yapısı</div>
             <div id="detailTable"></div>
           </div>
         </div>

@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Contract Template - WebUtils</title>
+    <title>Sözleşme Şablonu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Contract Template，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Contract Template, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta name="keywords" content="contract template" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/contract-template" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/contract-template" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Contract Template - WebUtils" />
+    <meta property="og:title" content="Contract Template - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Contract Template，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Contract Template, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/office/contract-template"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/contract-template" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Contract Template - WebUtils" />
+    <meta name="twitter:title" content="Contract Template - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Contract Template，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Contract Template, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Contract Template",
-            "item": "https://tools.realtime-ai.chat/tools/office/contract-template"
+            "item": "https://tools.veridostu.com/tools/office/contract-template"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Contract Template - WebUtils",
+        "name": "Contract Template - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -813,6 +810,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -838,87 +837,90 @@
               </svg>
             </div>
             <div class="tool-info">
-              <h1>合同模板生成器</h1>
-              <p class="desc">快速生成服务合同、雇佣合同、租赁合同，支持自定义条款和打印</p>
+              <h1>Sözleşme Şablonu</h1>
+              <p class="desc">
+                Özel şartları ve yazdırmayı destekleyen hizmet sözleşmelerini, iş sözleşmelerini ve
+                kira sözleşmelerini hızla oluşturun
+              </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnGenerate" class="btn btn-primary">生成合同</button>
-              <button id="btnCopy" class="btn">复制文本</button>
-              <button id="btnPrint" class="btn">打印</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnGenerate" class="btn btn-primary">Sözleşme oluştur</button>
+              <button id="btnCopy" class="btn">metni kopyala</button>
+              <button id="btnPrint" class="btn">Yazdır</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
           <div class="panels">
             <div class="panel">
-              <div class="panel-header"><span class="panel-label">合同信息</span></div>
+              <div class="panel-header"><span class="panel-label">Sözleşme bilgileri</span></div>
               <div class="type-selector">
                 <button class="type-btn active" data-type="service">
                   <span class="type-icon">📋</span>
-                  服务合同
+                  hizmet sözleşmesi
                 </button>
                 <button class="type-btn" data-type="employment">
                   <span class="type-icon">👔</span>
-                  雇佣合同
+                  iş sözleşmesi
                 </button>
                 <button class="type-btn" data-type="rental">
                   <span class="type-icon">🏠</span>
-                  租赁合同
+                  kira sözleşmesi
                 </button>
               </div>
 
               <div class="form-section">
-                <h3>基本信息</h3>
+                <h3>Temel bilgiler</h3>
                 <div class="form-grid">
                   <div class="form-group">
-                    <label for="contractNo">合同编号</label>
+                    <label for="contractNo">Sözleşme numarası</label>
                     <input type="text" id="contractNo" placeholder="HT-2024-001" />
                   </div>
                   <div class="form-group">
-                    <label for="contractDate">签订日期</label>
+                    <label for="contractDate">İmza tarihi</label>
                     <input type="date" id="contractDate" />
                   </div>
                   <div class="form-group">
-                    <label for="partyA">甲方名称</label>
-                    <input type="text" id="partyA" placeholder="甲方公司/个人名称" />
+                    <label for="partyA">Parti A'nın adı</label>
+                    <input type="text" id="partyA" placeholder="Taraf A Şirketi/Kişisel ad" />
                   </div>
                   <div class="form-group">
-                    <label for="partyB">乙方名称</label>
-                    <input type="text" id="partyB" placeholder="乙方公司/个人名称" />
+                    <label for="partyB">B Partisinin adı</label>
+                    <input type="text" id="partyB" placeholder="Taraf B Şirketi/Kişisel ad" />
                   </div>
                 </div>
               </div>
 
               <div class="form-section">
-                <h3>合同期限</h3>
+                <h3>Sözleşme süresi</h3>
                 <div class="form-grid">
                   <div class="form-group">
-                    <label for="startDate">开始日期</label>
+                    <label for="startDate">başlangıç tarihi</label>
                     <input type="date" id="startDate" />
                   </div>
                   <div class="form-group">
-                    <label for="endDate">结束日期</label>
+                    <label for="endDate">bitiş tarihi</label>
                     <input type="date" id="endDate" />
                   </div>
                 </div>
               </div>
 
               <div class="form-section">
-                <h3>金额与付款</h3>
+                <h3>Tutarlar ve ödemeler</h3>
                 <div class="form-grid">
                   <div class="form-group">
-                    <label for="amount">金额 (元)</label>
+                    <label for="amount">Tutar (yuan)</label>
                     <input type="number" id="amount" placeholder="10000" />
                   </div>
                   <div class="form-group">
-                    <label for="paymentMethod">付款方式</label>
+                    <label for="paymentMethod">Ödeme yöntemi</label>
                     <select id="paymentMethod">
-                      <option value="一次性付清">一次性付清</option>
-                      <option value="分期付款">分期付款</option>
-                      <option value="按月支付">按月支付</option>
-                      <option value="按季度支付">按季度支付</option>
-                      <option value="完工后支付">完工后支付</option>
+                      <option value="一次性付清">toplu ödeme</option>
+                      <option value="分期付款">taksit ödemesi</option>
+                      <option value="按月支付">Aylık ödeme</option>
+                      <option value="按季度支付">Üç ayda bir ödeme</option>
+                      <option value="完工后支付">Tamamlandığında ödeme yapın</option>
                     </select>
                   </div>
                 </div>
@@ -926,18 +928,18 @@
 
               <div id="serviceFields" class="template-fields active">
                 <div class="form-section">
-                  <h3>服务内容</h3>
+                  <h3>Hizmet içeriği</h3>
                   <div class="form-grid">
                     <div class="form-group full">
-                      <label for="serviceScope">服务范围</label>
+                      <label for="serviceScope">Hizmet kapsamı</label>
                       <textarea
                         id="serviceScope"
-                        placeholder="详细描述服务内容、交付标准等..."
+                        placeholder="Hizmet içeriğinin, teslimat standartlarının vb. ayrıntılı açıklaması...."
                       ></textarea>
                     </div>
                     <div class="form-group full">
-                      <label for="serviceLocation">服务地点</label>
-                      <input type="text" id="serviceLocation" placeholder="服务执行地点" />
+                      <label for="serviceLocation">servis yeri</label>
+                      <input type="text" id="serviceLocation" placeholder="Hizmet yürütme konumu" />
                     </div>
                   </div>
                 </div>
@@ -945,26 +947,29 @@
 
               <div id="employmentFields" class="template-fields">
                 <div class="form-section">
-                  <h3>岗位信息</h3>
+                  <h3>Konum bilgisi</h3>
                   <div class="form-grid">
                     <div class="form-group">
-                      <label for="position">岗位名称</label>
-                      <input type="text" id="position" placeholder="如：软件工程师" />
+                      <label for="position">İş unvanı</label>
+                      <input type="text" id="position" placeholder="Mesela: yazılım mühendisi" />
                     </div>
                     <div class="form-group">
-                      <label for="department">所属部门</label>
-                      <input type="text" id="department" placeholder="如：技术部" />
+                      <label for="department">Departman</label>
+                      <input type="text" id="department" placeholder="Mesela: teknik departman" />
                     </div>
                     <div class="form-group full">
-                      <label for="jobDuties">工作职责</label>
-                      <textarea id="jobDuties" placeholder="详细描述工作职责和要求..."></textarea>
+                      <label for="jobDuties">İş sorumlulukları</label>
+                      <textarea
+                        id="jobDuties"
+                        placeholder="İş sorumluluklarının ve gereksinimlerinin ayrıntılı açıklaması..."
+                      ></textarea>
                     </div>
                     <div class="form-group">
-                      <label for="workLocation">工作地点</label>
-                      <input type="text" id="workLocation" placeholder="工作地点" />
+                      <label for="workLocation">işyeri</label>
+                      <input type="text" id="workLocation" placeholder="işyeri" />
                     </div>
                     <div class="form-group">
-                      <label for="probation">试用期 (月)</label>
+                      <label for="probation">deneme süresi (ay)</label>
                       <input type="number" id="probation" placeholder="3" min="0" max="6" />
                     </div>
                   </div>
@@ -973,27 +978,27 @@
 
               <div id="rentalFields" class="template-fields">
                 <div class="form-section">
-                  <h3>租赁物信息</h3>
+                  <h3>Kiralık mülk bilgileri</h3>
                   <div class="form-grid">
                     <div class="form-group full">
-                      <label for="rentalItem">租赁物描述</label>
+                      <label for="rentalItem">Kira açıklaması</label>
                       <textarea
                         id="rentalItem"
-                        placeholder="详细描述租赁物品、房屋地址、面积等..."
+                        placeholder="Kiralık eşyaların, ev adresinin, alanın vb. ayrıntılı açıklaması...."
                       ></textarea>
                     </div>
                     <div class="form-group">
-                      <label for="deposit">押金 (元)</label>
+                      <label for="deposit">Mevduat (yuan)</label>
                       <input type="number" id="deposit" placeholder="5000" />
                     </div>
                     <div class="form-group">
-                      <label for="rentalUse">使用用途</label>
+                      <label for="rentalUse">Amaç</label>
                       <select id="rentalUse">
-                        <option value="居住">居住</option>
-                        <option value="办公">办公</option>
-                        <option value="商业经营">商业经营</option>
-                        <option value="仓储">仓储</option>
-                        <option value="其他">其他</option>
+                        <option value="居住">canlı</option>
+                        <option value="办公">ofis</option>
+                        <option value="商业经营">iş operasyonları</option>
+                        <option value="仓储">depolama</option>
+                        <option value="其他">Diğerleri</option>
                       </select>
                     </div>
                   </div>
@@ -1001,18 +1006,21 @@
               </div>
 
               <div class="form-section">
-                <h3>附加条款 (可选)</h3>
+                <h3>Ek şartlar (İsteğe bağlı)</h3>
                 <div class="form-grid">
                   <div class="form-group full">
-                    <label for="extraTerms">其他约定</label>
-                    <textarea id="extraTerms" placeholder="添加其他特殊约定条款..."></textarea>
+                    <label for="extraTerms">Diğer anlaşmalar</label>
+                    <textarea
+                      id="extraTerms"
+                      placeholder="Diğer özel şartlar ve koşulları ekleyin..."
+                    ></textarea>
                   </div>
                 </div>
               </div>
             </div>
 
             <div class="panel preview-panel">
-              <div class="panel-header"><span class="panel-label">合同预览</span></div>
+              <div class="panel-header"><span class="panel-label">Sözleşme önizlemesi</span></div>
               <div id="contractPreview" class="contract-preview"></div>
             </div>
           </div>
@@ -1022,13 +1030,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1042,20 +1054,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "合同模板生成器",
-            "item": "https://tools.realtime-ai.chat/tools/office/contract-template"
+            "name": "Sözleşme şablonu oluşturucu",
+            "item": "https://tools.veridostu.com/tools/office/contract-template"
           }
         ]
       }

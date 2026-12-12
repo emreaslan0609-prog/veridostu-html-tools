@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>帖子长度检查器 - WebUtils</title>
+    <title>Gönderi uzunluğu denetleyicisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="检查帖子是否符合各平台字数限制" />
-    <meta name="keywords" content="字数统计 长度限制 字符数 社交媒体 Twitter" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Gönderinin her platformun karakter sınırına uyup uymadığını kontrol edin"
+    />
+    <meta
+      name="keywords"
+      content="Kelime Sayısı Uzunluk Sınırı Karakter Sayısı Sosyal Medya Twitter"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/social-media/post-length" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/social-media/post-length" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="帖子长度检查器 - WebUtils" />
-    <meta property="og:description" content="检查帖子是否符合各平台字数限制" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Gönderi uzunluğu denetleyicisi - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/social-media/post-length"
+      property="og:description"
+      content="Gönderinin her platformun karakter sınırına uyup uymadığını kontrol edin"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/social-media/post-length" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="帖子长度检查器 - WebUtils" />
-    <meta name="twitter:description" content="检查帖子是否符合各平台字数限制" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Gönderi uzunluğu denetleyicisi - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Gönderinin her platformun karakter sınırına uyup uymadığını kontrol edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "社交媒体",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/"
+            "name": "Sosyal medya",
+            "item": "https://tools.veridostu.com/tools/social-media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "帖子长度检查器",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/post-length"
+            "name": "Gönderi uzunluğu denetleyicisi",
+            "item": "https://tools.veridostu.com/tools/social-media/post-length"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "帖子长度检查器 - WebUtils",
+        "name": "Gönderi uzunluğu denetleyicisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -682,60 +691,65 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">帖子长度检查器</span>
+            <span class="breadcrumb-current">Gönderi uzunluğu denetleyicisi</span>
           </nav>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">📏</span>
-              帖子长度检查器
-            </h1>
-            <p class="desc">实时检查帖子长度是否符合各平台字数限制</p>
+            <h1>Gönderi uzunluğu denetleyicisi</h1>
+            <p class="desc">
+              Gönderinin uzunluğunun her platformun karakter sınırına uyup uymadığını gerçek zamanlı
+              olarak kontrol edin
+            </p>
           </div>
         </div>
 
         <div class="main-card">
           <div class="input-section">
-            <label>输入帖子内容</label>
-            <textarea id="content" placeholder="在此输入或粘贴你的帖子内容..."></textarea>
+            <label>Gönderi içeriğini girin</label>
+            <textarea
+              id="content"
+              placeholder="Gönderi içeriğinizi buraya yazın veya yapıştırın..."
+            ></textarea>
           </div>
 
           <div class="stats-bar">
             <div class="stat">
               <div class="stat-value" id="charCount">0</div>
-              <div class="stat-label">字符数</div>
+              <div class="stat-label">Karakter sayısı</div>
             </div>
             <div class="stat">
               <div class="stat-value" id="wordCount">0</div>
-              <div class="stat-label">词数</div>
+              <div class="stat-label">Kelime sayısı</div>
             </div>
             <div class="stat">
               <div class="stat-value" id="lineCount">0</div>
-              <div class="stat-label">行数</div>
+              <div class="stat-label">Satır sayısı</div>
             </div>
             <div class="stat">
               <div class="stat-value" id="emojiCount">0</div>
-              <div class="stat-label">表情</div>
+              <div class="stat-label">ifade</div>
             </div>
           </div>
 
           <div class="platforms-section">
-            <div class="platforms-label">各平台兼容性</div>
+            <div class="platforms-label">Platformlar arası uyumluluk</div>
             <div class="platform-grid" id="platformGrid"></div>
           </div>
 
           <div class="toolbar">
-            <button id="btnPaste">粘贴</button>
-            <button id="btnCopy">复制</button>
-            <button id="btnClear">清空</button>
+            <button id="btnPaste">Yapıştır</button>
+            <button id="btnCopy">Kopyala</button>
+            <button id="btnClear">Temizle</button>
           </div>
         </div>
 
@@ -745,9 +759,9 @@
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

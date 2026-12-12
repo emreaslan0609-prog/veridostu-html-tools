@@ -1,37 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>生日提醒器 - WebUtils</title>
+    <title>doğum günü hatırlatıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="记录亲友生日，提前提醒，不再错过重要日子" />
-    <meta name="keywords" content="生日 提醒 纪念日 日历 birthday reminder calendar" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Akrabalarınızın ve arkadaşlarınızın doğum günlerini kaydedin, onlara önceden hatırlatın ve önemli tarihleri bir daha asla kaçırmayın"
+    />
+    <meta
+      name="keywords"
+      content="doğum günü hatırlatma yıldönümü takvimi birthday reminder calendar"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/lifestyle/birthday-reminder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/lifestyle/birthday-reminder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="生日提醒器 - WebUtils" />
-    <meta property="og:description" content="记录亲友生日，提前提醒，不再错过重要日子" />
+    <meta property="og:title" content="doğum günü hatırlatıcısı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Akrabalarınızın ve arkadaşlarınızın doğum günlerini kaydedin, onlara önceden hatırlatın ve önemli tarihleri bir daha asla kaçırmayın"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/lifestyle/birthday-reminder"
+      content="https://tools.veridostu.com/tools/lifestyle/birthday-reminder"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="生日提醒器 - WebUtils" />
-    <meta name="twitter:description" content="记录亲友生日，提前提醒，不再错过重要日子" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="doğum günü hatırlatıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Akrabalarınızın ve arkadaşlarınızın doğum günlerini kaydedin, onlara önceden hatırlatın ve önemli tarihleri bir daha asla kaçırmayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "生日提醒器",
-            "item": "https://tools.realtime-ai.chat/tools/lifestyle/birthday-reminder"
+            "name": "doğum günü hatırlatıcısı",
+            "item": "https://tools.veridostu.com/tools/lifestyle/birthday-reminder"
           }
         ]
       }
@@ -72,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "生日提醒器 - WebUtils",
+        "name": "doğum günü hatırlatıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -562,31 +574,36 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#lifestyle" data-file-href="../../index.html#lifestyle">生活工具</a>
+          <a href="../..#lifestyle" data-file-href="../../index.html#lifestyle">Günlük yaşam</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">生日提醒</span>
+          <span class="breadcrumb-current">doğum günü hatırlatıcısı</span>
         </nav>
 
-        <h1>🎂 生日提醒器</h1>
-        <p class="subtitle">记录亲友生日，不再错过重要时刻</p>
+        <h1>doğum günü hatırlatıcısı</h1>
+        <p class="subtitle">
+          Akrabalarınızın ve arkadaşlarınızın doğum günlerini kaydedin ve bir daha asla önemli
+          anları kaçırmayın
+        </p>
 
         <div class="add-form">
-          <input type="text" id="name" placeholder="姓名" onkeypress="handleEnter(event)" />
+          <input type="text" id="name" placeholder="isim" onkeypress="handleEnter(event)" />
           <input type="date" id="birthday" onkeypress="handleEnter(event)" />
-          <button onclick="addBirthday()">+ 添加生日</button>
+          <button onclick="addBirthday()">+ doğum günü ekle</button>
         </div>
 
         <div class="upcoming" id="upcomingSection" style="display: none">
-          <div class="upcoming-title">🎉 即将到来的生日</div>
+          <div class="upcoming-title">🎉 yaklaşan doğum günü</div>
           <div class="upcoming-list" id="upcomingList">
             <!-- Upcoming birthdays will be rendered here -->
           </div>
@@ -596,9 +613,9 @@
           <div class="empty-state">
             <div class="icon">📅</div>
             <div>
-              还没有添加生日
+              Henüz doğum günü eklenmedi
               <br />
-              添加亲朋好友的生日，永不错过！
+              Arkadaşlarınızın ve ailenizin doğum günlerini ekleyin ve onları asla kaçırmayın!
             </div>
           </div>
         </div>

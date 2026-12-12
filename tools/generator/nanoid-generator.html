@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>NanoID 生成器 - WebUtils</title>
+    <title>NanoID Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成紧凑的 URL 安全短 ID，可自定义长度和字符集" />
-    <meta name="keywords" content="nanoid 短id url安全 唯一标识" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="kompakt oluşturmak URL güvenli kısa ID, Özelleştirilebilir uzunluk ve karakter seti"
+    />
+    <meta name="keywords" content="nanoid kısaid urlGüvenlik benzersiz tanımlayıcısı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/nanoid-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/nanoid-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="NanoID 生成器 - WebUtils" />
-    <meta property="og:description" content="生成紧凑的 URL 安全短 ID，可自定义长度和字符集" />
+    <meta property="og:title" content="NanoID Oluşturucular - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="kompakt oluşturmak URL güvenli kısa ID, Özelleştirilebilir uzunluk ve karakter seti"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/nanoid-generator"
+      content="https://tools.veridostu.com/tools/generator/nanoid-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="NanoID 生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成紧凑的 URL 安全短 ID，可自定义长度和字符集" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="NanoID Oluşturucular - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="kompakt oluşturmak URL güvenli kısa ID, Özelleştirilebilir uzunluk ve karakter seti"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "NanoID 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/nanoid-generator"
+            "name": "NanoID Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/nanoid-generator"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "NanoID 生成器 - WebUtils",
+        "name": "NanoID Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -529,68 +538,75 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
-        <h1>NanoID 生成器</h1>
-        <p class="subtitle">生成紧凑、URL安全的唯一ID</p>
+        <h1>NanoID Oluşturucular</h1>
+        <p class="subtitle">kompakt oluşturmak, URLyalnızca güvenliID</p>
 
         <div class="card">
           <div class="form-row">
             <div class="form-group">
-              <label for="input---">长度</label>
+              <label for="input---">uzunluk</label>
               <input
                 type="number"
                 id="length"
                 value="21"
                 min="1"
                 max="64"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---">数量</label>
+              <label for="input---">miktar</label>
               <input
                 type="number"
                 id="count"
                 value="10"
                 min="1"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>字符集</label>
+              <label>karakter seti</label>
               <select id="alphabet">
-                <option value="default">默认 (A-Za-z0-9_-)</option>
-                <option value="alphanumeric">字母数字 (A-Za-z0-9)</option>
-                <option value="lowercase">小写字母数字 (a-z0-9)</option>
-                <option value="hex">十六进制 (0-9a-f)</option>
-                <option value="numbers">纯数字 (0-9)</option>
-                <option value="custom">自定义</option>
+                <option value="default">Varsayılan (A-Za-z0-9_-)</option>
+                <option value="alphanumeric">Alfanümerik (A-Za-z0-9)</option>
+                <option value="lowercase">küçük harf alfanümerik (a-z0-9)</option>
+                <option value="hex">onaltılık (0-9a-f)</option>
+                <option value="numbers">saf sayılar (0-9)</option>
+                <option value="custom">Özelleştir</option>
               </select>
             </div>
           </div>
           <div class="form-group" id="customAlphabetGroup" style="display: none">
-            <label for="input-------">自定义字符集</label>
+            <label for="input-------">Özel karakter seti</label>
             <input
               type="text"
               id="customAlphabet"
               value="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"
-              aria-label="文本输入框"
-              placeholder="请输入文本输入框"
+              aria-label="Metin giriş kutusu"
+              placeholder="Lütfen metin giriş kutusuna girin"
             />
           </div>
-          <button class="btn" onclick="generate()" aria-label="生成">生成</button>
-          <button class="btn btn-secondary" onclick="copyAll()" aria-label="复制全部">
-            复制全部
+          <button class="btn" onclick="generate()" aria-label="Oluştur">Oluştur</button>
+          <button class="btn btn-secondary" onclick="copyAll()" aria-label="tümünü kopyala">
+            tümünü kopyala
           </button>
 
           <div class="output" id="output"></div>
@@ -599,7 +615,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>

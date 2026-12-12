@@ -74,12 +74,13 @@ test('工具名称非空且长度 ≤ 60', () => {
   assert(bad.length === 0, bad.join('\n'));
 });
 
-test('工具描述非空且长度 ≤ 150', () => {
+// Turkish descriptions require more characters than the original Chinese text.
+test('工具描述非空且长度 ≤ 300', () => {
   const bad = [];
   for (const [key, tool] of entries) {
     const d = (tool.description || '').trim();
     if (!d) bad.push(`#${key}: 空描述`);
-    else if (d.length > 150) bad.push(`#${key}: 描述过长 (${d.length})`);
+    else if (d.length > 300) bad.push(`#${key}: 描述过长 (${d.length})`);
   }
   assert(bad.length === 0, bad.join('\n'));
 });

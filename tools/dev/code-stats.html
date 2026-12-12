@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>代码统计器 - WebUtils</title>
+    <title>Kod istatistikleri | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="代码统计器，在线使用，开发工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="代码统计器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Kod istatistikçisi, çevrimiçi kullanım, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="kod istatistikçisi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/code-stats" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/code-stats" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="代码统计器 - WebUtils" />
+    <meta property="og:title" content="kod istatistikçisi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="代码统计器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Kod istatistikçisi, çevrimiçi kullanım, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/code-stats" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/code-stats" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="代码统计器 - WebUtils" />
+    <meta name="twitter:title" content="kod istatistikçisi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="代码统计器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Kod istatistikçisi, çevrimiçi kullanım, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "代码统计器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/code-stats"
+            "name": "kod istatistikçisi",
+            "item": "https://tools.veridostu.com/tools/dev/code-stats"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "代码统计器 - WebUtils",
+        "name": "kod istatistikçisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -522,16 +525,20 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
-        <h1>代码统计器</h1>
-        <p>统计代码行数、空行、注释行等详细信息</p>
+        <h1>Kod istatistikleri</h1>
+        <p>
+          Kod satırları, boş satırlar, yorum satırları ve diğer ayrıntılı bilgilerin istatistikleri
+        </p>
 
         <div class="controls">
           <select id="languageSelect">
-            <option value="auto">自动检测语言</option>
+            <option value="auto">Dili otomatik olarak algıla</option>
             <option value="javascript">JavaScript</option>
             <option value="typescript">TypeScript</option>
             <option value="python">Python</option>
@@ -549,16 +556,16 @@
             <option value="sql">SQL</option>
             <option value="shell">Shell</option>
           </select>
-          <button onclick="analyzeCode()">分析代码</button>
-          <button class="secondary" onclick="clearCode()">清空</button>
-          <button class="secondary" onclick="loadSample()">加载示例</button>
+          <button onclick="analyzeCode()">Kodu analiz et</button>
+          <button class="secondary" onclick="clearCode()">Temizle</button>
+          <button class="secondary" onclick="loadSample()">Örnekler yükleniyor</button>
         </div>
 
         <div class="file-drop" id="fileDrop">
           <p>
-            拖放文件到此处，或
+            Dosyaları buraya sürükleyip bırakın veya
             <label for="fileInput" style="color: var(--pico-primary); cursor: pointer">
-              点击选择文件
+              Dosya seçmek için tıklayın
             </label>
           </p>
           <input
@@ -570,29 +577,29 @@
 
         <div class="main-container">
           <div class="input-panel">
-            <label for="codeInput">代码内容</label>
-            <textarea id="codeInput" placeholder="在此粘贴代码..."></textarea>
+            <label for="codeInput">Kod içeriği</label>
+            <textarea id="codeInput" placeholder="Kodu buraya yapıştırın..."></textarea>
           </div>
 
           <div class="stats-panel">
             <div class="stat-card">
-              <h3>行数统计</h3>
+              <h3>Satır sayısı</h3>
               <div class="stat-grid">
                 <div class="stat-item">
                   <div class="stat-value" id="totalLines">0</div>
-                  <div class="stat-label">总行数</div>
+                  <div class="stat-label">Toplam satır sayısı</div>
                 </div>
                 <div class="stat-item">
                   <div class="stat-value" id="codeLines">0</div>
-                  <div class="stat-label">代码行</div>
+                  <div class="stat-label">kod satırları</div>
                 </div>
                 <div class="stat-item">
                   <div class="stat-value" id="commentLines">0</div>
-                  <div class="stat-label">注释行</div>
+                  <div class="stat-label">Yorum satırı</div>
                 </div>
                 <div class="stat-item">
                   <div class="stat-value" id="blankLines">0</div>
-                  <div class="stat-label">空白行</div>
+                  <div class="stat-label">boş satır</div>
                 </div>
               </div>
               <div class="progress-bar">
@@ -615,78 +622,78 @@
               <div class="legend">
                 <div class="legend-item">
                   <div class="legend-color" style="background: #22c55e"></div>
-                  代码
+                  kod
                 </div>
                 <div class="legend-item">
                   <div class="legend-color" style="background: #3b82f6"></div>
-                  注释
+                  Yorum
                 </div>
                 <div class="legend-item">
                   <div class="legend-color" style="background: #9ca3af"></div>
-                  空白
+                  boş
                 </div>
               </div>
             </div>
 
             <div class="stat-card">
-              <h3>字符统计</h3>
+              <h3>Karakter istatistikleri</h3>
               <div class="char-stats">
                 <div class="char-stat">
                   <div class="char-stat-value" id="totalChars">0</div>
-                  <div>总字符</div>
+                  <div>toplam karakter</div>
                 </div>
                 <div class="char-stat">
                   <div class="char-stat-value" id="nonSpaceChars">0</div>
-                  <div>非空字符</div>
+                  <div>boş olmayan karakter</div>
                 </div>
                 <div class="char-stat">
                   <div class="char-stat-value" id="wordCount">0</div>
-                  <div>单词数</div>
+                  <div>kelime sayısı</div>
                 </div>
                 <div class="char-stat">
                   <div class="char-stat-value" id="avgLineLength">0</div>
-                  <div>平均行长</div>
+                  <div>ortalama hat uzunluğu</div>
                 </div>
                 <div class="char-stat">
                   <div class="char-stat-value" id="maxLineLength">0</div>
-                  <div>最长行</div>
+                  <div>en uzun hat</div>
                 </div>
                 <div class="char-stat">
                   <div class="char-stat-value" id="indentSpaces">0</div>
-                  <div>缩进空格</div>
+                  <div>girinti boşlukları</div>
                 </div>
               </div>
             </div>
 
             <div class="stat-card">
-              <h3>代码复杂度指标</h3>
+              <h3>Kod karmaşıklığı metrikleri</h3>
               <div class="complexity-meter">
-                <span class="complexity-label">简单</span>
+                <span class="complexity-label">basit</span>
                 <div class="complexity-bar">
                   <div class="complexity-indicator" id="complexityIndicator" style="left: 0%"></div>
                 </div>
-                <span class="complexity-label">复杂</span>
+                <span class="complexity-label">karmaşık</span>
               </div>
               <div style="margin-top: 1rem">
                 <div class="char-stats">
                   <div class="char-stat">
                     <div class="char-stat-value" id="functionCount">0</div>
-                    <div>函数/方法</div>
+                    <div>işlev/yöntem</div>
                   </div>
                   <div class="char-stat">
                     <div class="char-stat-value" id="classCount">0</div>
-                    <div>类/接口</div>
+                    <div>sınıf/arayüz</div>
                   </div>
                   <div class="char-stat">
                     <div class="char-stat-value" id="importCount">0</div>
-                    <div>导入语句</div>
+                    <div>ithalat bildirimi</div>
                   </div>
                 </div>
               </div>
             </div>
 
             <div class="stat-card">
-              <h3>常用关键字 Top 5</h3>
+              <h3>Ortak anahtar kelimeler Top 5</h3>
               <div class="top-items" id="topKeywords">
                 <div class="top-item">
                   <span>-</span>

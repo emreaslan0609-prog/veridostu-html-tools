@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS 选择器测试器 - WebUtils</title>
+    <title>CSS seçici test aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CSS 选择器测试器，在线验证，开发工具，浏览器本地运行无需上传"
+      content="CSS Seçici test cihazı, çevrimiçi doğrulama, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="css 选择器测试器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="css seçici test cihazı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-selector-test" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-selector-test" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS 选择器测试器 - WebUtils" />
+    <meta property="og:title" content="CSS seçici test cihazı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="CSS 选择器测试器，在线验证，开发工具，浏览器本地运行无需上传"
+      content="CSS Seçici test cihazı, çevrimiçi doğrulama, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-selector-test" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-selector-test" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS 选择器测试器 - WebUtils" />
+    <meta name="twitter:title" content="CSS seçici test cihazı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="CSS 选择器测试器，在线验证，开发工具，浏览器本地运行无需上传"
+      content="CSS Seçici test cihazı, çevrimiçi doğrulama, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS 选择器测试器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-selector-test"
+            "name": "CSS seçici test cihazı",
+            "item": "https://tools.veridostu.com/tools/dev/css-selector-test"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS 选择器测试器 - WebUtils",
+        "name": "CSS seçici test cihazı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -471,20 +471,22 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
-        <h1>CSS 选择器测试器</h1>
-        <p>输入 HTML 代码和 CSS 选择器，实时查看匹配的元素</p>
+        <h1>CSS seçici test aracı</h1>
+        <p>Girdi HTML kod ve CSS Eşleşen öğeleri gerçek zamanlı olarak görüntülemek için seçici</p>
 
         <div class="editor-container">
           <div class="editor-panel">
-            <label for="htmlInput">HTML 代码</label>
-            <textarea id="htmlInput" placeholder="在此输入 HTML 代码..."></textarea>
+            <label for="htmlInput">HTML kod</label>
+            <textarea id="htmlInput" placeholder="Buraya girin HTML kod..."></textarea>
           </div>
           <div class="editor-panel">
-            <label>预览与匹配结果</label>
+            <label>Sonuçları önizleyin ve eşleştirin</label>
             <div class="preview-container" id="previewContainer"></div>
           </div>
         </div>
@@ -493,14 +495,14 @@
           <input
             type="text"
             id="selectorInput"
-            placeholder="输入 CSS 选择器（如：div.class, #id, ul > li）"
+            placeholder="Girdi CSS seçici (örneğin:div.class, #id, ul > li)"
             autofocus=""
           />
-          <button onclick="testSelector()">测试</button>
+          <button onclick="testSelector()">test</button>
         </div>
 
         <div class="examples">
-          <small>示例选择器：</small>
+          <small>Örnek seçici:</small>
           <button class="example-btn secondary outline" onclick="setSelector('div')">div</button>
           <button class="example-btn secondary outline" onclick="setSelector('.item')">
             `.item`
@@ -529,86 +531,86 @@
 
         <div class="result-panel">
           <div class="result-header">
-            <span>匹配结果</span>
-            <span class="match-count" id="matchCount">0 个匹配</span>
+            <span>Maç sonuçları</span>
+            <span class="match-count" id="matchCount">0 maçlar</span>
           </div>
           <div class="matched-list" id="matchedList"></div>
         </div>
 
         <div class="help-section">
-          <h3>CSS 选择器参考</h3>
+          <h3>CSS Seçici referansı</h3>
           <div class="help-grid">
             <div class="help-item">
               <code>element</code>
-              元素选择器
+              eleman seçici
             </div>
             <div class="help-item">
               <code>.class</code>
-              类选择器
+              sınıf seçici
             </div>
             <div class="help-item">
               <code>#id</code>
-              ID选择器
+              IDseçici
             </div>
             <div class="help-item">
               <code>*</code>
-              通配选择器
+              joker karakter seçici
             </div>
             <div class="help-item">
               <code>A B</code>
-              后代选择器
+              soyundan gelen seçici
             </div>
             <div class="help-item">
               <code>A &gt; B</code>
-              子选择器
+              çocuk seçici
             </div>
             <div class="help-item">
               <code>A + B</code>
-              相邻兄弟
+              komşu kardeşler
             </div>
             <div class="help-item">
               <code>A ~ B</code>
-              通用兄弟
+              evrensel kardeşler
             </div>
             <div class="help-item">
               <code>[attr]</code>
-              属性存在
+              Özellik mevcut
             </div>
             <div class="help-item">
               <code>[attr=val]</code>
-              属性等于
+              Öznitelik eşittir
             </div>
             <div class="help-item">
               <code>[attr^=val]</code>
-              属性开头
+              Niteliklerin başlangıcı
             </div>
             <div class="help-item">
               <code>[attr$=val]</code>
-              属性结尾
+              özelliğin sonu
             </div>
             <div class="help-item">
               <code>[attr*=val]</code>
-              属性包含
+              Özellikler şunları içerir:
             </div>
             <div class="help-item">
               <code>:first-child</code>
-              第一个子元素
+              ilk alt öğe
             </div>
             <div class="help-item">
               <code>:last-child</code>
-              最后子元素
+              son alt öğe
             </div>
             <div class="help-item">
               <code>:nth-child(n)</code>
-              第n个子元素
+              Hayır.nalt öğe
             </div>
             <div class="help-item">
               <code>:not(sel)</code>
-              否定选择器
+              negatif seçici
             </div>
             <div class="help-item">
               <code>:hover</code>
-              鼠标悬停
+              fareyle üzerine gelme
             </div>
           </div>
         </div>

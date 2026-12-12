@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>SVG 占位图生成器 | HTML Tools - WebUtils</title>
+    <title>SVG yer tutucu harita oluşturucu | HTML Tools | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="SVG 占位图生成" />
-    <meta name="keywords" content="svg 占位图生成器 | html tools" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="SVG Yer tutucu görüntü oluşturma" />
+    <meta name="keywords" content="svg yer tutucu harita oluşturucu | html tools" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/svg-placeholder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/svg-placeholder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="SVG 占位图生成器 | HTML Tools - WebUtils" />
-    <meta property="og:description" content="SVG 占位图生成" />
+    <meta
+      property="og:title"
+      content="SVG yer tutucu harita oluşturucu | HTML Tools - Veridostu Araçlar"
+    />
+    <meta property="og:description" content="SVG Yer tutucu görüntü oluşturma" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/svg-placeholder" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/svg-placeholder" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="SVG 占位图生成器 | HTML Tools - WebUtils" />
-    <meta name="twitter:description" content="SVG 占位图生成" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="SVG yer tutucu harita oluşturucu | HTML Tools - Veridostu Araçlar"
+    />
+    <meta name="twitter:description" content="SVG Yer tutucu görüntü oluşturma" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SVG 占位图生成器 | HTML Tools",
-            "item": "https://tools.realtime-ai.chat/tools/media/svg-placeholder"
+            "name": "SVG yer tutucu harita oluşturucu | HTML Tools",
+            "item": "https://tools.veridostu.com/tools/media/svg-placeholder"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "SVG 占位图生成器 | HTML Tools - WebUtils",
+        "name": "SVG yer tutucu harita oluşturucu | HTML Tools - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -640,37 +646,46 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
-          <h1>SVG 占位图生成器</h1>
-          <p class="subtitle">生成自定义尺寸和样式的 SVG 占位图</p>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
+          <h1>SVG yer tutucu harita oluşturucu | HTML Tools</h1>
+          <p class="subtitle">Özel boyutlar ve stiller oluşturun SVG yer tutucu resim</p>
         </header>
 
         <div class="main-grid">
           <div class="card">
-            <div class="card-title">设置</div>
+            <div class="card-title">ayarlar</div>
 
             <div class="form-group">
-              <label>尺寸</label>
+              <label>Boyut</label>
               <div class="row">
-                <input type="number" id="width" value="400" min="1" max="4000" placeholder="宽度" />
+                <input
+                  type="number"
+                  id="width"
+                  value="400"
+                  min="1"
+                  max="4000"
+                  placeholder="Genişlik"
+                />
                 <input
                   type="number"
                   id="height"
                   value="300"
                   min="1"
                   max="4000"
-                  placeholder="高度"
+                  placeholder="yükseklik"
                 />
               </div>
             </div>
 
             <div class="form-group">
-              <label>背景颜色</label>
+              <label>arka plan rengi</label>
               <div class="color-input-wrapper">
                 <input type="text" id="bgColor" value="#cccccc" />
                 <input type="color" id="bgColorPicker" value="#cccccc" />
@@ -678,7 +693,7 @@
             </div>
 
             <div class="form-group">
-              <label>文字颜色</label>
+              <label>metin rengi</label>
               <div class="color-input-wrapper">
                 <input type="text" id="textColor" value="#666666" />
                 <input type="color" id="textColorPicker" value="#666666" />
@@ -686,24 +701,24 @@
             </div>
 
             <div class="form-group">
-              <label>显示文字</label>
-              <input type="text" id="text" placeholder="留空则显示尺寸" />
+              <label>Metni göster</label>
+              <input type="text" id="text" placeholder="Boyutları görüntülemek için boş bırakın" />
             </div>
 
             <div class="form-group">
-              <label>字体大小</label>
+              <label>yazı tipi boyutu</label>
               <input
                 type="number"
                 id="fontSize"
                 value="0"
                 min="0"
                 max="200"
-                placeholder="0 = 自动"
+                placeholder="0 = otomatik"
               />
             </div>
 
             <div class="form-group">
-              <label>常用尺寸</label>
+              <label>Ortak boyutlar</label>
               <div class="presets">
                 <button class="preset-btn" data-width="1920" data-height="1080">1920×1080</button>
                 <button class="preset-btn" data-width="1280" data-height="720">1280×720</button>
@@ -718,26 +733,26 @@
           </div>
 
           <div class="card">
-            <div class="card-title">预览</div>
+            <div class="card-title">Önizleme</div>
             <div class="preview-container">
               <div class="preview-box">
-                <img id="preview" alt="预览" />
+                <img id="preview" alt="Önizleme" />
               </div>
               <div class="btn-group">
-                <button class="btn btn-primary" id="downloadSvg">下载 SVG</button>
-                <button class="btn btn-secondary" id="downloadPng">下载 PNG</button>
+                <button class="btn btn-primary" id="downloadSvg">İndir SVG</button>
+                <button class="btn btn-secondary" id="downloadPng">İndir PNG</button>
               </div>
             </div>
 
             <div class="output-section">
               <div class="tabs">
                 <button class="tab active" data-tab="datauri">Data URI</button>
-                <button class="tab" data-tab="svg">SVG 代码</button>
-                <button class="tab" data-tab="img">IMG 标签</button>
+                <button class="tab" data-tab="svg">SVG kod</button>
+                <button class="tab" data-tab="img">IMG etiket</button>
               </div>
               <div class="output-header">
-                <label>输出</label>
-                <button class="copy-btn" id="copyBtn">复制</button>
+                <label>Çıktı</label>
+                <button class="copy-btn" id="copyBtn">Kopyala</button>
               </div>
               <div class="output-box" id="output"></div>
             </div>

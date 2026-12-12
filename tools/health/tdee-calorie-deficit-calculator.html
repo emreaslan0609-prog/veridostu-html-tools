@@ -1,52 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>TDEE / 热量缺口计算器 - WebUtils</title>
+    <title>TDEE / Kalori açığı hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="根据年龄、体重、身高和活动量计算每日总能量消耗（TDEE），并给出增重/减脂所需热量缺口建议。"
+      content="Yaş, kilo, boy ve aktivite düzeyine göre toplam günlük enerji harcamasını hesaplayın(TDEE), ve kilo alımını sağlayın/Yağ kaybı için kalori açığı önerileri."
     />
     <meta
       name="keywords"
-      content="tdee 基础代谢 热量缺口 calorie deficit 减脂 增肌 bmr 活动系数 能量消耗"
+      content="tdee Bazal metabolizma kalori açığı calorie deficit Yağ kaybedin ve kas kazanın bmr Aktivite katsayısı enerji tüketimi"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/health/tdee-calorie-deficit-calculator"
+      href="https://tools.veridostu.com/tools/health/tdee-calorie-deficit-calculator"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="TDEE / 热量缺口计算器 - WebUtils" />
+    <meta property="og:title" content="TDEE / Kalori açığı hesaplayıcısı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="根据年龄、体重、身高和活动量计算每日总能量消耗（TDEE），并给出增重/减脂所需热量缺口建议。"
+      content="Yaş, kilo, boy ve aktivite düzeyine göre toplam günlük enerji harcamasını hesaplayın(TDEE), ve kilo alımını sağlayın/Yağ kaybı için kalori açığı önerileri."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/health/tdee-calorie-deficit-calculator"
+      content="https://tools.veridostu.com/tools/health/tdee-calorie-deficit-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="TDEE / 热量缺口计算器 - WebUtils" />
+    <meta name="twitter:title" content="TDEE / Kalori açığı hesaplayıcısı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="根据年龄、体重、身高和活动量计算每日总能量消耗（TDEE），并给出增重/减脂所需热量缺口建议。"
+      content="Yaş, kilo, boy ve aktivite düzeyine göre toplam günlük enerji harcamasını hesaplayın(TDEE), ve kilo alımını sağlayın/Yağ kaybı için kalori açığı önerileri."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "TDEE / 热量缺口计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/tdee-calorie-deficit-calculator"
+            "name": "TDEE / Kalori açığı hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/health/tdee-calorie-deficit-calculator"
           }
         ]
       }
@@ -87,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "TDEE / 热量缺口计算器 - WebUtils",
+        "name": "TDEE / Kalori açığı hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1166,6 +1166,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1174,15 +1176,18 @@
           <div class="tool-header">
             <div class="tool-icon">🔥</div>
             <div class="tool-info">
-              <h1>TDEE / 热量缺口计算器</h1>
-              <p class="desc">基础代谢率（BMR）× 活动系数 = 每日总能量消耗（TDEE），纯本地计算</p>
+              <h1>TDEE / Kalori açığı hesaplayıcısı</h1>
+              <p class="desc">
+                bazal metabolizma hızı(BMR)× aktivite katsayısı = toplam günlük enerji
+                harcaması(TDEE), Tamamen yerel bilgi işlem
+              </p>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnCalculate" class="btn btn-primary">计算 TDEE</button>
-              <button id="btnReset" class="btn">重置</button>
+              <button id="btnCalculate" class="btn btn-primary">Hesapla TDEE</button>
+              <button id="btnReset" class="btn">Sıfırla</button>
             </div>
           </div>
 
@@ -1190,17 +1195,17 @@
             <!-- Input Form -->
             <div class="form-section">
               <div class="form-group">
-                <label>性别</label>
+                <label>cinsiyet</label>
                 <div class="radio-group">
                   <input type="radio" id="genderMale" name="gender" value="male" checked="" />
-                  <label for="genderMale">男</label>
+                  <label for="genderMale">erkek</label>
                   <input type="radio" id="genderFemale" name="gender" value="female" />
-                  <label for="genderFemale">女</label>
+                  <label for="genderFemale">kadın</label>
                 </div>
               </div>
 
               <div class="form-group">
-                <label>年龄</label>
+                <label>yaş</label>
                 <div class="input-row">
                   <input
                     type="number"
@@ -1210,22 +1215,22 @@
                     min="10"
                     max="120"
                   />
-                  <span class="input-unit">岁</span>
+                  <span class="input-unit">yaşında</span>
                 </div>
               </div>
 
               <div class="form-group">
-                <label>单位制</label>
+                <label>birim sistemi</label>
                 <div class="radio-group">
                   <input type="radio" id="unitMetric" name="unit" value="metric" checked="" />
-                  <label for="unitMetric">公制 (kg/cm)</label>
+                  <label for="unitMetric">Metrik (kg/cm)</label>
                   <input type="radio" id="unitImperial" name="unit" value="imperial" />
-                  <label for="unitImperial">英制 (lb/in)</label>
+                  <label for="unitImperial">imparatorluk (lb/in)</label>
                 </div>
               </div>
 
               <div class="form-group">
-                <label id="weightLabel">体重 (kg)</label>
+                <label id="weightLabel">ağırlık (kg)</label>
                 <input
                   type="number"
                   id="weight"
@@ -1237,7 +1242,7 @@
               </div>
 
               <div class="form-group">
-                <label id="heightLabel">身高 (cm)</label>
+                <label id="heightLabel">yükseklik (cm)</label>
                 <input
                   type="number"
                   id="height"
@@ -1249,27 +1254,31 @@
               </div>
 
               <div class="form-group">
-                <label>活动水平</label>
+                <label>aktivite seviyesi</label>
                 <select id="activity" class="form-select">
-                  <option value="1.2">久坐不动（几乎不运动）</option>
-                  <option value="1.375">轻度活动（每周运动 1-3 天）</option>
-                  <option value="1.55" selected="">中度活动（每周运动 3-5 天）</option>
-                  <option value="1.725">高度活动（每周运动 6-7 天）</option>
-                  <option value="1.9">极度活跃（体力劳动或每天双次训练）</option>
+                  <option value="1.2">Hareketsiz (az egzersiz))</option>
+                  <option value="1.375">Hafif aktivite (haftalık egzersiz 1-3 gün)</option>
+                  <option value="1.55" selected="">
+                    Orta düzeyde aktivite (haftalık egzersiz 3-5 gün)
+                  </option>
+                  <option value="1.725">Yüksek aktivite (haftalık egzersiz 6-7 gün)</option>
+                  <option value="1.9">
+                    Son derece aktif (günde iki kez fiziksel çalışma veya antrenman))
+                  </option>
                 </select>
               </div>
 
               <div class="form-group">
-                <label>计算公式</label>
+                <label>Hesaplama formülü</label>
                 <select id="formula" class="form-select">
-                  <option value="mifflin" selected="">Mifflin-St Jeor（推荐）</option>
-                  <option value="harris">Harris-Benedict（修正版）</option>
-                  <option value="katch">Katch-McArdle（需要体脂率）</option>
+                  <option value="mifflin" selected="">Mifflin-St Jeor(Önerilen)</option>
+                  <option value="harris">Harris-Benedict(revize edilmiş versiyon)</option>
+                  <option value="katch">Katch-McArdle(Vücut yağ yüzdesine ihtiyacım var)</option>
                 </select>
               </div>
 
               <div class="form-group" id="bodyFatGroup" style="display: none">
-                <label>体脂率 (%)</label>
+                <label>Vücut yağ yüzdesi (%)</label>
                 <input
                   type="number"
                   id="bodyFat"
@@ -1286,7 +1295,7 @@
             <div class="result-section">
               <div id="resultPlaceholder" class="result-placeholder">
                 <div class="result-placeholder-icon">🔥</div>
-                <div>填写左侧信息，点击「计算 TDEE」</div>
+                <div>Soldaki bilgileri doldurun ve tıklayın「Hesapla TDEE」</div>
                 <div
                   style="
                     font-size: 0.75rem;
@@ -1294,55 +1303,55 @@
                     margin-top: var(--space-1);
                   "
                 >
-                  支持 Mifflin / Harris-Benedict / Katch-McArdle 三种公式
+                  destek Mifflin / Harris-Benedict / Katch-McArdle Üç formül
                 </div>
               </div>
 
               <div id="resultCards" class="result-cards">
                 <div class="result-card">
                   <div class="bmr-row">
-                    <span class="bmr-row-label">基础代谢率 (BMR)</span>
+                    <span class="bmr-row-label">bazal metabolizma hızı (BMR)</span>
                     <span class="bmr-row-value" id="bmrValue">—</span>
                   </div>
                   <div class="bmr-row">
-                    <span class="bmr-row-label">活动系数</span>
+                    <span class="bmr-row-label">aktivite katsayısı</span>
                     <span class="bmr-row-value" id="activityFactor">—</span>
                   </div>
                   <div class="bmr-row">
-                    <span class="bmr-row-label">使用公式</span>
+                    <span class="bmr-row-label">Formülü kullan</span>
                     <span class="bmr-row-value" id="formulaUsed">—</span>
                   </div>
                 </div>
 
                 <div class="result-card highlight">
-                  <div class="result-card-title">每日总能量消耗（TDEE）</div>
+                  <div class="result-card-title">toplam günlük enerji harcaması(TDEE)</div>
                   <div class="result-card-value" id="tdeeValue">—</div>
-                  <div class="result-card-unit">千卡 / 天（kcal/day）</div>
+                  <div class="result-card-unit">kilokalori / gün(kcal/day)</div>
                 </div>
 
                 <div class="result-card">
                   <div class="result-card-title" style="margin-bottom: var(--space-3)">
-                    热量缺口建议（减脂）
+                    Kalori açığı önerileri (yağ kaybı)
                   </div>
                   <div class="deficit-grid" id="deficitGrid"></div>
                 </div>
 
                 <div class="result-card">
                   <div class="result-card-title" style="margin-bottom: var(--space-3)">
-                    热量盈余建议（增重/增肌）
+                    Kalori Fazlalığı Önerileri (Kilo Alma/Kas inşa et)
                   </div>
                   <div class="deficit-grid" id="surplusGrid"></div>
                 </div>
 
                 <div class="result-card">
-                  <div class="result-card-title">周均卡路里目标</div>
+                  <div class="result-card-title">Ortalama haftalık kalori hedefi</div>
                   <div class="weekly-grid">
                     <div>
-                      <div class="weekly-item-label">维持体重</div>
+                      <div class="weekly-item-label">kiloyu korumak</div>
                       <div class="weekly-item-value maintain" id="weeklyMaintain">—</div>
                     </div>
                     <div>
-                      <div class="weekly-item-label">温和减脂（-500/day）</div>
+                      <div class="weekly-item-label">Nazik yağ kaybı(-500/day)</div>
                       <div class="weekly-item-value deficit-weekly" id="weeklyDeficit">—</div>
                     </div>
                   </div>
@@ -1360,19 +1369,23 @@
                 color: var(--color-text-muted);
               "
             >
-              仅供参考，不替代医学建议
+              Yalnızca referans amaçlıdır ve tıbbi tavsiyenin yerine geçmez
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1386,20 +1399,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/#health"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/#health"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "TDEE / 热量缺口计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/tdee-calorie-deficit-calculator"
+            "name": "TDEE / Kalori açığı hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/health/tdee-calorie-deficit-calculator"
           }
         ]
       }

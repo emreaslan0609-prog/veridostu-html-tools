@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>字型比例计算器 - WebUtils</title>
+    <title>Yazı tipi oranı hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="输入基准字号和比例（Major Third、Perfect Fourth 等），生成完整的字型比例阶梯，并预览各级 heading 效果。"
+      content="Temel yazı tipi boyutunu ve oranını girin(Major Third, Perfect Fourth vb.), tam bir yazı tipi orantı merdiveni oluşturun ve her seviyenin önizlemesini yapın heading Etki."
     />
     <meta
       name="keywords"
-      content="type scale modular scale typographic scale font size ratio 字型比例 字阶 排版"
+      content="type scale modular scale typographic scale font size ratio Yazı tipi oranları Yazı tipi ölçeği Dizgi"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/type-scale-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/type-scale-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="字型比例计算器 - WebUtils" />
+    <meta property="og:title" content="Yazı tipi oranı hesaplayıcısı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="输入基准字号和比例（Major Third、Perfect Fourth 等），生成完整的字型比例阶梯，并预览各级 heading 效果。"
+      content="Temel yazı tipi boyutunu ve oranını girin(Major Third, Perfect Fourth vb.), tam bir yazı tipi orantı merdiveni oluşturun ve her seviyenin önizlemesini yapın heading Etki."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/type-scale-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/type-scale-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="字型比例计算器 - WebUtils" />
+    <meta name="twitter:title" content="Yazı tipi oranı hesaplayıcısı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="输入基准字号和比例（Major Third、Perfect Fourth 等），生成完整的字型比例阶梯，并预览各级 heading 效果。"
+      content="Temel yazı tipi boyutunu ve oranını girin(Major Third, Perfect Fourth vb.), tam bir yazı tipi orantı merdiveni oluşturun ve her seviyenin önizlemesini yapın heading Etki."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "字型比例计算器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/type-scale-calculator"
+            "name": "Yazı tipi oranı hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/dev/type-scale-calculator"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "字型比例计算器 - WebUtils",
+        "name": "Yazı tipi oranı hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -872,6 +869,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -880,18 +879,21 @@
           <div class="tool-header">
             <div class="tool-icon">Aa</div>
             <div class="tool-info">
-              <h1>字型比例计算器</h1>
-              <p class="desc">基于模块化比例生成字型阶梯，预览各级 heading，输出 CSS 变量</p>
+              <h1>Yazı tipi oranı hesaplayıcısı</h1>
+              <p class="desc">
+                Modüler oranlara dayalı yazı tipi merdiveni oluşturun, tüm seviyeleri önizleyin
+                heading, Çıktı CSS değişken
+              </p>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnCopyCss" class="btn btn-primary">复制 CSS</button>
-              <button id="btnCopyTailwind" class="btn">复制 Tailwind</button>
+              <button id="btnCopyCss" class="btn btn-primary">Kopyala CSS</button>
+              <button id="btnCopyTailwind" class="btn">Kopyala Tailwind</button>
             </div>
             <div class="btn-group">
-              <button id="btnReset" class="btn">重置</button>
+              <button id="btnReset" class="btn">Sıfırla</button>
             </div>
           </div>
 
@@ -899,12 +901,12 @@
             <!-- 左侧控制面板 -->
             <div class="ts-controls">
               <div class="ts-control-group">
-                <span class="ts-control-label">基准字号 (px)</span>
+                <span class="ts-control-label">Temel yazı tipi boyutu (px)</span>
                 <input type="number" id="baseSize" value="16" min="8" max="32" step="1" />
               </div>
 
               <div class="ts-control-group">
-                <span class="ts-control-label">比例</span>
+                <span class="ts-control-label">Oran</span>
                 <select id="ratioPreset">
                   <option value="1.067">Minor Second — 1.067</option>
                   <option value="1.125">Major Second — 1.125</option>
@@ -914,13 +916,13 @@
                   <option value="1.414">Augmented Fourth — 1.414</option>
                   <option value="1.500">Perfect Fifth — 1.500</option>
                   <option value="1.618">Golden Ratio — 1.618</option>
-                  <option value="custom">自定义…</option>
+                  <option value="custom">Özelleştir…</option>
                 </select>
                 <div id="ratioDisplay" class="ts-ratio-display">ratio: 1.250</div>
               </div>
 
               <div class="ts-control-group" id="customRatioGroup" style="display: none">
-                <span class="ts-control-label">自定义比例</span>
+                <span class="ts-control-label">Özel ölçek</span>
                 <input
                   type="number"
                   id="customRatio"
@@ -932,26 +934,26 @@
               </div>
 
               <div class="ts-control-group">
-                <span class="ts-control-label">根字号 (rem 基准, px)</span>
+                <span class="ts-control-label">Kök boyutu (rem kıyaslama, px)</span>
                 <input type="number" id="rootSize" value="16" min="8" max="24" step="1" />
               </div>
 
               <div class="ts-control-group">
-                <span class="ts-control-label">阶梯数（基准以上）</span>
+                <span class="ts-control-label">Adım sayısı (standartın üstünde))</span>
                 <input type="number" id="stepsUp" value="5" min="1" max="10" step="1" />
               </div>
 
               <div class="ts-control-group">
-                <span class="ts-control-label">阶梯数（基准以下）</span>
+                <span class="ts-control-label">Adım sayısı (karşılaştırma ölçütünün altında))</span>
                 <input type="number" id="stepsDown" value="2" min="0" max="5" step="1" />
               </div>
 
               <div class="ts-divider"></div>
 
               <div class="ts-control-group">
-                <span class="ts-control-label">预览字体</span>
+                <span class="ts-control-label">Yazı tipini önizle</span>
                 <select id="previewFont">
-                  <option value="inherit">系统默认</option>
+                  <option value="inherit">Sistem varsayılanı</option>
                   <option value="Georgia, serif">Georgia (Serif)</option>
                   <option value="'Times New Roman', serif">Times New Roman</option>
                   <option value="Arial, sans-serif">Arial (Sans)</option>
@@ -961,11 +963,11 @@
               </div>
 
               <div class="ts-control-group">
-                <span class="ts-control-label">预览文本</span>
+                <span class="ts-control-label">Metni önizle</span>
                 <select id="previewTextPreset">
                   <option value="en">English Sample</option>
-                  <option value="zh">中文示例</option>
-                  <option value="mixed">中英混合</option>
+                  <option value="zh">Çin örneği</option>
+                  <option value="mixed">Karışık Çince ve İngilizce</option>
                 </select>
               </div>
             </div>
@@ -973,14 +975,14 @@
             <!-- 右侧预览 + CSS 输出 -->
             <div class="ts-preview-area">
               <div class="panel-header">
-                <span class="panel-label">字型阶梯预览</span>
+                <span class="panel-label">Yazı tipi merdiveni önizlemesi</span>
                 <span id="scaleInfo" class="ts-ratio-display"></span>
               </div>
               <div id="stepsList" class="ts-steps-list"></div>
 
               <div class="ts-css-output">
                 <div class="panel-header">
-                  <span class="panel-label">生成的 CSS 变量</span>
+                  <span class="panel-label">oluşturulan CSS değişken</span>
                 </div>
                 <textarea id="cssOutput" readonly="" spellcheck="false"></textarea>
               </div>
@@ -993,13 +995,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1013,20 +1019,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "字型比例计算器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/type-scale-calculator"
+            "name": "Yazı tipi oranı hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/dev/type-scale-calculator"
           }
         ]
       }

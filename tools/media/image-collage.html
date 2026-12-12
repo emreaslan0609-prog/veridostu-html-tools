@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片拼接 - WebUtils</title>
+    <title>Resim dikişi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="将多张图片拼接在一起" />
-    <meta name="keywords" content="拼接 合并 collage stitch" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Birden fazla resmi bir araya getirin" />
+    <meta name="keywords" content="birleştirme birleştirme collage stitch" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-collage" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-collage" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片拼接 - WebUtils" />
-    <meta property="og:description" content="将多张图片拼接在一起" />
+    <meta property="og:title" content="Resim dikişi - Veridostu Araçlar" />
+    <meta property="og:description" content="Birden fazla resmi bir araya getirin" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-collage" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-collage" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片拼接 - WebUtils" />
-    <meta name="twitter:description" content="将多张图片拼接在一起" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Resim dikişi - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Birden fazla resmi bir araya getirin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片拼接",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-collage"
+            "name": "Resim dikişi",
+            "item": "https://tools.veridostu.com/tools/media/image-collage"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片拼接 - WebUtils",
+        "name": "Resim dikişi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -540,9 +540,11 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">图片拼接</h1>
+    <h1 class="tool-page-heading">Resim dikişi</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
@@ -559,9 +561,11 @@
               onchange="handleFiles(this.files)"
             />
             <div style="font-size: 3rem">📷</div>
-            <p>点击选择多张图片或拖放图片到此处</p>
+            <p>
+              Birden fazla görsel seçmek için tıklayın veya görselleri buraya sürükleyip bırakın
+            </p>
             <p style="font-size: 0.85rem; color: var(--color-text-secondary)">
-              支持多选，可拖拽排序
+              Çoklu seçimi ve sürükleyip bırakarak sıralamayı destekler
             </p>
           </div>
           <div class="image-list" id="imageList"></div>
@@ -570,26 +574,26 @@
         <div class="card hidden" id="editSection">
           <div class="controls">
             <div class="control-group">
-              <label>拼接方向</label>
+              <label>Ekleme yönü</label>
               <div class="direction-btns">
                 <button
                   class="direction-btn active"
                   data-dir="vertical"
                   onclick="setDirection('vertical')"
                 >
-                  📐 竖向
+                  📐 dikey
                 </button>
                 <button
                   class="direction-btn"
                   data-dir="horizontal"
                   onclick="setDirection('horizontal')"
                 >
-                  📏 横向
+                  📏 Yatay
                 </button>
               </div>
             </div>
             <div class="control-group">
-              <label for="input-------px-">图片间距 (px)</label>
+              <label for="input-------px-">Resim aralığı (px)</label>
               <input
                 type="number"
                 id="gap"
@@ -597,22 +601,22 @@
                 min="0"
                 max="100"
                 onchange="generatePreview()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="control-group">
-              <label for="input-----">背景颜色</label>
+              <label for="input-----">arka plan rengi</label>
               <input
                 type="color"
                 id="bgColor"
                 value="#ffffff"
                 onchange="generatePreview()"
-                aria-label="颜色选择器"
+                aria-label="renk seçici"
               />
             </div>
             <div class="control-group">
-              <label for="input-------px--0----">输出宽度 (px, 0=自动)</label>
+              <label for="input-------px--0----">çıktı genişliği (px, 0=otomatik)</label>
               <input
                 type="number"
                 id="outputWidth"
@@ -620,8 +624,8 @@
                 min="0"
                 max="4000"
                 onchange="generatePreview()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
@@ -631,11 +635,11 @@
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="generatePreview()" aria-label="🔄 重新生成">
-              🔄 重新生成
+            <button class="btn btn-primary" onclick="generatePreview()" aria-label="🔄 Yenile">
+              🔄 Yenile
             </button>
-            <button class="btn btn-success" onclick="download()" aria-label="💾 下载图片">
-              💾 下载图片
+            <button class="btn btn-success" onclick="download()" aria-label="💾 Resimleri indir">
+              💾 Resimleri indir
             </button>
           </div>
         </div>

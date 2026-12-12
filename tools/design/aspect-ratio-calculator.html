@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Aspect Ratio Calculator - WebUtils</title>
+    <title>En Boy Oranı Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Aspect Ratio Calculator，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Aspect Ratio Calculator, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta name="keywords" content="aspect ratio calculator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/design/aspect-ratio-calculator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/aspect-ratio-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Aspect Ratio Calculator - WebUtils" />
+    <meta property="og:title" content="Aspect Ratio Calculator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Aspect Ratio Calculator，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Aspect Ratio Calculator, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/aspect-ratio-calculator"
+      content="https://tools.veridostu.com/tools/design/aspect-ratio-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Aspect Ratio Calculator - WebUtils" />
+    <meta name="twitter:title" content="Aspect Ratio Calculator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Aspect Ratio Calculator，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Aspect Ratio Calculator, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Aspect Ratio Calculator",
-            "item": "https://tools.realtime-ai.chat/tools/design/aspect-ratio-calculator"
+            "item": "https://tools.veridostu.com/tools/design/aspect-ratio-calculator"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Aspect Ratio Calculator - WebUtils",
+        "name": "Aspect Ratio Calculator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -557,39 +554,43 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()">☀️</button>
-        <h1>宽高比计算器</h1>
-        <p class="desc">计算和转换图片视频宽高比</p>
+        <h1>En Boy Oranı Hesaplayıcı</h1>
+        <p class="desc">Görüntünün video en boy oranını hesaplayın ve dönüştürün</p>
 
         <div class="card">
           <div class="input-row">
             <div class="input-group">
-              <label>宽度</label>
+              <label>Genişlik</label>
               <input type="number" id="width" value="1920" oninput="calculateRatio()" />
             </div>
             <span class="separator">×</span>
             <div class="input-group">
-              <label>高度</label>
+              <label>yükseklik</label>
               <input type="number" id="height" value="1080" oninput="calculateRatio()" />
             </div>
           </div>
 
           <div class="result">
             <div class="ratio" id="ratio">16:9</div>
-            <div class="decimal" id="decimal">比值: 1.7778</div>
+            <div class="decimal" id="decimal">Oran: 1.7778</div>
           </div>
 
           <div class="preview">
-            <div class="preview-box" id="previewBox" style="width: 200px; height: 112px">预览</div>
+            <div class="preview-box" id="previewBox" style="width: 200px; height: 112px">
+              Önizleme
+            </div>
           </div>
 
           <div class="presets">
-            <h4>常用宽高比</h4>
+            <h4>Ortak en boy oranları</h4>
             <div class="preset-grid">
               <button class="preset-btn" onclick="setPreset(1, 1)">1:1</button>
               <button class="preset-btn" onclick="setPreset(4, 3)">4:3</button>
@@ -603,24 +604,24 @@
           </div>
 
           <div class="converter">
-            <h4>尺寸换算</h4>
+            <h4>boyut dönüşümü</h4>
             <div class="input-row">
               <div class="input-group">
-                <label>目标宽度</label>
+                <label>hedef genişliği</label>
                 <input
                   type="number"
                   id="targetWidth"
-                  placeholder="输入宽度"
+                  placeholder="Genişliği girin"
                   oninput="convertSize('width')"
                 />
               </div>
-              <span class="separator">或</span>
+              <span class="separator">veya</span>
               <div class="input-group">
-                <label>目标高度</label>
+                <label>hedef yüksekliği</label>
                 <input
                   type="number"
                   id="targetHeight"
-                  placeholder="输入高度"
+                  placeholder="Yüksekliği girin"
                   oninput="convertSize('height')"
                 />
               </div>
@@ -633,8 +634,8 @@
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

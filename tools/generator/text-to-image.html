@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文字卡片生成器 - WebUtils</title>
+    <title>metin kartı oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="文字卡片生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Metin kartı oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="文字卡片生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="metin kartı oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/text-to-image" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/text-to-image" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文字卡片生成器 - WebUtils" />
+    <meta property="og:title" content="metin kartı oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="文字卡片生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Metin kartı oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/text-to-image"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/text-to-image" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文字卡片生成器 - WebUtils" />
+    <meta name="twitter:title" content="metin kartı oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="文字卡片生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Metin kartı oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文字卡片生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/text-to-image"
+            "name": "metin kartı oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/text-to-image"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文字卡片生成器 - WebUtils",
+        "name": "metin kartı oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -519,24 +516,26 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🖼️ 文字卡片生成器</h1>
+          <h1>metin kartı oluşturucu</h1>
           <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓">🌓</button>
         </header>
         <div class="main-grid">
           <div class="panel">
-            <h3>⚙️ 设置</h3>
+            <h3>⚙️ ayarlar</h3>
             <div class="form-group">
-              <label>文字内容</label>
-              <textarea id="textContent" placeholder="输入文字内容..." oninput="render()">
+              <label>Metin içeriği</label>
+              <textarea id="textContent" placeholder="Metin içeriğini girin..." oninput="render()">
 Hello World</textarea>
             </div>
             <div class="form-group">
-              <label>预设样式</label>
+              <label>Varsayılan stil</label>
               <div class="presets">
                 <span
                   class="preset"
@@ -546,7 +545,7 @@ Hello World</textarea>
                   "
                   onclick="applyPreset('gradient1')"
                 >
-                  渐变紫
+                  degrade mor
                 </span>
                 <span
                   class="preset"
@@ -556,7 +555,7 @@ Hello World</textarea>
                   "
                   onclick="applyPreset('gradient2')"
                 >
-                  渐变粉
+                  Degrade tozu
                 </span>
                 <span
                   class="preset"
@@ -566,33 +565,33 @@ Hello World</textarea>
                   "
                   onclick="applyPreset('gradient3')"
                 >
-                  渐变蓝
+                  degrade mavi
                 </span>
                 <span
                   class="preset"
                   style="background: #1a1a2e; color: #eee"
                   onclick="applyPreset('dark')"
                 >
-                  深色
+                  Karanlık
                 </span>
                 <span
                   class="preset"
                   style="background: #fff; color: #333; border: 1px solid #ddd"
                   onclick="applyPreset('light')"
                 >
-                  浅色
+                  açık renk
                 </span>
               </div>
             </div>
             <div class="form-group">
-              <label>背景颜色</label>
+              <label>arka plan rengi</label>
               <div class="color-row">
                 <input
                   type="color"
                   id="bgColor"
                   value="#667eea"
                   oninput="render()"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
                 <input
                   type="text"
@@ -603,20 +602,20 @@ Hello World</textarea>
                     render();
                   "
                   style="flex: 1"
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
               </div>
             </div>
             <div class="form-group">
-              <label>文字颜色</label>
+              <label>metin rengi</label>
               <div class="color-row">
                 <input
                   type="color"
                   id="textColor"
                   value="#ffffff"
                   oninput="render()"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
                 <input
                   type="text"
@@ -627,21 +626,23 @@ Hello World</textarea>
                     render();
                   "
                   style="flex: 1"
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
               </div>
             </div>
             <div class="form-group">
-              <label>尺寸预设</label>
+              <label>boyut ön ayarı</label>
               <div class="size-presets">
                 <button class="outline" onclick="setSize(800, 600)" aria-label="4:3">4:3</button>
-                <button class="outline" onclick="setSize(1200, 630)" aria-label="社交">社交</button>
-                <button class="outline" onclick="setSize(1080, 1080)" aria-label="方形">
-                  方形
+                <button class="outline" onclick="setSize(1200, 630)" aria-label="sosyal">
+                  sosyal
                 </button>
-                <button class="outline" onclick="setSize(1080, 1920)" aria-label="故事">
-                  故事
+                <button class="outline" onclick="setSize(1080, 1080)" aria-label="kare">
+                  kare
+                </button>
+                <button class="outline" onclick="setSize(1080, 1920)" aria-label="hikaye">
+                  hikaye
                 </button>
               </div>
               <div style="display: flex; gap: 0.5rem">
@@ -652,8 +653,8 @@ Hello World</textarea>
                   min="100"
                   max="2000"
                   oninput="render()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span style="line-height: 2.5">×</span>
                 <input
@@ -663,14 +664,14 @@ Hello World</textarea>
                   min="100"
                   max="2000"
                   oninput="render()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
             <div class="form-group">
               <label>
-                字体大小:
+                yazı tipi boyutu:
                 <span id="fontSizeValue">48</span>
                 px
               </label>
@@ -687,39 +688,39 @@ Hello World</textarea>
               />
             </div>
             <div class="form-group">
-              <label>字体</label>
+              <label>yazı tipi</label>
               <select id="fontFamily" onchange="render()">
-                <option value="sans-serif">无衬线</option>
-                <option value="serif">衬线</option>
-                <option value="monospace">等宽</option>
-                <option value="'Microsoft YaHei'">微软雅黑</option>
-                <option value="'PingFang SC'">苹方</option>
+                <option value="sans-serif">serifsiz</option>
+                <option value="serif">serif</option>
+                <option value="monospace">Eşit genişlik</option>
+                <option value="'Microsoft YaHei'">Microsoft Yahei</option>
+                <option value="'PingFang SC'">Pingdiş</option>
               </select>
             </div>
             <div class="form-group">
-              <label>文字对齐</label>
+              <label>metin hizalaması</label>
               <select id="textAlign" onchange="render()">
-                <option value="center">居中</option>
-                <option value="left">左对齐</option>
-                <option value="right">右对齐</option>
+                <option value="center">merkez</option>
+                <option value="left">sola hizalanmış</option>
+                <option value="right">Sağa hizala</option>
               </select>
             </div>
             <div class="form-group">
               <label>
                 <input type="checkbox" id="enableShadow" checked="" onchange="render()" />
-                文字阴影
+                metin gölgesi
               </label>
             </div>
           </div>
           <div class="panel">
-            <h3>👁️ 预览</h3>
+            <h3>👁️ Önizleme</h3>
             <div class="preview-area">
               <canvas id="canvas"></canvas>
             </div>
             <div class="actions">
-              <button onclick="download('png')" aria-label="💾 下载 PNG">💾 下载 PNG</button>
-              <button onclick="download('jpg')" aria-label="💾 下载 JPG">💾 下载 JPG</button>
-              <button onclick="copyImage()" aria-label="📋 复制图片">📋 复制图片</button>
+              <button onclick="download('png')" aria-label="💾 İndir PNG">💾 İndir PNG</button>
+              <button onclick="download('jpg')" aria-label="💾 İndir JPG">💾 İndir JPG</button>
+              <button onclick="copyImage()" aria-label="📋 Resmi kopyala">📋 Resmi kopyala</button>
             </div>
           </div>
         </div>

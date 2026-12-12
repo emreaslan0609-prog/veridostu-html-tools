@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>package.json编辑器 - WebUtils</title>
+    <title>package.jsonEditör | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="可视化编辑package.json" />
-    <meta name="keywords" content="package.json npm 编辑器 可视化" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Görsel düzenlemepackage.json" />
+    <meta name="keywords" content="package.json npm Düzenleyici Görselleştirme" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/package-json-editor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/package-json-editor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="package.json编辑器 - WebUtils" />
-    <meta property="og:description" content="可视化编辑package.json" />
+    <meta property="og:title" content="package.jsonEditör - Veridostu Araçlar" />
+    <meta property="og:description" content="Görsel düzenlemepackage.json" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/package-json-editor"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/package-json-editor" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="package.json编辑器 - WebUtils" />
-    <meta name="twitter:description" content="可视化编辑package.json" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="package.jsonEditör - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Görsel düzenlemepackage.json" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "package.json编辑器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/package-json-editor"
+            "name": "package.jsonEditör",
+            "item": "https://tools.veridostu.com/tools/dev/package-json-editor"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "package.json编辑器 - WebUtils",
+        "name": "package.jsonEditör - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -551,30 +548,32 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">package.json编辑器</h1>
+    <h1 class="tool-page-heading">package.jsonEditör</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="editor-grid">
           <div class="card">
             <div class="tabs">
               <button class="tab active" data-tab="basic" onclick="switchTab('basic')">
-                基本信息
+                Temel bilgiler
               </button>
-              <button class="tab" data-tab="deps" onclick="switchTab('deps')">依赖</button>
-              <button class="tab" data-tab="scripts" onclick="switchTab('scripts')">脚本</button>
-              <button class="tab" data-tab="other" onclick="switchTab('other')">其他</button>
+              <button class="tab" data-tab="deps" onclick="switchTab('deps')">bağlı</button>
+              <button class="tab" data-tab="scripts" onclick="switchTab('scripts')">senaryo</button>
+              <button class="tab" data-tab="other" onclick="switchTab('other')">Diğerleri</button>
             </div>
 
             <div id="basicTab">
               <div class="form-grid">
                 <div class="form-group">
-                  <label>包名 (name)</label>
+                  <label>paket adı (name)</label>
                   <input type="text" id="name" placeholder="my-package" oninput="updateJson()" />
                 </div>
                 <div class="form-group">
-                  <label>版本 (version)</label>
+                  <label>versiyon (version)</label>
                   <input
                     type="text"
                     id="version"
@@ -584,16 +583,16 @@
                   />
                 </div>
                 <div class="form-group">
-                  <label>描述 (description)</label>
+                  <label>Açıklama (description)</label>
                   <input
                     type="text"
                     id="description"
-                    placeholder="项目描述"
+                    placeholder="Proje açıklaması"
                     oninput="updateJson()"
                   />
                 </div>
                 <div class="form-group">
-                  <label>入口文件 (main)</label>
+                  <label>Giriş dosyası (main)</label>
                   <input
                     type="text"
                     id="main"
@@ -603,11 +602,11 @@
                   />
                 </div>
                 <div class="form-group">
-                  <label>作者 (author)</label>
+                  <label>Yazar (author)</label>
                   <input type="text" id="author" placeholder="Your Name" oninput="updateJson()" />
                 </div>
                 <div class="form-group">
-                  <label>许可证 (license)</label>
+                  <label>lisans (license)</label>
                   <select id="license" onchange="updateJson()">
                     <option value="MIT">MIT</option>
                     <option value="ISC">ISC</option>
@@ -618,7 +617,7 @@
                   </select>
                 </div>
                 <div class="form-group">
-                  <label>关键词 (keywords, 逗号分隔)</label>
+                  <label>anahtar kelimeler (keywords, virgülle ayrılmış)</label>
                   <input
                     type="text"
                     id="keywords"
@@ -627,7 +626,7 @@
                   />
                 </div>
                 <div class="form-group">
-                  <label>仓库URL (repository)</label>
+                  <label>depoURL (repository)</label>
                   <input
                     type="text"
                     id="repository"
@@ -642,11 +641,11 @@
               <h4 style="margin-bottom: 0.75rem">dependencies</h4>
               <div class="dep-list" id="depsList"></div>
               <div class="add-row">
-                <input type="text" id="newDep" placeholder="包名" />
+                <input type="text" id="newDep" placeholder="paket adı" />
                 <input
                   type="text"
                   id="newDepVer"
-                  placeholder="版本"
+                  placeholder="versiyon"
                   class="version-input"
                   value="^1.0.0"
                 />
@@ -656,11 +655,11 @@
               <h4 style="margin: 1.5rem 0 0.75rem">devDependencies</h4>
               <div class="dep-list" id="devDepsList"></div>
               <div class="add-row">
-                <input type="text" id="newDevDep" placeholder="包名" />
+                <input type="text" id="newDevDep" placeholder="paket adı" />
                 <input
                   type="text"
                   id="newDevDepVer"
-                  placeholder="版本"
+                  placeholder="versiyon"
                   class="version-input"
                   value="^1.0.0"
                 />
@@ -674,30 +673,30 @@
                 <input
                   type="text"
                   id="newScriptName"
-                  placeholder="脚本名"
+                  placeholder="komut dosyası adı"
                   style="width: 150px; flex: none"
                 />
-                <input type="text" id="newScriptCmd" placeholder="命令" />
+                <input type="text" id="newScriptCmd" placeholder="komut" />
                 <button class="btn btn-success btn-sm" onclick="addScript()">+</button>
               </div>
             </div>
 
             <div id="otherTab" style="display: none">
               <div class="form-group">
-                <label>Node引擎版本 (engines.node)</label>
+                <label>NodeMotor versiyonu (engines.node)</label>
                 <input type="text" id="engineNode" placeholder=">=14.0.0" oninput="updateJson()" />
               </div>
               <div class="form-group">
-                <label>私有包 (private)</label>
+                <label>özel paket (private)</label>
                 <select id="private" onchange="updateJson()">
-                  <option value="false">否</option>
-                  <option value="true">是</option>
+                  <option value="false">Hayır</option>
+                  <option value="true">Evet</option>
                 </select>
               </div>
               <div class="form-group">
-                <label>类型 (type)</label>
+                <label>Tür (type)</label>
                 <select id="type" onchange="updateJson()">
-                  <option value="">默认 (CommonJS)</option>
+                  <option value="">Varsayılan (CommonJS)</option>
                   <option value="module">module (ESM)</option>
                   <option value="commonjs">commonjs</option>
                 </select>
@@ -714,15 +713,15 @@
                 align-items: center;
               "
             >
-              JSON预览
+              JSONÖnizleme
               <div>
-                <button class="btn btn-secondary btn-sm" onclick="formatJson()">格式化</button>
-                <button class="btn btn-success btn-sm" onclick="copyJson()">复制</button>
+                <button class="btn btn-secondary btn-sm" onclick="formatJson()">Biçimlendir</button>
+                <button class="btn btn-success btn-sm" onclick="copyJson()">Kopyala</button>
               </div>
             </h3>
             <textarea id="jsonOutput" class="json-editor" oninput="parseJson()"></textarea>
             <div style="margin-top: 1rem; display: flex; gap: 0.5rem">
-              <button class="btn btn-primary" onclick="downloadJson()">💾 下载package.json</button>
+              <button class="btn btn-primary" onclick="downloadJson()">💾 İndirpackage.json</button>
             </div>
           </div>
         </div>

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>基础代谢率计算器 - WebUtils</title>
+    <title>Bazal metabolizma hızı hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="基础代谢率计算器，快速计算结果，生活工具，浏览器本地运行无需上传"
+      content="Bazal metabolizma hızı hesaplayıcı, hızlı hesaplama sonuçları, yaşam aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="基础代谢率计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="Bazal metabolizma hızı hesaplayıcısı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/bmr-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/bmr-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="基础代谢率计算器 - WebUtils" />
+    <meta property="og:title" content="Bazal metabolizma hızı hesaplayıcısı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="基础代谢率计算器，快速计算结果，生活工具，浏览器本地运行无需上传"
+      content="Bazal metabolizma hızı hesaplayıcı, hızlı hesaplama sonuçları, yaşam aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/bmr-calculator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/bmr-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="基础代谢率计算器 - WebUtils" />
+    <meta name="twitter:title" content="Bazal metabolizma hızı hesaplayıcısı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="基础代谢率计算器，快速计算结果，生活工具，浏览器本地运行无需上传"
+      content="Bazal metabolizma hızı hesaplayıcı, hızlı hesaplama sonuçları, yaşam aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "基础代谢率计算器",
-            "item": "https://tools.realtime-ai.chat/tools/life/bmr-calculator"
+            "name": "Bazal metabolizma hızı hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/life/bmr-calculator"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "基础代谢率计算器 - WebUtils",
+        "name": "Bazal metabolizma hızı hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -678,29 +678,33 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🔥 基础代谢率计算器</h1>
-        <p class="subtitle">计算BMR和每日热量需求，科学管理体重</p>
+        <h1>Bazal metabolizma hızı hesaplayıcısı</h1>
+        <p class="subtitle">
+          HesaplaBMRve günlük kalori gereksinimlerinizi bilimsel olarak yönetin
+        </p>
 
         <div class="card">
-          <div class="section-title">👤 基本信息</div>
+          <div class="section-title">👤 Temel bilgiler</div>
 
           <div class="gender-select">
             <button class="gender-btn active" id="genderMale" onclick="setGender('male')">
               <span class="icon">👨</span>
-              <span>男性</span>
+              <span>erkek</span>
             </button>
             <button class="gender-btn" id="genderFemale" onclick="setGender('female')">
               <span class="icon">👩</span>
-              <span>女性</span>
+              <span>kadınlar</span>
             </button>
           </div>
 
           <div class="form-group">
-            <label>年龄</label>
+            <label>yaş</label>
             <div class="input-with-unit">
               <input
                 type="number"
@@ -709,15 +713,15 @@
                 value="25"
                 min="1"
                 max="120"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
-              <span class="input-unit">岁</span>
+              <span class="input-unit">yaşında</span>
             </div>
           </div>
 
           <div class="form-group">
-            <label>身高</label>
+            <label>yükseklik</label>
             <div class="input-with-unit">
               <input
                 type="number"
@@ -726,15 +730,15 @@
                 value="170"
                 min="50"
                 max="250"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
               <span class="input-unit">cm</span>
             </div>
           </div>
 
           <div class="form-group">
-            <label>体重</label>
+            <label>ağırlık</label>
             <div class="input-with-unit">
               <input
                 type="number"
@@ -744,8 +748,8 @@
                 min="20"
                 max="300"
                 step="0.1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
               <span class="input-unit">kg</span>
             </div>
@@ -753,67 +757,69 @@
         </div>
 
         <div class="card">
-          <div class="section-title">🏃 活动水平</div>
+          <div class="section-title">🏃 aktivite seviyesi</div>
           <div class="activity-select">
             <label class="activity-option active" onclick="setActivity(1.2)">
               <input type="radio" name="activity" value="1.2" checked="" />
-              <div class="activity-name">久坐不动</div>
-              <div class="activity-desc">办公室工作，几乎不运动</div>
+              <div class="activity-name">hareketsiz</div>
+              <div class="activity-desc">Ofis işi, neredeyse hiç egzersiz yok</div>
             </label>
             <label class="activity-option" onclick="setActivity(1.375)">
               <input type="radio" name="activity" value="1.375" />
-              <div class="activity-name">轻度活动</div>
-              <div class="activity-desc">每周运动1-3次</div>
+              <div class="activity-name">hafif aktivite</div>
+              <div class="activity-desc">haftalık egzersiz1-3kez</div>
             </label>
             <label class="activity-option" onclick="setActivity(1.55)">
               <input type="radio" name="activity" value="1.55" />
-              <div class="activity-name">中度活动</div>
-              <div class="activity-desc">每周运动3-5次</div>
+              <div class="activity-name">orta düzeyde aktivite</div>
+              <div class="activity-desc">haftalık egzersiz3-5kez</div>
             </label>
             <label class="activity-option" onclick="setActivity(1.725)">
               <input type="radio" name="activity" value="1.725" />
-              <div class="activity-name">高度活动</div>
-              <div class="activity-desc">每周运动6-7次，高强度</div>
+              <div class="activity-name">Yüksek aktivite</div>
+              <div class="activity-desc">haftalık egzersiz6-7zamanlar, yüksek yoğunluk</div>
             </label>
             <label class="activity-option" onclick="setActivity(1.9)">
               <input type="radio" name="activity" value="1.9" />
-              <div class="activity-name">专业运动员</div>
-              <div class="activity-desc">每天高强度训练或体力劳动</div>
+              <div class="activity-name">profesyonel atlet</div>
+              <div class="activity-desc">Her gün yüksek yoğunluklu eğitim veya fiziksel emek</div>
             </label>
           </div>
         </div>
 
-        <button class="btn" onclick="calculate()" aria-label="计算代谢率">计算代谢率</button>
+        <button class="btn" onclick="calculate()" aria-label="Metabolik hızı hesaplayın">
+          Metabolik hızı hesaplayın
+        </button>
 
         <div id="resultSection" style="display: none; margin-top: 20px">
           <div class="result-card">
-            <div class="result-label">基础代谢率 (BMR)</div>
+            <div class="result-label">bazal metabolizma hızı (BMR)</div>
             <div class="result-main" id="bmrValue">0</div>
-            <div class="result-unit">千卡/天</div>
+            <div class="result-unit">kilokalori/gün</div>
 
             <div class="result-grid">
               <div class="result-item">
                 <div class="result-item-value" id="tdeeValue">0</div>
-                <div class="result-item-label">每日总消耗 (TDEE)</div>
+                <div class="result-item-label">Toplam günlük tüketim (TDEE)</div>
               </div>
               <div class="result-item">
                 <div class="result-item-value" id="loseWeight">0</div>
-                <div class="result-item-label">减重摄入建议</div>
+                <div class="result-item-label">Kilo kaybı alım önerileri</div>
               </div>
             </div>
           </div>
 
           <div class="card" style="margin-top: 20px">
             <div class="bmi-display">
-              <div class="section-title" style="margin-bottom: 8px">📊 BMI 指数</div>
+              <div class="section-title" style="margin-bottom: 8px">📊 BMI dizin</div>
               <div class="bmi-bar">
                 <div class="bmi-indicator" id="bmiIndicator"></div>
               </div>
               <div class="bmi-labels">
-                <span>偏瘦</span>
-                <span>正常</span>
-                <span>超重</span>
-                <span>肥胖</span>
+                <span>İnce</span>
+                <span>normal</span>
+                <span>fazla kilolu</span>
+                <span>Obezite</span>
               </div>
               <div class="bmi-value">
                 <div class="bmi-number" id="bmiValue">0</div>
@@ -822,29 +828,29 @@
             </div>
 
             <div class="detail-section">
-              <div class="section-title">📋 详细数据</div>
+              <div class="section-title">📋 detaylı veriler</div>
               <div class="detail-grid">
                 <div class="detail-item">
-                  <span class="detail-label">理想体重</span>
+                  <span class="detail-label">ideal kilo</span>
                   <span class="detail-value" id="idealWeight">-</span>
                 </div>
                 <div class="detail-item">
-                  <span class="detail-label">体脂率(估)</span>
+                  <span class="detail-label">Vücut yağ yüzdesi(tahmin)</span>
                   <span class="detail-value" id="bodyFat">-</span>
                 </div>
                 <div class="detail-item">
-                  <span class="detail-label">增重摄入</span>
+                  <span class="detail-label">kilo alma alımı</span>
                   <span class="detail-value" id="gainWeight">-</span>
                 </div>
                 <div class="detail-item">
-                  <span class="detail-label">维持体重</span>
+                  <span class="detail-label">kiloyu korumak</span>
                   <span class="detail-value" id="maintainWeight">-</span>
                 </div>
               </div>
             </div>
 
             <div class="tips-section">
-              <div class="section-title">💡 健康建议</div>
+              <div class="section-title">💡 sağlık tavsiyesi</div>
               <div id="tipsList"></div>
             </div>
           </div>

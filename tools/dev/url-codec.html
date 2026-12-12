@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>URL 编解码 - WebUtils</title>
+    <title>URL kodlayıcı ve çözücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="URL 编码与解码，支持完整 URL 或组件" />
-    <meta name="keywords" content="url 编码 解码 encode decode uri" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="URL Kodlama ve kod çözme, tam destek URL veya bileşen" />
+    <meta name="keywords" content="url kodlama kod çözme encode decode uri" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/url-codec" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/url-codec" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="URL 编解码 - WebUtils" />
-    <meta property="og:description" content="URL 编码与解码，支持完整 URL 或组件" />
+    <meta property="og:title" content="URL Kodlayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="URL Kodlama ve kod çözme, tam destek URL veya bileşen"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/url-codec" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/url-codec" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="URL 编解码 - WebUtils" />
-    <meta name="twitter:description" content="URL 编码与解码，支持完整 URL 或组件" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="URL Kodlayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="URL Kodlama ve kod çözme, tam destek URL veya bileşen"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "URL 编解码",
-            "item": "https://tools.realtime-ai.chat/tools/dev/url-codec"
+            "name": "URL Kodlayıcı",
+            "item": "https://tools.veridostu.com/tools/dev/url-codec"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "URL 编解码 - WebUtils",
+        "name": "URL Kodlayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -934,27 +940,29 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">URL 编解码</h1>
+    <h1 class="tool-page-heading">URL kodlayıcı ve çözücü</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- URL Codec Card -->
           <div class="card">
-            <h2 class="card-title">URL 编解码</h2>
+            <h2 class="card-title">URL Kodlayıcı</h2>
 
             <div class="input-row" style="margin-bottom: var(--space-4)">
-              <button id="btnPaste">粘贴</button>
-              <button id="btnEncode" class="primary">编码</button>
-              <button id="btnDecode" class="primary">解码</button>
-              <button id="btnCopy">复制输出</button>
-              <button id="btnShare">分享链接</button>
-              <button id="btnClear">清空</button>
+              <button id="btnPaste">Yapıştır</button>
+              <button id="btnEncode" class="primary">kodlama</button>
+              <button id="btnDecode" class="primary">Kod Çöz</button>
+              <button id="btnCopy">Çıktıyı kopyala</button>
+              <button id="btnShare">bağlantıyı paylaş</button>
+              <button id="btnClear">Temizle</button>
             </div>
 
             <fieldset class="options">
-              <legend class="sr-only">编码模式</legend>
+              <legend class="sr-only">kodlama modu</legend>
               <label>
                 <input
                   type="radio"
@@ -964,32 +972,32 @@
                   autocomplete="off"
                   checked=""
                 />
-                组件编码 (encodeURIComponent)
+                Bileşen kodlaması (encodeURIComponent)
               </label>
               <label>
                 <input type="radio" id="modeUri" name="mode" value="uri" autocomplete="off" />
-                完整 URI (encodeURI)
+                tamamlandı URI (encodeURI)
               </label>
             </fieldset>
 
             <div class="panels">
               <div class="panel">
-                <label for="input">输入</label>
+                <label for="input">Girdi</label>
                 <textarea
                   id="input"
                   name="url-input"
-                  placeholder="输入 URL 或文本…"
+                  placeholder="Girdi URL veya metin…"
                   autocomplete="off"
                   spellcheck="false"
                 ></textarea>
               </div>
               <div class="panel">
-                <label for="output">输出</label>
+                <label for="output">Çıktı</label>
                 <textarea
                   id="output"
                   name="url-output"
                   readonly=""
-                  placeholder="结果将显示在这里…"
+                  placeholder="Sonuçlar burada görüntülenecek…"
                   autocomplete="off"
                   spellcheck="false"
                 ></textarea>
@@ -999,33 +1007,33 @@
             <div id="status" class="status" role="status" aria-live="polite"></div>
 
             <div class="url-parser">
-              <h3>URL 解析</h3>
-              <button id="btnParse">解析 URL</button>
+              <h3>URL ayrıştırmak</h3>
+              <button id="btnParse">ayrıştırmak URL</button>
               <table
                 id="parsedTable"
                 class="parsed-table"
                 style="display: none; margin-top: var(--space-4)"
               >
-                <caption class="sr-only">URL 解析结果</caption>
+                <caption class="sr-only">URL Sonuçları ayrıştır</caption>
                 <tbody>
                   <tr>
-                    <th scope="row">协议</th>
+                    <th scope="row">anlaşma</th>
                     <td id="urlProtocol"></td>
                   </tr>
                   <tr>
-                    <th scope="row">主机</th>
+                    <th scope="row">Sunucu</th>
                     <td id="urlHost"></td>
                   </tr>
                   <tr>
-                    <th scope="row">端口</th>
+                    <th scope="row">liman</th>
                     <td id="urlPort"></td>
                   </tr>
                   <tr>
-                    <th scope="row">路径</th>
+                    <th scope="row">yol</th>
                     <td id="urlPath"></td>
                   </tr>
                   <tr>
-                    <th scope="row">查询参数</th>
+                    <th scope="row">sorgu parametreleri</th>
                     <td id="urlSearch"></td>
                   </tr>
                   <tr>
@@ -1037,62 +1045,67 @@
             </div>
 
             <div class="info">
-              <strong>组件编码 vs 完整 URI：</strong>
+              <strong>Bileşen kodlaması vs tamamlandı URI:</strong>
               <br />
-              · encodeURIComponent: 编码所有特殊字符，适合编码查询参数值
+              · encodeURIComponent: Sorgu parametresi değerlerini kodlamaya uygun tüm özel
+              karakterleri kodlayın
               <br />
-              · encodeURI: 保留 URL 结构字符 (: / ? # 等)，适合编码完整 URL
+              · encodeURI: Rezerv URL Yapı karakteri (: / ? # Bekle), Tam kodlamaya uygun URL
             </div>
           </div>
 
           <footer>
             <a
-              href="https://github.com/chicogong/html-tools/blob/main/tools/dev/url-codec.html"
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools/blob/main/tools/dev/url-codec.html"
               target="_blank"
               rel="noreferrer"
             >
               View source
             </a>
-            · 纯前端工具 · 无服务器 ·
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            · Saf ön uç araçları · Sunucusuz ·
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </footer>
         </div>
         <section class="faq-section">
-          <h2>常见问题</h2>
+          <h2>SSS</h2>
           <details class="faq-item">
-            <summary>URL 编解码工具安全吗？数据会上传服务器吗？</summary>
+            <summary>URL Codec araçları güvenli midir? Veriler sunucuya yüklenecek mi??</summary>
             <p>
-              完全安全。所有 URL 编码和解码都在你的浏览器本地完成，输入的 URL
-              或文本不会上传到任何服务器，也不会被记录。
+              Tamamen güvenli. hepsi URL Kodlama ve kod çözme, tarayıcınızda yerel olarak yapılır,
+              girilir URL veya metin hiçbir sunucuya yüklenmeyecek ve günlüğe kaydedilmeyecek.
             </p>
           </details>
           <details class="faq-item">
-            <summary>encodeURIComponent 和 encodeURI 有什么区别？</summary>
+            <summary>encodeURIComponent ve encodeURI fark nedir?</summary>
             <p>
-              encodeURIComponent（组件编码）会编码几乎所有特殊字符（包括 : / ? # &amp;
-              等），适合编码查询参数的值；encodeURI（完整 URI 编码）会保留 URL 结构字符，适合对整个
-              URL 进行编码而不破坏其结构。
+              encodeURIComponent(bileşen kodlaması) hemen hemen tüm özel karakterleri kodlar (dahil
+              : / ? # &amp; vb.), bir sorgu parametresinin değerini kodlamak için
+              uygundur;encodeURI(tamamlandı URI kodlama) korunacak URL Yapının tamamına uygun
+              yapısal karakterler URL Yapısını bozmadan kodlayın.
             </p>
           </details>
           <details class="faq-item">
-            <summary>中文 URL 应该用哪种方式编码？</summary>
+            <summary>Çince URL Kodlamak için hangi yol kullanılmalıdır??</summary>
             <p>
-              中文字符应使用 encodeURIComponent 编码，会被转换为 %E4%B8%AD%E6%96%87
-              这样的百分号编码形式，可以安全地放在 URL 的任意位置。
+              Çince karakterler kullanılmalı encodeURIComponent kodlamaya dönüştürülecek
+              %E4%B8%AD%E6%96%87 Bu tür yüzde kodlu form güvenli bir şekilde yerleştirilebilir. URL
+              herhangi bir yerde.
             </p>
           </details>
           <details class="faq-item">
-            <summary>如何解析 URL 的各个组成部分？</summary>
+            <summary>Nasıl ayrıştırılır URL çeşitli bileşenleri?</summary>
             <p>
-              在输入框中粘贴完整 URL，点击「解析
-              URL」按钮，工具会自动拆解出协议、主机名、端口、路径、查询参数和 Hash
-              等各个部分，方便逐项检查。
+              Tamamen giriş kutusuna yapıştırın URL, Tıklayın「ayrıştırmak URL」düğmesine
+              bastığınızda, araç protokolü, ana bilgisayar adını, bağlantı noktasını, yolu, sorgu
+              parametrelerini ve Hash Her parçanın tek tek incelemeyi kolaylaştırmasını bekleyin..
             </p>
           </details>
           <details class="faq-item">
-            <summary>URL 编解码工具可以离线使用吗？</summary>
+            <summary>URL Codec aracı çevrimdışı olarak kullanılabilir mi??</summary>
             <p>
-              可以。本工具是单文件 HTML，把页面保存到本地后即使断网也能正常使用，无需安装或注册。
+              Evet. Bu araç tek bir dosyadır HTML, Sayfayı yerel olarak kaydettikten sonra İnternet
+              bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli
+              değildir..
             </p>
           </details>
         </section>
@@ -1107,20 +1120,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "URL 编解码",
-            "item": "https://tools.realtime-ai.chat/tools/dev/url-codec"
+            "name": "URL Kodlayıcı",
+            "item": "https://tools.veridostu.com/tools/dev/url-codec"
           }
         ]
       }
@@ -1132,42 +1145,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "URL 编解码工具安全吗？数据会上传服务器吗？",
+            "name": "URL Codec araçları güvenli midir? Veriler sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有 URL 编码和解码都在你的浏览器本地完成，输入的 URL 或文本不会上传到任何服务器，也不会被记录。"
+              "text": "Tamamen güvenli. hepsi URL Kodlama ve kod çözme, tarayıcınızda yerel olarak yapılır, girilir URL veya metin hiçbir sunucuya yüklenmeyecek ve günlüğe kaydedilmeyecek。"
             }
           },
           {
             "@type": "Question",
-            "name": "encodeURIComponent 和 encodeURI 有什么区别？",
+            "name": "encodeURIComponent ve encodeURI fark nedir？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "encodeURIComponent（组件编码）会编码几乎所有特殊字符（包括 : / ? # & 等），适合编码查询参数的值；encodeURI（完整 URI 编码）会保留 URL 结构字符，适合对整个 URL 进行编码而不破坏其结构。"
+              "text": "encodeURIComponent（bileşen kodlaması) hemen hemen tüm özel karakterleri kodlar (dahil : / ? # & vb.), bir sorgu parametresinin değerini kodlamak için uygundur；encodeURI（tamamlandı URI kodlama) korunacak URL Yapının tamamına uygun yapısal karakterler URL Yapısını bozmadan kodlayın。"
             }
           },
           {
             "@type": "Question",
-            "name": "中文 URL 应该用哪种方式编码？",
+            "name": "Çince URL Kodlamak için hangi yol kullanılmalıdır?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "中文字符应使用 encodeURIComponent 编码，会被转换为 %E4%B8%AD%E6%96%87 这样的百分号编码形式，可以安全地放在 URL 的任意位置。"
+              "text": "Çince karakterler kullanılmalı encodeURIComponent kodlamaya dönüştürülecek %E4%B8%AD%E6%96%87 Bu tür yüzde kodlu form güvenli bir şekilde yerleştirilebilir. URL herhangi bir yerde。"
             }
           },
           {
             "@type": "Question",
-            "name": "如何解析 URL 的各个组成部分？",
+            "name": "Nasıl ayrıştırılır URL çeşitli bileşenleri？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "在输入框中粘贴完整 URL，点击「解析 URL」按钮，工具会自动拆解出协议、主机名、端口、路径、查询参数和 Hash 等各个部分，方便逐项检查。"
+              "text": "Tamamen giriş kutusuna yapıştırın URL，Tıklayın「ayrıştırmak URL」düğmesine bastığınızda, araç protokolü, ana bilgisayar adını, bağlantı noktasını, yolu, sorgu parametrelerini ve Hash Her parçanın tek tek incelemeyi kolaylaştırmasını bekleyin.。"
             }
           },
           {
             "@type": "Question",
-            "name": "URL 编解码工具可以离线使用吗？",
+            "name": "URL Codec aracı çevrimdışı olarak kullanılabilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。本工具是单文件 HTML，把页面保存到本地后即使断网也能正常使用，无需安装或注册。"
+              "text": "Evet. Bu araç tek bir dosyadır HTML，Sayfayı yerel olarak kaydettikten sonra İnternet bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli değildir.。"
             }
           }
         ]

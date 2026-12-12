@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Toll Calculator - WebUtils</title>
+    <title>Ücret Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Toll Calculator，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Toll Calculator, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="toll calculator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/toll-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/toll-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Toll Calculator - WebUtils" />
+    <meta property="og:title" content="Toll Calculator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Toll Calculator，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Toll Calculator, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/toll-calculator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/toll-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Toll Calculator - WebUtils" />
+    <meta name="twitter:title" content="Toll Calculator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Toll Calculator，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Toll Calculator, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Toll Calculator",
-            "item": "https://tools.realtime-ai.chat/tools/travel/toll-calculator"
+            "item": "https://tools.veridostu.com/tools/travel/toll-calculator"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Toll Calculator - WebUtils",
+        "name": "Toll Calculator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -569,130 +569,138 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">过路费计算</span>
+            <span class="breadcrumb-current">Ücret hesaplaması</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">🛣️</span>
-              过路费计算
-            </h1>
-            <p>中国高速公路过路费估算工具</p>
+            <h1>Ücret Hesaplayıcı</h1>
+            <p>Çin Otoyolu Geçiş Ücreti Tahmin Aracı</p>
           </div>
         </header>
 
         <main class="main-content">
           <div class="tool-section">
-            <div class="section-title">行驶距离</div>
+            <div class="section-title">Sürüş mesafesi</div>
             <div class="input-group">
-              <label class="input-label">距离 (公里)</label>
-              <input type="number" id="distance" placeholder="请输入行驶距离" min="0" step="0.1" />
+              <label class="input-label">mesafe (kilometre)</label>
+              <input
+                type="number"
+                id="distance"
+                placeholder="Lütfen sürüş mesafesini girin"
+                min="0"
+                step="0.1"
+              />
             </div>
           </div>
 
           <div class="tool-section">
-            <div class="section-title">选择车型</div>
+            <div class="section-title">Araba modelini seçin</div>
             <div class="vehicle-grid" id="vehicleGrid">
               <div class="vehicle-card selected" data-type="car1">
                 <div class="icon">🚗</div>
-                <div class="name">小轿车</div>
-                <div class="rate">≤7座 | ¥0.40/km</div>
+                <div class="name">araba</div>
+                <div class="rate">≤7koltuk | ¥0.40/km</div>
               </div>
               <div class="vehicle-card" data-type="car2">
                 <div class="icon">🚐</div>
-                <div class="name">小客车</div>
-                <div class="rate">8-9座 | ¥0.45/km</div>
+                <div class="name">Binek otomobil</div>
+                <div class="rate">8-9koltuk | ¥0.45/km</div>
               </div>
               <div class="vehicle-card" data-type="minibus">
                 <div class="icon">🚌</div>
-                <div class="name">中型客车</div>
-                <div class="rate">10-19座 | ¥0.60/km</div>
+                <div class="name">orta boy otobüs</div>
+                <div class="rate">10-19koltuk | ¥0.60/km</div>
               </div>
               <div class="vehicle-card" data-type="bus">
                 <div class="icon">🚎</div>
-                <div class="name">大型客车</div>
-                <div class="rate">20-39座 | ¥0.80/km</div>
+                <div class="name">Büyük otobüs</div>
+                <div class="rate">20-39koltuk | ¥0.80/km</div>
               </div>
               <div class="vehicle-card" data-type="coach">
                 <div class="icon">🚍</div>
-                <div class="name">特大客车</div>
-                <div class="rate">≥40座 | ¥1.00/km</div>
+                <div class="name">Ekstra büyük otobüs</div>
+                <div class="rate">≥40koltuk | ¥1.00/km</div>
               </div>
               <div class="vehicle-card" data-type="truck1">
                 <div class="icon">🛻</div>
-                <div class="name">轻型货车</div>
-                <div class="rate">≤2吨 | ¥0.45/km</div>
+                <div class="name">hafif kamyon</div>
+                <div class="rate">≤2ton | ¥0.45/km</div>
               </div>
               <div class="vehicle-card" data-type="truck2">
                 <div class="icon">🚚</div>
-                <div class="name">中型货车</div>
-                <div class="rate">2-5吨 | ¥0.65/km</div>
+                <div class="name">Orta boy kamyon</div>
+                <div class="rate">2-5ton | ¥0.65/km</div>
               </div>
               <div class="vehicle-card" data-type="truck3">
                 <div class="icon">🚛</div>
-                <div class="name">大型货车</div>
-                <div class="rate">5-10吨 | ¥1.00/km</div>
+                <div class="name">Büyük kamyon</div>
+                <div class="rate">5-10ton | ¥1.00/km</div>
               </div>
               <div class="vehicle-card" data-type="truck4">
                 <div class="icon">🚜</div>
-                <div class="name">特大货车</div>
-                <div class="rate">10-20吨 | ¥1.30/km</div>
+                <div class="name">ekstra büyük kamyon</div>
+                <div class="rate">10-20ton | ¥1.30/km</div>
               </div>
               <div class="vehicle-card" data-type="truck5">
                 <div class="icon">🏗️</div>
-                <div class="name">重型货车</div>
-                <div class="rate">&gt;20吨 | ¥1.60/km</div>
+                <div class="name">Ağır yük taşıtı</div>
+                <div class="rate">&gt;20ton | ¥1.60/km</div>
               </div>
             </div>
           </div>
 
           <div class="tool-section">
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="calculate()">🧮 计算费用</button>
-              <button class="btn btn-secondary" onclick="clearAll()">🔄 清空</button>
+              <button class="btn btn-primary" onclick="calculate()">🧮 Ücretleri hesapla</button>
+              <button class="btn btn-secondary" onclick="clearAll()">🔄 Temizle</button>
             </div>
           </div>
 
           <div class="tool-section">
-            <div class="section-title">估算结果</div>
+            <div class="section-title">Sonuçları tahmin edin</div>
             <div class="result-box">
               <div class="result-amount" id="resultAmount">
                 <span class="currency">¥</span>
                 <span id="tollAmount">0.00</span>
               </div>
-              <div class="result-label">预估过路费</div>
+              <div class="result-label">Tahmini geçiş ücreti</div>
               <div class="result-details">
                 <div class="detail-item">
                   <div class="value" id="resultDistance">0 km</div>
-                  <div class="label">行驶距离</div>
+                  <div class="label">Sürüş mesafesi</div>
                 </div>
                 <div class="detail-item">
-                  <div class="value" id="resultVehicle">小轿车</div>
-                  <div class="label">车辆类型</div>
+                  <div class="value" id="resultVehicle">araba</div>
+                  <div class="label">araç tipi</div>
                 </div>
                 <div class="detail-item">
                   <div class="value" id="resultRate">¥0.40/km</div>
-                  <div class="label">费率</div>
+                  <div class="label">Oran</div>
                 </div>
               </div>
             </div>
           </div>
 
           <div class="note-box">
-            <div class="note-title">⚠️ 重要说明</div>
+            <div class="note-title">⚠️ Önemli not</div>
             <ul>
-              <li>本工具仅供参考估算，实际收费以高速公路收费站为准</li>
-              <li>不同省份、路段收费标准可能有所差异</li>
-              <li>节假日部分车型可能享受免费通行政策</li>
-              <li>ETC 用户通常可享受 95% 左右的折扣</li>
-              <li>货车计费方式可能因实际载重而有所不同</li>
+              <li>
+                Bu araç yalnızca referans amaçlıdır. Gerçek geçiş ücreti otoyol geçiş ücreti
+                istasyonuna tabidir.
+              </li>
+              <li>Ücret standartları farklı illerde ve yol kesimlerinde farklılık gösterebilir.</li>
+              <li>Bazı araç modelleri tatillerde ücretsiz geçiş politikasından yararlanabilir</li>
+              <li>ETC Kullanıcılar genellikle keyif alır 95% İndirimler</li>
+              <li>Kamyon ücretleri fiili yüke bağlı olarak değişebilir</li>
             </ul>
           </div>
         </main>
@@ -708,20 +716,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "过路费计算",
-            "item": "https://tools.realtime-ai.chat/tools/travel/toll-calculator"
+            "name": "Ücret hesaplaması",
+            "item": "https://tools.veridostu.com/tools/travel/toll-calculator"
           }
         ]
       }

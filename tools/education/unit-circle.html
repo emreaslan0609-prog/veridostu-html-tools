@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>三角函数单位圆 - WebUtils</title>
+    <title>Trigonometrik fonksiyonlar birim çemberi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="三角函数单位圆可视化" />
-    <meta name="keywords" content="三角函数 单位圆 sin cos tan" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Trigonometrik fonksiyon birimi daire görselleştirmesi" />
+    <meta name="keywords" content="Trigonometrik fonksiyonlar birim çemberi sin cos tan" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/education/unit-circle" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/education/unit-circle" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="三角函数单位圆 - WebUtils" />
-    <meta property="og:description" content="三角函数单位圆可视化" />
+    <meta
+      property="og:title"
+      content="Trigonometrik fonksiyonlar birim çemberi - Veridostu Araçlar"
+    />
+    <meta
+      property="og:description"
+      content="Trigonometrik fonksiyon birimi daire görselleştirmesi"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/education/unit-circle" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/education/unit-circle" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="三角函数单位圆 - WebUtils" />
-    <meta name="twitter:description" content="三角函数单位圆可视化" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="Trigonometrik fonksiyonlar birim çemberi - Veridostu Araçlar"
+    />
+    <meta
+      name="twitter:description"
+      content="Trigonometrik fonksiyon birimi daire görselleştirmesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "三角函数单位圆",
-            "item": "https://tools.realtime-ai.chat/tools/education/unit-circle"
+            "name": "Trigonometrik fonksiyonlar birim çemberi",
+            "item": "https://tools.veridostu.com/tools/education/unit-circle"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "三角函数单位圆 - WebUtils",
+        "name": "Trigonometrik fonksiyonlar birim çemberi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -549,13 +561,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📐 三角函数单位圆</h1>
-        <p class="subtitle">可视化理解正弦、余弦和正切</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Trigonometrik fonksiyonlar birim çemberi</h1>
+        <p class="subtitle">Sinüs, kosinüs ve tanjantı görsel olarak anlayın</p>
 
         <div class="main-grid">
           <div>
@@ -582,7 +596,7 @@
 
           <div>
             <div class="card">
-              <div class="card-title">角度</div>
+              <div class="card-title">açı</div>
               <div class="angle-input">
                 <input
                   type="range"
@@ -599,13 +613,13 @@
                   max="360"
                   value="45"
                   oninput="updateAngle(this.value)"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>°</span>
               </div>
 
-              <div class="card-title">常用角度</div>
+              <div class="card-title">Ortak açılar</div>
               <div class="special-angles">
                 <button class="angle-btn" onclick="setAngle(0)" aria-label="0°">0°</button>
                 <button class="angle-btn" onclick="setAngle(30)" aria-label="30°">30°</button>
@@ -623,11 +637,11 @@
             </div>
 
             <div class="card">
-              <div class="card-title">三角函数值</div>
+              <div class="card-title">Trigonometrik fonksiyon değerleri</div>
               <div class="value-row">
                 <span class="label">
                   <span class="color-dot" style="background: var(--accent-cyan)"></span>
-                  θ (弧度)
+                  θ (radyan)
                 </span>
                 <span class="value" id="radValue">0.7854</span>
               </div>
@@ -653,7 +667,7 @@
                 <span class="value" id="tanValue">1.0000</span>
               </div>
               <div class="value-row">
-                <span class="label">坐标 (x, y)</span>
+                <span class="label">koordinatlar (x, y)</span>
                 <span class="value" id="coordValue">(0.71, 0.71)</span>
               </div>
             </div>
@@ -661,12 +675,12 @@
         </div>
 
         <div class="card">
-          <div class="card-title">特殊角度值表</div>
+          <div class="card-title">Özel açı değeri tablosu</div>
           <div style="overflow-x: auto">
             <table class="formula-table">
               <thead>
                 <tr>
-                  <th>角度</th>
+                  <th>açı</th>
                   <th>0°</th>
                   <th>30°</th>
                   <th>45°</th>
@@ -678,7 +692,7 @@
               </thead>
               <tbody>
                 <tr>
-                  <td>弧度</td>
+                  <td>radyan</td>
                   <td>0</td>
                   <td>π/6</td>
                   <td>π/4</td>
@@ -722,13 +736,13 @@
           </div>
 
           <div class="note">
-            <strong>基本公式：</strong>
+            <strong>temel formül:</strong>
             <br />
             sin²θ + cos²θ = 1
             <br />
             tan θ = sin θ / cos θ
             <br />
-            弧度 = 角度 × π / 180
+            radyan = açı × π / 180
           </div>
         </div>
       </div>

@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Css Flexbox - WebUtils</title>
+    <title>Css Esnek Kutusu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Css Flexbox，在线使用，开发工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Css Flexbox, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="css flexbox" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-flexbox" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-flexbox" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Css Flexbox - WebUtils" />
+    <meta property="og:title" content="Css Flexbox - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Css Flexbox，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Css Flexbox, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-flexbox" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-flexbox" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Css Flexbox - WebUtils" />
+    <meta name="twitter:title" content="Css Flexbox - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Css Flexbox，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Css Flexbox, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Css Flexbox",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-flexbox"
+            "item": "https://tools.veridostu.com/tools/dev/css-flexbox"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Css Flexbox - WebUtils",
+        "name": "Css Flexbox - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -501,11 +504,13 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📦 Flexbox 可视化工具</h1>
+        <h1>Css Esnek Kutusu</h1>
         <div class="layout">
           <div class="preview-card">
             <div class="flex-container" id="flexContainer">
@@ -515,14 +520,18 @@
             </div>
             <div class="output" id="output"></div>
             <div>
-              <button class="btn" onclick="addItem()" aria-label="+ 添加项目">+ 添加项目</button>
-              <button class="btn" onclick="removeItem()" aria-label="- 移除项目">- 移除项目</button>
-              <button class="btn" onclick="copyCSS()" aria-label="📋 复制CSS">📋 复制CSS</button>
+              <button class="btn" onclick="addItem()" aria-label="+ Öğe ekle">+ Öğe ekle</button>
+              <button class="btn" onclick="removeItem()" aria-label="- Öğeyi kaldır">
+                - Öğeyi kaldır
+              </button>
+              <button class="btn" onclick="copyCSS()" aria-label="📋 KopyalaCSS">
+                📋 KopyalaCSS
+              </button>
             </div>
           </div>
           <div class="controls-card">
             <div class="control-group">
-              <h3>容器属性</h3>
+              <h3>Kapsayıcı özellikleri</h3>
               <div class="control-row">
                 <label>flex-direction</label>
                 <select id="flexDirection" onchange="update()">
@@ -584,14 +593,14 @@
               </div>
             </div>
             <div class="control-group">
-              <h3>子项属性 (选中项)</h3>
+              <h3>alt özellikler (Seçilen öğeler)</h3>
               <div class="item-controls">
                 <div class="control-row">
-                  <label>选择项目</label>
+                  <label>Öğeyi seçin</label>
                   <select id="selectedItem" onchange="selectItem()">
-                    <option value="0">项目 1</option>
-                    <option value="1">项目 2</option>
-                    <option value="2">项目 3</option>
+                    <option value="0">Proje 1</option>
+                    <option value="1">Proje 2</option>
+                    <option value="2">Proje 3</option>
                   </select>
                 </div>
                 <div class="control-row">
@@ -602,8 +611,8 @@
                     value="0"
                     min="0"
                     onchange="updateItem()"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
                 </div>
                 <div class="control-row">
@@ -614,8 +623,8 @@
                     value="1"
                     min="0"
                     onchange="updateItem()"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
                 </div>
                 <div class="control-row">
@@ -625,8 +634,8 @@
                     id="order"
                     value="0"
                     onchange="updateItem()"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
                 </div>
                 <div class="control-row">

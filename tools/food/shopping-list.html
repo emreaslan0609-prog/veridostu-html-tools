@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>购物清单生成器 - WebUtils</title>
+    <title>Alışveriş listesi oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成购物清单" />
-    <meta name="keywords" content="购物 清单 食材 超市" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Alışveriş listesi oluştur" />
+    <meta name="keywords" content="alışveriş listesi malzemeler süpermarket" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/food/shopping-list" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/food/shopping-list" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="购物清单生成器 - WebUtils" />
-    <meta property="og:description" content="生成购物清单" />
+    <meta property="og:title" content="Alışveriş listesi oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="Alışveriş listesi oluştur" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/food/shopping-list" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/food/shopping-list" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="购物清单生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成购物清单" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Alışveriş listesi oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Alışveriş listesi oluştur" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "餐饮食品",
-            "item": "https://tools.realtime-ai.chat/tools/food/"
+            "name": "Yemek",
+            "item": "https://tools.veridostu.com/tools/food/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "购物清单生成器",
-            "item": "https://tools.realtime-ai.chat/tools/food/shopping-list"
+            "name": "Alışveriş listesi oluşturucu",
+            "item": "https://tools.veridostu.com/tools/food/shopping-list"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "购物清单生成器 - WebUtils",
+        "name": "Alışveriş listesi oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -616,72 +616,74 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>购物清单</h1>
-        <p class="subtitle">轻松管理你的购物计划</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Alışveriş listesi oluşturucu</h1>
+        <p class="subtitle">Alışveriş planlarınızı kolayca yönetin</p>
 
         <div class="card">
           <div class="add-form">
             <input
               type="text"
               id="itemInput"
-              placeholder="添加物品..."
+              placeholder="Öğe ekle..."
               onkeypress="handleKeyPress(event)"
             />
-            <button onclick="addItem()">添加</button>
+            <button onclick="addItem()">Ekle</button>
           </div>
 
           <div class="quick-add">
-            <button class="quick-btn" onclick="quickAdd('牛奶', 'dairy')">牛奶</button>
-            <button class="quick-btn" onclick="quickAdd('鸡蛋', 'dairy')">鸡蛋</button>
-            <button class="quick-btn" onclick="quickAdd('面包', 'bakery')">面包</button>
-            <button class="quick-btn" onclick="quickAdd('苹果', 'produce')">苹果</button>
-            <button class="quick-btn" onclick="quickAdd('鸡胸肉', 'meat')">鸡胸肉</button>
-            <button class="quick-btn" onclick="quickAdd('米饭', 'pantry')">米饭</button>
-            <button class="quick-btn" onclick="quickAdd('酱油', 'pantry')">酱油</button>
-            <button class="quick-btn" onclick="quickAdd('洗洁精', 'household')">洗洁精</button>
+            <button class="quick-btn" onclick="quickAdd('牛奶', 'dairy')">süt</button>
+            <button class="quick-btn" onclick="quickAdd('鸡蛋', 'dairy')">yumurtalar</button>
+            <button class="quick-btn" onclick="quickAdd('面包', 'bakery')">ekmek</button>
+            <button class="quick-btn" onclick="quickAdd('苹果', 'produce')">elma</button>
+            <button class="quick-btn" onclick="quickAdd('鸡胸肉', 'meat')">tavuk göğsü</button>
+            <button class="quick-btn" onclick="quickAdd('米饭', 'pantry')">pirinç</button>
+            <button class="quick-btn" onclick="quickAdd('酱油', 'pantry')">soya sosu</button>
+            <button class="quick-btn" onclick="quickAdd('洗洁精', 'household')">
+              bulaşık sabunu
+            </button>
           </div>
         </div>
 
         <div class="summary-bar">
           <div class="progress">
-            <div class="progress-text" id="progressText">0 / 0 已完成</div>
+            <div class="progress-text" id="progressText">0 / 0 Tamamlandı</div>
             <div class="progress-bar">
               <div class="progress-fill" id="progressFill" style="width: 0%"></div>
             </div>
           </div>
           <div class="action-btns">
-            <button class="action-btn" onclick="copyList()">复制</button>
-            <button class="action-btn" onclick="clearChecked()">清除已购</button>
+            <button class="action-btn" onclick="copyList()">Kopyala</button>
+            <button class="action-btn" onclick="clearChecked()">Satın alınanları temizle</button>
           </div>
         </div>
 
         <div class="card" style="margin-top: 20px">
           <div class="category-filter">
             <button class="filter-btn active" data-cat="all" onclick="filterCategory('all')">
-              全部
+              Tümü
             </button>
             <button class="filter-btn" data-cat="produce" onclick="filterCategory('produce')">
-              蔬果
+              meyve ve sebzeler
             </button>
-            <button class="filter-btn" data-cat="meat" onclick="filterCategory('meat')">
-              肉类
-            </button>
+            <button class="filter-btn" data-cat="meat" onclick="filterCategory('meat')">et</button>
             <button class="filter-btn" data-cat="dairy" onclick="filterCategory('dairy')">
-              乳制品
+              süt ürünleri
             </button>
             <button class="filter-btn" data-cat="bakery" onclick="filterCategory('bakery')">
-              烘焙
+              pişirme
             </button>
             <button class="filter-btn" data-cat="pantry" onclick="filterCategory('pantry')">
-              杂货
+              bakkaliye
             </button>
             <button class="filter-btn" data-cat="household" onclick="filterCategory('household')">
-              日用品
+              Günlük ihtiyaçlar
             </button>
           </div>
 

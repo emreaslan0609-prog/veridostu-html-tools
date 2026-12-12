@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON 路径编辑器 - WebUtils</title>
+    <title>JSON yol düzenleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="通过路径查询、编辑和导航 JSON 数据" />
-    <meta name="keywords" content="json path 路径 编辑 查询 导航" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Rotaya göre sorgulama, düzenleme ve gezinme JSON veri" />
+    <meta name="keywords" content="json path Yol Düzenleme Sorgu Gezintisi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-path-editor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-path-editor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON 路径编辑器 - WebUtils" />
-    <meta property="og:description" content="通过路径查询、编辑和导航 JSON 数据" />
+    <meta property="og:title" content="JSON yol düzenleyici - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Rotaya göre sorgulama, düzenleme ve gezinme JSON veri"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-path-editor" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-path-editor" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON 路径编辑器 - WebUtils" />
-    <meta name="twitter:description" content="通过路径查询、编辑和导航 JSON 数据" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JSON yol düzenleyici - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Rotaya göre sorgulama, düzenleme ve gezinme JSON veri"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON 路径编辑器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-path-editor"
+            "name": "JSON yol düzenleyici",
+            "item": "https://tools.veridostu.com/tools/dev/json-path-editor"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON 路径编辑器 - WebUtils",
+        "name": "JSON yol düzenleyici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -792,24 +798,26 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>📍 JSON 路径编辑器</h1>
-          <p>通过路径查询、编辑和导航 JSON 数据</p>
-          <button class="theme-toggle" onclick="toggleTheme()">🌓 切换主题</button>
+          <h1>JSON yol düzenleyici</h1>
+          <p>Rotaya göre sorgulama, düzenleme ve gezinme JSON veri</p>
+          <button class="theme-toggle" onclick="toggleTheme()">🌓 temayı değiştir</button>
         </div>
 
         <div class="main-grid">
           <div class="panel">
-            <div class="panel-title">📝 JSON 数据</div>
+            <div class="panel-title">📝 JSON veri</div>
             <div class="editor-container">
               <textarea
                 class="json-editor"
                 id="jsonEditor"
-                placeholder="在此输入或粘贴 JSON 数据..."
+                placeholder="Buraya yazın veya yapıştırın JSON veri..."
               >
 {
   "user": {
@@ -836,50 +844,52 @@
 }</textarea>
             </div>
             <div class="buttons-row">
-              <button class="btn btn-primary" onclick="parseJson()">🔄 解析 JSON</button>
-              <button class="btn btn-secondary" onclick="formatJson()">✨ 格式化</button>
-              <button class="btn btn-secondary" onclick="copyJson()">📋 复制</button>
-              <button class="btn btn-secondary" onclick="loadSample()">📥 示例数据</button>
+              <button class="btn btn-primary" onclick="parseJson()">🔄 ayrıştırmak JSON</button>
+              <button class="btn btn-secondary" onclick="formatJson()">✨ Biçim</button>
+              <button class="btn btn-secondary" onclick="copyJson()">📋 Kopyala</button>
+              <button class="btn btn-secondary" onclick="loadSample()">📥 Örnek veriler</button>
             </div>
             <div id="parseMessage"></div>
           </div>
 
           <div class="panel">
-            <div class="panel-title">🔍 路径查询</div>
+            <div class="panel-title">🔍 Yol sorgusu</div>
 
             <div class="path-input-container">
               <input
                 type="text"
                 class="path-input"
                 id="pathInput"
-                placeholder="输入路径，如: user.name 或 orders[0].product"
+                placeholder="Yolu girin, örneğin: user.name veya orders[0].product"
               />
-              <button class="btn btn-primary" onclick="queryPath()">查询</button>
+              <button class="btn btn-primary" onclick="queryPath()">Sorgu</button>
             </div>
 
             <div class="path-breadcrumb" id="pathBreadcrumb">
-              <span style="opacity: 0.5">点击树节点或输入路径导航</span>
+              <span style="opacity: 0.5">
+                Bir ağaç düğümüne tıklayın veya gezinmek için bir yol girin
+              </span>
             </div>
 
             <div class="sample-paths" id="samplePaths"></div>
 
             <div class="result-container">
-              <div class="result-label">📤 查询结果</div>
+              <div class="result-label">📤 Sorgu sonuçları</div>
               <div class="result-box" id="resultBox">-</div>
             </div>
 
             <div class="buttons-row">
-              <button class="btn btn-secondary" onclick="editValue()">✏️ 编辑值</button>
-              <button class="btn btn-secondary" onclick="deleteValue()">🗑️ 删除</button>
-              <button class="btn btn-secondary" onclick="copyResult()">📋 复制结果</button>
+              <button class="btn btn-secondary" onclick="editValue()">✏️ Değeri düzenle</button>
+              <button class="btn btn-secondary" onclick="deleteValue()">🗑️ Sil</button>
+              <button class="btn btn-secondary" onclick="copyResult()">📋 Sonuçları kopyala</button>
             </div>
           </div>
         </div>
 
         <div class="panel" style="margin-top: 20px">
-          <div class="panel-title">🌳 JSON 树形结构</div>
+          <div class="panel-title">🌳 JSON ağaç yapısı</div>
           <div class="tree-container" id="treeContainer">
-            <p style="opacity: 0.5">解析 JSON 后显示树形结构</p>
+            <p style="opacity: 0.5">ayrıştırmak JSON ağaç yapısını göster</p>
           </div>
         </div>
       </div>

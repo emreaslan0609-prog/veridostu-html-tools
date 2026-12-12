@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Invoice Maker - WebUtils</title>
+    <title>Fatura Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Invoice Maker，在线使用，办公效率，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Invoice Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="invoice maker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/invoice-maker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/invoice-maker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Invoice Maker - WebUtils" />
+    <meta property="og:title" content="Invoice Maker - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Invoice Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Invoice Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/invoice-maker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/invoice-maker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Invoice Maker - WebUtils" />
+    <meta name="twitter:title" content="Invoice Maker - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Invoice Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Invoice Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Invoice Maker",
-            "item": "https://tools.realtime-ai.chat/tools/office/invoice-maker"
+            "item": "https://tools.veridostu.com/tools/office/invoice-maker"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Invoice Maker - WebUtils",
+        "name": "Invoice Maker - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -682,29 +685,31 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">发票生成器</span>
+            <span class="breadcrumb-current">Fatura oluşturucu</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">🧾</span>
-              发票生成器
-            </h1>
-            <p>创建专业发票，支持明细项目、税率计算、打印导出</p>
+            <h1>Fatura Oluşturucu</h1>
+            <p>
+              Ayrıntılı öğeleri destekleyen, vergi oranı hesaplamayı, yazdırmayı ve dışa aktarmayı
+              destekleyen profesyonel faturalar oluşturun
+            </p>
           </div>
         </header>
 
         <main class="main-content">
           <!-- Print Header (only visible when printing) -->
           <div class="invoice-header-print">
-            <div class="print-title">发 票</div>
+            <div class="print-title">fatura</div>
             <div class="print-info">
               <div id="printInvoiceNo"></div>
               <div id="printInvoiceDate"></div>
@@ -713,22 +718,22 @@
 
           <!-- Company Info -->
           <div class="tool-section">
-            <div class="section-title">公司信息</div>
+            <div class="section-title">Şirket bilgileri</div>
             <div class="form-grid">
               <div class="input-group">
-                <label class="input-label">公司名称</label>
-                <input type="text" id="companyName" placeholder="您的公司名称" />
+                <label class="input-label">Şirket adı</label>
+                <input type="text" id="companyName" placeholder="şirketinizin adı" />
               </div>
               <div class="input-group">
-                <label class="input-label">公司地址</label>
-                <input type="text" id="companyAddress" placeholder="公司地址" />
+                <label class="input-label">Şirket adresi</label>
+                <input type="text" id="companyAddress" placeholder="Şirket adresi" />
               </div>
               <div class="input-group">
-                <label class="input-label">联系电话</label>
-                <input type="tel" id="companyPhone" placeholder="联系电话" />
+                <label class="input-label">İletişim numarası</label>
+                <input type="tel" id="companyPhone" placeholder="İletişim numarası" />
               </div>
               <div class="input-group">
-                <label class="input-label">电子邮箱</label>
+                <label class="input-label">E-posta</label>
                 <input type="email" id="companyEmail" placeholder="company@example.com" />
               </div>
             </div>
@@ -736,33 +741,33 @@
 
           <!-- Client Info -->
           <div class="tool-section">
-            <div class="section-title">客户信息</div>
+            <div class="section-title">Müşteri bilgileri</div>
             <div class="form-grid">
               <div class="input-group">
-                <label class="input-label">客户名称</label>
-                <input type="text" id="clientName" placeholder="客户/公司名称" />
+                <label class="input-label">Müşteri adı</label>
+                <input type="text" id="clientName" placeholder="Müşteri/Şirket adı" />
               </div>
               <div class="input-group">
-                <label class="input-label">客户地址</label>
-                <input type="text" id="clientAddress" placeholder="客户地址" />
+                <label class="input-label">Müşteri adresi</label>
+                <input type="text" id="clientAddress" placeholder="Müşteri adresi" />
               </div>
             </div>
           </div>
 
           <!-- Invoice Details -->
           <div class="tool-section">
-            <div class="section-title">发票信息</div>
+            <div class="section-title">Fatura bilgileri</div>
             <div class="form-grid">
               <div class="input-group">
-                <label class="input-label">发票编号</label>
+                <label class="input-label">Fatura numarası</label>
                 <input type="text" id="invoiceNo" readonly="" />
               </div>
               <div class="input-group">
-                <label class="input-label">开票日期</label>
+                <label class="input-label">Fatura tarihi</label>
                 <input type="date" id="invoiceDate" />
               </div>
               <div class="input-group">
-                <label class="input-label">付款截止日期</label>
+                <label class="input-label">Ödeme son tarihi</label>
                 <input type="date" id="dueDate" />
               </div>
             </div>
@@ -770,15 +775,15 @@
 
           <!-- Line Items -->
           <div class="tool-section">
-            <div class="section-title">明细项目</div>
+            <div class="section-title">Ayrıntılı öğeler</div>
             <div class="line-items-container">
               <table class="line-items-table">
                 <thead>
                   <tr>
-                    <th class="desc-col">描述</th>
-                    <th class="num-col">数量</th>
-                    <th class="num-col">单价</th>
-                    <th class="amount-col">金额</th>
+                    <th class="desc-col">Açıklama</th>
+                    <th class="num-col">miktar</th>
+                    <th class="num-col">birim fiyat</th>
+                    <th class="amount-col">Tutar</th>
                     <th class="action-col no-print"></th>
                   </tr>
                 </thead>
@@ -788,18 +793,18 @@
               </table>
             </div>
             <div class="btn-row no-print">
-              <button class="btn btn-secondary btn-sm" onclick="addLineItem()">+ 添加项目</button>
+              <button class="btn btn-secondary btn-sm" onclick="addLineItem()">+ Öğe ekle</button>
             </div>
 
             <!-- Summary -->
             <div class="summary-section">
               <div class="summary-box">
                 <div class="summary-row">
-                  <span class="label">小计</span>
+                  <span class="label">Ara toplam</span>
                   <span class="value" id="subtotal">¥0.00</span>
                 </div>
                 <div class="summary-row">
-                  <span class="label">税率</span>
+                  <span class="label">vergi oranı</span>
                   <span class="tax-input no-print">
                     <input
                       type="number"
@@ -815,11 +820,11 @@
                   <span class="value print-only" id="taxRateDisplay" style="display: none"></span>
                 </div>
                 <div class="summary-row">
-                  <span class="label">税额</span>
+                  <span class="label">Vergi miktarı</span>
                   <span class="value" id="taxAmount">¥0.00</span>
                 </div>
                 <div class="summary-row total">
-                  <span class="label">总计</span>
+                  <span class="label">toplam</span>
                   <span class="value" id="total">¥0.00</span>
                 </div>
               </div>
@@ -828,17 +833,17 @@
 
           <!-- Notes -->
           <div class="tool-section">
-            <div class="section-title">备注/条款</div>
+            <div class="section-title">Açıklamalar/Şartlar</div>
             <div class="input-group">
-              <textarea id="notes" placeholder="付款条款、备注说明等..."></textarea>
+              <textarea id="notes" placeholder="Ödeme koşulları, açıklamalar vb...."></textarea>
             </div>
           </div>
 
           <!-- Actions -->
           <div class="tool-section no-print">
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="printInvoice()">🖨️ 打印发票</button>
-              <button class="btn btn-secondary" onclick="clearAll()">🔄 清空重置</button>
+              <button class="btn btn-primary" onclick="printInvoice()">🖨️ Faturayı yazdır</button>
+              <button class="btn btn-secondary" onclick="clearAll()">🔄 Sıfırlamayı temizle</button>
             </div>
           </div>
         </main>
@@ -853,20 +858,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "发票生成器",
-            "item": "https://tools.realtime-ai.chat/tools/office/invoice-maker"
+            "name": "Fatura oluşturucu",
+            "item": "https://tools.veridostu.com/tools/office/invoice-maker"
           }
         ]
       }

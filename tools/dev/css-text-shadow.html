@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS Text Shadow 生成器 - WebUtils</title>
+    <title>CSS metin gölgesi oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CSS Text Shadow 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Text Shadow Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="css text shadow 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="css text shadow Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-text-shadow" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-text-shadow" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS Text Shadow 生成器 - WebUtils" />
+    <meta property="og:title" content="CSS Text Shadow Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="CSS Text Shadow 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Text Shadow Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-text-shadow" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-text-shadow" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS Text Shadow 生成器 - WebUtils" />
+    <meta name="twitter:title" content="CSS Text Shadow Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="CSS Text Shadow 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Text Shadow Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS Text Shadow 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-text-shadow"
+            "name": "CSS Text Shadow Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/css-text-shadow"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS Text Shadow 生成器 - WebUtils",
+        "name": "CSS Text Shadow Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -596,13 +596,20 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>CSS Text Shadow 生成器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+          <h1>CSS metin gölgesi oluşturucu</h1>
+          <button
+            class="theme-toggle"
+            onclick="toggleTheme()"
+            title="temayı değiştir"
+            aria-label="🌓"
+          >
             🌓
           </button>
         </div>
@@ -610,40 +617,40 @@
         <div class="main-grid">
           <div class="controls-panel">
             <div class="presets-section">
-              <label>快速预设</label>
+              <label>Hızlı ön ayar</label>
               <div class="presets-grid">
-                <button class="preset-btn" onclick="applyPreset('simple')" aria-label="简单阴影">
-                  简单阴影
+                <button class="preset-btn" onclick="applyPreset('simple')" aria-label="basit gölge">
+                  basit gölge
                 </button>
-                <button class="preset-btn" onclick="applyPreset('neon')" aria-label="霓虹灯">
-                  霓虹灯
+                <button class="preset-btn" onclick="applyPreset('neon')" aria-label="neon ışıkları">
+                  neon ışıkları
                 </button>
-                <button class="preset-btn" onclick="applyPreset('retro')" aria-label="复古3D">
-                  复古3D
+                <button class="preset-btn" onclick="applyPreset('retro')" aria-label="retro3D">
+                  retro3D
                 </button>
-                <button class="preset-btn" onclick="applyPreset('outline')" aria-label="描边">
-                  描边
+                <button class="preset-btn" onclick="applyPreset('outline')" aria-label="İnme">
+                  İnme
                 </button>
-                <button class="preset-btn" onclick="applyPreset('fire')" aria-label="火焰">
-                  火焰
+                <button class="preset-btn" onclick="applyPreset('fire')" aria-label="alev">
+                  alev
                 </button>
-                <button class="preset-btn" onclick="applyPreset('emboss')" aria-label="浮雕">
-                  浮雕
+                <button class="preset-btn" onclick="applyPreset('emboss')" aria-label="rahatlama">
+                  rahatlama
                 </button>
-                <button class="preset-btn" onclick="applyPreset('glow')" aria-label="发光">
-                  发光
+                <button class="preset-btn" onclick="applyPreset('glow')" aria-label="parıltı">
+                  parıltı
                 </button>
-                <button class="preset-btn" onclick="applyPreset('long')" aria-label="长阴影">
-                  长阴影
+                <button class="preset-btn" onclick="applyPreset('long')" aria-label="uzun gölge">
+                  uzun gölge
                 </button>
               </div>
             </div>
 
             <div class="shadow-layers">
               <div class="layer-header">
-                <h3>阴影图层</h3>
-                <button class="add-layer-btn" onclick="addLayer()" aria-label="+ 添加图层">
-                  + 添加图层
+                <h3>gölge katmanı</h3>
+                <button class="add-layer-btn" onclick="addLayer()" aria-label="+ Katman ekle">
+                  + Katman ekle
                 </button>
               </div>
               <div id="layersContainer"></div>
@@ -652,7 +659,7 @@
 
           <div class="preview-area">
             <div class="preview-container">
-              <h3>预览</h3>
+              <h3>Önizleme</h3>
               <div class="preview-stage" id="previewStage">
                 <div class="preview-text" id="previewText">Text</div>
               </div>
@@ -660,18 +667,18 @@
               <div class="text-settings">
                 <div class="text-settings-grid">
                   <div class="control-group">
-                    <label for="input-----">预览文字</label>
+                    <label for="input-----">Metni önizle</label>
                     <input
                       type="text"
                       id="previewContent"
                       value="Text"
                       oninput="updatePreviewText()"
-                      aria-label="文本输入框"
-                      placeholder="请输入文本输入框"
+                      aria-label="Metin giriş kutusu"
+                      placeholder="Lütfen metin giriş kutusuna girin"
                     />
                   </div>
                   <div class="control-group">
-                    <label for="input-----">字体大小</label>
+                    <label for="input-----">yazı tipi boyutu</label>
                     <input
                       type="range"
                       id="fontSize"
@@ -682,18 +689,18 @@
                     />
                   </div>
                   <div class="control-group">
-                    <label for="input-----">文字颜色</label>
+                    <label for="input-----">metin rengi</label>
                     <input
                       type="color"
                       id="textColor"
                       value="#333333"
                       oninput="updatePreviewText()"
-                      aria-label="颜色选择器"
+                      aria-label="renk seçici"
                     />
                   </div>
                 </div>
                 <div>
-                  <label>背景颜色</label>
+                  <label>arka plan rengi</label>
                   <div class="bg-options">
                     <div
                       class="bg-option active"
@@ -731,9 +738,11 @@
             </div>
 
             <div class="code-output">
-              <h3>CSS 代码</h3>
+              <h3>CSS kod</h3>
               <div class="code-block" id="codeOutput"></div>
-              <button class="copy-btn" onclick="copyCode()" aria-label="复制代码">复制代码</button>
+              <button class="copy-btn" onclick="copyCode()" aria-label="Kodu kopyala">
+                Kodu kopyala
+              </button>
             </div>
           </div>
         </div>

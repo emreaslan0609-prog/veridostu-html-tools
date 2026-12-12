@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>概率计算器 - WebUtils</title>
+    <title>olasılık hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="概率计算器，快速计算结果，计算器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="概率计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Olasılık hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="olasılık hesaplayıcısı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/probability" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/probability" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="概率计算器 - WebUtils" />
+    <meta property="og:title" content="olasılık hesaplayıcısı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="概率计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Olasılık hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/calculator/probability" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/calculator/probability" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="概率计算器 - WebUtils" />
+    <meta name="twitter:title" content="olasılık hesaplayıcısı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="概率计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Olasılık hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "概率计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/probability"
+            "name": "olasılık hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/calculator/probability"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "概率计算器 - WebUtils",
+        "name": "olasılık hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -464,201 +467,203 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <div class="header">
-          <h1>概率计算器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>olasılık hesaplayıcısı</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </div>
 
         <article>
           <div class="tabs">
-            <button class="tab active" onclick="switchTab('basic')">基本概率</button>
-            <button class="tab" onclick="switchTab('combined')">组合概率</button>
-            <button class="tab" onclick="switchTab('conditional')">条件概率</button>
-            <button class="tab" onclick="switchTab('binomial')">二项分布</button>
-            <button class="tab" onclick="switchTab('dice')">骰子概率</button>
+            <button class="tab active" onclick="switchTab('basic')">temel olasılık</button>
+            <button class="tab" onclick="switchTab('combined')">Kombinasyon olasılığı</button>
+            <button class="tab" onclick="switchTab('conditional')">koşullu olasılık</button>
+            <button class="tab" onclick="switchTab('binomial')">binom dağılımı</button>
+            <button class="tab" onclick="switchTab('dice')">Zar olasılığı</button>
           </div>
 
           <!-- Basic Probability Tab -->
           <div id="basic-tab" class="tab-content active">
             <div class="formula-box">
-              <div class="formula-title">基本概率公式</div>
-              <div>P(A) = 有利结果数 / 总可能结果数</div>
+              <div class="formula-title">temel olasılık formülü</div>
+              <div>P(A) = olumlu sonuçların sayısı / Toplam olası sonuçlar</div>
             </div>
 
             <div class="grid-inputs">
               <label>
-                有利结果数
+                olumlu sonuçların sayısı
                 <input type="number" id="favorable" value="1" min="0" />
               </label>
               <label>
-                总可能结果数
+                Toplam olası sonuçlar
                 <input type="number" id="total" value="6" min="1" />
               </label>
             </div>
 
             <div class="btn-group">
-              <button onclick="calculateBasic()">计算概率</button>
-              <button class="secondary" onclick="clearBasic()">清空</button>
+              <button onclick="calculateBasic()">Olasılığı hesapla</button>
+              <button class="secondary" onclick="clearBasic()">Temizle</button>
             </div>
           </div>
 
           <!-- Combined Probability Tab -->
           <div id="combined-tab" class="tab-content">
             <div class="formula-box">
-              <div class="formula-title">组合概率公式</div>
-              <div>P(A 且 B) = P(A) × P(B) [独立事件]</div>
-              <div>P(A 或 B) = P(A) + P(B) - P(A 且 B)</div>
+              <div class="formula-title">Kombinasyon olasılık formülü</div>
+              <div>P(A Ve B) = P(A) × P(B) [bağımsız olay]</div>
+              <div>P(A veya B) = P(A) + P(B) - P(A Ve B)</div>
             </div>
 
             <div class="grid-inputs">
               <label>
-                P(A) 概率
+                P(A) Olasılık
                 <input type="number" id="probA" value="0.5" min="0" max="1" step="0.01" />
               </label>
               <label>
-                P(B) 概率
+                P(B) Olasılık
                 <input type="number" id="probB" value="0.3" min="0" max="1" step="0.01" />
               </label>
               <label>
-                运算类型
+                Operasyon türü
                 <select id="combineType">
-                  <option value="and">A 且 B (同时发生)</option>
-                  <option value="or">A 或 B (至少一个发生)</option>
-                  <option value="not">非 A (A 不发生)</option>
-                  <option value="xor">仅一个发生</option>
+                  <option value="and">A Ve B (aynı anda gerçekleşmesi)</option>
+                  <option value="or">A veya B (en az bir tanesi meydana gelir)</option>
+                  <option value="not">Hayır A (A olmaz)</option>
+                  <option value="xor">yalnızca bir tanesi meydana gelir</option>
                 </select>
               </label>
             </div>
 
             <label>
               <input type="checkbox" id="independent" checked="" />
-              事件独立
+              olay bağımsızlığı
             </label>
 
             <div class="btn-group">
-              <button onclick="calculateCombined()">计算概率</button>
-              <button class="secondary" onclick="clearCombined()">清空</button>
+              <button onclick="calculateCombined()">Olasılığı hesapla</button>
+              <button class="secondary" onclick="clearCombined()">Temizle</button>
             </div>
           </div>
 
           <!-- Conditional Probability Tab -->
           <div id="conditional-tab" class="tab-content">
             <div class="formula-box">
-              <div class="formula-title">条件概率 (贝叶斯公式)</div>
+              <div class="formula-title">koşullu olasılık (Bayes formülü)</div>
               <div>P(A|B) = P(B|A) × P(A) / P(B)</div>
             </div>
 
             <div class="grid-inputs">
               <label>
-                P(A) 先验概率
+                P(A) önceki olasılık
                 <input type="number" id="priorA" value="0.01" min="0" max="1" step="0.001" />
               </label>
               <label>
-                P(B|A) 在A发生时B的概率
+                P(B|A) içindeAne zaman olurBolasılığı
                 <input type="number" id="probBgivenA" value="0.9" min="0" max="1" step="0.01" />
               </label>
               <label>
-                P(B|非A) 在A不发生时B的概率
+                P(B|HayırA) içindeABu gerçekleşmediğindeBolasılığı
                 <input type="number" id="probBgivenNotA" value="0.05" min="0" max="1" step="0.01" />
               </label>
             </div>
 
             <div class="btn-group">
-              <button onclick="calculateConditional()">计算后验概率</button>
-              <button class="secondary" onclick="clearConditional()">清空</button>
+              <button onclick="calculateConditional()">Son olasılığı hesaplayın</button>
+              <button class="secondary" onclick="clearConditional()">Temizle</button>
             </div>
           </div>
 
           <!-- Binomial Distribution Tab -->
           <div id="binomial-tab" class="tab-content">
             <div class="formula-box">
-              <div class="formula-title">二项分布公式</div>
+              <div class="formula-title">binom dağılım formülü</div>
               <div>P(X=k) = C(n,k) × p^k × (1-p)^(n-k)</div>
             </div>
 
             <div class="grid-inputs">
               <label>
-                试验次数 (n)
+                deneme sayısı (n)
                 <input type="number" id="trials" value="10" min="1" max="1000" />
               </label>
               <label>
-                成功概率 (p)
+                Başarı olasılığı (p)
                 <input type="number" id="successProb" value="0.5" min="0" max="1" step="0.01" />
               </label>
               <label>
-                成功次数 (k)
+                Başarı sayısı (k)
                 <input type="number" id="successes" value="5" min="0" />
               </label>
               <label>
-                计算类型
+                Hesaplama türü
                 <select id="binomialType">
-                  <option value="exact">恰好 k 次</option>
-                  <option value="atLeast">至少 k 次</option>
-                  <option value="atMost">至多 k 次</option>
-                  <option value="between">介于 k1 和 k2 之间</option>
+                  <option value="exact">Aynen doğru k kez</option>
+                  <option value="atLeast">en azından k kez</option>
+                  <option value="atMost">en fazla k kez</option>
+                  <option value="between">arasında k1 ve k2 arasında</option>
                 </select>
               </label>
             </div>
 
             <div id="k2Container" style="display: none">
               <label>
-                成功次数上限 (k2)
+                Maksimum başarı sayısı (k2)
                 <input type="number" id="successes2" value="7" min="0" />
               </label>
             </div>
 
             <div class="btn-group">
-              <button onclick="calculateBinomial()">计算概率</button>
-              <button class="secondary" onclick="clearBinomial()">清空</button>
+              <button onclick="calculateBinomial()">Olasılığı hesapla</button>
+              <button class="secondary" onclick="clearBinomial()">Temizle</button>
             </div>
           </div>
 
           <!-- Dice Probability Tab -->
           <div id="dice-tab" class="tab-content">
             <div class="formula-box">
-              <div class="formula-title">骰子概率计算</div>
-              <div>选择目标点数计算投掷概率</div>
+              <div class="formula-title">Zar olasılık hesaplaması</div>
+              <div>Fırlatma olasılığını hesaplamak için hedef noktaları seçin</div>
             </div>
 
             <div class="grid-inputs">
               <label>
-                骰子数量
+                Zar sayısı
                 <input type="number" id="diceCount" value="2" min="1" max="10" />
               </label>
               <label>
-                骰子面数
+                Zar tarafı sayısı
                 <input type="number" id="diceFaces" value="6" min="2" max="20" />
               </label>
             </div>
 
-            <label>选择目标点数 (点击切换)</label>
+            <label>Hedef noktaları seçin (Geçiş yapmak için tıklayın)</label>
             <div class="dice-grid" id="diceGrid"></div>
 
             <div class="grid-inputs">
               <label>
-                计算类型
+                Hesaplama türü
                 <select id="diceType">
-                  <option value="exact">恰好等于选中总和</option>
-                  <option value="atLeast">大于等于选中最小值</option>
-                  <option value="atMost">小于等于选中最大值</option>
-                  <option value="any">投出任意选中点数</option>
+                  <option value="exact">Seçilen toplama tam olarak eşit</option>
+                  <option value="atLeast">Seçilen minimum değerden büyük veya ona eşit</option>
+                  <option value="atMost">Seçilen maksimum değerden küçük veya ona eşit</option>
+                  <option value="any">Seçilen noktaları yuvarla</option>
                 </select>
               </label>
             </div>
 
             <div class="btn-group">
-              <button onclick="calculateDice()">计算概率</button>
-              <button class="secondary" onclick="clearDice()">清空</button>
+              <button onclick="calculateDice()">Olasılığı hesapla</button>
+              <button class="secondary" onclick="clearDice()">Temizle</button>
             </div>
           </div>
 
           <div class="result-box">
             <h2 id="result">--</h2>
-            <p id="resultDetail">输入数值并点击计算</p>
+            <p id="resultDetail">Değeri girin ve Hesapla'ya tıklayın</p>
           </div>
         </article>
       </main>

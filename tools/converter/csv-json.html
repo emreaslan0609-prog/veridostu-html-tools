@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSV ⇄ JSON 转换 - WebUtils</title>
+    <title>CSV ⇄ JSON Dönüştür | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="CSV 和 JSON 双向转换，支持表格预览" />
-    <meta name="keywords" content="csv json 转换 表格 数据 excel converter" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="CSV ve JSON Çift yönlü dönüşüm, destek tablosu önizlemesi" />
+    <meta name="keywords" content="csv json Tablo verilerini dönüştür excel converter" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/csv-json" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/csv-json" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSV ⇄ JSON 转换 - WebUtils" />
-    <meta property="og:description" content="CSV 和 JSON 双向转换，支持表格预览" />
+    <meta property="og:title" content="CSV ⇄ JSON Dönüştür - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="CSV ve JSON Çift yönlü dönüşüm, destek tablosu önizlemesi"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/converter/csv-json" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/converter/csv-json" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSV ⇄ JSON 转换 - WebUtils" />
-    <meta name="twitter:description" content="CSV 和 JSON 双向转换，支持表格预览" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="CSV ⇄ JSON Dönüştür - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="CSV ve JSON Çift yönlü dönüşüm, destek tablosu önizlemesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSV ⇄ JSON 转换",
-            "item": "https://tools.realtime-ai.chat/tools/converter/csv-json"
+            "name": "CSV ⇄ JSON Dönüştür",
+            "item": "https://tools.veridostu.com/tools/converter/csv-json"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSV ⇄ JSON 转换 - WebUtils",
+        "name": "CSV ⇄ JSON Dönüştür - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -622,42 +628,44 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>📊 CSV ⇄ JSON 转换器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <h1>CSV ⇄ JSON Dönüştür</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
         </header>
 
         <div class="options-bar">
           <div class="option-group">
-            <label>分隔符:</label>
+            <label>sınırlayıcı:</label>
             <select id="delimiter">
-              <option value=",">逗号 (,)</option>
-              <option value=";">分号 (;)</option>
-              <option value="\t">制表符 (Tab)</option>
-              <option value="|">竖线 (|)</option>
+              <option value=",">virgül (,)</option>
+              <option value=";">noktalı virgül (;)</option>
+              <option value="\t">sekme karakteri (Tab)</option>
+              <option value="|">dikey çizgi (|)</option>
             </select>
           </div>
           <div class="option-group">
             <input type="checkbox" id="hasHeader" checked="" />
-            <label for="hasHeader">首行为表头</label>
+            <label for="hasHeader">İlk satır başlıktır</label>
           </div>
           <div class="option-group">
             <input type="checkbox" id="trimValues" checked="" />
-            <label for="trimValues">去除空白</label>
+            <label for="trimValues">Beyaz alanı kaldır</label>
           </div>
           <div class="option-group">
             <input type="checkbox" id="skipEmpty" />
-            <label for="skipEmpty">跳过空行</label>
+            <label for="skipEmpty">Boş satırları atla</label>
           </div>
           <div class="sample-buttons">
-            <span style="font-size: 0.875rem; margin-right: 0.5rem">示例:</span>
-            <button class="sample-btn" onclick="loadSample('users')">用户数据</button>
-            <button class="sample-btn" onclick="loadSample('products')">产品列表</button>
-            <button class="sample-btn" onclick="loadSample('sales')">销售记录</button>
+            <span style="font-size: 0.875rem; margin-right: 0.5rem">Örnek:</span>
+            <button class="sample-btn" onclick="loadSample('users')">Kullanıcı verileri</button>
+            <button class="sample-btn" onclick="loadSample('products')">Ürün listesi</button>
+            <button class="sample-btn" onclick="loadSample('sales')">satış rekoru</button>
           </div>
         </div>
 
@@ -666,9 +674,9 @@
             <div class="editor-header">
               <div class="editor-title">📄 CSV</div>
               <div class="editor-actions">
-                <button onclick="copyText('csvInput')">复制</button>
-                <button onclick="clearText('csvInput')">清除</button>
-                <button onclick="downloadFile('csv')">下载</button>
+                <button onclick="copyText('csvInput')">Kopyala</button>
+                <button onclick="clearText('csvInput')">Temizle</button>
+                <button onclick="downloadFile('csv')">İndir</button>
               </div>
             </div>
             <div class="editor-body">
@@ -678,21 +686,21 @@
                   accept=".csv,.tsv,.txt"
                   onchange="handleFileUpload(event, 'csv')"
                 />
-                📁 点击或拖拽上传 CSV 文件
+                📁 Yüklemek için tıklayın veya sürükleyin CSV Dosya
               </label>
               <textarea
                 id="csvInput"
-                placeholder="在此输入或粘贴 CSV 数据...
+                placeholder="Buraya yazın veya yapıştırın CSV veri...
 
-示例:
+Örnek:
 name,age,city
-张三,25,北京
-李四,30,上海"
+Zhang San,25,Pekin
+John Doe,30,Şangay"
                 oninput="updateStats('csv')"
               ></textarea>
             </div>
             <div class="editor-footer">
-              <span id="csvStats">0 字符 | 0 行</span>
+              <span id="csvStats">0 karakter | 0 行</span>
             </div>
           </div>
 
@@ -705,30 +713,30 @@ name,age,city
             <div class="editor-header">
               <div class="editor-title">📋 JSON</div>
               <div class="editor-actions">
-                <button onclick="formatJSON()">格式化</button>
-                <button onclick="copyText('jsonInput')">复制</button>
-                <button onclick="clearText('jsonInput')">清除</button>
-                <button onclick="downloadFile('json')">下载</button>
+                <button onclick="formatJSON()">Biçimlendir</button>
+                <button onclick="copyText('jsonInput')">Kopyala</button>
+                <button onclick="clearText('jsonInput')">Temizle</button>
+                <button onclick="downloadFile('json')">İndir</button>
               </div>
             </div>
             <div class="editor-body">
               <label class="file-upload">
                 <input type="file" accept=".json" onchange="handleFileUpload(event, 'json')" />
-                📁 点击或拖拽上传 JSON 文件
+                📁 Yüklemek için tıklayın veya sürükleyin JSON Dosya
               </label>
               <textarea
                 id="jsonInput"
-                placeholder='在此输入或粘贴 JSON 数组...
+                placeholder='Buraya yazın veya yapıştırın JSON dizi...
 
-示例:
+Örnek:
 [
-  {"name": "张三", "age": 25}
+  {"name": "Zhang San", "age": 25}
 ]'
                 oninput="updateStats('json')"
               ></textarea>
             </div>
             <div class="editor-footer">
-              <span id="jsonStats">0 字符 | 0 行</span>
+              <span id="jsonStats">0 karakter | 0 行</span>
               <span id="jsonValid"></span>
             </div>
           </div>

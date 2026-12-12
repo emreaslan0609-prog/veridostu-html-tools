@@ -1,37 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>任务分解器 - WebUtils</title>
+    <title>görev ayrıştırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="将大任务分解为可执行的小任务" />
-    <meta name="keywords" content="任务分解 WBS 工作分解 项目管理" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Büyük görevleri küçük yürütülebilir görevlere ayırın" />
+    <meta name="keywords" content="görev ayrıştırması WBS iş kırılımı proje yönetimi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/team-tools/task-breakdown" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/team-tools/task-breakdown" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="任务分解器 - WebUtils" />
-    <meta property="og:description" content="将大任务分解为可执行的小任务" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="görev ayrıştırıcı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/team-tools/task-breakdown"
+      property="og:description"
+      content="Büyük görevleri küçük yürütülebilir görevlere ayırın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/team-tools/task-breakdown" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="任务分解器 - WebUtils" />
-    <meta name="twitter:description" content="将大任务分解为可执行的小任务" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="görev ayrıştırıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Büyük görevleri küçük yürütülebilir görevlere ayırın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "团队协作",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/"
+            "name": "Ekip çalışması",
+            "item": "https://tools.veridostu.com/tools/team-tools/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "任务分解器",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/task-breakdown"
+            "name": "görev ayrıştırıcı",
+            "item": "https://tools.veridostu.com/tools/team-tools/task-breakdown"
           }
         ]
       }
@@ -72,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "任务分解器 - WebUtils",
+        "name": "görev ayrıştırıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -583,64 +586,70 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-          <h1>任务分解器 (WBS)</h1>
-          <p>工作分解结构 - 项目任务分解</p>
-          <button class="theme-toggle" onclick="toggleTheme()">🌓 切换主题</button>
+          <a href="../.." data-file-href="../../index.html" class="back-link">
+            ← Araç listesine dön
+          </a>
+          <h1>görev ayrıştırıcı</h1>
+          <p>iş kırılım yapısı - Proje görev dökümü</p>
+          <button class="theme-toggle" onclick="toggleTheme()">🌓 temayı değiştir</button>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📋 项目信息</div>
+          <div class="panel-title">📋 Proje bilgileri</div>
           <div class="project-header">
             <div class="form-group">
-              <input type="text" id="projectName" placeholder="项目名称" />
+              <input type="text" id="projectName" placeholder="Proje adı" />
             </div>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">🌳 WBS 结构</div>
+          <div class="panel-title">🌳 WBS yapı</div>
           <div class="wbs-tree" id="wbsTree"></div>
           <div class="btn-group">
-            <button class="btn btn-secondary" onclick="addTopLevel()">+ 添加一级任务</button>
+            <button class="btn btn-secondary" onclick="addTopLevel()">
+              + Birinci düzey bir görev ekleyin
+            </button>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📊 统计信息</div>
+          <div class="panel-title">📊 İstatistikler</div>
           <div class="stats-grid">
             <div class="stat-card">
               <div class="stat-value" id="totalTasks">0</div>
-              <div class="stat-label">总任务数</div>
+              <div class="stat-label">Toplam görev sayısı</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="totalHours">0</div>
-              <div class="stat-label">总工时 (小时)</div>
+              <div class="stat-label">Toplam çalışma saatleri (saat)</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="totalDays">0</div>
-              <div class="stat-label">预计天数 (8h/天)</div>
+              <div class="stat-label">Tahmini gün sayısı (8h/gün)</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="maxDepth">0</div>
-              <div class="stat-label">最大深度</div>
+              <div class="stat-label">maksimum derinlik</div>
             </div>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">👀 预览导出</div>
+          <div class="panel-title">👀 Dışa aktarmayı önizle</div>
           <div class="preview" id="preview"></div>
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="copyWBS()">📋 复制</button>
-            <button class="btn btn-secondary" onclick="downloadWBS()">💾 下载</button>
-            <button class="btn btn-secondary" onclick="shareWBS()">🔗 分享</button>
-            <button class="btn btn-secondary" onclick="clearAll()">🗑️ 清空</button>
+            <button class="btn btn-primary" onclick="copyWBS()">📋 Kopyala</button>
+            <button class="btn btn-secondary" onclick="downloadWBS()">💾 İndir</button>
+            <button class="btn btn-secondary" onclick="shareWBS()">🔗 Paylaş</button>
+            <button class="btn btn-secondary" onclick="clearAll()">🗑️ Temizle</button>
           </div>
         </div>
       </div>

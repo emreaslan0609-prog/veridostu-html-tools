@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Git Diff 查看器 - WebUtils</title>
+    <title>Git Diff görüntüleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="解析并美化显示 Git diff 输出，支持文件统计" />
-    <meta name="keywords" content="diff git 对比 查看器 unified patch 代码变更" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Ekranı ayrıştırın ve güzelleştirin Git diff Çıktı, destek dosyası istatistikleri"
+    />
+    <meta
+      name="keywords"
+      content="diff git karşılaştırma görüntüleyici unified patch Kod değişiklikleri"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/diff-viewer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/diff-viewer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Git Diff 查看器 - WebUtils" />
-    <meta property="og:description" content="解析并美化显示 Git diff 输出，支持文件统计" />
+    <meta property="og:title" content="Git Diff Görüntüleyici - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Ekranı ayrıştırın ve güzelleştirin Git diff Çıktı, destek dosyası istatistikleri"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/diff-viewer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/diff-viewer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Git Diff 查看器 - WebUtils" />
-    <meta name="twitter:description" content="解析并美化显示 Git diff 输出，支持文件统计" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Git Diff Görüntüleyici - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Ekranı ayrıştırın ve güzelleştirin Git diff Çıktı, destek dosyası istatistikleri"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Git Diff 查看器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/diff-viewer"
+            "name": "Git Diff Görüntüleyici",
+            "item": "https://tools.veridostu.com/tools/dev/diff-viewer"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Git Diff 查看器 - WebUtils",
+        "name": "Git Diff Görüntüleyici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -525,15 +537,17 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📄 文本差异对比</h1>
+        <h1>Git Diff görüntüleyici</h1>
         <div class="editors">
           <div class="editor">
-            <div class="editor-header">原始文本</div>
-            <textarea id="text1" placeholder="输入原始文本...">
+            <div class="editor-header">orijinal metin</div>
+            <textarea id="text1" placeholder="Orijinal metni girin...">
 Hello World
 This is line 2
 This line will be removed
@@ -541,8 +555,8 @@ Line 4 stays the same
 Old line five</textarea>
           </div>
           <div class="editor">
-            <div class="editor-header">修改后文本</div>
-            <textarea id="text2" placeholder="输入修改后的文本...">
+            <div class="editor-header">Değiştirilmiş metin</div>
+            <textarea id="text2" placeholder="Değiştirilen metni girin...">
 Hello World
 This is line 2 modified
 Line 4 stays the same
@@ -550,12 +564,12 @@ New line five
 Added new line</textarea>
           </div>
         </div>
-        <button class="btn" onclick="compare()">对比差异</button>
+        <button class="btn" onclick="compare()">Farklılıkları karşılaştırın</button>
         <div class="result" id="result" style="display: none">
           <div class="result-header">
             <div class="view-toggle">
-              <button class="active" onclick="setView('split')">并排视图</button>
-              <button onclick="setView('unified')">统一视图</button>
+              <button class="active" onclick="setView('split')">yan yana görünüm</button>
+              <button onclick="setView('unified')">birleşik görünüm</button>
             </div>
             <div class="stats">
               <span class="stat add" id="addCount">+0</span>

@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>序列记忆测试 - WebUtils</title>
+    <title>seri hafıza testi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="记住闪烁的顺序，测试你的记忆力" />
-    <meta name="keywords" content="序列记忆 memory 记忆力 脑力训练 顺序" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Yanıp sönme sırasını hatırlayın ve hafızanızı test edin" />
+    <meta name="keywords" content="sıra belleği memory hafıza beyin jimnastiği dizisi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fun/sequence-memory" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fun/sequence-memory" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="序列记忆测试 - WebUtils" />
-    <meta property="og:description" content="记住闪烁的顺序，测试你的记忆力" />
+    <meta property="og:title" content="seri hafıza testi - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Yanıp sönme sırasını hatırlayın ve hafızanızı test edin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fun/sequence-memory" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fun/sequence-memory" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="序列记忆测试 - WebUtils" />
-    <meta name="twitter:description" content="记住闪烁的顺序，测试你的记忆力" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="seri hafıza testi - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Yanıp sönme sırasını hatırlayın ve hafızanızı test edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "趣味工具",
-            "item": "https://tools.realtime-ai.chat/tools/fun/"
+            "name": "Eğlence",
+            "item": "https://tools.veridostu.com/tools/fun/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "序列记忆测试",
-            "item": "https://tools.realtime-ai.chat/tools/fun/sequence-memory"
+            "name": "seri hafıza testi",
+            "item": "https://tools.veridostu.com/tools/fun/sequence-memory"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "序列记忆测试 - WebUtils",
+        "name": "seri hafıza testi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -603,29 +609,33 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">序列记忆测试</h1>
+    <h1 class="tool-page-heading">seri hafıza testi</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="stats-row">
           <div class="stat-box">
-            <div class="stat-label">当前等级</div>
+            <div class="stat-label">mevcut seviye</div>
             <div class="stat-value" id="currentLevel">1</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">本轮得分</div>
+            <div class="stat-label">Bu turu puanla</div>
             <div class="stat-value" id="currentScore">0</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">最高纪录</div>
+            <div class="stat-label">en yüksek rekor</div>
             <div class="stat-value best" id="bestScore">0</div>
           </div>
         </div>
 
         <div class="game-info">
-          <div class="level-display" id="levelDisplay">准备开始</div>
-          <div class="status-text" id="statusText">点击开始按钮开始游戏</div>
+          <div class="level-display" id="levelDisplay">başlamaya hazır</div>
+          <div class="status-text" id="statusText">
+            Oyunu başlatmak için başlat butonuna tıklayın
+          </div>
         </div>
 
         <div class="grid-container">
@@ -633,26 +643,26 @@
         </div>
 
         <div class="result-panel" id="resultPanel">
-          <div class="result-title">游戏结束!</div>
+          <div class="result-title">oyun bitti!</div>
           <div class="result-score" id="finalScore">0</div>
-          <div class="result-label">最终得分</div>
-          <button class="btn btn-primary" onclick="startGame()">再来一次</button>
+          <div class="result-label">son puan</div>
+          <button class="btn btn-primary" onclick="startGame()">tekrar yap</button>
         </div>
 
         <div class="controls" id="controls">
-          <button class="btn btn-primary" id="startBtn" onclick="startGame()">开始游戏</button>
+          <button class="btn btn-primary" id="startBtn" onclick="startGame()">Oyunu başlat</button>
         </div>
 
         <div class="info-box">
-          <h3>游戏规则</h3>
+          <h3>oyun kuralları</h3>
           <p>
-            1. 观察方块闪烁的顺序
+            1. Blokların yanıp sönme sırasına dikkat edin
             <br />
-            2. 按相同顺序点击方块
+            2. Bloklara aynı sırayla tıklayın
             <br />
-            3. 每轮会增加一个新的方块
+            3. Her turda yeni bir blok eklenecek
             <br />
-            4. 记住的序列越长，得分越高
+            4. Hatırladığınız sıra ne kadar uzun olursa puanınız o kadar yüksek olur.
           </p>
         </div>
       </div>

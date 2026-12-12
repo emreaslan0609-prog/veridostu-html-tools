@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>字符串拼接器 - WebUtils</title>
+    <title>dize birleştirici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="可视化字符串拼接工具，支持拖拽排序和分隔符设置" />
-    <meta name="keywords" content="字符串 拼接 string builder 连接 分隔符" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Sürükle ve bırak sıralama ve sınırlayıcı ayarlarını destekleyen görsel dize ekleme aracı"
+    />
+    <meta name="keywords" content="Dize birleştirme string builder bağlantı ayırıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/string-builder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/string-builder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="字符串拼接器 - WebUtils" />
-    <meta property="og:description" content="可视化字符串拼接工具，支持拖拽排序和分隔符设置" />
+    <meta property="og:title" content="dize birleştirici - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Sürükle ve bırak sıralama ve sınırlayıcı ayarlarını destekleyen görsel dize ekleme aracı"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/string-builder" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/string-builder" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="字符串拼接器 - WebUtils" />
-    <meta name="twitter:description" content="可视化字符串拼接工具，支持拖拽排序和分隔符设置" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="dize birleştirici - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Sürükle ve bırak sıralama ve sınırlayıcı ayarlarını destekleyen görsel dize ekleme aracı"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "字符串拼接器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/string-builder"
+            "name": "dize birleştirici",
+            "item": "https://tools.veridostu.com/tools/dev/string-builder"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "字符串拼接器 - WebUtils",
+        "name": "dize birleştirici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -482,55 +491,57 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🔗 字符串拼接器</h1>
+          <h1>dize birleştirici</h1>
           <button id="themeToggle" class="outline">🌙</button>
         </header>
         <div class="main-grid">
           <div class="panel">
             <h3>
-              字符串片段
-              <span class="count" id="partCount">0 个</span>
+              dize parçası
+              <span class="count" id="partCount">0 bir</span>
             </h3>
             <div class="presets">
-              <button onclick="addPreset('prefix')">前缀</button>
-              <button onclick="addPreset('suffix')">后缀</button>
-              <button onclick="addPreset('quote')">引号包裹</button>
-              <button onclick="addPreset('bracket')">括号包裹</button>
-              <button onclick="addPreset('newline')">换行符</button>
-              <button onclick="addPreset('tab')">制表符</button>
+              <button onclick="addPreset('prefix')">önek</button>
+              <button onclick="addPreset('suffix')">son ek</button>
+              <button onclick="addPreset('quote')">tırnak içine alınmış</button>
+              <button onclick="addPreset('bracket')">braket sarma</button>
+              <button onclick="addPreset('newline')">yeni satır karakteri</button>
+              <button onclick="addPreset('tab')">sekme karakteri</button>
             </div>
             <div class="parts-list" id="partsList"></div>
             <div class="add-part">
-              <input type="text" id="newPartInput" placeholder="输入新片段..." />
-              <button onclick="addPart()" class="primary">添加</button>
+              <input type="text" id="newPartInput" placeholder="Yeni klibe girin..." />
+              <button onclick="addPart()" class="primary">Ekle</button>
             </div>
           </div>
           <div class="panel">
-            <h3>输出结果</h3>
+            <h3>Çıktı sonuçları</h3>
             <div class="settings">
               <label>
-                分隔符：
-                <input type="text" id="delimiter" value="" style="width: 60px" placeholder="无" />
+                sınırlayıcı:
+                <input type="text" id="delimiter" value="" style="width: 60px" placeholder="Yok" />
               </label>
               <label>
-                每行个数：
+                Satır sayısı:
                 <input type="number" id="perLine" value="0" min="0" style="width: 60px" />
               </label>
               <label>
                 <input type="checkbox" id="addQuotes" />
-                引号包裹
+                tırnak içine alınmış
               </label>
             </div>
             <div class="output-area" id="outputArea"></div>
             <div class="actions">
-              <button onclick="copyOutput()" class="primary">复制结果</button>
-              <button onclick="clearAll()" class="secondary">清空全部</button>
-              <button onclick="downloadOutput()" class="outline">下载</button>
+              <button onclick="copyOutput()" class="primary">Sonuçları kopyala</button>
+              <button onclick="clearAll()" class="secondary">Tümünü temizle</button>
+              <button onclick="downloadOutput()" class="outline">İndir</button>
             </div>
           </div>
         </div>

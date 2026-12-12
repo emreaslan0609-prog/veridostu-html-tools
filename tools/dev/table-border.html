@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>表格线生成器 - WebUtils</title>
+    <title>masa hattı jeneratörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="表格线生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Tablo satırı oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme aracı, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="keywords" content="table border 表格线生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="table border masa hattı jeneratörü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/table-border" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/table-border" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="表格线生成器 - WebUtils" />
+    <meta property="og:title" content="masa hattı jeneratörü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="表格线生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Tablo satırı oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme aracı, yüklemeden tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/table-border" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/table-border" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="表格线生成器 - WebUtils" />
+    <meta name="twitter:title" content="masa hattı jeneratörü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="表格线生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Tablo satırı oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme aracı, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "表格线生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/table-border"
+            "name": "masa hattı jeneratörü",
+            "item": "https://tools.veridostu.com/tools/dev/table-border"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "表格线生成器 - WebUtils",
+        "name": "masa hattı jeneratörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -533,18 +533,20 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>📊 表格线生成器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>masa hattı jeneratörü</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </header>
 
         <div class="controls">
           <div class="control-group">
-            <label>行数</label>
+            <label>Satır sayısı</label>
             <input
               type="number"
               id="rowCount"
@@ -555,43 +557,43 @@
             />
           </div>
           <div class="control-group">
-            <label>列数</label>
+            <label>Sütun sayısı</label>
             <input type="number" id="colCount" value="3" min="1" max="8" onchange="updateTable()" />
           </div>
           <div class="control-group">
-            <label>对齐方式</label>
+            <label>Hizalama</label>
             <select id="alignment" onchange="generateTable()">
-              <option value="left">左对齐</option>
-              <option value="center">居中</option>
-              <option value="right">右对齐</option>
+              <option value="left">sola hizalanmış</option>
+              <option value="center">merkez</option>
+              <option value="right">Sağa hizala</option>
             </select>
           </div>
         </div>
 
-        <h3>边框样式</h3>
+        <h3>sınır stili</h3>
         <div class="style-options" id="styleOptions"></div>
 
         <div class="table-editor">
-          <h3>表格内容</h3>
+          <h3>Tablo içeriği</h3>
           <div class="cell-inputs" id="cellInputs"></div>
           <div class="row-controls">
-            <button class="outline" onclick="addRow()">+ 添加行</button>
-            <button class="outline" onclick="removeRow()">- 删除行</button>
-            <button class="outline" onclick="addCol()">+ 添加列</button>
-            <button class="outline" onclick="removeCol()">- 删除列</button>
+            <button class="outline" onclick="addRow()">+ Satır ekle</button>
+            <button class="outline" onclick="removeRow()">- Satırı sil</button>
+            <button class="outline" onclick="addCol()">+ Sütun ekle</button>
+            <button class="outline" onclick="removeCol()">- Sütunu sil</button>
           </div>
         </div>
 
         <div class="preview-section">
           <h3>
-            <span>预览</span>
-            <button onclick="copyTable()">复制表格</button>
+            <span>Önizleme</span>
+            <button onclick="copyTable()">Tabloyu kopyala</button>
           </h3>
           <div class="preview-output" id="previewOutput"></div>
         </div>
 
         <div class="char-reference">
-          <h3>📋 表格字符参考</h3>
+          <h3>📋 Tablo karakter referansı</h3>
           <div class="char-grid" id="charGrid"></div>
         </div>
 

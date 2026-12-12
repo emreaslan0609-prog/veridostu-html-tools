@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Letter Template - WebUtils</title>
+    <title>Mektup Şablonu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Letter Template，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Letter Template, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta name="keywords" content="letter template" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/letter-template" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/letter-template" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Letter Template - WebUtils" />
+    <meta property="og:title" content="Letter Template - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Letter Template，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Letter Template, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/letter-template" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/letter-template" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Letter Template - WebUtils" />
+    <meta name="twitter:title" content="Letter Template - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Letter Template，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Letter Template, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Letter Template",
-            "item": "https://tools.realtime-ai.chat/tools/office/letter-template"
+            "item": "https://tools.veridostu.com/tools/office/letter-template"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Letter Template - WebUtils",
+        "name": "Letter Template - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -628,6 +628,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -636,90 +638,103 @@
           <div class="tool-header">
             <div class="tool-icon">✉</div>
             <div class="tool-info">
-              <h1>商务信函生成器</h1>
-              <p class="desc">快速生成专业商务信函，支持打印</p>
+              <h1>Mektup Şablonu</h1>
+              <p class="desc">
+                Hızla profesyonel iş mektupları oluşturun ve yazdırmayı destekleyin
+              </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPrint" class="btn btn-primary">打印</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnPrint" class="btn btn-primary">Yazdır</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
           <div class="panels">
             <div class="panel">
-              <div class="panel-header"><span class="panel-label">信函信息</span></div>
+              <div class="panel-header"><span class="panel-label">Yazışma bilgileri</span></div>
               <div class="form-section">
-                <div class="form-section-title">发件人信息</div>
+                <div class="form-section-title">Gönderen bilgileri</div>
                 <div class="form-grid">
                   <div class="form-group">
-                    <label>姓名/公司</label>
-                    <input type="text" id="senderName" placeholder="张三 / XX公司" />
+                    <label>isim/şirket</label>
+                    <input type="text" id="senderName" placeholder="Zhang San / XXşirket" />
                   </div>
                   <div class="form-group">
-                    <label>职位</label>
-                    <input type="text" id="senderTitle" placeholder="总经理" />
+                    <label>Pozisyon</label>
+                    <input type="text" id="senderTitle" placeholder="genel müdür" />
                   </div>
                   <div class="form-group full-width">
-                    <label>地址</label>
-                    <input type="text" id="senderAddress" placeholder="北京市朝阳区XX路XX号" />
+                    <label>adres</label>
+                    <input
+                      type="text"
+                      id="senderAddress"
+                      placeholder="Chaoyang Bölgesi, PekinXXyolXXHayır."
+                    />
                   </div>
                   <div class="form-group">
-                    <label>电话</label>
+                    <label>telefon</label>
                     <input type="text" id="senderPhone" placeholder="010-12345678" />
                   </div>
                   <div class="form-group">
-                    <label>邮箱</label>
+                    <label>E-posta</label>
                     <input type="email" id="senderEmail" placeholder="contact@example.com" />
                   </div>
                 </div>
               </div>
               <div class="form-section">
-                <div class="form-section-title">收件人信息</div>
+                <div class="form-section-title">Alıcı bilgileri</div>
                 <div class="form-grid">
                   <div class="form-group">
-                    <label>姓名/公司</label>
-                    <input type="text" id="recipientName" placeholder="李四 / YY公司" />
+                    <label>isim/şirket</label>
+                    <input type="text" id="recipientName" placeholder="John Doe / YYşirket" />
                   </div>
                   <div class="form-group">
-                    <label>职位</label>
-                    <input type="text" id="recipientTitle" placeholder="采购经理" />
+                    <label>Pozisyon</label>
+                    <input type="text" id="recipientTitle" placeholder="satın alma müdürü" />
                   </div>
                   <div class="form-group full-width">
-                    <label>地址</label>
-                    <input type="text" id="recipientAddress" placeholder="上海市浦东新区XX路XX号" />
+                    <label>adres</label>
+                    <input
+                      type="text"
+                      id="recipientAddress"
+                      placeholder="Pudong Yeni Bölgesi, ŞangayXXyolXXHayır."
+                    />
                   </div>
                 </div>
               </div>
               <div class="form-section">
-                <div class="form-section-title">信函内容</div>
+                <div class="form-section-title">Mektup içeriği</div>
                 <div class="form-grid">
                   <div class="form-group">
-                    <label>日期</label>
+                    <label>Tarih</label>
                     <input type="date" id="letterDate" />
                   </div>
                   <div class="form-group">
-                    <label>称呼</label>
+                    <label>başlık</label>
                     <select id="greeting">
-                      <option value="尊敬的">尊敬的</option>
-                      <option value="亲爱的">亲爱的</option>
+                      <option value="尊敬的">Sevgili</option>
+                      <option value="亲爱的">canım</option>
                       <option value="Dear">Dear</option>
                     </select>
                   </div>
                   <div class="form-group full-width">
-                    <label>主题</label>
-                    <input type="text" id="subject" placeholder="关于XX合作事宜" />
+                    <label>Konu</label>
+                    <input type="text" id="subject" placeholder="HakkındaXXİşbirliği önemlidir" />
                   </div>
                   <div class="form-group full-width">
-                    <label>正文</label>
-                    <textarea id="body" placeholder="在此输入信函正文内容..."></textarea>
+                    <label>Metin</label>
+                    <textarea
+                      id="body"
+                      placeholder="Mektubunuzun metnini buraya girin..."
+                    ></textarea>
                   </div>
                   <div class="form-group">
-                    <label>结束语</label>
+                    <label>Sonuç</label>
                     <select id="closing">
-                      <option value="此致敬礼">此致敬礼</option>
-                      <option value="顺祝商祺">顺祝商祺</option>
-                      <option value="敬祝安康">敬祝安康</option>
+                      <option value="此致敬礼">Saygılarımla</option>
+                      <option value="顺祝商祺">En iyi dileklerimle Shangqi</option>
+                      <option value="敬祝安康">Size sağlık diliyorum</option>
                       <option value="Best regards">Best regards</option>
                       <option value="Sincerely">Sincerely</option>
                     </select>
@@ -728,7 +743,7 @@
               </div>
             </div>
             <div class="panel">
-              <div class="panel-header"><span class="panel-label">预览</span></div>
+              <div class="panel-header"><span class="panel-label">Önizleme</span></div>
               <div class="preview-container">
                 <div class="letter-preview" id="preview"></div>
               </div>
@@ -737,13 +752,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>

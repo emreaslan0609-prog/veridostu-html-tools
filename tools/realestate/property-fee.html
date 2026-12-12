@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>物业费计算器 - WebUtils</title>
+    <title>Emlak ücreti hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算年度物业管理费用" />
-    <meta name="keywords" content="物业费 物业管理 小区 费用" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Yıllık mülk yönetimi giderlerini hesaplayın" />
+    <meta name="keywords" content="Mülk Ücretleri Mülk Yönetimi Topluluk Ücretleri" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/realestate/property-fee" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/realestate/property-fee" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="物业费计算器 - WebUtils" />
-    <meta property="og:description" content="计算年度物业管理费用" />
+    <meta property="og:title" content="Emlak ücreti hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Yıllık mülk yönetimi giderlerini hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/realestate/property-fee"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/realestate/property-fee" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="物业费计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算年度物业管理费用" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Emlak ücreti hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Yıllık mülk yönetimi giderlerini hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "房产工具",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/"
+            "name": "Gayrimenkul",
+            "item": "https://tools.veridostu.com/tools/realestate/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "物业费计算器",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/property-fee"
+            "name": "Emlak ücreti hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/realestate/property-fee"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "物业费计算器 - WebUtils",
+        "name": "Emlak ücreti hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -668,34 +665,41 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">物业费计算器</span>
+            <span class="breadcrumb-current">Emlak ücreti hesaplayıcı</span>
           </nav>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+          <button
+            class="theme-toggle"
+            onclick="toggleTheme()"
+            title="temayı değiştir"
+            aria-label="🌙"
+          >
             🌙
           </button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">🏢</span>
-              物业费计算器
-            </h1>
-            <p class="desc">按面积和单价计算物业费，含维修基金计算</p>
+            <h1>Emlak ücreti hesaplayıcı</h1>
+            <p class="desc">
+              Mülk ücretleri, bakım fonu hesaplamaları da dahil olmak üzere alan ve birim fiyata
+              göre hesaplanır.
+            </p>
           </div>
         </div>
 
         <div class="main-card">
           <div class="section">
-            <div class="section-title">🏠 房屋信息</div>
+            <div class="section-title">🏠 Konut bilgileri</div>
             <div class="input-row">
               <div class="form-group">
-                <label for="input--------">建筑面积（㎡）</label>
+                <label for="input--------">İnşaat alanı(㎡)</label>
                 <input
                   type="number"
                   id="area"
@@ -703,12 +707,12 @@
                   min="1"
                   step="0.01"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input-------------">物业费单价（元/㎡/月）</label>
+                <label for="input-------------">Mülk ücreti birim fiyatı (yuan/㎡/ay)</label>
                 <input
                   type="number"
                   id="feeRate"
@@ -716,19 +720,19 @@
                   min="0"
                   step="0.1"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <div class="hint">普通住宅1-3元，高端小区3-8元</div>
+                <div class="hint">Sıradan ikamet1-3Yuan, üst düzey topluluk3-8yuan</div>
               </div>
             </div>
           </div>
 
           <div class="section">
-            <div class="section-title">🔧 维修基金（可选）</div>
+            <div class="section-title">🔧 Bakım Fonu (isteğe bağlı)</div>
             <div class="input-row">
               <div class="form-group">
-                <label for="input----------">房屋单价（元/㎡）</label>
+                <label for="input----------">Evin birim fiyatı (yuan/㎡)</label>
                 <input
                   type="number"
                   id="housePrice"
@@ -736,12 +740,12 @@
                   min="0"
                   step="100"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input----------">维修基金比例（%）</label>
+                <label for="input----------">Bakım fonu oranı(%)</label>
                 <input
                   type="number"
                   id="maintenanceRate"
@@ -750,91 +754,102 @@
                   max="10"
                   step="0.1"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <div class="hint">通常为房价的2%左右</div>
+                <div class="hint">genellikle ev fiyatları için2%sol ve sağ</div>
               </div>
             </div>
             <div class="form-group">
-              <label>是否有电梯</label>
+              <label>Asansör var mı?</label>
               <select id="hasElevator" onchange="calculate()">
-                <option value="no">无电梯</option>
-                <option value="yes" selected="">有电梯</option>
+                <option value="no">Asansör yok</option>
+                <option value="yes" selected="">Bir asansör var</option>
               </select>
-              <div class="hint">有电梯的住宅维修基金标准通常更高</div>
+              <div class="hint">
+                Asansörlü evler için bakım fonu standartları genellikle daha yüksektir
+              </div>
             </div>
           </div>
 
           <div class="btn-row">
-            <button class="btn btn-primary" onclick="calculate()" aria-label="计算">计算</button>
-            <button class="btn btn-secondary" onclick="clearAll()" aria-label="清空">清空</button>
+            <button class="btn btn-primary" onclick="calculate()" aria-label="Hesapla">
+              Hesapla
+            </button>
+            <button class="btn btn-secondary" onclick="clearAll()" aria-label="Temizle">
+              Temizle
+            </button>
           </div>
 
           <div id="result" class="result-section">
             <div class="result-grid">
               <div class="result-card highlight">
-                <div class="result-label">月物业费</div>
+                <div class="result-label">Aylık mülk ücreti</div>
                 <div class="result-value" id="monthlyFee">-</div>
               </div>
               <div class="result-card highlight">
-                <div class="result-label">年物业费</div>
+                <div class="result-label">yıllık mülk ücreti</div>
                 <div class="result-value" id="yearlyFee">-</div>
               </div>
               <div class="result-card">
-                <div class="result-label">维修基金</div>
+                <div class="result-label">bakım fonu</div>
                 <div class="result-value" id="maintenanceFund">-</div>
-                <div class="result-sub">一次性缴纳</div>
+                <div class="result-sub">Tek seferlik ödeme</div>
               </div>
               <div class="result-card">
-                <div class="result-label">10年物业费</div>
+                <div class="result-label">10yıllık mülk ücreti</div>
                 <div class="result-value" id="tenYearFee">-</div>
               </div>
             </div>
 
             <div class="detail-section">
-              <div class="detail-title">📋 费用明细</div>
+              <div class="detail-title">📋 Maliyet ayrıntıları</div>
               <ul class="detail-list">
                 <li>
-                  <span class="label">建筑面积</span>
+                  <span class="label">İnşaat alanı</span>
                   <span class="value" id="detailArea">-</span>
                 </li>
                 <li>
-                  <span class="label">物业费单价</span>
+                  <span class="label">Mülkiyet ücreti birim fiyatı</span>
                   <span class="value" id="detailRate">-</span>
                 </li>
                 <li>
-                  <span class="label">月物业费</span>
+                  <span class="label">Aylık mülk ücreti</span>
                   <span class="value" id="detailMonthly">-</span>
                 </li>
                 <li>
-                  <span class="label">季度物业费</span>
+                  <span class="label">Üç aylık mülk ücretleri</span>
                   <span class="value" id="detailQuarterly">-</span>
                 </li>
                 <li>
-                  <span class="label">半年物业费</span>
+                  <span class="label">Yarım yıllık mülk ücreti</span>
                   <span class="value" id="detailHalfYear">-</span>
                 </li>
                 <li>
-                  <span class="label">年物业费</span>
+                  <span class="label">yıllık mülk ücreti</span>
                   <span class="value" id="detailYearly">-</span>
                 </li>
               </ul>
             </div>
 
             <div class="info-section">
-              <div class="info-title">💡 物业费说明</div>
+              <div class="info-title">💡 Mülk ücreti açıklaması</div>
               <div class="info-text">
-                <strong>物业费包含：</strong>
-                物业管理服务、公共区域保洁、绿化养护、安保服务、公共设施维护、垃圾清运等。
+                <strong>Mülk ücreti şunları içerir::</strong>
+                Mülk yönetim hizmetleri, kamusal alan temizliği, yeşillendirme bakımı, güvenlik
+                hizmetleri, kamu tesisleri bakımı, çöp toplama vb..
                 <br />
                 <br />
-                <strong>维修基金：</strong>
-                又称住宅专项维修资金，用于住宅共用部位、共用设施设备保修期满后的维修和更新改造。首次购房时一次性缴纳，存入专门账户，业主共有。
+                <strong>bakım fonu:</strong>
+                Özel konut bakım fonları olarak da bilinen fon, garanti süresi dolduktan sonra
+                konutun ortak bölümlerinin, ortak tesis ve ekipmanların onarımı ve yenilenmesi
+                amacıyla kullanılır. İlk kez ev satın alırken tek seferlik ödeme yapılır ve ev
+                sahibi tarafından paylaşılan özel bir hesaba yatırılır..
                 <br />
                 <br />
-                <strong>缴费周期：</strong>
-                物业费通常按月、季度或年缴纳，预付优惠是常见的缴费方式。
+                <strong>Ödeme döngüsü:</strong>
+                Mülk ücretleri genellikle aylık, üç aylık veya yıllık olarak ödenir ve ön ödeme
+                indirimleri yaygın bir ödeme yöntemidir..
               </div>
             </div>
           </div>
@@ -842,13 +857,17 @@
 
         <footer>
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

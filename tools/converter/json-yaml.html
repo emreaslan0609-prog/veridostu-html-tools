@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON ⇄ YAML 转换 - WebUtils</title>
+    <title>JSON ve YAML dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="JSON 和 YAML 双向转换，支持格式化和压缩" />
-    <meta name="keywords" content="json yaml 转换 converter 配置文件 双向转换" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="JSON ve YAML Çift yönlü dönüştürme, biçimlendirmeyi ve sıkıştırmayı destekler"
+    />
+    <meta
+      name="keywords"
+      content="json yaml Dönüştür converter Yapılandırma dosyası çift yönlü dönüştürme"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/json-yaml" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/json-yaml" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON ⇄ YAML 转换 - WebUtils" />
-    <meta property="og:description" content="JSON 和 YAML 双向转换，支持格式化和压缩" />
+    <meta property="og:title" content="JSON ⇄ YAML Dönüştür - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="JSON ve YAML Çift yönlü dönüştürme, biçimlendirmeyi ve sıkıştırmayı destekler"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/converter/json-yaml" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/converter/json-yaml" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON ⇄ YAML 转换 - WebUtils" />
-    <meta name="twitter:description" content="JSON 和 YAML 双向转换，支持格式化和压缩" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JSON ⇄ YAML Dönüştür - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="JSON ve YAML Çift yönlü dönüştürme, biçimlendirmeyi ve sıkıştırmayı destekler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON ⇄ YAML 转换",
-            "item": "https://tools.realtime-ai.chat/tools/converter/json-yaml"
+            "name": "JSON ⇄ YAML Dönüştür",
+            "item": "https://tools.veridostu.com/tools/converter/json-yaml"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON ⇄ YAML 转换 - WebUtils",
+        "name": "JSON ⇄ YAML Dönüştür - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -647,40 +659,42 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🔄 JSON ⇄ YAML 转换器</h1>
+          <h1>JSON ve YAML dönüştürücü</h1>
           <div class="header-actions">
-            <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+            <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           </div>
         </header>
 
         <div class="options-bar">
           <div class="option-group">
-            <label>缩进空格:</label>
+            <label>girinti boşlukları:</label>
             <input type="number" id="indentSize" value="2" min="1" max="8" />
           </div>
           <div class="option-group">
-            <label>YAML 引号样式:</label>
+            <label>YAML Tırnak işareti stili:</label>
             <select id="quoteStyle">
-              <option value="minimal">最少引号</option>
-              <option value="single">单引号</option>
-              <option value="double">双引号</option>
+              <option value="minimal">Asgari tırnak işaretleri</option>
+              <option value="single">tek alıntı</option>
+              <option value="double">çift tırnak</option>
             </select>
           </div>
           <div class="option-group">
             <input type="checkbox" id="sortKeys" />
-            <label for="sortKeys">按键名排序</label>
+            <label for="sortKeys">Anahtar adına göre sırala</label>
           </div>
           <div class="sample-buttons">
-            <span style="font-size: 0.875rem; margin-right: 0.5rem">示例:</span>
-            <button class="sample-btn" onclick="loadSample('simple')">简单对象</button>
-            <button class="sample-btn" onclick="loadSample('nested')">嵌套结构</button>
-            <button class="sample-btn" onclick="loadSample('array')">数组数据</button>
-            <button class="sample-btn" onclick="loadSample('config')">配置文件</button>
+            <span style="font-size: 0.875rem; margin-right: 0.5rem">Örnek:</span>
+            <button class="sample-btn" onclick="loadSample('simple')">basit nesne</button>
+            <button class="sample-btn" onclick="loadSample('nested')">İç içe geçmiş yapı</button>
+            <button class="sample-btn" onclick="loadSample('array')">dizi verileri</button>
+            <button class="sample-btn" onclick="loadSample('config')">Yapılandırma dosyası</button>
           </div>
         </div>
 
@@ -689,21 +703,21 @@
             <div class="editor-header">
               <div class="editor-title">📄 JSON</div>
               <div class="editor-actions">
-                <button onclick="formatJSON()">格式化</button>
-                <button onclick="minifyJSON()">压缩</button>
-                <button onclick="copyText('jsonInput')">复制</button>
-                <button onclick="clearText('jsonInput')">清除</button>
+                <button onclick="formatJSON()">Biçimlendir</button>
+                <button onclick="minifyJSON()">Sıkıştırma</button>
+                <button onclick="copyText('jsonInput')">Kopyala</button>
+                <button onclick="clearText('jsonInput')">Temizle</button>
               </div>
             </div>
             <div class="editor-body">
               <textarea
                 id="jsonInput"
-                placeholder="在此输入或粘贴 JSON..."
+                placeholder="Buraya yazın veya yapıştırın JSON..."
                 oninput="updateStats('json')"
               ></textarea>
             </div>
             <div class="editor-footer">
-              <span id="jsonStats">0 字符 | 0 行</span>
+              <span id="jsonStats">0 karakter | 0 行</span>
               <span id="jsonValid"></span>
             </div>
           </div>
@@ -717,20 +731,20 @@
             <div class="editor-header">
               <div class="editor-title">📝 YAML</div>
               <div class="editor-actions">
-                <button onclick="copyText('yamlInput')">复制</button>
-                <button onclick="clearText('yamlInput')">清除</button>
-                <button onclick="downloadFile('yaml')">下载</button>
+                <button onclick="copyText('yamlInput')">Kopyala</button>
+                <button onclick="clearText('yamlInput')">Temizle</button>
+                <button onclick="downloadFile('yaml')">İndir</button>
               </div>
             </div>
             <div class="editor-body">
               <textarea
                 id="yamlInput"
-                placeholder="在此输入或粘贴 YAML..."
+                placeholder="Buraya yazın veya yapıştırın YAML..."
                 oninput="updateStats('yaml')"
               ></textarea>
             </div>
             <div class="editor-footer">
-              <span id="yamlStats">0 字符 | 0 行</span>
+              <span id="yamlStats">0 karakter | 0 行</span>
               <span id="yamlValid"></span>
             </div>
           </div>
@@ -739,51 +753,63 @@
         <div class="status-bar" id="statusBar"></div>
 
         <div class="info-box">
-          <h4>💡 使用说明</h4>
+          <h4>💡 Kullanım</h4>
           <ul style="margin: 0; padding-left: 1.25rem">
-            <li>支持 JSON 和 YAML 双向转换</li>
-            <li>自动检测输入格式有效性</li>
-            <li>支持复杂嵌套结构、数组、多行字符串</li>
-            <li>YAML 支持锚点(&amp;)和别名(*) 语法</li>
+            <li>destek JSON ve YAML çift yönlü dönüşüm</li>
+            <li>Giriş biçimi geçerliliğini otomatik olarak algıla</li>
+            <li>Karmaşık iç içe geçmiş yapıları, dizileri ve çok satırlı dizeleri destekler</li>
+            <li>YAML Destek bağlantı noktaları(&amp;)ve takma ad(*) Dilbilgisi</li>
           </ul>
         </div>
         <section class="faq-section">
-          <h2>常见问题</h2>
+          <h2>SSS</h2>
           <details class="faq-item">
-            <summary>JSON ⇄ YAML 转换器安全吗？数据会上传服务器吗？</summary>
+            <summary>
+              JSON ⇄ YAML Dönüştürücüler güvenli mi? Veriler sunucuya yüklenecek mi??
+            </summary>
             <p>
-              完全安全。所有 JSON 与 YAML
-              的互转运算都在浏览器本地完成，你的数据不会上传到任何服务器，也不会被记录。
+              Tamamen güvenli. hepsi JSON ile YAML Karşılıklı dönüştürme işlemleri tarayıcıda local
+              olarak gerçekleştirilir ve verileriniz herhangi bir sunucuya yüklenmez ve
+              kaydedilmez..
             </p>
           </details>
           <details class="faq-item">
-            <summary>YAML 有哪些 JSON 没有的优势？</summary>
+            <summary>YAML Orada ne var JSON Avantaj yok?</summary>
             <p>
-              YAML 支持注释（# 开头）、多行字符串（| 和 &gt;
-              块标量）、锚点与别名语法以及更简洁的缩进语法，适合人工编写的配置文件；JSON
-              则更适合机器间的数据交换。
+              YAML Destek yorumları(# başlangıçta), çok satırlı dize(| ve &gt; blok skaler),
+              bağlantı ve takma ad sözdizimi ve daha basit girinti sözdizimi, manuel olarak yazılan
+              yapılandırma dosyaları için uygundur;JSON makineler arasında veri alışverişi için daha
+              uygundur.
             </p>
           </details>
           <details class="faq-item">
-            <summary>YAML 引号样式选项有什么区别？</summary>
+            <summary>YAML Alıntı stili seçenekleri arasındaki fark nedir??</summary>
             <p>
-              「最少引号」只在必要时才加引号，输出最简洁；「单引号」对所有字符串加单引号，内部单引号会转义为两个单引号；「双引号」对所有字符串加双引号，支持
-              \n 等转义序列。
+              「Asgari tırnak işaretleri」Yalnızca gerektiğinde tırnak işaretleri ekleyin; çıktı en
+              özlü olanıdır;「tek alıntı」Tüm dizelere tek tırnak işareti ekleyin. Dahili tek
+              tırnaklar iki tek tırnak içine alınacaktır.;「çift tırnak」Tüm dizelere çift tırnak
+              ekleyin, destek \n Kaçış dizisi.
             </p>
           </details>
           <details class="faq-item">
-            <summary>转换后的 YAML 可以直接用于 Kubernetes / Docker Compose 配置吗？</summary>
+            <summary>
+              dönüştürülmüş YAML doğrudan kullanılabilir Kubernetes / Docker Compose Yapılandırılsın
+              mı??
+            </summary>
             <p>
-              基本可以。工具输出标准 YAML 1.2 格式，与 Kubernetes、Docker Compose、GitHub Actions
-              等配置兼容。但请注意某些工具对缩进宽度有要求，可通过「缩进空格」选项调整。
+              Temelde tamam. Takım çıkış standartları YAML 1.2 formatı ile Kubernetes, Docker
+              Compose, GitHub Actions Diğer konfigürasyonlar uyumludur. Ancak bazı araçların girinti
+              genişliğine ilişkin gereksinimleri olduğunu lütfen unutmayın. Geçebilirsin「girinti
+              boşlukları」Seçenekler ayarı.
             </p>
           </details>
           <details class="faq-item">
-            <summary>这个工具可以离线使用吗？</summary>
+            <summary>Bu araç çevrimdışı olarak kullanılabilir mi??</summary>
             <p>
-              可以。本工具是单文件
-              HTML，将页面保存到本地后即使断网也能正常使用，无需安装或注册。YAML 解析库通过 CDN
-              加载，离线时需提前缓存或使用本地副本。
+              Evet. Bu araç tek bir dosyadır HTML, Sayfayı yerel olarak kaydettikten sonra İnternet
+              bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli
+              değildir..YAML Ayrıştırma kitaplığı geçer CDN Yükleniyor, önceden önbelleğe alınması
+              veya çevrimdışıyken yerel bir kopya kullanılması gerekiyor.
             </p>
           </details>
         </section>
@@ -798,42 +824,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "JSON ⇄ YAML 转换器安全吗？数据会上传服务器吗？",
+            "name": "JSON ⇄ YAML Dönüştürücüler güvenli mi? Veriler sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有 JSON 与 YAML 的互转运算都在浏览器本地完成，你的数据不会上传到任何服务器，也不会被记录。"
+              "text": "Tamamen güvenli. hepsi JSON ile YAML Karşılıklı dönüştürme işlemleri tarayıcıda local olarak gerçekleştirilir ve verileriniz herhangi bir sunucuya yüklenmez ve kaydedilmez.。"
             }
           },
           {
             "@type": "Question",
-            "name": "YAML 有哪些 JSON 没有的优势？",
+            "name": "YAML Orada ne var JSON Avantaj yok？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "YAML 支持注释（# 开头）、多行字符串（| 和 > 块标量）、锚点与别名语法以及更简洁的缩进语法，适合人工编写的配置文件；JSON 则更适合机器间的数据交换。"
+              "text": "YAML Destek yorumları（# başlangıçta), çok satırlı dize（| ve > blok skaler), bağlantı ve takma ad sözdizimi ve daha basit girinti sözdizimi, manuel olarak yazılan yapılandırma dosyaları için uygundur；JSON makineler arasında veri alışverişi için daha uygundur。"
             }
           },
           {
             "@type": "Question",
-            "name": "YAML 引号样式选项有什么区别？",
+            "name": "YAML Alıntı stili seçenekleri arasındaki fark nedir?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "「最少引号」只在必要时才加引号，输出最简洁；「单引号」对所有字符串加单引号，内部单引号会转义为两个单引号；「双引号」对所有字符串加双引号，支持 \\n 等转义序列。"
+              "text": "「Asgari tırnak işaretleri」Yalnızca gerektiğinde tırnak işaretleri ekleyin; çıktı en özlü olanıdır；「tek alıntı」Tüm dizelere tek tırnak işareti ekleyin. Dahili tek tırnaklar iki tek tırnak içine alınacaktır.；「çift tırnak」Tüm dizelere çift tırnak ekleyin, destek \\n Kaçış dizisi。"
             }
           },
           {
             "@type": "Question",
-            "name": "转换后的 YAML 可以直接用于 Kubernetes / Docker Compose 配置吗？",
+            "name": "dönüştürülmüş YAML doğrudan kullanılabilir Kubernetes / Docker Compose Yapılandırılsın mı?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "基本可以。工具输出标准 YAML 1.2 格式，与 Kubernetes、Docker Compose、GitHub Actions 等配置兼容。但请注意某些工具对缩进宽度有要求，可通过「缩进空格」选项调整。"
+              "text": "Temelde tamam. Takım çıkış standartları YAML 1.2 formatı ile Kubernetes、Docker Compose、GitHub Actions Diğer konfigürasyonlar uyumludur. Ancak bazı araçların girinti genişliğine ilişkin gereksinimleri olduğunu lütfen unutmayın. Geçebilirsin「girinti boşlukları」Seçenekler ayarı。"
             }
           },
           {
             "@type": "Question",
-            "name": "这个工具可以离线使用吗？",
+            "name": "Bu araç çevrimdışı olarak kullanılabilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。本工具是单文件 HTML，将页面保存到本地后即使断网也能正常使用，无需安装或注册。YAML 解析库通过 CDN 加载，离线时需提前缓存或使用本地副本。"
+              "text": "Evet. Bu araç tek bir dosyadır HTML，Sayfayı yerel olarak kaydettikten sonra İnternet bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli değildir.。YAML Ayrıştırma kitaplığı geçer CDN Yükleniyor, önceden önbelleğe alınması veya çevrimdışıyken yerel bir kopya kullanılması gerekiyor。"
             }
           }
         ]

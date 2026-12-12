@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>课堂弹幕 - WebUtils</title>
+    <title>Sınıf barajı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="纯前端课堂弹幕系统，支持多标签页同步，适合教学互动" />
-    <meta name="keywords" content="弹幕 课堂 投屏 教学 互动 danmaku 直播 屏幕" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Saf ön uç sınıf baraj sistemi, çoklu sekme senkronizasyonunu destekler, etkileşimi öğretmek için uygundur"
+    />
+    <meta
+      name="keywords"
+      content="Danmaku Sınıfı Ekran Yayını Öğretim Etkileşimi danmaku canlı ekran"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/classroom-danmaku" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/classroom-danmaku" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="课堂弹幕 - WebUtils" />
-    <meta property="og:description" content="纯前端课堂弹幕系统，支持多标签页同步，适合教学互动" />
+    <meta property="og:title" content="Sınıf barajı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Saf ön uç sınıf baraj sistemi, çoklu sekme senkronizasyonunu destekler, etkileşimi öğretmek için uygundur"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/classroom-danmaku" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/classroom-danmaku" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="课堂弹幕 - WebUtils" />
-    <meta name="twitter:description" content="纯前端课堂弹幕系统，支持多标签页同步，适合教学互动" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Sınıf barajı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Saf ön uç sınıf baraj sistemi, çoklu sekme senkronizasyonunu destekler, etkileşimi öğretmek için uygundur"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "课堂弹幕",
-            "item": "https://tools.realtime-ai.chat/tools/life/classroom-danmaku"
+            "name": "Sınıf barajı",
+            "item": "https://tools.veridostu.com/tools/life/classroom-danmaku"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "课堂弹幕 - WebUtils",
+        "name": "Sınıf barajı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1045,17 +1057,19 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
-      <button class="theme-toggle" onclick="toggleTheme()" aria-label="切换主题">
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="temayı değiştir">
         <span id="theme-icon">🌙</span>
       </button>
 
       <nav class="breadcrumb">
-        <a href="../.." data-file-href="../../index.html">首页</a>
+        <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
         <span>›</span>
-        课堂弹幕
+        Sınıf barajı
       </nav>
       <!-- 弹幕舞台 -->
       <div id="danmaku-stage"></div>
@@ -1065,8 +1079,10 @@
         <div class="wall-container" id="wallContainer">
           <div class="wall-empty" id="wallEmpty">
             <div class="wall-empty-icon">💭</div>
-            <div class="wall-empty-text">等待留言...</div>
-            <div class="wall-empty-hint">发送的消息将以气泡形式永久展示在这里</div>
+            <div class="wall-empty-text">Mesaj bekliyorum...</div>
+            <div class="wall-empty-hint">
+              Gönderilen mesaj burada kalıcı olarak bir baloncuk şeklinde görüntülenecektir
+            </div>
           </div>
         </div>
       </div>
@@ -1074,15 +1090,15 @@
       <!-- 投屏模式提示 -->
       <div class="screen-mode-hint" id="screenHint">
         <div class="icon">📺</div>
-        <h1>等待弹幕...</h1>
-        <p>点击右上角二维码按钮，扫码发送弹幕</p>
+        <h1>Sınıf barajı</h1>
+        <p>Barajı göndermek için sağ üst köşedeki QR kodu düğmesine tıklayın ve kodu tarayın</p>
       </div>
 
       <!-- 统计信息 -->
       <div class="stats">
-        弹幕:
+        Baraj:
         <span id="danmakuCount">0</span>
-        | 在线:
+        | çevrimiçi:
         <span id="onlineCount">1</span>
       </div>
 
@@ -1090,50 +1106,58 @@
       <div class="top-bar">
         <div class="logo">
           <span class="logo-icon">💬</span>
-          <span>课堂弹幕</span>
+          <span>Sınıf barajı</span>
         </div>
 
         <div class="mode-tabs">
-          <button class="mode-tab active" data-mode="normal">弹幕模式</button>
-          <button class="mode-tab" data-mode="wall">留言墙</button>
-          <button class="mode-tab" data-mode="screen">投屏模式</button>
+          <button class="mode-tab active" data-mode="normal">Baraj modu</button>
+          <button class="mode-tab" data-mode="wall">Mesaj duvarı</button>
+          <button class="mode-tab" data-mode="screen">Ekran modunu yayınla</button>
         </div>
 
         <div class="top-actions">
-          <button class="btn btn-secondary btn-icon" id="qrBtn" title="扫码发弹幕">📱</button>
-          <button class="btn btn-secondary btn-icon" id="clearBtn" title="清空弹幕">🗑️</button>
-          <button class="btn btn-secondary btn-icon" id="fullscreenBtn" title="全屏">⛶</button>
+          <button
+            class="btn btn-secondary btn-icon"
+            id="qrBtn"
+            title="Baraj göndermek için QR kodunu tarayın"
+          >
+            📱
+          </button>
+          <button class="btn btn-secondary btn-icon" id="clearBtn" title="Barajı temizle">
+            🗑️
+          </button>
+          <button class="btn btn-secondary btn-icon" id="fullscreenBtn" title="tam ekran">⛶</button>
         </div>
       </div>
 
       <!-- 快捷键提示 -->
       <div class="shortcuts-hint">
         <kbd>Enter</kbd>
-        发送 |
+        gönder |
         <kbd>F</kbd>
-        全屏 |
+        tam ekran |
         <kbd>Q</kbd>
-        二维码
+        QR kodu
       </div>
 
       <!-- 控制面板 -->
       <div class="control-panel" id="controlPanel">
         <div class="panel-inner">
           <div class="sender-header">
-            <h2>📱 发送弹幕</h2>
-            <p id="senderRoomInfo">房间号: ---</p>
+            <h2>📱 Baraj gönder</h2>
+            <p id="senderRoomInfo">Oda numarası: ---</p>
           </div>
 
           <div class="input-row">
             <input
               type="text"
               id="danmaku-input"
-              placeholder="输入弹幕内容..."
+              placeholder="Baraj içeriğini girin..."
               maxlength="50"
               autocomplete="off"
-              aria-label="文本输入框"
+              aria-label="Metin giriş kutusu"
             />
-            <button class="btn btn-primary" id="sendBtn">发送</button>
+            <button class="btn btn-primary" id="sendBtn">gönder</button>
           </div>
 
           <div class="options-row">
@@ -1151,9 +1175,9 @@
             </div>
 
             <select class="size-select" id="sizeSelect">
-              <option value="24">小号</option>
-              <option value="32" selected="">中号</option>
-              <option value="48">大号</option>
+              <option value="24">Trompet</option>
+              <option value="32" selected="">orta boy</option>
+              <option value="48">Büyük boy</option>
             </select>
           </div>
         </div>
@@ -1162,17 +1186,17 @@
       <!-- 二维码弹窗 -->
       <div class="qr-modal" id="qrModal">
         <div class="qr-content">
-          <h3>📱 扫码发弹幕</h3>
-          <p>用手机扫描二维码，即可发送弹幕到大屏</p>
+          <h3>📱 Baraj göndermek için QR kodunu tarayın</h3>
+          <p>Barajı büyük ekrana göndermek için QR kodunu cep telefonunuzla tarayın</p>
           <div id="qrcode"></div>
           <div class="room-info">
-            <span class="label">房间号</span>
+            <span class="label">Oda numarası</span>
             <span id="roomId">---</span>
           </div>
-          <button class="btn btn-secondary" id="closeQrBtn" style="width: 100%">关闭</button>
+          <button class="btn btn-secondary" id="closeQrBtn" style="width: 100%">kapat</button>
           <div class="connection-status">
             <span class="status-dot" id="statusDot"></span>
-            <span id="statusText">连接中...</span>
+            <span id="statusText">Bağlanıyor...</span>
           </div>
         </div>
       </div>

@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Trip Budget - WebUtils</title>
+    <title>Seyahat Bütçesi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Trip Budget，在线使用，旅行工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Trip Budget, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="trip budget" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/trip-budget" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/trip-budget" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Trip Budget - WebUtils" />
+    <meta property="og:title" content="Trip Budget - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Trip Budget，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Trip Budget, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/trip-budget" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/trip-budget" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Trip Budget - WebUtils" />
+    <meta name="twitter:title" content="Trip Budget - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Trip Budget，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Trip Budget, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Trip Budget",
-            "item": "https://tools.realtime-ai.chat/tools/travel/trip-budget"
+            "item": "https://tools.veridostu.com/tools/travel/trip-budget"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Trip Budget - WebUtils",
+        "name": "Trip Budget - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -875,6 +878,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -883,14 +888,16 @@
           <div class="tool-header">
             <div class="tool-icon">✈️</div>
             <div class="tool-info">
-              <h1>旅行预算</h1>
-              <p class="desc">管理旅行消费，追踪预算使用情况，本地存储</p>
+              <h1>Seyahat Bütçesi</h1>
+              <p class="desc">
+                Seyahat masraflarını yönetin, bütçe kullanımını ve yerel depolamayı takip edin
+              </p>
             </div>
           </div>
 
           <div class="budget-section">
             <div class="budget-input-group">
-              <label for="totalBudget">总预算</label>
+              <label for="totalBudget">toplam bütçe</label>
               <input
                 type="number"
                 id="totalBudget"
@@ -903,15 +910,15 @@
             <div class="budget-summary">
               <div class="summary-item">
                 <div class="summary-value spent" id="totalSpent">¥0</div>
-                <div class="summary-label">已花费</div>
+                <div class="summary-label">harcanan</div>
               </div>
               <div class="summary-item">
                 <div class="summary-value remaining" id="remaining">¥0</div>
-                <div class="summary-label">剩余</div>
+                <div class="summary-label">Kalan</div>
               </div>
               <div class="summary-item">
                 <div class="summary-value" id="percentage">0%</div>
-                <div class="summary-label">使用率</div>
+                <div class="summary-label">Kullanım oranı</div>
               </div>
             </div>
           </div>
@@ -928,17 +935,17 @@
 
           <form class="add-expense-form" id="expenseForm">
             <div class="form-group">
-              <label for="description">描述</label>
+              <label for="description">Açıklama</label>
               <input
                 type="text"
                 id="description"
                 class="form-input"
-                placeholder="机票、酒店、餐饮..."
+                placeholder="Uçak biletleri, oteller, yemekler..."
                 required=""
               />
             </div>
             <div class="form-group">
-              <label for="amount">金额</label>
+              <label for="amount">Tutar</label>
               <input
                 type="number"
                 id="amount"
@@ -950,78 +957,82 @@
               />
             </div>
             <div class="form-group">
-              <label for="category">类别</label>
+              <label for="category">Kategori</label>
               <select id="category" class="form-select" required="">
-                <option value="flights">✈️ 机票</option>
-                <option value="hotel">🏨 住宿</option>
-                <option value="food">🍜 餐饮</option>
-                <option value="transport">🚗 交通</option>
-                <option value="activities">🎭 活动</option>
-                <option value="shopping">🛍️ 购物</option>
-                <option value="other">📦 其他</option>
+                <option value="flights">✈️ uçak biletleri</option>
+                <option value="hotel">🏨 Konaklama</option>
+                <option value="food">🍜 yemek servisi</option>
+                <option value="transport">🚗 ulaşım</option>
+                <option value="activities">🎭 Faaliyetler</option>
+                <option value="shopping">🛍️ alışveriş</option>
+                <option value="other">📦 Diğerleri</option>
               </select>
             </div>
-            <button type="submit" class="btn-add">+ 添加</button>
+            <button type="submit" class="btn-add">+ Ekle</button>
           </form>
 
           <div class="category-breakdown" id="categoryBreakdown">
             <div class="category-item" data-category="flights">
-              <div class="category-name">✈️ 机票</div>
+              <div class="category-name">✈️ uçak biletleri</div>
               <div class="category-amount">¥0</div>
             </div>
             <div class="category-item" data-category="hotel">
-              <div class="category-name">🏨 住宿</div>
+              <div class="category-name">🏨 Konaklama</div>
               <div class="category-amount">¥0</div>
             </div>
             <div class="category-item" data-category="food">
-              <div class="category-name">🍜 餐饮</div>
+              <div class="category-name">🍜 yemek servisi</div>
               <div class="category-amount">¥0</div>
             </div>
             <div class="category-item" data-category="transport">
-              <div class="category-name">🚗 交通</div>
+              <div class="category-name">🚗 ulaşım</div>
               <div class="category-amount">¥0</div>
             </div>
             <div class="category-item" data-category="activities">
-              <div class="category-name">🎭 活动</div>
+              <div class="category-name">🎭 Faaliyetler</div>
               <div class="category-amount">¥0</div>
             </div>
             <div class="category-item" data-category="shopping">
-              <div class="category-name">🛍️ 购物</div>
+              <div class="category-name">🛍️ alışveriş</div>
               <div class="category-amount">¥0</div>
             </div>
             <div class="category-item" data-category="other">
-              <div class="category-name">📦 其他</div>
+              <div class="category-name">📦 Diğerleri</div>
               <div class="category-amount">¥0</div>
             </div>
           </div>
 
           <div class="expense-list">
             <div class="expense-list-header">
-              <span class="expense-list-title">消费记录</span>
-              <span class="expense-count" id="expenseCount">0 笔</span>
+              <span class="expense-list-title">Tüketim kaydı</span>
+              <span class="expense-count" id="expenseCount">0 kalem</span>
             </div>
             <div id="expenseItems">
               <div class="empty-state">
                 <div class="empty-state-icon">📝</div>
-                <div class="empty-state-text">还没有消费记录，添加第一笔吧</div>
+                <div class="empty-state-text">Henüz tüketim kaydı yok, ilkini ekleyin</div>
               </div>
             </div>
           </div>
 
           <div class="toolbar">
-            <button class="btn" id="btnShare">分享</button>
-            <button class="btn btn-danger" id="btnClear">清空全部</button>
+            <button class="btn" id="btnShare">Paylaş</button>
+            <button class="btn btn-danger" id="btnClear">Tümünü temizle</button>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1035,20 +1046,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "旅行预算",
-            "item": "https://tools.realtime-ai.chat/tools/travel/trip-budget"
+            "name": "seyahat bütçesi",
+            "item": "https://tools.veridostu.com/tools/travel/trip-budget"
           }
         ]
       }

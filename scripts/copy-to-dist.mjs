@@ -29,10 +29,7 @@ const INCLUDE_FILES = [
   'CHANGELOG.md',
   'LICENSE',
   'NOTICE',
-  'baidu_verify_codeva-L08oitvCVO.html',
-  'ByteDanceVerify.html',
-  'BingSiteAuth.xml',
-  'sogousiteverification.txt'
+  'CNAME'
 ];
 
 console.log('📦 Preparing dist/ directory for Cloudflare Pages deployment...');

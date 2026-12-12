@@ -1,3 +1,4 @@
+import { tr } from '../_locale.js';
 import { Buffer } from 'node:buffer';
 import { expect, test } from '@playwright/test';
 
@@ -26,7 +27,7 @@ test('homepage discovery, favorites, and recent tools work', async ({ page }) =>
 
   const search = page.locator('#search');
   await search.fill('JSON');
-  await expect(page.locator('.tool-card', { hasText: 'JSON 格式化' })).toBeVisible();
+  await expect(page.locator('.tool-card', { hasText: tr('JSON 格式化') })).toBeVisible();
   await expect(page.locator('.tool-card[href="tools/time/timestamp"]')).toBeHidden();
   await search.fill('');
 
@@ -55,11 +56,11 @@ test('representative calculator works without browser errors', async ({ page }) 
   const errors = collectPageErrors(page);
 
   await page.goto('/tools/calculator/tip-calculator.html');
-  await page.getByLabel('账单金额').fill('100');
-  await page.getByRole('button', { name: '增加人数' }).click();
+  await page.getByLabel(tr('账单金额')).fill('100');
+  await page.getByRole('button', { name: tr('增加人数') }).click();
 
   await expect(page.locator('#perPerson')).toHaveText('¥57.50');
-  await expect(page.getByRole('link', { name: '返回全部工具' })).toBeVisible();
+  await expect(page.getByRole('link', { name: tr('返回全部工具') })).toBeVisible();
   expect(errors).toEqual([]);
 });
 
@@ -67,17 +68,17 @@ test('JSON formatter exposes labeled controls and formats input', async ({ page 
   const errors = collectPageErrors(page);
 
   await page.goto('/tools/dev/json-formatter.html');
-  await page.getByLabel('输入').fill('{"name":"WebUtils","active":true}');
-  await page.getByLabel('缩进:').selectOption('4');
-  await page.getByRole('button', { name: '格式化' }).click();
+  await page.getByLabel(tr('输入')).fill('{"name":"WebUtils","active":true}');
+  await page.getByLabel(tr('缩进:')).selectOption('4');
+  await page.getByRole('button', { name: tr('格式化') }).click();
 
-  await expect(page.getByLabel('输出')).toHaveValue(
+  await expect(page.getByLabel(tr('输出'))).toHaveValue(
     '{\n    "name": "WebUtils",\n    "active": true\n}'
   );
-  await expect(page.getByRole('status')).toHaveText('格式化成功');
+  await expect(page.getByRole('status')).toHaveText(tr('格式化成功'));
 
-  await page.getByLabel('输入').fill('{"name":}');
-  await page.getByRole('button', { name: '校验' }).click();
+  await page.getByLabel(tr('输入')).fill('{"name":}');
+  await page.getByRole('button', { name: tr('校验') }).click();
   const errorDetail = page.locator('#errorDetail');
   await expect(errorDetail).toBeVisible();
   const errorText = await errorDetail.textContent();
@@ -90,12 +91,15 @@ test('timestamp converter exposes labeled controls and converts Unix time', asyn
   const errors = collectPageErrors(page);
 
   await page.goto('/tools/time/timestamp.html');
-  await page.getByLabel('输入时间戳').fill('0');
-  await page.getByLabel('时间戳单位').selectOption('s');
-  await page.getByRole('button', { name: '转换', exact: true }).first().click();
+  await page.getByLabel(tr('输入时间戳')).fill('0');
+  await page.getByLabel(tr('时间戳单位')).selectOption('s');
+  await page
+    .getByRole('button', { name: tr('转换'), exact: true })
+    .first()
+    .click();
 
   await expect(page.locator('#resultIso')).toHaveText('1970-01-01T00:00:00.000Z');
-  await expect(page.locator('#tsStatus')).toHaveText('转换成功');
+  await expect(page.locator('#tsStatus')).toHaveText(tr('转换成功'));
   expect(errors).toEqual([]);
 });
 
@@ -103,17 +107,17 @@ test('URL codec exposes semantic controls and encodes input', async ({ page }) =
   const errors = collectPageErrors(page);
 
   await page.goto('/tools/dev/url-codec.html');
-  await expect(page.getByRole('group', { name: '编码模式' })).toBeVisible();
-  await page.getByLabel('输入').fill('https://example.com/路径?q=你好');
-  await page.getByRole('button', { name: '编码', exact: true }).click();
+  await expect(page.getByRole('group', { name: tr('编码模式') })).toBeVisible();
+  await page.getByLabel(tr('输入')).fill('https://example.com/路径?q=你好');
+  await page.getByRole('button', { name: tr('编码'), exact: true }).click();
 
-  await expect(page.getByLabel('输出')).toHaveValue(
+  await expect(page.getByLabel(tr('输出'))).toHaveValue(
     'https%3A%2F%2Fexample.com%2F%E8%B7%AF%E5%BE%84%3Fq%3D%E4%BD%A0%E5%A5%BD'
   );
-  await expect(page.locator('#status')).toHaveText('编码成功');
+  await expect(page.locator('#status')).toHaveText(tr('编码成功'));
 
-  await page.getByRole('button', { name: '解析 URL' }).click();
-  await expect(page.getByRole('table', { name: 'URL 解析结果' })).toBeVisible();
+  await page.getByRole('button', { name: tr('解析 URL') }).click();
+  await expect(page.getByRole('table', { name: tr('URL 解析结果') })).toBeVisible();
   await expect(page.locator('#urlHost')).toHaveText('example.com');
   expect(errors).toEqual([]);
 });
@@ -122,31 +126,31 @@ test('Base64 tool encodes Unicode text and local files', async ({ page }) => {
   const errors = collectPageErrors(page);
 
   await page.goto('/tools/dev/base64.html');
-  const input = page.getByLabel('输入');
+  const input = page.getByLabel(tr('输入'));
   await input.fill('你好，WebUtils');
-  await page.getByRole('button', { name: '编码 (Text → Base64)' }).click();
-  await expect(page.getByLabel('输出')).toHaveValue('5L2g5aW977yMV2ViVXRpbHM=');
+  await page.getByRole('button', { name: tr('编码 (Text → Base64)') }).click();
+  await expect(page.getByLabel(tr('输出'))).toHaveValue('5L2g5aW977yMV2ViVXRpbHM=');
 
   await input.fill('5L2g5aW977yMV2ViVXRpbHM=');
-  await page.getByRole('button', { name: '解码 (Base64 → Text)' }).click();
-  await expect(page.getByLabel('输出')).toHaveValue('你好，WebUtils');
+  await page.getByRole('button', { name: tr('解码 (Base64 → Text)') }).click();
+  await expect(page.getByLabel(tr('输出'))).toHaveValue('你好，WebUtils');
 
   const bomText = '\uFEFFhello';
   await input.fill(bomText);
-  await page.getByRole('button', { name: '编码 (Text → Base64)' }).click();
-  await expect(page.getByLabel('输出')).toHaveValue('77u/aGVsbG8=');
+  await page.getByRole('button', { name: tr('编码 (Text → Base64)') }).click();
+  await expect(page.getByLabel(tr('输出'))).toHaveValue('77u/aGVsbG8=');
   await input.fill('77u/aGVsbG8=');
-  await page.getByRole('button', { name: '解码 (Base64 → Text)' }).click();
-  await expect(page.getByLabel('输出')).toHaveValue(bomText);
+  await page.getByRole('button', { name: tr('解码 (Base64 → Text)') }).click();
+  await expect(page.getByLabel(tr('输出'))).toHaveValue(bomText);
 
-  await page.getByLabel('选择文件').setInputFiles({
+  await page.getByLabel(tr('选择文件')).setInputFiles({
     name: 'hello.txt',
     mimeType: 'text/plain',
     buffer: Buffer.from('hello')
   });
-  await expect(page.getByLabel('输出')).toHaveValue('aGVsbG8=');
+  await expect(page.getByLabel(tr('输出'))).toHaveValue('aGVsbG8=');
   await expect(page.locator('#fileName')).toContainText('hello.txt');
-  await expect(page.locator('#status')).toContainText('文件编码成功');
+  await expect(page.locator('#status')).toContainText('Dosya kodlaması başarılı');
   expect(errors).toEqual([]);
 });
 
@@ -171,7 +175,7 @@ test('Claude Skills keeps its presentation and filters usable on mobile', async 
   await page.setViewportSize({ width: 320, height: 568 });
   await page.goto('/tools/ai/claude-skills.html');
 
-  await expect(page.getByRole('heading', { name: 'Claude Skills 精选' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: tr('Claude Skills 精选') })).toBeVisible();
   await expect(page.locator('.skills-grid')).toHaveCSS('display', 'grid');
   await expect(page.locator('.skill-card').first()).not.toHaveCSS(
     'background-color',
@@ -184,14 +188,17 @@ test('Claude Skills keeps its presentation and filters usable on mobile', async 
   }));
   expect(widths.scroll).toBe(widths.client);
 
-  const skipLink = page.getByRole('link', { name: '跳到主要内容' });
+  const skipLink = page.getByRole('link', { name: tr('跳到主要内容') });
   await skipLink.focus();
   await expect(skipLink).toBeFocused();
 
-  const designFilter = page.getByRole('button', { name: '🎨 设计创意' });
+  const designFilter = page.getByRole('button', { name: tr('🎨 设计创意') });
   await designFilter.click();
   await expect(designFilter).toHaveAttribute('aria-pressed', 'true');
-  await expect(page.getByRole('button', { name: '全部' })).toHaveAttribute('aria-pressed', 'false');
+  await expect(page.getByRole('button', { name: tr('全部') })).toHaveAttribute(
+    'aria-pressed',
+    'false'
+  );
   await expect(page.locator('.skill-card:visible')).toHaveCount(5);
 
   expect(errors).toEqual([]);

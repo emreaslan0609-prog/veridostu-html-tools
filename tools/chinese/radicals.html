@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>汉字偏旁部首查询 - WebUtils</title>
+    <title>Çince karakter radikal sorgusu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="查询汉字偏旁部首" />
-    <meta name="keywords" content="偏旁 部首 汉字 查询" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Çince karakterlerin radikallerini sorgula" />
+    <meta name="keywords" content="Radikal Radikal Çince Karakter Sorgulama" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/chinese/radicals" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/chinese/radicals" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="汉字偏旁部首查询 - WebUtils" />
-    <meta property="og:description" content="查询汉字偏旁部首" />
+    <meta property="og:title" content="Çince karakter radikal sorgusu - Veridostu Araçlar" />
+    <meta property="og:description" content="Çince karakterlerin radikallerini sorgula" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/chinese/radicals" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/chinese/radicals" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="汉字偏旁部首查询 - WebUtils" />
-    <meta name="twitter:description" content="查询汉字偏旁部首" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Çince karakter radikal sorgusu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Çince karakterlerin radikallerini sorgula" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "中文工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/"
+            "name": "Çince araçları",
+            "item": "https://tools.veridostu.com/tools/chinese/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "汉字偏旁部首查询",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/radicals"
+            "name": "Çince karakter radikal sorgusu",
+            "item": "https://tools.veridostu.com/tools/chinese/radicals"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "汉字偏旁部首查询 - WebUtils",
+        "name": "Çince karakter radikal sorgusu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -582,39 +582,48 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>汉字偏旁部首查询</h1>
-        <p class="subtitle">查询汉字的偏旁部首及相关例字</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Çince karakter radikal sorgusu</h1>
+        <p class="subtitle">Çince karakterlerin radikallerini ve ilgili örneklerini sorgulayın</p>
 
         <div class="card">
-          <div class="card-title">搜索部首或汉字</div>
+          <div class="card-title">Radikalleri veya Çince karakterleri arayın</div>
           <div class="search-box">
-            <input type="text" id="searchInput" placeholder="输入部首或汉字" maxlength="10" />
-            <button class="btn btn-primary" onclick="search()">搜索</button>
+            <input
+              type="text"
+              id="searchInput"
+              placeholder="Radikalleri veya Çince karakterleri girin"
+              maxlength="10"
+            />
+            <button class="btn btn-primary" onclick="search()">Ara</button>
           </div>
 
           <div class="filter-tabs">
             <span class="filter-tab active" data-strokes="all" onclick="filterByStrokes('all')">
-              全部
+              Tümü
             </span>
-            <span class="filter-tab" data-strokes="1" onclick="filterByStrokes('1')">1画</span>
-            <span class="filter-tab" data-strokes="2" onclick="filterByStrokes('2')">2画</span>
-            <span class="filter-tab" data-strokes="3" onclick="filterByStrokes('3')">3画</span>
-            <span class="filter-tab" data-strokes="4" onclick="filterByStrokes('4')">4画</span>
-            <span class="filter-tab" data-strokes="5" onclick="filterByStrokes('5')">5画</span>
-            <span class="filter-tab" data-strokes="6+" onclick="filterByStrokes('6+')">6画+</span>
+            <span class="filter-tab" data-strokes="1" onclick="filterByStrokes('1')">1çizmek</span>
+            <span class="filter-tab" data-strokes="2" onclick="filterByStrokes('2')">2çizmek</span>
+            <span class="filter-tab" data-strokes="3" onclick="filterByStrokes('3')">3çizmek</span>
+            <span class="filter-tab" data-strokes="4" onclick="filterByStrokes('4')">4çizmek</span>
+            <span class="filter-tab" data-strokes="5" onclick="filterByStrokes('5')">5çizmek</span>
+            <span class="filter-tab" data-strokes="6+" onclick="filterByStrokes('6+')">
+              6çizmek+
+            </span>
           </div>
         </div>
 
         <div class="card">
           <div class="card-title">
-            常用部首 (
+            Yaygın olarak kullanılan radikaller (
             <span id="radicalCount">0</span>
-            个)
+            bir)
           </div>
           <div class="radical-grid" id="radicalGrid"></div>
         </div>
@@ -623,15 +632,15 @@
           <div class="detail-header">
             <div class="detail-char" id="detailChar">氵</div>
             <div class="detail-info">
-              <h2 id="detailName">三点水</h2>
-              <p id="detailPinyin">拼音：shuǐ</p>
+              <h2 id="detailName">Saat üçte su</h2>
+              <p id="detailPinyin">Pinyin:shuǐ</p>
               <div class="info-badges">
                 <div class="info-badge">
-                  <span>笔画：</span>
+                  <span>vuruş:</span>
                   <strong id="detailStrokes">3</strong>
                 </div>
                 <div class="info-badge">
-                  <span>例字数：</span>
+                  <span>Örnek sayısı:</span>
                   <strong id="detailExampleCount">0</strong>
                 </div>
               </div>
@@ -639,7 +648,7 @@
           </div>
 
           <div class="examples-section">
-            <div class="examples-title">包含此部首的常用字</div>
+            <div class="examples-title">Bu radikali içeren yaygın kelimeler</div>
             <div class="examples-grid" id="examplesGrid"></div>
           </div>
         </div>

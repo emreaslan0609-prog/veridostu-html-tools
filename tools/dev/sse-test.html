@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>SSE测试客户端 - WebUtils</title>
+    <title>SSEtest istemcisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="SSE测试客户端，在线使用，开发工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="sse test sse测试客户端" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="SSEİstemciyi test edin, çevrimiçi kullanın, araçlar geliştirin, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
+    />
+    <meta name="keywords" content="sse test ssetest istemcisi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/sse-test" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/sse-test" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="SSE测试客户端 - WebUtils" />
+    <meta property="og:title" content="SSEtest istemcisi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="SSE测试客户端，在线使用，开发工具，浏览器本地运行无需上传"
+      content="SSEİstemciyi test edin, çevrimiçi kullanın, araçlar geliştirin, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/sse-test" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/sse-test" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="SSE测试客户端 - WebUtils" />
+    <meta name="twitter:title" content="SSEtest istemcisi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="SSE测试客户端，在线使用，开发工具，浏览器本地运行无需上传"
+      content="SSEİstemciyi test edin, çevrimiçi kullanın, araçlar geliştirin, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SSE测试客户端",
-            "item": "https://tools.realtime-ai.chat/tools/dev/sse-test"
+            "name": "SSEtest istemcisi",
+            "item": "https://tools.veridostu.com/tools/dev/sse-test"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "SSE测试客户端 - WebUtils",
+        "name": "SSEtest istemcisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -564,52 +567,58 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <div class="header">
-          <h1>SSE测试客户端</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>SSEtest istemcisi</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </div>
 
         <div class="status-bar">
           <div class="status-indicator status-closed" id="statusIndicator">
             <span class="status-dot"></span>
-            <span id="statusText">未连接</span>
+            <span id="statusText">Bağlı değil</span>
           </div>
           <span class="reconnect-info" id="reconnectInfo"></span>
         </div>
 
         <article>
-          <header>连接设置</header>
+          <header>Bağlantı ayarları</header>
           <div class="connection-form">
             <div>
-              <label>SSE端点URL</label>
-              <input type="text" id="sseUrl" placeholder="https://example.com/events 或 /api/sse" />
+              <label>SSEuç noktaURL</label>
+              <input
+                type="text"
+                id="sseUrl"
+                placeholder="https://example.com/events veya /api/sse"
+              />
             </div>
             <div class="btn-group">
-              <button id="connectBtn">连接</button>
-              <button id="disconnectBtn" class="secondary" disabled="">断开</button>
+              <button id="connectBtn">bağlanmak</button>
+              <button id="disconnectBtn" class="secondary" disabled="">Bağlantıyı kes</button>
             </div>
           </div>
           <details>
-            <summary>高级选项</summary>
+            <summary>Gelişmiş seçenekler</summary>
             <div style="margin-top: 1rem">
               <label>
                 <input type="checkbox" id="withCredentials" />
-                发送凭证 (withCredentials)
+                Kupon gönder (withCredentials)
               </label>
             </div>
             <div class="custom-events">
-              <label>自定义事件监听</label>
+              <label>Özel etkinlik dinleme</label>
               <div style="display: flex; gap: 8px">
                 <input
                   type="text"
                   id="customEventInput"
-                  placeholder="输入事件名称，如: update, notification"
+                  placeholder="Etkinlik adını girin, örneğin: update, notification"
                 />
-                <button id="addEventBtn" class="outline">添加</button>
+                <button id="addEventBtn" class="outline">Ekle</button>
               </div>
               <div class="event-listeners" id="eventListeners"></div>
             </div>
@@ -619,23 +628,23 @@
         <div class="stats-grid">
           <div class="stat-card">
             <div class="stat-value" id="totalEvents">0</div>
-            <div class="stat-label">总事件数</div>
+            <div class="stat-label">toplam etkinlik sayısı</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="messageEvents">0</div>
-            <div class="stat-label">message事件</div>
+            <div class="stat-label">messageolay</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="customEventsCount">0</div>
-            <div class="stat-label">自定义事件</div>
+            <div class="stat-label">Özel etkinlikler</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="errorCount">0</div>
-            <div class="stat-label">错误次数</div>
+            <div class="stat-label">hata sayısı</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="reconnectCount">0</div>
-            <div class="stat-label">重连次数</div>
+            <div class="stat-label">Yeniden bağlantı sayısı</div>
           </div>
         </div>
 
@@ -650,7 +659,7 @@
                 gap: 1rem;
               "
             >
-              <span>事件日志</span>
+              <span>olay günlüğü</span>
               <div class="filter-section">
                 <label>
                   <input type="checkbox" id="filterMessage" checked="" />
@@ -658,15 +667,15 @@
                 </label>
                 <label>
                   <input type="checkbox" id="filterCustom" checked="" />
-                  自定义
+                  Özelleştir
                 </label>
                 <label>
                   <input type="checkbox" id="filterSystem" checked="" />
-                  系统
+                  sistem
                 </label>
                 <label>
                   <input type="checkbox" id="filterError" checked="" />
-                  错误
+                  Hata
                 </label>
               </div>
               <button
@@ -674,55 +683,55 @@
                 id="clearLog"
                 style="padding: 4px 12px; font-size: 0.85rem"
               >
-                清空
+                Temizle
               </button>
             </div>
           </header>
           <div class="event-log" id="eventLog">
             <div class="event-item event-system" data-type="system">
               <div class="event-header">
-                <span class="event-type">系统</span>
+                <span class="event-type">sistem</span>
                 <span>--:--:--</span>
               </div>
-              <div class="event-data">等待连接SSE服务器...</div>
+              <div class="event-data">Bağlantı bekleniyorSSEsunucu...</div>
             </div>
           </div>
         </article>
 
         <article>
-          <header>使用说明</header>
+          <header>Kullanım</header>
           <ul>
             <li>
-              <strong>SSE (Server-Sent Events)：</strong>
-              服务器向客户端推送实时数据的技术
+              <strong>SSE (Server-Sent Events):</strong>
+              Sunucunun gerçek zamanlı verileri istemciye iletmesine yönelik teknoloji
             </li>
             <li>
-              <strong>自动重连：</strong>
-              连接断开后浏览器会自动尝试重新连接
+              <strong>Otomatik olarak yeniden bağlan:</strong>
+              Bağlantı kesildikten sonra tarayıcı otomatik olarak yeniden bağlanmayı deneyecektir.
             </li>
             <li>
-              <strong>事件类型：</strong>
+              <strong>olay türü:</strong>
               <ul>
                 <li>
                   <code>message</code>
-                  - 默认事件类型
+                  - Varsayılan olay türü
                 </li>
                 <li>
-                  自定义事件 - 服务器可发送带有
+                  Özel etkinlikler - Sunucu ile bir mesaj gönderebilir
                   <code>event:</code>
-                  字段的自定义类型
+                  Özel alan türü
                 </li>
               </ul>
             </li>
             <li>
-              <strong>事件ID：</strong>
-              服务器可发送
+              <strong>olayID:</strong>
+              Sunucu gönderebilir
               <code>id:</code>
-              字段用于断点续传
+              İndirmeye devam etmek için kullanılan alan
             </li>
             <li>
-              <strong>自定义监听：</strong>
-              添加需要监听的自定义事件名称
+              <strong>Özel izleme:</strong>
+              İzlenmesi gereken özel etkinlik adlarını ekleyin
             </li>
           </ul>
         </article>

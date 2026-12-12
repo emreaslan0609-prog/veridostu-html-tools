@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>LaTeX公式编辑器 - WebUtils</title>
+    <title>LaTeXDenklem Düzenleyicisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="LaTeX公式编辑器，在线编辑，文本工具，浏览器本地运行无需上传"
+      content="LaTeXDenklem düzenleyici, çevrimiçi düzenleme, metin araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="latex editor latex公式编辑器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="latex editor latexDenklem Düzenleyicisi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/latex-editor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/latex-editor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="LaTeX公式编辑器 - WebUtils" />
+    <meta property="og:title" content="LaTeXDenklem Düzenleyicisi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="LaTeX公式编辑器，在线编辑，文本工具，浏览器本地运行无需上传"
+      content="LaTeXDenklem düzenleyici, çevrimiçi düzenleme, metin araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/latex-editor" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/latex-editor" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="LaTeX公式编辑器 - WebUtils" />
+    <meta name="twitter:title" content="LaTeXDenklem Düzenleyicisi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="LaTeX公式编辑器，在线编辑，文本工具，浏览器本地运行无需上传"
+      content="LaTeXDenklem düzenleyici, çevrimiçi düzenleme, metin araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "LaTeX公式编辑器",
-            "item": "https://tools.realtime-ai.chat/tools/text/latex-editor"
+            "name": "LaTeXDenklem Düzenleyicisi",
+            "item": "https://tools.veridostu.com/tools/text/latex-editor"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "LaTeX公式编辑器 - WebUtils",
+        "name": "LaTeXDenklem Düzenleyicisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -556,13 +556,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>LaTeX公式编辑器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">
+          <h1>LaTeXDenklem Düzenleyicisi</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">
             <span id="theme-icon">🌙</span>
           </button>
         </header>
@@ -571,12 +573,12 @@
           <!-- 符号面板 -->
           <div class="symbol-panel">
             <div class="symbol-tabs">
-              <button class="active" onclick="showSymbols('greek')">希腊字母</button>
-              <button onclick="showSymbols('operators')">运算符</button>
-              <button onclick="showSymbols('relations')">关系符</button>
-              <button onclick="showSymbols('arrows')">箭头</button>
-              <button onclick="showSymbols('misc')">其他</button>
-              <button onclick="showSymbols('structures')">结构</button>
+              <button class="active" onclick="showSymbols('greek')">yunan harfleri</button>
+              <button onclick="showSymbols('operators')">operatör</button>
+              <button onclick="showSymbols('relations')">ilişkisel sembol</button>
+              <button onclick="showSymbols('arrows')">ok</button>
+              <button onclick="showSymbols('misc')">Diğerleri</button>
+              <button onclick="showSymbols('structures')">yapı</button>
             </div>
             <div class="symbol-grid" id="symbol-grid"></div>
           </div>
@@ -585,61 +587,64 @@
           <div class="editor-container">
             <div class="editor-panel">
               <div class="panel-header">
-                <label for="latex-input">LaTeX代码</label>
+                <label for="latex-input">LaTeXkod</label>
                 <button
                   class="outline secondary"
                   style="padding: 0.25rem 0.5rem; font-size: 0.8rem"
                   onclick="clearEditor()"
                 >
-                  清空
+                  Temizle
                 </button>
               </div>
               <textarea
                 id="latex-input"
-                placeholder="输入LaTeX公式代码，例如: \frac{a}{b}, \sqrt{x}, \int_0^1 f(x)dx"
+                placeholder="GirdiLaTeXformül kodu, ör.: \frac{a}{b}, \sqrt{x}, \int_0^1 f(x)dx"
               ></textarea>
             </div>
 
             <div class="preview-panel">
               <div class="panel-header">
-                <label>实时预览</label>
+                <label>Canlı önizleme</label>
                 <button
                   class="outline secondary"
                   style="padding: 0.25rem 0.5rem; font-size: 0.8rem"
                   onclick="copyLatex()"
                 >
-                  复制代码
+                  Kodu kopyala
                 </button>
               </div>
               <div class="preview-box" id="preview-box">
-                <span style="color: var(--pico-muted-color)">预览将显示在这里...</span>
+                <span style="color: var(--pico-muted-color)">Önizleme burada görünecek...</span>
               </div>
             </div>
           </div>
 
           <div class="btn-group">
-            <button onclick="renderLatex()">渲染公式</button>
-            <button onclick="exportAsSVG()" class="secondary">导出SVG</button>
-            <button onclick="saveToHistory()" class="outline">保存到历史</button>
+            <button onclick="renderLatex()">oluşturma formülü</button>
+            <button onclick="exportAsSVG()" class="secondary">İhracatSVG</button>
+            <button onclick="saveToHistory()" class="outline">geçmişe kaydet</button>
           </div>
 
           <!-- 示例公式 -->
           <div class="examples">
-            <h3>常用公式示例（点击使用）</h3>
+            <h3>Yaygın olarak kullanılan formül örnekleri (kullanmak için tıklayın))</h3>
             <div class="example-list" id="example-list"></div>
           </div>
 
           <!-- 历史记录 -->
           <details class="history-panel">
-            <summary>历史记录</summary>
+            <summary>Tarih</summary>
             <div class="history-list" id="history-list">
-              <p style="color: var(--pico-muted-color); font-size: 0.85rem">暂无历史记录</p>
+              <p style="color: var(--pico-muted-color); font-size: 0.85rem">Henüz geçmiş yok</p>
             </div>
           </details>
         </article>
 
         <footer>
-          <p>LaTeX公式编辑器 - 使用KaTeX渲染，纯客户端运行</p>
+          <p>
+            LaTeXDenklem Düzenleyicisi - KullanımKaTeXOluşturma, tamamen istemci tarafında
+            çalıştırma
+          </p>
         </footer>
       </main>
     </div>

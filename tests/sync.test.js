@@ -102,19 +102,19 @@ test('sitemap.xml 不提交会发生 cleanUrls 重定向的 HTML 地址', () => 
   assert(!/<loc>[^<]+\/index\.html<\/loc>/.test(sitemap), 'sitemap.xml 不应包含 index.html URL');
 });
 
-test(`manifest.json 描述含工具数 "${toolCount}+"`, () => {
+test(`manifest.json 描述含工具数 "${toolCount}"`, () => {
   const manifest = readText('manifest.json');
   assert(
-    manifest.includes(`${toolCount}+`),
-    `manifest.json 未提及 ${toolCount}+ —— 请运行 npm run sync:tools`
+    manifest.includes(`${toolCount} ücretsiz`),
+    `manifest.json 未提及 ${toolCount} —— 请运行 npm run sync:tools`
   );
 });
 
-test(`README.md 徽章为 Tools-${toolCount}+`, () => {
+test(`README.md Türkçe araç sayısı ${toolCount}`, () => {
   const readme = readText('README.md');
   assert(
-    readme.includes(`Tools-${toolCount}+`),
-    `README.md 徽章不是 Tools-${toolCount}+ —— 请运行 npm run sync:tools`
+    readme.includes(`${toolCount} araç · ${Object.keys(data.categories).length} kategori`),
+    `README.md araç sayısı eşleşmiyor —— 请运行 npm run sync:tools`
   );
 });
 
@@ -128,7 +128,7 @@ test(`README.en.md tool count is "${toolCount.toLocaleString('en-US')}+"`, () =>
 });
 
 test(`i18n 副标题工具数为 "${toolCount}+"`, () => {
-  for (const file of ['i18n/en.json', 'i18n/zh-CN.json']) {
+  for (const file of ['i18n/en.json', 'i18n/zh-CN.json', 'i18n/tr.json']) {
     const json = readText(file);
     assert(
       new RegExp(`"subtitle"\\s*:\\s*"${toolCount}\\+`).test(json),

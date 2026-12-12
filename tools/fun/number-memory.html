@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>数字记忆测试 - WebUtils</title>
+    <title>Numara hafıza testi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="记住显示的数字，测试你的数字记忆能力" />
-    <meta name="keywords" content="数字记忆 number memory 记忆力 脑力训练" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Gösterilen sayıları hatırlayın ve sayı hafıza becerilerinizi test edin"
+    />
+    <meta name="keywords" content="dijital bellek number memory hafıza beyin eğitimi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fun/number-memory" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fun/number-memory" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="数字记忆测试 - WebUtils" />
-    <meta property="og:description" content="记住显示的数字，测试你的数字记忆能力" />
+    <meta property="og:title" content="Numara hafıza testi - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Gösterilen sayıları hatırlayın ve sayı hafıza becerilerinizi test edin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fun/number-memory" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fun/number-memory" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="数字记忆测试 - WebUtils" />
-    <meta name="twitter:description" content="记住显示的数字，测试你的数字记忆能力" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Numara hafıza testi - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Gösterilen sayıları hatırlayın ve sayı hafıza becerilerinizi test edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "趣味工具",
-            "item": "https://tools.realtime-ai.chat/tools/fun/"
+            "name": "Eğlence",
+            "item": "https://tools.veridostu.com/tools/fun/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数字记忆测试",
-            "item": "https://tools.realtime-ai.chat/tools/fun/number-memory"
+            "name": "Numara hafıza testi",
+            "item": "https://tools.veridostu.com/tools/fun/number-memory"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "数字记忆测试 - WebUtils",
+        "name": "Numara hafıza testi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -624,62 +633,64 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">数字记忆测试</h1>
+    <h1 class="tool-page-heading">Numara hafıza testi</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="stats-row">
           <div class="stat-box">
-            <div class="stat-label">当前等级</div>
+            <div class="stat-label">mevcut seviye</div>
             <div class="stat-value" id="currentLevel">1</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">数字位数</div>
+            <div class="stat-label">Hane sayısı</div>
             <div class="stat-value" id="digitCount">1</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">最高纪录</div>
+            <div class="stat-label">en yüksek rekor</div>
             <div class="stat-value best" id="bestScore">0</div>
           </div>
         </div>
 
         <div class="game-panel" id="gamePanel">
           <div id="gameContent">
-            <div style="font-size: 18px; margin-bottom: 15px">准备好了吗？</div>
+            <div style="font-size: 18px; margin-bottom: 15px">hazır mısın?</div>
             <div style="color: var(--color-text-secondary); font-size: 14px; margin-bottom: 20px">
-              记住显示的数字，然后输入它们
+              Gösterilen sayıları hatırlayın ve girin
             </div>
-            <button class="btn btn-primary" onclick="startGame()">开始测试</button>
+            <button class="btn btn-primary" onclick="startGame()">Teste başlayın</button>
           </div>
         </div>
 
         <div class="info-box">
-          <h3>记忆等级参考</h3>
+          <h3>Bellek düzeyi referansı</h3>
           <div class="level-list">
             <div class="level-item">
-              <span class="label">普通</span>
-              <span class="value">4-6 位</span>
+              <span class="label">Sıradan</span>
+              <span class="value">4-6 Bit</span>
             </div>
             <div class="level-item">
-              <span class="label">良好</span>
-              <span class="value">7-8 位</span>
+              <span class="label">iyi</span>
+              <span class="value">7-8 Bit</span>
             </div>
             <div class="level-item">
-              <span class="label">优秀</span>
-              <span class="value">9-10 位</span>
+              <span class="label">Mükemmel</span>
+              <span class="value">9-10 Bit</span>
             </div>
             <div class="level-item">
-              <span class="label">卓越</span>
-              <span class="value">11-12 位</span>
+              <span class="label">mükemmellik</span>
+              <span class="value">11-12 Bit</span>
             </div>
             <div class="level-item">
-              <span class="label">超凡</span>
-              <span class="value">13-15 位</span>
+              <span class="label">Olağanüstü</span>
+              <span class="value">13-15 Bit</span>
             </div>
             <div class="level-item">
-              <span class="label">天才</span>
-              <span class="value">16+ 位</span>
+              <span class="label">Dahi</span>
+              <span class="value">16+ Bit</span>
             </div>
           </div>
         </div>

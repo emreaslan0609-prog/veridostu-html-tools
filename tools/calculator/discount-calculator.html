@@ -1,49 +1,55 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>折扣计算器 - 在线计算折后价与优惠金额 | WebUtils</title>
+    <title>İndirim hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="在线折扣计算器：输入原价和折扣率，立即计算折后价、优惠金额，并对比常用折扣；所有计算均在浏览器本地完成。"
+      content="Çevrimiçi indirim hesaplayıcı: orijinal fiyatı ve indirim oranını girin, indirimli fiyatı, indirim tutarını anında hesaplayın ve yaygın indirimleri karşılaştırın; tüm hesaplamalar tarayıcıda yerel olarak tamamlanır."
     />
-    <meta name="keywords" content="折扣计算器,折后价计算,优惠金额,打折计算" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="İndirim Hesaplayıcı,İndirim sonrası fiyat hesaplama,İndirim tutarı,İndirim hesaplaması"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/discount-calculator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/discount-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="折扣计算器 - 在线计算折后价与优惠金额" />
+    <meta
+      property="og:title"
+      content="İndirim Hesaplayıcı - İndirimli fiyatı ve indirim tutarını çevrimiçi hesaplayın"
+    />
     <meta
       property="og:description"
-      content="输入原价和折扣率，立即计算折后价、优惠金额，并对比常用折扣。"
+      content="Orijinal fiyatı ve indirim oranını girin, indirimli fiyatı ve indirim tutarını anında hesaplayın ve yaygın olarak kullanılan indirimlerle karşılaştırın."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/discount-calculator"
+      content="https://tools.veridostu.com/tools/calculator/discount-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="折扣计算器 - 在线计算折后价与优惠金额" />
+    <meta
+      name="twitter:title"
+      content="İndirim Hesaplayıcı - İndirimli fiyatı ve indirim tutarını çevrimiçi hesaplayın"
+    />
     <meta
       name="twitter:description"
-      content="输入原价和折扣率，立即计算折后价、优惠金额，并对比常用折扣。"
+      content="Orijinal fiyatı ve indirim oranını girin, indirimli fiyatı ve indirim tutarını anında hesaplayın ve yaygın olarak kullanılan indirimlerle karşılaştırın."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +68,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "折扣计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/discount-calculator"
+            "name": "İndirim Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/discount-calculator"
           }
         ]
       }
@@ -84,7 +90,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "折扣计算器 - WebUtils",
+        "name": "İndirim Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -564,14 +570,16 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🏷️ 在线折扣计算器</h1>
+        <h1>İndirim hesaplayıcı</h1>
         <div class="card">
           <div class="input-group">
-            <label for="originalPrice">原价</label>
+            <label for="originalPrice">orijinal fiyat</label>
             <div class="price-input">
               <span aria-hidden="true">¥</span>
               <input
@@ -582,7 +590,7 @@
                 step="0.01"
                 inputmode="decimal"
                 autocomplete="off"
-                placeholder="输入原价"
+                placeholder="Orijinal fiyatı girin"
                 oninput="calculate()"
               />
             </div>
@@ -590,7 +598,7 @@
           </div>
 
           <div class="input-group">
-            <p class="field-label" id="discountLabel">常用折扣</p>
+            <p class="field-label" id="discountLabel">Yaygın indirimler</p>
             <div class="discount-grid" role="group" aria-labelledby="discountLabel">
               <button
                 type="button"
@@ -599,7 +607,7 @@
                 aria-pressed="false"
                 onclick="setDiscount(95)"
               >
-                9.5折
+                9.5katlamak
               </button>
               <button
                 type="button"
@@ -608,7 +616,7 @@
                 aria-pressed="false"
                 onclick="setDiscount(90)"
               >
-                9折
+                9katlamak
               </button>
               <button
                 type="button"
@@ -617,7 +625,7 @@
                 aria-pressed="false"
                 onclick="setDiscount(85)"
               >
-                8.5折
+                8.5katlamak
               </button>
               <button
                 type="button"
@@ -626,7 +634,7 @@
                 aria-pressed="false"
                 onclick="setDiscount(80)"
               >
-                8折
+                8katlamak
               </button>
               <button
                 type="button"
@@ -635,7 +643,7 @@
                 aria-pressed="false"
                 onclick="setDiscount(75)"
               >
-                7.5折
+                7.5katlamak
               </button>
               <button
                 type="button"
@@ -644,7 +652,7 @@
                 aria-pressed="true"
                 onclick="setDiscount(70)"
               >
-                7折
+                7katlamak
               </button>
               <button
                 type="button"
@@ -653,7 +661,7 @@
                 aria-pressed="false"
                 onclick="setDiscount(60)"
               >
-                6折
+                6katlamak
               </button>
               <button
                 type="button"
@@ -662,11 +670,11 @@
                 aria-pressed="false"
                 onclick="setDiscount(50)"
               >
-                5折
+                5katlamak
               </button>
             </div>
             <div class="custom-discount">
-              <label for="customDiscount" style="color: #666">自定义折扣率</label>
+              <label for="customDiscount" style="color: #666">Özel indirim oranı</label>
               <input
                 type="number"
                 id="customDiscount"
@@ -676,7 +684,7 @@
                 step="0.1"
                 inputmode="decimal"
                 autocomplete="off"
-                placeholder="如 65 表示 6.5 折"
+                placeholder="Mesela 65 ekspres 6.5 katlamak"
                 oninput="customDiscountChange()"
               />
               <span style="color: #666" aria-hidden="true">%</span>
@@ -686,32 +694,32 @@
 
           <div class="results" role="status" aria-live="polite">
             <div class="result-item">
-              <span class="result-label">原价</span>
+              <span class="result-label">orijinal fiyat</span>
               <span class="result-value" id="origPrice">¥0.00</span>
             </div>
             <div class="result-item">
-              <span class="result-label">折扣率</span>
+              <span class="result-label">indirim oranı</span>
               <span class="result-value" id="discountRate">70%</span>
             </div>
             <div class="result-item total">
-              <span class="result-label">折后价</span>
+              <span class="result-label">İndirim sonrası fiyat</span>
               <span class="result-value" id="finalPrice">¥0.00</span>
             </div>
           </div>
 
           <div class="savings">
-            <div class="amount" id="savedAmount">节省 ¥0.00</div>
+            <div class="amount" id="savedAmount">kaydet ¥0.00</div>
             <div class="text">
-              相当于打了
+              Dayak atmakla eşdeğerdir
               <span id="actualDiscount">70</span>
-              折，优惠了
+              İndirim, indirim
               <span id="savedPercent">30</span>
               %
             </div>
           </div>
 
           <div class="compare">
-            <h4>对比不同折扣</h4>
+            <h4>Farklı indirimleri karşılaştırın</h4>
             <div id="compareList"></div>
           </div>
         </div>

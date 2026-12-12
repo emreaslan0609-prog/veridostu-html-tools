@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>简历生成器 - WebUtils</title>
+    <title>özgeçmiş oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="简历生成器，一键在线生成，生成器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="resume builder 简历生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Devam oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="resume builder özgeçmiş oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/resume-builder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/resume-builder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="简历生成器 - WebUtils" />
+    <meta property="og:title" content="özgeçmiş oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="简历生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Devam oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/resume-builder"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/resume-builder" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="简历生成器 - WebUtils" />
+    <meta name="twitter:title" content="özgeçmiş oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="简历生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Devam oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "简历生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/resume-builder"
+            "name": "özgeçmiş oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/resume-builder"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "简历生成器 - WebUtils",
+        "name": "özgeçmiş oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -520,161 +520,167 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>简历生成器</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>özgeçmiş oluşturucu</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </header>
 
         <div class="main-content">
           <div class="form-panel">
             <!-- 模板选择 -->
             <div class="form-section template-select">
-              <label for="template">选择模板</label>
+              <label for="template">Şablon seç</label>
               <select id="template">
-                <option value="modern">现代简约</option>
-                <option value="classic">经典传统</option>
-                <option value="creative">创意风格</option>
+                <option value="modern">Modern ve basit</option>
+                <option value="classic">klasik gelenek</option>
+                <option value="creative">yaratıcı tarz</option>
               </select>
             </div>
 
             <!-- 基本信息 -->
             <div class="form-section">
-              <h3>基本信息</h3>
+              <h3>Temel bilgiler</h3>
               <div class="grid">
                 <label>
-                  姓名
-                  <input type="text" id="name" placeholder="您的姓名" />
+                  isim
+                  <input type="text" id="name" placeholder="adınız" />
                 </label>
                 <label>
-                  职位
-                  <input type="text" id="title" placeholder="目标职位" />
+                  Pozisyon
+                  <input type="text" id="title" placeholder="hedef konumu" />
                 </label>
               </div>
               <div class="grid">
                 <label>
-                  邮箱
+                  E-posta
                   <input type="email" id="email" placeholder="your@email.com" />
                 </label>
                 <label>
-                  电话
-                  <input type="tel" id="phone" placeholder="手机号码" />
+                  telefon
+                  <input type="tel" id="phone" placeholder="Cep telefonu numarası" />
                 </label>
               </div>
               <label>
-                地址
-                <input type="text" id="location" placeholder="所在城市" />
+                adres
+                <input type="text" id="location" placeholder="Şehir" />
               </label>
             </div>
 
             <!-- 个人简介 -->
             <div class="form-section">
-              <h3>个人简介</h3>
+              <h3>Profil</h3>
               <textarea
                 id="summary"
                 rows="4"
-                placeholder="简要介绍您的专业背景、核心技能和职业目标..."
+                placeholder="Profesyonel geçmişinizi, temel becerilerinizi ve kariyer hedeflerinizi kısaca tanımlayın..."
               ></textarea>
             </div>
 
             <!-- 工作经历 -->
             <div class="form-section">
-              <h3>工作经历</h3>
+              <h3>İş deneyimi</h3>
               <div id="experienceList" class="entry-list"></div>
               <details>
-                <summary>添加工作经历</summary>
+                <summary>İş deneyimi ekleyin</summary>
                 <div class="grid">
                   <label>
-                    公司名称
-                    <input type="text" id="expCompany" placeholder="公司名称" />
+                    Şirket adı
+                    <input type="text" id="expCompany" placeholder="Şirket adı" />
                   </label>
                   <label>
-                    职位
-                    <input type="text" id="expPosition" placeholder="职位名称" />
+                    Pozisyon
+                    <input type="text" id="expPosition" placeholder="İş unvanı" />
                   </label>
                 </div>
                 <div class="grid">
                   <label>
-                    开始时间
+                    başlangıç zamanı
                     <input type="month" id="expStart" />
                   </label>
                   <label>
-                    结束时间
+                    bitiş zamanı
                     <input type="month" id="expEnd" />
                   </label>
                 </div>
                 <label>
                   <input type="checkbox" id="expCurrent" />
-                  至今
+                  şimdiye kadar
                 </label>
                 <label>
-                  工作描述
+                  iş tanımı
                   <textarea
                     id="expDescription"
                     rows="3"
-                    placeholder="描述您的主要职责和成就..."
+                    placeholder="Temel sorumluluklarınızı ve başarılarınızı açıklayın..."
                   ></textarea>
                 </label>
-                <button type="button" id="addExpBtn">添加</button>
+                <button type="button" id="addExpBtn">Ekle</button>
               </details>
             </div>
 
             <!-- 教育背景 -->
             <div class="form-section">
-              <h3>教育背景</h3>
+              <h3>Eğitim geçmişi</h3>
               <div id="educationList" class="entry-list"></div>
               <details>
-                <summary>添加教育经历</summary>
+                <summary>Eğitim ekle</summary>
                 <div class="grid">
                   <label>
-                    学校名称
-                    <input type="text" id="eduSchool" placeholder="学校名称" />
+                    Okul adı
+                    <input type="text" id="eduSchool" placeholder="Okul adı" />
                   </label>
                   <label>
-                    学历/学位
-                    <input type="text" id="eduDegree" placeholder="如：本科/学士" />
+                    Eğitim nitelikleri/derece
+                    <input type="text" id="eduDegree" placeholder="Mesela: lisans/Lisans" />
                   </label>
                 </div>
                 <div class="grid">
                   <label>
-                    专业
-                    <input type="text" id="eduMajor" placeholder="专业名称" />
+                    Profesyonel
+                    <input type="text" id="eduMajor" placeholder="Profesyonel isim" />
                   </label>
                   <label>
-                    毕业时间
+                    Mezuniyet zamanı
                     <input type="month" id="eduDate" />
                   </label>
                 </div>
-                <button type="button" id="addEduBtn">添加</button>
+                <button type="button" id="addEduBtn">Ekle</button>
               </details>
             </div>
 
             <!-- 技能 -->
             <div class="form-section">
-              <h3>专业技能</h3>
+              <h3>Profesyonel beceriler</h3>
               <label>
-                技能（用逗号分隔）
-                <input type="text" id="skills" placeholder="如：JavaScript, Python, 项目管理" />
+                Beceriler (virgülle ayrılmış)
+                <input
+                  type="text"
+                  id="skills"
+                  placeholder="Mesela:JavaScript, Python, proje yönetimi"
+                />
               </label>
             </div>
 
             <!-- 操作按钮 -->
             <div class="action-buttons">
-              <button id="exportPdfBtn">导出PDF</button>
-              <button id="exportHtmlBtn" class="secondary">导出HTML</button>
-              <button id="saveDataBtn" class="outline">保存数据</button>
-              <button id="loadDataBtn" class="outline">加载数据</button>
+              <button id="exportPdfBtn">İhracatPDF</button>
+              <button id="exportHtmlBtn" class="secondary">İhracatHTML</button>
+              <button id="saveDataBtn" class="outline">verileri kaydet</button>
+              <button id="loadDataBtn" class="outline">Verileri yükle</button>
             </div>
           </div>
 
           <div class="preview-section">
-            <h2>预览</h2>
+            <h2>Önizleme</h2>
             <div id="resumePreview" class="resume-preview template-modern">
               <p style="color: var(--pico-muted-color); text-align: center; margin-top: 200px">
-                在左侧填写信息，预览将实时更新
+                Soldaki bilgileri doldurun, önizleme gerçek zamanlı olarak güncellenecektir
               </p>
             </div>
           </div>
@@ -1050,7 +1056,7 @@
         let htmlContent =
           '<!DOCTYPE html><html><head><meta charset="UTF-8"><title>' +
           escapeHtml(resumeData.name) +
-          "的简历 - WebUtils</title>";
+          "的简历 - Veridostu Araçlar</title>";
         htmlContent += "<style>";
         htmlContent +=
           "body { font-family: var(--font-sans); max-width: 800px; margin: 0 auto; padding: 2rem; }";

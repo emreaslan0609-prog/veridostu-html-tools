@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>挖矿收益计算器 - WebUtils</title>
+    <title>Madencilik kar hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算加密货币挖矿收益" />
-    <meta name="keywords" content="挖矿 算力 收益 矿机" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kripto para madenciliği karını hesaplayın" />
+    <meta name="keywords" content="Madencilik bilgi işlem gücü gelir madenciliği makinesi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/crypto/mining" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/crypto/mining" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="挖矿收益计算器 - WebUtils" />
-    <meta property="og:description" content="计算加密货币挖矿收益" />
+    <meta property="og:title" content="Madencilik kar hesaplayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Kripto para madenciliği karını hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/crypto/mining" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/crypto/mining" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="挖矿收益计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算加密货币挖矿收益" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Madencilik kar hesaplayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Kripto para madenciliği karını hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "加密货币",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/"
+            "name": "Kripto para",
+            "item": "https://tools.veridostu.com/tools/crypto/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "挖矿收益计算器",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/mining"
+            "name": "Madencilik kar hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/crypto/mining"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "挖矿收益计算器 - WebUtils",
+        "name": "Madencilik kar hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -512,202 +512,204 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>⛏️ 挖矿收益计算器</h1>
-        <p class="subtitle">估算加密货币挖矿的预期收益</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Madencilik kar hesaplayıcısı</h1>
+        <p class="subtitle">Kripto para madenciliğinden beklenen getirilerin tahmin edilmesi</p>
 
         <div class="card">
-          <div class="card-title">🖥️ 矿机信息</div>
+          <div class="card-title">🖥️ Madencilik makine bilgileri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-----th-s-">算力 (TH/s)</label>
+              <label for="input-----th-s-">Bilgi işlem gücü (TH/s)</label>
               <input
                 type="number"
                 id="hashrate"
                 value="100"
                 min="0"
                 step="0.1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----w-">功耗 (W)</label>
+              <label for="input-----w-">Güç tüketimi (W)</label>
               <input
                 type="number"
                 id="power"
                 value="3000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----">矿机数量</label>
+              <label for="input-----">Madencilik makinelerinin sayısı</label>
               <input
                 type="number"
                 id="minerCount"
                 value="1"
                 min="1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------usdt-">矿机成本 (USDT)</label>
+              <label for="input-------usdt-">Madencilik makinesi maliyeti (USDT)</label>
               <input
                 type="number"
                 id="minerCost"
                 value="3000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">⚡ 运营成本</div>
+          <div class="card-title">⚡ işletme maliyetleri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input---------">电费 (元/度)</label>
+              <label for="input---------">Elektrik faturası (yuan/derece)</label>
               <input
                 type="number"
                 id="electricityRate"
                 value="0.5"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">矿池费率 (%)</label>
+              <label for="input---------">Madencilik havuzu oranları (%)</label>
               <input
                 type="number"
                 id="poolFee"
                 value="2"
                 min="0"
                 max="10"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📊 网络参数</div>
+          <div class="card-title">📊 Ağ parametreleri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-------usdt-">当前币价 (USDT)</label>
+              <label for="input-------usdt-">Güncel döviz fiyatı (USDT)</label>
               <input
                 type="number"
                 id="coinPrice"
                 value="40000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----">区块奖励</label>
+              <label for="input-----">ödülü engelle</label>
               <input
                 type="number"
                 id="blockReward"
                 value="3.125"
                 min="0"
                 step="0.0001"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------eh-s-">全网算力 (EH/s)</label>
+              <label for="input-------eh-s-">Tüm ağın bilgi işlem gücü (EH/s)</label>
               <input
                 type="number"
                 id="networkHashrate"
                 value="500"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">难度调整周期 (天)</label>
+              <label for="input-----------">Zorluk ayarlama döngüsü (gün)</label>
               <input
                 type="number"
                 id="difficultyPeriod"
                 value="14"
                 min="1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算收益">
-            计算收益
+          <button class="btn btn-primary" onclick="calculate()" aria-label="Getiriyi hesapla">
+            Getiriyi hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">月净收益</div>
+            <div class="highlight-label">aylık net gelir</div>
             <div class="highlight-value" id="monthlyProfit"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📈 收益分析</div>
+            <div class="card-title">📈 Gelir analizi</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">日产出 (BTC)</div>
+                <div class="result-label">günlük çıktı (BTC)</div>
                 <div class="result-value" id="dailyBtc"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">日毛收益</div>
+                <div class="result-label">Günlük brüt gelir</div>
                 <div class="result-value" id="dailyRevenue"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">日电费</div>
+                <div class="result-label">Günlük elektrik faturası</div>
                 <div class="result-value red" id="dailyElectricity"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">日矿池费</div>
+                <div class="result-label">Günlük madencilik havuzu ücreti</div>
                 <div class="result-value red" id="dailyPoolFee"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">日净收益</div>
+                <div class="result-label">günlük net gelir</div>
                 <div class="result-value" id="dailyProfit"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">回本周期</div>
+                <div class="result-label">Geri ödeme döngüsü</div>
                 <div class="result-value" id="paybackPeriod"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">📅 收益预测</div>
+            <div class="card-title">📅 kazanç tahmini</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">周收益</div>
+                <div class="result-label">haftalık gelir</div>
                 <div class="result-value" id="weeklyProfit"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">月收益</div>
+                <div class="result-label">aylık gelir</div>
                 <div class="result-value" id="monthlyProfitDetail"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">年收益</div>
+                <div class="result-label">yıllık gelir</div>
                 <div class="result-value" id="yearlyProfit"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">年产出 (BTC)</div>
+                <div class="result-label">yıllık çıktı (BTC)</div>
                 <div class="result-value" id="yearlyBtc"></div>
               </div>
             </div>

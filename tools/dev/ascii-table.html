@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>ASCII 码表 - WebUtils</title>
+    <title>ASCII tablosu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="ASCII 码表速查" />
-    <meta name="keywords" content="ascii 码表" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="ASCII Bilgisayar hızlı kontrolü" />
+    <meta name="keywords" content="ascii Kronometre" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/ascii-table" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/ascii-table" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="ASCII 码表 - WebUtils" />
-    <meta property="og:description" content="ASCII 码表速查" />
+    <meta property="og:title" content="ASCII Kronometre - Veridostu Araçlar" />
+    <meta property="og:description" content="ASCII Bilgisayar hızlı kontrolü" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/ascii-table" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/ascii-table" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="ASCII 码表 - WebUtils" />
-    <meta name="twitter:description" content="ASCII 码表速查" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="ASCII Kronometre - Veridostu Araçlar" />
+    <meta name="twitter:description" content="ASCII Bilgisayar hızlı kontrolü" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "ASCII 码表",
-            "item": "https://tools.realtime-ai.chat/tools/dev/ascii-table"
+            "name": "ASCII Kronometre",
+            "item": "https://tools.veridostu.com/tools/dev/ascii-table"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "ASCII 码表 - WebUtils",
+        "name": "ASCII Kronometre - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -484,34 +484,41 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>ASCII 码表</h1>
-        <p class="desc">完整 ASCII 字符表，支持按字符、十进制、十六进制搜索，显示控制字符名称</p>
+        <h1>ASCII tablosu</h1>
+        <p class="desc">
+          tamamlandı ASCII Karakter tablosu, karaktere göre aramayı destekler, ondalık, onaltılı
+          sistem, kontrol karakter adlarını görüntüler
+        </p>
 
         <div class="card">
           <div class="search-box">
             <input
               type="search"
               id="search"
-              placeholder="搜索字符、十进制或十六进制 (如: A, 65, 0x41)"
+              placeholder="Arama karakteri, ondalık veya onaltılık (Mesela: A, 65, 0x41)"
               oninput="filterTable()"
             />
           </div>
 
           <div class="tabs">
             <button class="tab active" data-range="all" onclick="setRange('all')">
-              全部 (0-127)
+              Tümü (0-127)
             </button>
             <button class="tab" data-range="ctrl" onclick="setRange('ctrl')">
-              控制字符 (0-31)
+              kontrol karakterleri (0-31)
             </button>
             <button class="tab" data-range="print" onclick="setRange('print')">
-              可打印 (32-126)
+              Yazdırılabilir (32-126)
             </button>
-            <button class="tab" data-range="ext" onclick="setRange('ext')">扩展 (128-255)</button>
+            <button class="tab" data-range="ext" onclick="setRange('ext')">
+              Genişlet (128-255)
+            </button>
           </div>
 
           <div class="table-wrapper">
@@ -522,8 +529,8 @@
                   <th>Hex</th>
                   <th>Oct</th>
                   <th>Bin</th>
-                  <th>字符</th>
-                  <th>描述</th>
+                  <th>karakter</th>
+                  <th>Açıklama</th>
                 </tr>
               </thead>
               <tbody id="tableBody"></tbody>
@@ -532,7 +539,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>

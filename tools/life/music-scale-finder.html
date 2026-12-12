@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>音阶查找器 - WebUtils</title>
+    <title>Ölçek bulucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="选择根音和调式（大调、小调、多利亚等），显示该音阶的全部音符、指板图（吉他/钢琴键盘），并标注和弦级数。"
+      content="Gamın tüm notalarını ve klavye diyagramını (gitar) görüntülemek için kök notayı ve modu (majör, minör, doria vb.) seçin./piyano klavyesi) ve akor ilerlemelerini etiketleyin."
     />
     <meta
       name="keywords"
-      content="music scale finder 音阶 大调 小调 调式 mode dorian phrygian guitar piano 乐理"
+      content="music scale finder majör minör modunu ölçeklendir mode dorian phrygian guitar piano müzik teorisi"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/music-scale-finder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/music-scale-finder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="音阶查找器 - WebUtils" />
+    <meta property="og:title" content="Ölçek bulucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="选择根音和调式（大调、小调、多利亚等），显示该音阶的全部音符、指板图（吉他/钢琴键盘），并标注和弦级数。"
+      content="Gamın tüm notalarını ve klavye diyagramını (gitar) görüntülemek için kök notayı ve modu (majör, minör, doria vb.) seçin./piyano klavyesi) ve akor ilerlemelerini etiketleyin."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/life/music-scale-finder"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/music-scale-finder" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="音阶查找器 - WebUtils" />
+    <meta name="twitter:title" content="Ölçek bulucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="选择根音和调式（大调、小调、多利亚等），显示该音阶的全部音符、指板图（吉他/钢琴键盘），并标注和弦级数。"
+      content="Gamın tüm notalarını ve klavye diyagramını (gitar) görüntülemek için kök notayı ve modu (majör, minör, doria vb.) seçin./piyano klavyesi) ve akor ilerlemelerini etiketleyin."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "音阶查找器",
-            "item": "https://tools.realtime-ai.chat/tools/life/music-scale-finder"
+            "name": "Ölçek bulucu",
+            "item": "https://tools.veridostu.com/tools/life/music-scale-finder"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "音阶查找器 - WebUtils",
+        "name": "Ölçek bulucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1067,6 +1064,8 @@
         color: var(--color-accent-primary);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1075,14 +1074,17 @@
           <div class="tool-header">
             <div class="tool-icon">🎵</div>
             <div class="tool-info">
-              <h1>音阶查找器</h1>
-              <p class="desc">选择根音和调式，查看音阶音符、钢琴键盘、吉他指板及和弦级数</p>
+              <h1>Ölçek bulucu</h1>
+              <p class="desc">
+                Gam notalarını, piyano klavyesini, gitar klavyesini ve akor ilerlemelerini
+                görüntülemek için bir kök nota ve mod seçin
+              </p>
             </div>
           </div>
 
           <div class="options-bar">
             <div class="option-item">
-              <label for="rootNote">根音：</label>
+              <label for="rootNote">kök not:</label>
               <select id="rootNote">
                 <option value="C">C</option>
                 <option value="C#">C# / D♭</option>
@@ -1099,62 +1101,62 @@
               </select>
             </div>
             <div class="option-item">
-              <label for="scaleMode">调式：</label>
+              <label for="scaleMode">mod:</label>
               <select id="scaleMode">
-                <option value="major">大调 Major (Ionian)</option>
-                <option value="minor">自然小调 Natural Minor (Aeolian)</option>
-                <option value="harmonic_minor">和声小调 Harmonic Minor</option>
-                <option value="melodic_minor">旋律小调 Melodic Minor</option>
-                <option value="dorian">多利亚 Dorian</option>
-                <option value="phrygian">弗里几亚 Phrygian</option>
-                <option value="lydian">利底亚 Lydian</option>
-                <option value="mixolydian">混合利底亚 Mixolydian</option>
-                <option value="locrian">洛克里亚 Locrian</option>
-                <option value="pentatonic_major">五声大调 Major Pentatonic</option>
-                <option value="pentatonic_minor">五声小调 Minor Pentatonic</option>
-                <option value="blues">布鲁斯 Blues</option>
-                <option value="whole_tone">全音阶 Whole Tone</option>
-                <option value="diminished">减音阶 Diminished (W-H)</option>
+                <option value="major">büyük anahtar Major (Ionian)</option>
+                <option value="minor">doğal minör Natural Minor (Aeolian)</option>
+                <option value="harmonic_minor">harmonik minör Harmonic Minor</option>
+                <option value="melodic_minor">melodik minör Melodic Minor</option>
+                <option value="dorian">Doria Dorian</option>
+                <option value="phrygian">Frigya Phrygian</option>
+                <option value="lydian">Lidya Lydian</option>
+                <option value="mixolydian">Karışık Lidya Mixolydian</option>
+                <option value="locrian">Lokriya Locrian</option>
+                <option value="pentatonic_major">pentatonik majör Major Pentatonic</option>
+                <option value="pentatonic_minor">pentatonik minör Minor Pentatonic</option>
+                <option value="blues">hüzün Blues</option>
+                <option value="whole_tone">diyatonik ölçek Whole Tone</option>
+                <option value="diminished">Azaltılmış ölçek Diminished (W-H)</option>
               </select>
             </div>
             <div class="option-item">
-              <label for="noteDisplay">音名：</label>
+              <label for="noteDisplay">Ses adı:</label>
               <select id="noteDisplay">
-                <option value="sharp">升号 (#)</option>
-                <option value="flat">降号 (♭)</option>
+                <option value="sharp">Yükseltme numarası (#)</option>
+                <option value="flat">düz (♭)</option>
               </select>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnCopyNotes" class="btn">复制音符</button>
-              <button id="btnCopyFormula" class="btn">复制公式</button>
+              <button id="btnCopyNotes" class="btn">notu kopyala</button>
+              <button id="btnCopyFormula" class="btn">Formülü kopyala</button>
             </div>
           </div>
 
-          <div class="section-label">音阶音符</div>
+          <div class="section-label">ölçekli notlar</div>
           <div id="scaleNotesRow" class="scale-notes-row"></div>
 
           <div id="scaleFormula" class="scale-formula"></div>
-          <div class="section-label">音程步进</div>
+          <div class="section-label">aralık adımı</div>
           <div id="intervalRow" class="interval-row"></div>
 
           <div class="view-tabs">
-            <button id="tabPiano" class="view-tab active">🎹 钢琴</button>
-            <button id="tabGuitar" class="view-tab">🎸 吉他指板</button>
-            <button id="tabChords" class="view-tab">和弦级数</button>
+            <button id="tabPiano" class="view-tab active">🎹 piyano</button>
+            <button id="tabGuitar" class="view-tab">🎸 Gitar klavyesi</button>
+            <button id="tabChords" class="view-tab">akor ilerlemesi</button>
           </div>
 
           <div id="viewPiano" class="scale-view active">
-            <div class="section-label">钢琴键盘（两个八度）</div>
+            <div class="section-label">Piyano klavyesi (iki oktav)</div>
             <div class="piano-wrap">
               <div id="pianoEl" class="piano"></div>
             </div>
           </div>
 
           <div id="viewGuitar" class="scale-view">
-            <div class="section-label">吉他指板（标准调弦，前 12 品）</div>
+            <div class="section-label">Gitar klavyesi (standart akort, ön 12 ürün)</div>
             <div class="fretboard-wrap">
               <div id="fretboardEl" class="fretboard">
                 <div id="fretNumbers" class="fret-numbers"></div>
@@ -1164,15 +1166,15 @@
           </div>
 
           <div id="viewChords" class="scale-view">
-            <div class="section-label">自然和弦级数</div>
+            <div class="section-label">doğal akor ilerlemesi</div>
             <table class="chord-table">
               <thead>
                 <tr>
-                  <th>级数</th>
-                  <th>罗马</th>
-                  <th>和弦名</th>
-                  <th>类型</th>
-                  <th>构成音</th>
+                  <th>serisi</th>
+                  <th>Roma</th>
+                  <th>Akor adı</th>
+                  <th>Tür</th>
+                  <th>kurucu ses</th>
                 </tr>
               </thead>
               <tbody id="chordTableBody"></tbody>
@@ -1185,13 +1187,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1205,20 +1211,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/#life"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/#life"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "音阶查找器",
-            "item": "https://tools.realtime-ai.chat/tools/life/music-scale-finder"
+            "name": "Ölçek bulucu",
+            "item": "https://tools.veridostu.com/tools/life/music-scale-finder"
           }
         ]
       }

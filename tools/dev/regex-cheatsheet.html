@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>正则表达式速查 - WebUtils</title>
+    <title>Normal ifade hızlı kontrolü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="正则表达式语法速查表" />
-    <meta name="keywords" content="正则 regex 速查 cheatsheet 语法" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Normal İfade Sözdizimi Hile Sayfası" />
+    <meta name="keywords" content="düzenli regex hızlı kontrol cheatsheet Dilbilgisi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/regex-cheatsheet" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/regex-cheatsheet" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="正则表达式速查 - WebUtils" />
-    <meta property="og:description" content="正则表达式语法速查表" />
+    <meta property="og:title" content="Normal ifade hızlı kontrolü - Veridostu Araçlar" />
+    <meta property="og:description" content="Normal İfade Sözdizimi Hile Sayfası" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/regex-cheatsheet" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/regex-cheatsheet" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="正则表达式速查 - WebUtils" />
-    <meta name="twitter:description" content="正则表达式语法速查表" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Normal ifade hızlı kontrolü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Normal İfade Sözdizimi Hile Sayfası" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "正则表达式速查",
-            "item": "https://tools.realtime-ai.chat/tools/dev/regex-cheatsheet"
+            "name": "Normal ifade hızlı kontrolü",
+            "item": "https://tools.veridostu.com/tools/dev/regex-cheatsheet"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "正则表达式速查 - WebUtils",
+        "name": "Normal ifade hızlı kontrolü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -530,21 +530,25 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">☀️</button>
-        <h1>正则表达式速查</h1>
-        <p class="desc">常用正则表达式语法速查，点击即可复制</p>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">☀️</button>
+        <h1>Normal ifade hızlı kontrolü</h1>
+        <p class="desc">
+          Yaygın olarak kullanılan normal ifade sözdizimi hızlı kontrolü, kopyalamak için tıklayın
+        </p>
 
         <div class="common-patterns">
-          <h3>常用正则模式（点击复制）</h3>
+          <h3>Yaygın olarak kullanılan düzenli desenler (kopyalamak için tıklayın))</h3>
           <div class="pattern-grid" id="commonPatterns"></div>
         </div>
 
         <div class="search-box">
-          <input type="search" id="search" placeholder="搜索正则语法..." />
+          <input type="search" id="search" placeholder="Normal sözdiziminde ara..." />
         </div>
 
         <div class="tabs" id="tabs"></div>
@@ -552,13 +556,13 @@
 
         <footer>
           <a
-            href="https://github.com/chicogong/html-tools/blob/main/tools/dev/regex-cheatsheet.html"
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools/blob/main/tools/dev/regex-cheatsheet.html"
             target="_blank"
           >
             View source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

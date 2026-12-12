@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片压缩对比 - WebUtils</title>
+    <title>Görüntü sıkıştırma karşılaştırması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="比较不同质量设置下的图片压缩效果" />
-    <meta name="keywords" content="图片 压缩 对比 质量" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Farklı kalite ayarlarında görüntü sıkıştırma efektlerini karşılaştırın"
+    />
+    <meta name="keywords" content="Görüntü sıkıştırma karşılaştırma kalitesi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-resize" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-resize" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片压缩对比 - WebUtils" />
-    <meta property="og:description" content="比较不同质量设置下的图片压缩效果" />
+    <meta property="og:title" content="Görüntü sıkıştırma karşılaştırması - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Farklı kalite ayarlarında görüntü sıkıştırma efektlerini karşılaştırın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-resize" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-resize" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片压缩对比 - WebUtils" />
-    <meta name="twitter:description" content="比较不同质量设置下的图片压缩效果" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Görüntü sıkıştırma karşılaştırması - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Farklı kalite ayarlarında görüntü sıkıştırma efektlerini karşılaştırın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片压缩对比",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-resize"
+            "name": "Görüntü sıkıştırma karşılaştırması",
+            "item": "https://tools.veridostu.com/tools/media/image-resize"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片压缩对比 - WebUtils",
+        "name": "Görüntü sıkıştırma karşılaştırması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -993,9 +1002,11 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">图片压缩对比</h1>
+    <h1 class="tool-page-heading">Görüntü sıkıştırma karşılaştırması</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
@@ -1006,16 +1017,16 @@
             onclick="document.getElementById('fileInput').click()"
           >
             <span class="upload-icon">📷</span>
-            <div class="upload-text">点击或拖放图片到此处</div>
-            <div class="upload-hint">支持 PNG、JPG、WebP 格式，最大 50MB</div>
+            <div class="upload-text">Resmi buraya tıklayın veya sürükleyin</div>
+            <div class="upload-hint">destek PNG, JPG, WebP format, maks. 50MB</div>
             <input type="file" id="fileInput" accept="image/*" />
           </div>
 
           <!-- Controls Card -->
           <div class="card">
-            <h2 class="card-title">压缩设置</h2>
+            <h2 class="card-title">Sıkıştırma ayarları</h2>
             <div class="control-group">
-              <label>输出格式</label>
+              <label>Çıkış formatı</label>
               <div class="format-options">
                 <button class="format-btn active" data-format="jpeg">JPEG</button>
                 <button class="format-btn" data-format="png">PNG</button>
@@ -1025,7 +1036,7 @@
 
             <div class="control-group">
               <label>
-                压缩质量:
+                Sıkıştırma kalitesi:
                 <span class="quality-value" id="qualityValue">80%</span>
               </label>
               <input type="range" id="quality" min="1" max="100" value="80" />
@@ -1033,43 +1044,43 @@
 
             <div class="control-row">
               <div class="control-group" style="flex: 1; min-width: 150px">
-                <label for="input-------px-">最大宽度 (px)</label>
+                <label for="input-------px-">maksimum genişlik (px)</label>
                 <input
                   type="number"
                   id="maxWidth"
                   value="1920"
                   min="1"
                   max="8192"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="control-group" style="flex: 1; min-width: 150px">
-                <label for="input-------px-">最大高度 (px)</label>
+                <label for="input-------px-">maksimum yükseklik (px)</label>
                 <input
                   type="number"
                   id="maxHeight"
                   value="1080"
                   min="1"
                   max="8192"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
 
             <div class="checkbox-group" style="margin-bottom: var(--space-5)">
               <input type="checkbox" id="keepRatio" checked="" />
-              <label for="keepRatio">保持宽高比</label>
+              <label for="keepRatio">En boy oranını koru</label>
             </div>
 
             <button
               class="primary"
               onclick="processImage()"
               style="width: 100%"
-              aria-label="压缩图片"
+              aria-label="Resimleri sıkıştır"
             >
-              压缩图片
+              Resimleri sıkıştır
             </button>
           </div>
 
@@ -1079,19 +1090,19 @@
             <div class="stats-bar">
               <div class="stat-card">
                 <div class="stat-value" id="originalSizeStat">-</div>
-                <div class="stat-label">原始大小</div>
+                <div class="stat-label">orijinal boyut</div>
               </div>
               <div class="stat-card">
                 <div class="stat-value" id="compressedSizeStat">-</div>
-                <div class="stat-label">压缩后大小</div>
+                <div class="stat-label">Sıkıştırılmış boyut</div>
               </div>
               <div class="stat-card">
                 <div class="stat-value positive" id="savedStat">-</div>
-                <div class="stat-label">节省空间</div>
+                <div class="stat-label">yerden tasarruf edin</div>
               </div>
               <div class="stat-card">
                 <div class="stat-value" id="ratioStat">-</div>
-                <div class="stat-label">压缩比</div>
+                <div class="stat-label">Sıkıştırma oranı</div>
               </div>
             </div>
 
@@ -1101,13 +1112,13 @@
               <div class="preview-card">
                 <div class="preview-header">
                   <span class="preview-title">
-                    原始图片
+                    orijinal resim
                     <span class="preview-badge badge-original">ORIGINAL</span>
                   </span>
                   <span class="preview-info" id="originalInfo">-</span>
                 </div>
                 <div class="preview-image">
-                  <img id="originalPreview" alt="原始图片" />
+                  <img id="originalPreview" alt="orijinal resim" />
                 </div>
               </div>
 
@@ -1115,17 +1126,21 @@
               <div class="preview-card">
                 <div class="preview-header">
                   <span class="preview-title">
-                    压缩后
+                    Sıkıştırmadan sonra
                     <span class="preview-badge badge-compressed">COMPRESSED</span>
                   </span>
                   <span class="preview-info" id="compressedInfo">-</span>
                 </div>
                 <div class="preview-image">
-                  <img id="compressedPreview" alt="压缩后图片" />
+                  <img id="compressedPreview" alt="Sıkıştırılmış resim" />
                 </div>
                 <div class="preview-actions">
-                  <button class="success" onclick="downloadCompressed()" aria-label="下载压缩图片">
-                    下载压缩图片
+                  <button
+                    class="success"
+                    onclick="downloadCompressed()"
+                    aria-label="Sıkıştırılmış görselleri indirin"
+                  >
+                    Sıkıştırılmış görselleri indirin
                   </button>
                 </div>
               </div>
@@ -1143,20 +1158,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/#media"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/#media"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片压缩对比",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-resize"
+            "name": "Görüntü sıkıştırma karşılaştırması",
+            "item": "https://tools.veridostu.com/tools/media/image-resize"
           }
         ]
       }

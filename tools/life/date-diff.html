@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>日期差计算器 - WebUtils</title>
+    <title>Tarih Farkı Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算两个日期之间的天数差，支持工作日统计和日期推算" />
-    <meta name="keywords" content="日期 天数 差值 工作日 周末 倒计时 推算" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="İki tarih arasındaki gün farkını hesaplayın, iş günü istatistiklerini ve tarih hesaplamasını destekleyin"
+    />
+    <meta name="keywords" content="Tarih Gün Farkı Hafta İçi Hafta Sonu Geri Sayım Hesaplaması" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/date-diff" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/date-diff" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="日期差计算器 - WebUtils" />
-    <meta property="og:description" content="计算两个日期之间的天数差，支持工作日统计和日期推算" />
+    <meta property="og:title" content="Tarih Farkı Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="İki tarih arasındaki gün farkını hesaplayın, iş günü istatistiklerini ve tarih hesaplamasını destekleyin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/date-diff" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/date-diff" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="日期差计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算两个日期之间的天数差，支持工作日统计和日期推算" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Tarih Farkı Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="İki tarih arasındaki gün farkını hesaplayın, iş günü istatistiklerini ve tarih hesaplamasını destekleyin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "日期差计算器",
-            "item": "https://tools.realtime-ai.chat/tools/life/date-diff"
+            "name": "Tarih Farkı Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/life/date-diff"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "日期差计算器 - WebUtils",
+        "name": "Tarih Farkı Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -637,90 +646,110 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📅 日期差计算器</h1>
-        <p class="subtitle">计算两个日期之间的时间差，或推算日期</p>
+        <h1>Tarih Farkı Hesaplayıcı</h1>
+        <p class="subtitle">
+          İki tarih arasındaki zaman farkını hesaplayın veya tarihleri tahmin edin
+        </p>
 
         <div class="card">
           <div class="tabs">
-            <button class="tab active" onclick="switchTab('diff')" aria-label="日期差计算">
-              日期差计算
+            <button
+              class="tab active"
+              onclick="switchTab('diff')"
+              aria-label="Tarih farkı hesaplaması"
+            >
+              Tarih farkı hesaplaması
             </button>
-            <button class="tab" onclick="switchTab('calc')" aria-label="日期推算">日期推算</button>
+            <button class="tab" onclick="switchTab('calc')" aria-label="tarih hesaplama">
+              tarih hesaplama
+            </button>
           </div>
 
           <!-- 日期差计算 -->
           <div class="panel active" id="diffPanel">
             <div class="date-row">
               <div class="form-group">
-                <label for="input-----">开始日期</label>
-                <input type="date" class="date-input" id="startDate" aria-label="日期选择器" />
+                <label for="input-----">başlangıç tarihi</label>
+                <input type="date" class="date-input" id="startDate" aria-label="tarih seçici" />
                 <div class="quick-dates">
-                  <span class="quick-date" onclick="setQuickDate('start', 'today')">今天</span>
-                  <span class="quick-date" onclick="setQuickDate('start', 'year-start')">年初</span>
+                  <span class="quick-date" onclick="setQuickDate('start', 'today')">bugün</span>
+                  <span class="quick-date" onclick="setQuickDate('start', 'year-start')">
+                    Yılın başlangıcı
+                  </span>
                   <span class="quick-date" onclick="setQuickDate('start', 'month-start')">
-                    月初
+                    ayın başı
                   </span>
                 </div>
               </div>
               <button class="swap-btn" onclick="swapDates()" aria-label="⇄">⇄</button>
               <div class="form-group">
-                <label for="input-----">结束日期</label>
-                <input type="date" class="date-input" id="endDate" aria-label="日期选择器" />
+                <label for="input-----">bitiş tarihi</label>
+                <input type="date" class="date-input" id="endDate" aria-label="tarih seçici" />
                 <div class="quick-dates">
-                  <span class="quick-date" onclick="setQuickDate('end', 'today')">今天</span>
-                  <span class="quick-date" onclick="setQuickDate('end', 'year-end')">年末</span>
-                  <span class="quick-date" onclick="setQuickDate('end', 'month-end')">月末</span>
+                  <span class="quick-date" onclick="setQuickDate('end', 'today')">bugün</span>
+                  <span class="quick-date" onclick="setQuickDate('end', 'year-end')">Yıl sonu</span>
+                  <span class="quick-date" onclick="setQuickDate('end', 'month-end')">
+                    ayın sonu
+                  </span>
                 </div>
               </div>
             </div>
-            <button class="btn" onclick="calculateDiff()" aria-label="计算日期差">
-              计算日期差
+            <button class="btn" onclick="calculateDiff()" aria-label="Tarih farkını hesapla">
+              Tarih farkını hesapla
             </button>
           </div>
 
           <!-- 日期推算 -->
           <div class="panel" id="calcPanel">
             <div class="form-group">
-              <label for="input-----">基准日期</label>
-              <input type="date" class="date-input" id="baseDate" aria-label="日期选择器" />
+              <label for="input-----">temel tarih</label>
+              <input type="date" class="date-input" id="baseDate" aria-label="tarih seçici" />
               <div class="quick-dates">
-                <span class="quick-date" onclick="setQuickDate('base', 'today')">今天</span>
-                <span class="quick-date" onclick="setQuickDate('base', 'year-start')">年初</span>
-                <span class="quick-date" onclick="setQuickDate('base', 'month-start')">月初</span>
+                <span class="quick-date" onclick="setQuickDate('base', 'today')">bugün</span>
+                <span class="quick-date" onclick="setQuickDate('base', 'year-start')">
+                  Yılın başlangıcı
+                </span>
+                <span class="quick-date" onclick="setQuickDate('base', 'month-start')">
+                  ayın başı
+                </span>
               </div>
             </div>
             <div class="form-group">
-              <label>时间间隔</label>
+              <label>zaman aralığı</label>
               <div class="number-input">
                 <input
                   type="number"
                   id="intervalValue"
                   value="30"
                   min="0"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <select id="intervalUnit">
-                  <option value="days">天</option>
-                  <option value="weeks">周</option>
-                  <option value="months">月</option>
-                  <option value="years">年</option>
+                  <option value="days">gün</option>
+                  <option value="weeks">hafta</option>
+                  <option value="months">ay</option>
+                  <option value="years">yıl</option>
                 </select>
               </div>
               <div class="direction-btns">
                 <button class="direction-btn active" id="dirAfter" onclick="setDirection('after')">
-                  之后 →
+                  sonra →
                 </button>
                 <button class="direction-btn" id="dirBefore" onclick="setDirection('before')">
-                  ← 之前
+                  ← önce
                 </button>
               </div>
             </div>
-            <button class="btn" onclick="calculateDate()" aria-label="计算日期">计算日期</button>
+            <button class="btn" onclick="calculateDate()" aria-label="Tarihi hesapla">
+              Tarihi hesapla
+            </button>
           </div>
         </div>
 

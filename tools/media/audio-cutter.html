@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>音频剪辑器 - WebUtils</title>
+    <title>ses kesme makinesi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="音频剪辑器，在线使用，媒体工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="audio cutter 音频剪辑器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Ses düzenleyici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="audio cutter ses kesme makinesi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/audio-cutter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/audio-cutter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="音频剪辑器 - WebUtils" />
+    <meta property="og:title" content="ses kesme makinesi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="音频剪辑器，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Ses düzenleyici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/audio-cutter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/audio-cutter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="音频剪辑器 - WebUtils" />
+    <meta name="twitter:title" content="ses kesme makinesi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="音频剪辑器，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Ses düzenleyici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "音频剪辑器",
-            "item": "https://tools.realtime-ai.chat/tools/media/audio-cutter"
+            "name": "ses kesme makinesi",
+            "item": "https://tools.veridostu.com/tools/media/audio-cutter"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "音频剪辑器 - WebUtils",
+        "name": "ses kesme makinesi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -527,39 +530,43 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>✂️ 音频剪辑器</h1>
-          <button id="themeToggle" class="outline">🌙 暗色模式</button>
+          <h1>ses kesme makinesi</h1>
+          <button id="themeToggle" class="outline">🌙 karanlık mod</button>
         </header>
 
         <div class="drop-zone" id="dropZone">
-          <p>拖拽音频文件到此处，或点击选择文件</p>
-          <p style="color: var(--muted-color); font-size: 0.9rem">支持 MP3、WAV、OGG、M4A 等格式</p>
+          <p>Ses dosyalarını buraya sürükleyip bırakın veya dosyaları seçmek için tıklayın</p>
+          <p style="color: var(--muted-color); font-size: 0.9rem">
+            destek MP3, WAV, OGG, M4A vb formatı
+          </p>
           <input type="file" id="fileInput" accept="audio/*" style="display: none" />
-          <button onclick="document.getElementById('fileInput').click()">选择音频</button>
+          <button onclick="document.getElementById('fileInput').click()">Sesi seç</button>
         </div>
 
         <div class="info-panel" id="infoPanel">
           <div class="info-grid">
             <div class="info-item">
               <div class="info-value" id="fileName">-</div>
-              <div class="info-label">文件名</div>
+              <div class="info-label">dosya adı</div>
             </div>
             <div class="info-item">
               <div class="info-value" id="duration">00:00</div>
-              <div class="info-label">总时长</div>
+              <div class="info-label">toplam süre</div>
             </div>
             <div class="info-item">
               <div class="info-value" id="fileSize">0 KB</div>
-              <div class="info-label">文件大小</div>
+              <div class="info-label">dosya boyutu</div>
             </div>
             <div class="info-item">
               <div class="info-value" id="sampleRate">-</div>
-              <div class="info-label">采样率</div>
+              <div class="info-label">Örnekleme oranı</div>
             </div>
           </div>
         </div>
@@ -576,9 +583,9 @@
         </div>
 
         <div class="controls" id="mainControls" style="display: none">
-          <button onclick="togglePlay()" id="playBtn">▶️ 播放</button>
-          <button onclick="playSelection()" id="playSelectionBtn">🔊 播放选区</button>
-          <button onclick="stopAudio()">⏹️ 停止</button>
+          <button onclick="togglePlay()" id="playBtn">▶️ oynamak</button>
+          <button onclick="playSelection()" id="playSelectionBtn">🔊 Seçimi oynat</button>
+          <button onclick="stopAudio()">⏹️ dur</button>
 
           <div class="volume-control">
             <span>🔈</span>
@@ -596,27 +603,27 @@
         <div class="controls" id="selectionControls" style="display: none">
           <div class="time-inputs">
             <div class="time-input-group">
-              <label>开始:</label>
+              <label>başlangıç:</label>
               <input type="text" id="selectionStart" value="00:00.000" placeholder="00:00.000" />
             </div>
             <div class="time-input-group">
-              <label>结束:</label>
+              <label>son:</label>
               <input type="text" id="selectionEnd" value="00:00.000" placeholder="00:00.000" />
             </div>
             <div class="time-input-group">
-              <label>时长:</label>
+              <label>süre:</label>
               <span id="selectionDuration" style="font-family: monospace">00:00.000</span>
             </div>
           </div>
-          <button onclick="selectAll()">全选</button>
+          <button onclick="selectAll()">Tümünü seç</button>
         </div>
 
         <div class="export-options" id="exportOptions">
-          <h4>📤 导出设置</h4>
+          <h4>📤 Ayarları dışa aktar</h4>
           <div class="format-options">
             <label>
               <input type="radio" name="format" value="wav" checked="" />
-              WAV (无损)
+              WAV (Kayıpsız)
             </label>
             <label>
               <input type="radio" name="format" value="mp3" />
@@ -628,8 +635,8 @@
             </label>
           </div>
           <div class="controls">
-            <button onclick="exportAudio()" class="contrast">💾 导出选区</button>
-            <button onclick="exportAudio(true)" class="secondary">💾 导出全部</button>
+            <button onclick="exportAudio()" class="contrast">💾 Seçimi dışa aktar</button>
+            <button onclick="exportAudio(true)" class="secondary">💾 Tümünü dışa aktar</button>
           </div>
         </div>
       </main>

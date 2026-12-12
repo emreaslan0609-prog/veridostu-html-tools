@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>宠物年龄计算 - WebUtils</title>
+    <title>evcil hayvan yaşı hesaplama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算宠物对应的人类年龄" />
-    <meta name="keywords" content="宠物 年龄 pet age dog cat" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Evcil hayvanınızın karşılık gelen insan yaşını hesaplayın" />
+    <meta name="keywords" content="evcil hayvan yaşı pet age dog cat" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/pets/pet-age" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/pets/pet-age" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="宠物年龄计算 - WebUtils" />
-    <meta property="og:description" content="计算宠物对应的人类年龄" />
+    <meta property="og:title" content="evcil hayvan yaşı hesaplama - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Evcil hayvanınızın karşılık gelen insan yaşını hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/pets/pet-age" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/pets/pet-age" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="宠物年龄计算 - WebUtils" />
-    <meta name="twitter:description" content="计算宠物对应的人类年龄" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="evcil hayvan yaşı hesaplama - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Evcil hayvanınızın karşılık gelen insan yaşını hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "宠物工具",
-            "item": "https://tools.realtime-ai.chat/tools/pets/"
+            "name": "Evcil hayvanlar",
+            "item": "https://tools.veridostu.com/tools/pets/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "宠物年龄计算",
-            "item": "https://tools.realtime-ai.chat/tools/pets/pet-age"
+            "name": "evcil hayvan yaşı hesaplama",
+            "item": "https://tools.veridostu.com/tools/pets/pet-age"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "宠物年龄计算 - WebUtils",
+        "name": "evcil hayvan yaşı hesaplama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -595,55 +601,64 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">宠物年龄换算</span>
+          <span class="breadcrumb-current">evcil hayvan yaşı dönüşümü</span>
         </nav>
 
-        <h1>宠物年龄换算</h1>
-        <p class="subtitle">将宠物年龄换算成人类年龄</p>
+        <h1>evcil hayvan yaşı hesaplama</h1>
+        <p class="subtitle">Evcil hayvan yaşını insan yaşına dönüştürün</p>
 
         <div class="card">
-          <div class="card-title">🐾 选择宠物类型</div>
+          <div class="card-title">🐾 Evcil hayvan türünü seçin</div>
           <div class="pet-selector">
             <div class="pet-option active" onclick="selectPet('dog')">
               <span class="pet-icon">🐕</span>
-              <span class="pet-name">狗狗</span>
+              <span class="pet-name">köpek</span>
             </div>
             <div class="pet-option" onclick="selectPet('cat')">
               <span class="pet-icon">🐱</span>
-              <span class="pet-name">猫咪</span>
+              <span class="pet-name">kedi</span>
             </div>
             <div class="pet-option" onclick="selectPet('rabbit')">
               <span class="pet-icon">🐰</span>
-              <span class="pet-name">兔子</span>
+              <span class="pet-name">tavşan</span>
             </div>
             <div class="pet-option" onclick="selectPet('hamster')">
               <span class="pet-icon">🐹</span>
-              <span class="pet-name">仓鼠</span>
+              <span class="pet-name">hamster</span>
             </div>
           </div>
 
           <div id="dogSizeGroup" class="form-group">
-            <label>狗狗体型 (影响换算结果)</label>
+            <label>köpek boyutu (Dönüşüm sonuçlarını etkileme)</label>
             <div class="size-selector">
-              <div class="size-option active" onclick="selectSize('small')">小型犬 (&lt;10kg)</div>
-              <div class="size-option" onclick="selectSize('medium')">中型犬 (10-25kg)</div>
-              <div class="size-option" onclick="selectSize('large')">大型犬 (&gt;25kg)</div>
+              <div class="size-option active" onclick="selectSize('small')">
+                küçük köpek (&lt;10kg)
+              </div>
+              <div class="size-option" onclick="selectSize('medium')">orta boy köpek (10-25kg)</div>
+              <div class="size-option" onclick="selectSize('large')">büyük köpekler (&gt;25kg)</div>
             </div>
           </div>
 
           <div class="form-group">
-            <label for="input-----">宠物年龄</label>
+            <label for="input-----">evcil hayvan yaşı</label>
             <input
               type="number"
               id="petAge"
@@ -652,8 +667,8 @@
               step="0.5"
               value="3"
               oninput="calculate()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
         </div>
@@ -661,22 +676,26 @@
         <div class="result-display" id="result">
           <div class="result-pet" id="resultPet">🐕</div>
           <div class="result-age" id="resultAge">--</div>
-          <div class="result-label">相当于人类年龄</div>
-          <div class="result-stage" id="resultStage">成年期</div>
+          <div class="result-label">insan yaşına eşdeğer</div>
+          <div class="result-stage" id="resultStage">yetişkinlik</div>
         </div>
 
         <div class="card">
-          <div class="card-title">📊 年龄对照表</div>
+          <div class="card-title">📊 yaş karşılaştırma tablosu</div>
           <div class="age-chart" id="ageChart"></div>
         </div>
 
         <div class="tips-box" id="tipsBox">
-          <div class="tips-title">💡 养护提示</div>
-          <div class="tips-text" id="tipsText">根据宠物年龄阶段，会显示相应的养护建议。</div>
+          <div class="tips-title">💡 Bakım ipuçları</div>
+          <div class="tips-text" id="tipsText">
+            Evcil hayvanın yaşına bağlı olarak ilgili bakım önerileri görüntülenecektir..
+          </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>

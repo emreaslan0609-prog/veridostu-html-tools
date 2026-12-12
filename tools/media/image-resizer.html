@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片尺寸调整 - WebUtils</title>
+    <title>Resim yeniden boyutlandırma | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="调整图片的宽高尺寸" />
-    <meta name="keywords" content="image resize 图片 尺寸 调整 缩放" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Görüntü genişliği ve yükseklik boyutlarını ayarlayın" />
+    <meta name="keywords" content="image resize Görüntü boyutu ayarı yakınlaştırma" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-resizer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-resizer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片尺寸调整 - WebUtils" />
-    <meta property="og:description" content="调整图片的宽高尺寸" />
+    <meta property="og:title" content="Resim yeniden boyutlandırma - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Görüntü genişliği ve yükseklik boyutlarını ayarlayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-resizer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-resizer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片尺寸调整 - WebUtils" />
-    <meta name="twitter:description" content="调整图片的宽高尺寸" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Resim yeniden boyutlandırma - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Görüntü genişliği ve yükseklik boyutlarını ayarlayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片尺寸调整",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-resizer"
+            "name": "Resim yeniden boyutlandırma",
+            "item": "https://tools.veridostu.com/tools/media/image-resizer"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片尺寸调整 - WebUtils",
+        "name": "Resim yeniden boyutlandırma - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -502,11 +508,13 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🖼️ 图片调整大小</h1>
+        <h1>Resim yeniden boyutlandırma</h1>
         <div class="card">
           <div
             class="upload-area"
@@ -514,45 +522,57 @@
             onclick="document.getElementById('fileInput').click()"
           >
             <div class="upload-icon">📁</div>
-            <p>点击或拖拽图片到这里</p>
+            <p>Resmi buraya tıklayın veya sürükleyin</p>
             <input type="file" id="fileInput" accept="image/*" hidden="" />
           </div>
           <div class="preview-container" id="previewContainer">
-            <img id="preview" class="preview" alt="图片预览" />
+            <img id="preview" class="preview" alt="Resim önizlemesi" />
           </div>
           <div class="info" id="info" style="display: none">
             <div class="info-row">
-              <span>原始尺寸:</span>
+              <span>orijinal boyut:</span>
               <span id="originalSize">-</span>
             </div>
             <div class="info-row">
-              <span>新尺寸:</span>
+              <span>yeni boyut:</span>
               <span id="newSize">-</span>
             </div>
           </div>
           <div class="controls">
             <div class="input-group">
-              <label for="input-----px-">宽度 (px)</label>
-              <input type="number" id="width" placeholder="自动" min="1" aria-label="数字输入框" />
+              <label for="input-----px-">Genişlik (px)</label>
+              <input
+                type="number"
+                id="width"
+                placeholder="otomatik"
+                min="1"
+                aria-label="Numara giriş kutusu"
+              />
             </div>
             <div class="input-group">
-              <label for="input-----px-">高度 (px)</label>
-              <input type="number" id="height" placeholder="自动" min="1" aria-label="数字输入框" />
+              <label for="input-----px-">yükseklik (px)</label>
+              <input
+                type="number"
+                id="height"
+                placeholder="otomatik"
+                min="1"
+                aria-label="Numara giriş kutusu"
+              />
             </div>
             <div class="input-group">
-              <label for="input---------">缩放比例 (%)</label>
+              <label for="input---------">Yakınlaştırma oranı (%)</label>
               <input
                 type="number"
                 id="scale"
                 value="100"
                 min="1"
                 max="500"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="input-group">
-              <label>输出格式</label>
+              <label>Çıkış formatı</label>
               <select id="format">
                 <option value="image/jpeg">JPEG</option>
                 <option value="image/png">PNG</option>
@@ -561,7 +581,7 @@
             </div>
             <div class="checkbox-group">
               <input type="checkbox" id="keepRatio" checked="" />
-              <label for="keepRatio" style="margin-bottom: 0">保持宽高比</label>
+              <label for="keepRatio" style="margin-bottom: 0">En boy oranını koru</label>
             </div>
           </div>
           <button
@@ -569,9 +589,9 @@
             id="downloadBtn"
             onclick="download()"
             disabled=""
-            aria-label="下载调整后的图片"
+            aria-label="Düzeltilen resmi indirin"
           >
-            下载调整后的图片
+            Düzeltilen resmi indirin
           </button>
         </div>
       </div>

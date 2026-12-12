@@ -1,49 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>OpenAI 推理模型指南 - WebUtils</title>
+    <title>OpenAI Çıkarım Modeli Kılavuzu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="o1/o3/o4-mini 推理模型完全解析：图像思维链、工具调用、Codex CLI"
+      content="o1/o3/o4-mini Çıkarım modelinin tam analizi: imaj düşünme zinciri, araç çağırma, Codex CLI"
     />
-    <meta name="keywords" content="openai o1 o3 o4-mini reasoning 推理模型 codex cli 思维链 2025" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="openai o1 o3 o4-mini reasoning çıkarım modeli codex cli Düşünce zinciri 2025"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/ai/openai-reasoning-models-2025"
+      href="https://tools.veridostu.com/tools/ai/openai-reasoning-models-2025"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="OpenAI 推理模型指南 - WebUtils" />
+    <meta property="og:title" content="OpenAI Çıkarım Modeli Kılavuzu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="o1/o3/o4-mini 推理模型完全解析：图像思维链、工具调用、Codex CLI"
+      content="o1/o3/o4-mini Çıkarım modelinin tam analizi: imaj düşünme zinciri, araç çağırma, Codex CLI"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/ai/openai-reasoning-models-2025"
+      content="https://tools.veridostu.com/tools/ai/openai-reasoning-models-2025"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="OpenAI 推理模型指南 - WebUtils" />
+    <meta name="twitter:title" content="OpenAI Çıkarım Modeli Kılavuzu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="o1/o3/o4-mini 推理模型完全解析：图像思维链、工具调用、Codex CLI"
+      content="o1/o3/o4-mini Çıkarım modelinin tam analizi: imaj düşünme zinciri, araç çağırma, Codex CLI"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "AI 工具",
-            "item": "https://tools.realtime-ai.chat/tools/ai/"
+            "name": "AI Araçlar",
+            "item": "https://tools.veridostu.com/tools/ai/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "OpenAI 推理模型指南",
-            "item": "https://tools.realtime-ai.chat/tools/ai/openai-reasoning-models-2025"
+            "name": "OpenAI Çıkarım Modeli Kılavuzu",
+            "item": "https://tools.veridostu.com/tools/ai/openai-reasoning-models-2025"
           }
         ]
       }
@@ -84,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "OpenAI 推理模型指南 - WebUtils",
+        "name": "OpenAI Çıkarım Modeli Kılavuzu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -110,55 +113,70 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
     />
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <nav class="header">
-          <button class="theme-toggle" onclick="toggleTheme()">切换主题</button>
+          <button class="theme-toggle" onclick="toggleTheme()">temayı değiştir</button>
         </nav>
 
         <div class="hero">
-          <h1>OpenAI 推理模型完全指南</h1>
-          <p>o1 → o3 → o4-mini：从思考到行动的进化之路</p>
-          <p>深度解析 2025 年最强推理模型</p>
+          <h1>OpenAI Çıkarım Modeli Kılavuzu</h1>
+          <p>o1 → o3 → o4-mini:Düşünmeden eyleme giden evrimsel yol</p>
+          <p>Derinlemesine analiz 2025 Yılın en güçlü çıkarım modeli</p>
         </div>
 
         <article>
-          <h2 class="section-title">什么是推理模型？</h2>
+          <h2 class="section-title">Çıkarım modeli nedir?</h2>
           <p>
-            OpenAI 的 o 系列模型是专门设计用于
-            <strong>复杂推理任务</strong>
-            的 AI 模型。与传统的 GPT 模型不同，o 系列模型经过训练会在响应之前进行
-            <span class="highlight">更长时间的思考</span>
-            ，通过内部"思维链"(Chain of Thought) 来解决需要深度推理的问题。
+            OpenAI arasında o Seri modeller özel olarak tasarlanmıştır
+            <strong>karmaşık muhakeme görevleri</strong>
+            arasında AI modeli. geleneksel ile GPT Modeller farklı, o Model serisi yanıt vermeden
+            önce bunu yapacak şekilde eğitilmiştir
+            <span class="highlight">daha uzun düşünceler</span>
+            , dahili olarak"Düşünce zinciri"(Chain of Thought) Derin muhakeme gerektiren problemleri
+            çözmek için.
           </p>
 
           <div class="info-box">
-            <h4>核心理念：Test-Time Scaling</h4>
+            <h4>çekirdek kavram:Test-Time Scaling</h4>
             <p>
-              传统模型通过增加训练数据和参数量来提升能力（训练时扩展），而 o 系列模型开创了
-              <strong>推理时扩展</strong>
-              的新范式——允许模型在推理时投入更多计算资源来获得更好的答案。这意味着同一个模型可以根据问题难度动态调整"思考时间"。
+              Geleneksel modeller, eğitim verilerinin ve parametrelerinin miktarını artırarak
+              (eğitim sırasında genişleme) yetenekleri geliştirirken, o öncü model serisi
+              <strong>çıkarım zamanı genişlemesi</strong>
+              yeni paradigma——Modelin daha iyi yanıtlar elde etmek için çıkarımlara daha fazla
+              hesaplama kaynağı yatırmasına olanak tanır. Bu, aynı modelin problemin zorluğuna göre
+              dinamik olarak ayarlanabileceği anlamına gelir"Düşünme zamanı".
             </p>
           </div>
 
-          <h2 class="section-title">模型演进时间线</h2>
+          <h2 class="section-title">Model geliştirme zaman çizelgesi</h2>
           <div class="timeline">
             <div class="timeline-item">
-              <span class="timeline-date">2024年9月</span>
-              <h4>o1-preview &amp; o1-mini 发布</h4>
-              <p>首次引入推理模型概念，展示了深度思考的威力</p>
+              <span class="timeline-date">2024yıl9ay</span>
+              <h4>o1-preview &amp; o1-mini yayınlamak</h4>
+              <p>
+                Akıl yürütme modeli kavramının ilk kez tanıtılması, derin düşünmenin gücünün
+                gösterilmesi
+              </p>
             </div>
             <div class="timeline-item">
-              <span class="timeline-date">2024年12月</span>
-              <h4>o1 正式版 &amp; o3 预览发布</h4>
-              <p>o1 全面开放，o3 在 ARC-AGI 测试中达到 87.5% 惊人成绩</p>
+              <span class="timeline-date">2024yıl12ay</span>
+              <h4>o1 Resmi sürüm &amp; o3 önizleme sürümü</h4>
+              <p>
+                o1 Tamamen açık, o3 içinde ARC-AGI testlerde elde edilen 87.5% İnanılmaz sonuçlar
+              </p>
             </div>
             <div class="timeline-item">
-              <span class="timeline-date">2025年4月</span>
-              <h4>o3 &amp; o4-mini 正式发布</h4>
-              <p>首次实现"图像思维"，支持多模态推理和工具调用</p>
+              <span class="timeline-date">2025yıl4ay</span>
+              <h4>o3 &amp; o4-mini Resmi olarak yayınlandı</h4>
+              <p>
+                ilk kez uygulandı"İmaj düşünme", Çok modlu akıl yürütmeyi ve araç çağırmayı
+                destekleyin
+              </p>
             </div>
           </div>
 
@@ -166,19 +184,20 @@
           <div class="model-card flagship">
             <div class="model-header">
               <span class="model-name">o3</span>
-              <span class="model-badge">2025.04 最新</span>
+              <span class="model-badge">2025.04 En son</span>
             </div>
 
             <p>
-              <strong>定位：</strong>
-              OpenAI
-              迄今最智能的模型，接近"天才水平"的推理能力。首次将图像推理融入思维链，能像智能体一样自主调用工具。
+              <strong>Konumlandırma:</strong>
+              OpenAI Şimdiye kadarki en akıllı model, yakın"deha seviyesi"muhakeme yeteneği. İlk
+              defa, görüntü muhakemesi düşünme zincirine entegre ediliyor ve araçlar, akıllı bir
+              aracı gibi otonom olarak çağrılabiliyor..
             </p>
 
             <div class="benchmark-grid">
               <div class="benchmark-item">
                 <div class="benchmark-score">96.7%</div>
-                <div class="benchmark-label">AIME 数学竞赛</div>
+                <div class="benchmark-label">AIME matematik yarışması</div>
               </div>
               <div class="benchmark-item">
                 <div class="benchmark-score">87.5%</div>
@@ -198,35 +217,38 @@
               </div>
             </div>
 
-            <h4>核心能力</h4>
+            <h4>temel yeterlilikler</h4>
             <ul class="feature-list">
               <li>
-                <strong>图像思维链：</strong>
-                首次能够"思考"图片，分析草图、图表、手写笔记
+                <strong>İmaj düşünme zinciri:</strong>
+                ilk kez mümkün"düşünmek"Resimler, analitik çizimler, diyagramlar, el yazısı notlar
               </li>
               <li>
-                <strong>工具自主调用：</strong>
-                自动组合使用网页搜索、Python、图像生成等工具
+                <strong>Araçlar bağımsız olarak çağrılır:</strong>
+                Web aramasını kullanarak otomatik kombinasyon, Python, Görüntü oluşturma ve diğer
+                araçlar
               </li>
               <li>
-                <strong>十倍算力：</strong>
-                相比 o1 投入更多推理计算，换取更准确答案
+                <strong>On kat daha fazla bilgi işlem gücü:</strong>
+                ile karşılaştırıldığında o1 Daha doğru yanıtlar karşılığında akıl yürütme
+                hesaplamalarına daha fazla yatırım yapın
               </li>
               <li>
-                <strong>60秒破题：</strong>
-                复杂难题平均 60 秒内给出答案
+                <strong>60Soruyu saniyeler içinde çözün:</strong>
+                Karmaşık bulmaca ortalaması 60 Saniyeler içinde cevap verin
               </li>
               <li>
-                <strong>代码能力超群：</strong>
-                Competition Code 得分超越 99% 人类工程师
+                <strong>Mükemmel kodlama yeteneği:</strong>
+                Competition Code ötesinde puan 99% insan mühendisi
               </li>
             </ul>
 
             <div class="warning-box">
-              <h4>注意：成本较高</h4>
+              <h4>Not: Maliyet daha yüksektir</h4>
               <p>
-                o3
-                在高计算模式下单次任务可能花费数千美元。建议根据问题复杂度选择合适的计算设置（低/中/高）。
+                o3 Yüksek bilgi işlem modunda tek bir görev binlerce dolara mal olabilir. Sorunun
+                karmaşıklığına (düşük) dayalı olarak uygun hesaplama ayarlarının seçilmesi
+                önerilir./içinde/yüksek).
               </p>
             </div>
           </div>
@@ -235,35 +257,36 @@
           <div class="model-card">
             <div class="model-header">
               <span class="model-name">o4-mini</span>
-              <span class="model-badge">高性价比</span>
+              <span class="model-badge">Yüksek maliyet performansı</span>
             </div>
 
             <p>
-              <strong>定位：</strong>
-              为快速高效推理优化的轻量级模型，保持强大推理能力的同时大幅降低成本和延迟。
+              <strong>Konumlandırma:</strong>
+              Hızlı ve verimli çıkarım için optimize edilmiş hafif bir model, güçlü çıkarım
+              yeteneklerini korurken maliyeti ve gecikmeyi önemli ölçüde azaltır..
             </p>
 
-            <h4>核心能力</h4>
+            <h4>temel yeterlilikler</h4>
             <ul class="feature-list">
               <li>
-                <strong>快速响应：</strong>
-                针对速度优化，适合需要快速迭代的场景
+                <strong>Hızlı yanıt:</strong>
+                Hız için optimize edilmiştir, hızlı yineleme gerektiren senaryolara uygundur
               </li>
               <li>
-                <strong>图像推理：</strong>
-                同样支持图像思维链能力
+                <strong>Görüntü muhakemesi:</strong>
+                Ayrıca imaj düşünme zinciri yeteneğini de destekler
               </li>
               <li>
-                <strong>成本友好：</strong>
-                API 价格相比 o3 大幅降低
+                <strong>maliyet dostu:</strong>
+                API Fiyat karşılaştırıldığında o3 Önemli ölçüde azaltıldı
               </li>
               <li>
-                <strong>工具调用：</strong>
-                支持与 o3 相同的工具集成能力
+                <strong>Araç çağrısı:</strong>
+                destek ve o3 Aynı araç entegrasyon yetenekleri
               </li>
               <li>
-                <strong>适合日常：</strong>
-                中等复杂度问题的理想选择
+                <strong>Günlük kullanıma uygundur:</strong>
+                Orta karmaşıklıktaki problemler için idealdir
               </li>
             </ul>
           </div>
@@ -272,18 +295,19 @@
           <div class="model-card">
             <div class="model-header">
               <span class="model-name">o1</span>
-              <span class="model-badge">稳定可靠</span>
+              <span class="model-badge">İstikrarlı ve güvenilir</span>
             </div>
 
             <p>
-              <strong>定位：</strong>
-              经过验证的推理模型，适合需要稳定性和可预测成本的生产环境。
+              <strong>Konumlandırma:</strong>
+              Kararlılık ve öngörülebilir maliyetler gerektiren üretim ortamları için kanıtlanmış
+              çıkarım modeli.
             </p>
 
             <div class="benchmark-grid">
               <div class="benchmark-item">
                 <div class="benchmark-score">83.3%</div>
-                <div class="benchmark-label">AIME 数学竞赛</div>
+                <div class="benchmark-label">AIME matematik yarışması</div>
               </div>
               <div class="benchmark-item">
                 <div class="benchmark-score">48.9%</div>
@@ -295,20 +319,20 @@
               </div>
             </div>
 
-            <h4>适用场景</h4>
+            <h4>Uygulanabilir senaryolar</h4>
             <ul class="feature-list">
-              <li>需要可预测成本的生产环境</li>
-              <li>中等复杂度的推理任务</li>
-              <li>对最新功能要求不高的应用</li>
+              <li>Tahmin edilebilir maliyetlere sahip bir üretim ortamına ihtiyacınız var</li>
+              <li>Orta düzeyde karmaşıklık gerektiren muhakeme görevleri</li>
+              <li>En son özellikleri gerektirmeyen uygulamalar</li>
             </ul>
           </div>
 
-          <h2 class="section-title">模型对比</h2>
+          <h2 class="section-title">Model karşılaştırması</h2>
           <div class="comparison-table">
             <table>
               <thead>
                 <tr>
-                  <th>特性</th>
+                  <th>Özellikler</th>
                   <th>o1</th>
                   <th>o3</th>
                   <th>o4-mini</th>
@@ -316,159 +340,174 @@
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>发布时间</strong></td>
+                  <td><strong>Yayınlanma zamanı</strong></td>
                   <td>2024.12</td>
                   <td>2025.04</td>
                   <td>2025.04</td>
                 </tr>
                 <tr>
-                  <td><strong>图像推理</strong></td>
-                  <td>有限支持</td>
-                  <td>完整支持</td>
-                  <td>完整支持</td>
+                  <td><strong>Görüntü muhakemesi</strong></td>
+                  <td>Sınırlı destek</td>
+                  <td>Tam destek</td>
+                  <td>Tam destek</td>
                 </tr>
                 <tr>
-                  <td><strong>工具调用</strong></td>
-                  <td>部分支持</td>
-                  <td>完整支持</td>
-                  <td>完整支持</td>
+                  <td><strong>Araç çağrısı</strong></td>
+                  <td>Kısmen destekleniyor</td>
+                  <td>Tam destek</td>
+                  <td>Tam destek</td>
                 </tr>
                 <tr>
-                  <td><strong>AIME 得分</strong></td>
+                  <td><strong>AIME puan</strong></td>
                   <td>83.3%</td>
                   <td>96.7%</td>
                   <td>~90%</td>
                 </tr>
                 <tr>
-                  <td><strong>推理速度</strong></td>
-                  <td>中等</td>
-                  <td>较慢(深度思考)</td>
-                  <td>快速</td>
+                  <td><strong>Muhakeme hızı</strong></td>
+                  <td>orta</td>
+                  <td>daha yavaş(derin düşünme)</td>
+                  <td>hızlı</td>
                 </tr>
                 <tr>
-                  <td><strong>成本</strong></td>
-                  <td>中等</td>
-                  <td>较高</td>
-                  <td>较低</td>
+                  <td><strong>maliyet</strong></td>
+                  <td>orta</td>
+                  <td>daha yüksek</td>
+                  <td>daha düşük</td>
                 </tr>
                 <tr>
-                  <td><strong>推荐场景</strong></td>
-                  <td>生产环境</td>
-                  <td>复杂难题</td>
-                  <td>日常推理</td>
+                  <td><strong>Önerilen senaryolar</strong></td>
+                  <td>üretim ortamı</td>
+                  <td>karmaşık bulmaca</td>
+                  <td>günlük akıl yürütme</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
-          <h2 class="section-title">Codex CLI：开源编程智能体</h2>
+          <h2 class="section-title">Codex CLI:Açık kaynak programlama aracısı</h2>
           <p>
-            伴随 o3/o4-mini 发布，OpenAI 开源了
+            Refakatçi o3/o4-mini yayınlamak, OpenAI Açık kaynak
             <strong>Codex CLI</strong>
-            ——一个轻量级 AI 编程助手，可直接在终端运行。
+            ——hafif AI Programlama asistanı doğrudan terminalde çalıştırılabilir.
           </p>
 
           <div class="code-block">
-            <span class="comment"># 安装 Codex CLI</span>
+            <span class="comment"># Kurulum Codex CLI</span>
             npm install -g @openai/codex
 
-            <span class="comment"># 使用示例</span>
+            <span class="comment"># Kullanım örneği</span>
             codex
-            <span class="string">"帮我写一个 Python 函数，实现快速排序算法"</span>
+            <span class="string">
+              "Bir tane yazmama yardım et Python Hızlı sıralama algoritmasını uygulama işlevi"
+            </span>
 
-            <span class="comment"># 从截图生成代码</span>
+            <span class="comment"># Ekran görüntüsünden kod oluştur</span>
             codex --image screenshot.png
-            <span class="string">"根据这个设计稿生成 React 组件"</span>
+            <span class="string">
+              "Bu tasarım taslağına dayalı olarak oluşturulmuştur React bileşenler"
+            </span>
           </div>
 
-          <h4>Codex CLI 特性</h4>
+          <h4>Codex CLI Özellikler</h4>
           <ul class="feature-list">
             <li>
-              <strong>终端原生：</strong>
-              直接在命令行运行，无需离开开发环境
+              <strong>Yerel terminal:</strong>
+              Geliştirme ortamından ayrılmadan doğrudan komut satırından çalıştırın
             </li>
             <li>
-              <strong>多模态支持：</strong>
-              可处理截图、草图进行多模态编程
+              <strong>Çok modlu destek:</strong>
+              Çok modlu programlama için ekran görüntülerini ve çizimleri işleyebilir
             </li>
             <li>
-              <strong>本地代码连接：</strong>
-              理解你的项目上下文
+              <strong>yerel kod bağlantısı:</strong>
+              Proje bağlamınızı anlayın
             </li>
             <li>
-              <strong>完全开源：</strong>
-              GitHub 可查看全部源码
+              <strong>Tamamen açık kaynak:</strong>
+              GitHub Tüm kaynak kodları görüntülenebilir
             </li>
             <li>
-              <strong>两种模式：</strong>
-              交互模式和单次执行模式
+              <strong>İki mod:</strong>
+              Etkileşimli mod ve tek yürütme modu
             </li>
           </ul>
 
-          <h2 class="section-title">使用场景</h2>
+          <h2 class="section-title">Kullanım senaryoları</h2>
           <div class="use-case-grid">
             <div class="use-case-card">
               <div class="use-case-icon">🧮</div>
-              <h4>数学与科学研究</h4>
-              <p>竞赛级数学问题、博士级科学问题、复杂公式推导</p>
+              <h4>Matematik ve Fen Araştırmaları</h4>
               <p>
-                <strong>推荐：</strong>
+                Yarışma düzeyindeki matematik problemleri, doktora düzeyindeki bilimsel problemler
+                ve karmaşık formüllerin türetilmesi
+              </p>
+              <p>
+                <strong>Önerilen:</strong>
                 o3
               </p>
             </div>
             <div class="use-case-card">
               <div class="use-case-icon">💻</div>
-              <h4>复杂编程任务</h4>
-              <p>算法设计、系统架构、代码重构、Bug 深度分析</p>
+              <h4>Karmaşık programlama görevleri</h4>
               <p>
-                <strong>推荐：</strong>
+                Algoritma tasarımı, sistem mimarisi, kodun yeniden yapılandırılması, Bug
+                Derinlemesine analiz
+              </p>
+              <p>
+                <strong>Önerilen:</strong>
                 o3 + Codex CLI
               </p>
             </div>
             <div class="use-case-card">
               <div class="use-case-icon">📊</div>
-              <h4>图表与数据分析</h4>
-              <p>图像中的数据提取、图表解读、可视化生成</p>
+              <h4>Grafikler ve Veri Analizi</h4>
+              <p>Görüntülerden veri çıkarma, grafik yorumlama ve görselleştirme oluşturma</p>
               <p>
-                <strong>推荐：</strong>
+                <strong>Önerilen:</strong>
                 o3 / o4-mini
               </p>
             </div>
             <div class="use-case-card">
               <div class="use-case-icon">📝</div>
-              <h4>文档与草图理解</h4>
-              <p>手写笔记识别、草图转代码、倒置图片处理</p>
+              <h4>Belge ve taslak anlayışı</h4>
+              <p>El yazısı not tanıma, taslak koda dönüştürme, ters görüntü işleme</p>
               <p>
-                <strong>推荐：</strong>
+                <strong>Önerilen:</strong>
                 o4-mini
               </p>
             </div>
             <div class="use-case-card">
               <div class="use-case-icon">🔍</div>
-              <h4>多步骤信息整合</h4>
-              <p>需要搜索、计算、生成图像等多工具协作的任务</p>
+              <h4>Çok adımlı bilgi entegrasyonu</h4>
               <p>
-                <strong>推荐：</strong>
+                Arama, hesaplama ve görüntü oluşturma gibi çok araçlı işbirliği gerektiren görevler
+              </p>
+              <p>
+                <strong>Önerilen:</strong>
                 o3
               </p>
             </div>
             <div class="use-case-card">
               <div class="use-case-icon">⚡</div>
-              <h4>日常推理任务</h4>
-              <p>逻辑推理、决策辅助、方案比较</p>
+              <h4>günlük muhakeme görevleri</h4>
+              <p>Mantıksal akıl yürütme, karar verme yardımı, plan karşılaştırması</p>
               <p>
-                <strong>推荐：</strong>
+                <strong>Önerilen:</strong>
                 o4-mini
               </p>
             </div>
           </div>
 
-          <h2 class="section-title">如何使用</h2>
+          <h2 class="section-title">Nasıl kullanılır</h2>
 
-          <h4>1. ChatGPT 网页/App</h4>
-          <p>ChatGPT Plus ($20/月) 和 Pro ($200/月) 用户可直接在对话中选择 o1/o3/o4-mini 模型。</p>
+          <h4>1. ChatGPT web sayfası/App</h4>
+          <p>
+            ChatGPT Plus ($20/ay) ve Pro ($200/ay) Kullanıcılar doğrudan görüşmede seçim yapabilir
+            o1/o3/o4-mini modeli.
+          </p>
 
-          <h4>2. API 调用</h4>
+          <h4>2. API çağrı</h4>
           <div class="code-block">
             <span class="keyword">from</span>
             openai
@@ -476,7 +515,7 @@
             OpenAI client = OpenAI() response = client.chat.completions.create( model=
             <span class="string">"o3"</span>
             ,
-            <span class="comment"># 或 "o4-mini", "o1"</span>
+            <span class="comment"># veya "o4-mini", "o1"</span>
             messages=[ {
             <span class="string">"role"</span>
             :
@@ -484,7 +523,7 @@
             ,
             <span class="string">"content"</span>
             :
-            <span class="string">"解释黎曼假设"</span>
+            <span class="string">"Riemann Hipotezini Açıklayın"</span>
             } ] )
 
             <span class="keyword">print</span>
@@ -493,120 +532,136 @@
 
           <h4>3. Codex CLI</h4>
           <div class="code-block">
-            <span class="comment"># 安装</span>
+            <span class="comment"># Kurulum</span>
             npm install -g @openai/codex
 
-            <span class="comment"># 设置 API Key</span>
+            <span class="comment"># ayarlar API Key</span>
             <span class="keyword">export</span>
             OPENAI_API_KEY=
             <span class="string">"your-api-key"</span>
 
-            <span class="comment"># 使用</span>
+            <span class="comment"># Kullanım</span>
             codex
-            <span class="string">"你的任务描述"</span>
+            <span class="string">"görev tanımınız"</span>
           </div>
 
-          <h2 class="section-title">定价参考</h2>
+          <h2 class="section-title">Fiyatlandırma referansı</h2>
           <div class="price-card">
             <div class="price-item">
               <h4>o3</h4>
-              <p>输入</p>
+              <p>Girdi</p>
               <div class="price-value">$10/1M tokens</div>
-              <p style="margin-top: 0.5rem">输出</p>
+              <p style="margin-top: 0.5rem">Çıktı</p>
               <div class="price-value">$40/1M tokens</div>
             </div>
             <div class="price-item">
               <h4>o4-mini</h4>
-              <p>输入</p>
+              <p>Girdi</p>
               <div class="price-value">$1.1/1M tokens</div>
-              <p style="margin-top: 0.5rem">输出</p>
+              <p style="margin-top: 0.5rem">Çıktı</p>
               <div class="price-value">$4.4/1M tokens</div>
             </div>
             <div class="price-item">
               <h4>o1</h4>
-              <p>输入</p>
+              <p>Girdi</p>
               <div class="price-value">$15/1M tokens</div>
-              <p style="margin-top: 0.5rem">输出</p>
+              <p style="margin-top: 0.5rem">Çıktı</p>
               <div class="price-value">$60/1M tokens</div>
             </div>
           </div>
-          <p><em>* 价格可能随时调整，请以 OpenAI 官网为准</em></p>
+          <p>
+            <em>
+              * Fiyatlar herhangi bir zamanda değiştirilebilir, lütfen bkz. OpenAI Resmi web sitesi
+              geçerli olacaktır
+            </em>
+          </p>
 
-          <h2 class="section-title">最佳实践</h2>
+          <h2 class="section-title">en iyi uygulamalar</h2>
           <div class="info-box">
-            <h4>使用建议</h4>
+            <h4>Kullanım önerileri</h4>
             <ul>
               <li>
-                <strong>问题分级：</strong>
-                简单问题用 GPT-4o，中等用 o4-mini，复杂用 o3
+                <strong>Sorun derecelendirmesi:</strong>
+                Basit sorular için GPT-4o, Orta düzey kullanım o4-mini, Karmaşık kullanım o3
               </li>
               <li>
-                <strong>详细提示：</strong>
-                推理模型对详细、清晰的 prompt 响应更好
+                <strong>Ayrıntılı ipuçları:</strong>
+                Çıkarım modelleri ayrıntılı ve net gerektirir prompt Daha iyi yanıt
               </li>
               <li>
-                <strong>图像利用：</strong>
-                充分利用图像推理能力，上传草图、图表、截图
+                <strong>Görüntü kullanımı:</strong>
+                Görüntü muhakeme yeteneklerinden tam olarak yararlanın ve taslaklar, grafikler ve
+                ekran görüntüleri yükleyin
               </li>
               <li>
-                <strong>工具组合：</strong>
-                让模型自主选择工具，而不是手动指定
+                <strong>Araç seti:</strong>
+                Araçları manuel olarak belirtmek yerine modelin seçmesine izin verin
               </li>
               <li>
-                <strong>成本控制：</strong>
-                监控 token 使用，必要时限制最大 token 数
+                <strong>maliyet kontrolü:</strong>
+                Monitör token Gerekirse kullanın, maksimuma sınırlayın token sayı
               </li>
             </ul>
           </div>
 
-          <h2 class="section-title">与其他推理模型对比</h2>
+          <h2 class="section-title">Diğer çıkarım modelleriyle karşılaştırma</h2>
           <div class="comparison-table">
             <table>
               <thead>
                 <tr>
-                  <th>模型</th>
-                  <th>公司</th>
-                  <th>特点</th>
-                  <th>适用场景</th>
+                  <th>modeli</th>
+                  <th>şirket</th>
+                  <th>Özellikler</th>
+                  <th>Uygulanabilir senaryolar</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td><strong>o3</strong></td>
                   <td>OpenAI</td>
-                  <td>最强综合推理，图像思维链</td>
-                  <td>复杂推理、多工具任务</td>
+                  <td>En güçlü kapsamlı akıl yürütme, imaj düşünme zinciri</td>
+                  <td>Karmaşık akıl yürütme, çok araçlı görevler</td>
                 </tr>
                 <tr>
                   <td><strong>Claude Opus 4.5</strong></td>
                   <td>Anthropic</td>
-                  <td>创意写作、长文本理解</td>
-                  <td>分析、写作、编程</td>
+                  <td>Yaratıcı yazma, uzun metin anlama</td>
+                  <td>Analiz, yazma, programlama</td>
                 </tr>
                 <tr>
                   <td><strong>Gemini 3 Pro</strong></td>
                   <td>Google</td>
-                  <td>100万 token 上下文</td>
-                  <td>超长文档、多模态</td>
+                  <td>100milyon token bağlam</td>
+                  <td>Çok uzun belgeler, çok modlu</td>
                 </tr>
                 <tr>
                   <td><strong>DeepSeek R1</strong></td>
                   <td>DeepSeek</td>
-                  <td>开源、数学推理强</td>
-                  <td>数学、代码、开源需求</td>
+                  <td>Açık kaynak, güçlü matematiksel akıl yürütme</td>
+                  <td>Matematik, kod, açık kaynak ihtiyaçları</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
-          <h2 class="section-title">相关资源</h2>
+          <h2 class="section-title">İlgili kaynaklar</h2>
           <ul>
-            <li><a href="https://openai.com/o3" target="_blank">OpenAI o3 官方介绍</a></li>
+            <li><a href="https://openai.com/o3" target="_blank">OpenAI o3 Resmi tanıtım</a></li>
             <li>
-              <a href="https://github.com/openai/codex" target="_blank">Codex CLI GitHub (开源)</a>
+              <a href="https://github.com/openai/codex" target="_blank">
+                Codex CLI GitHub (Açık kaynak)
+              </a>
             </li>
-            <li><a href="https://platform.openai.com/docs" target="_blank">OpenAI API 文档</a></li>
-            <li><a href="https://chat.openai.com" target="_blank">ChatGPT (使用 o 系列模型)</a></li>
+            <li>
+              <a href="https://platform.openai.com/docs" target="_blank">
+                OpenAI API Dokümantasyon
+              </a>
+            </li>
+            <li>
+              <a href="https://chat.openai.com" target="_blank">
+                ChatGPT (Kullanım o Seri modeller)
+              </a>
+            </li>
           </ul>
         </article>
 
@@ -619,8 +674,8 @@
           "
         >
           <p>
-            最后更新：2025年12月 |
-            <a href="../.." data-file-href="../../index.html">返回工具导航</a>
+            son güncelleme:2025yıl12ay |
+            <a href="../.." data-file-href="../../index.html">Araç navigasyonuna dön</a>
           </p>
         </footer>
       </div>

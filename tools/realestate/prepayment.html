@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>提前还款计算器 - WebUtils</title>
+    <title>Konut kredisi erken ödeme | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算提前还款节省的利息" />
-    <meta name="keywords" content="提前还款 房贷 节省利息 缩短期限" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Erken geri ödemeden elde edilen faiz tasarrufunu hesaplayın"
+    />
+    <meta
+      name="keywords"
+      content="Mortgage'ı erken ödeyin, faizden tasarruf edin, vadeyi kısaltın"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/realestate/prepayment" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/realestate/prepayment" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="提前还款计算器 - WebUtils" />
-    <meta property="og:description" content="计算提前还款节省的利息" />
+    <meta property="og:title" content="Ön ödeme hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Erken geri ödemeden elde edilen faiz tasarrufunu hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/realestate/prepayment" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/realestate/prepayment" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="提前还款计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算提前还款节省的利息" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Ön ödeme hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Erken geri ödemeden elde edilen faiz tasarrufunu hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "房产工具",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/"
+            "name": "Gayrimenkul",
+            "item": "https://tools.veridostu.com/tools/realestate/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "提前还款计算器",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/prepayment"
+            "name": "Ön ödeme hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/realestate/prepayment"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "提前还款计算器 - WebUtils",
+        "name": "Ön ödeme hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -607,23 +619,27 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>⏰ 提前还款计算器</h1>
-        <p class="subtitle">计算提前还款后节省的利息和新还款计划</p>
+        <h1>Konut kredisi erken ödeme</h1>
+        <p class="subtitle">
+          Erken geri ödeme ve yeni geri ödeme planı sonrasında faiz tasarrufunu hesaplayın
+        </p>
 
         <div class="tabs">
-          <button class="tab active" data-mode="reduce-term">缩短年限</button>
-          <button class="tab" data-mode="reduce-payment">减少月供</button>
+          <button class="tab active" data-mode="reduce-term">yılları kısaltmak</button>
+          <button class="tab" data-mode="reduce-payment">Aylık ödemeyi azaltın</button>
         </div>
 
         <div class="grid">
           <div class="card">
-            <div class="card-title">原贷款信息</div>
+            <div class="card-title">Orijinal kredi bilgileri</div>
             <div class="form-group">
-              <label>贷款总额</label>
+              <label>toplam kredi tutarı</label>
               <div class="input-group">
                 <input
                   type="number"
@@ -631,20 +647,20 @@
                   value="100"
                   min="0"
                   step="1"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <span class="unit">万元</span>
+                <span class="unit">On bin yuan</span>
               </div>
               <div class="quick-btns">
-                <button class="quick-btn" data-loan="50">50万</button>
-                <button class="quick-btn" data-loan="100">100万</button>
-                <button class="quick-btn" data-loan="150">150万</button>
-                <button class="quick-btn" data-loan="200">200万</button>
+                <button class="quick-btn" data-loan="50">50milyon</button>
+                <button class="quick-btn" data-loan="100">100milyon</button>
+                <button class="quick-btn" data-loan="150">150milyon</button>
+                <button class="quick-btn" data-loan="200">200milyon</button>
               </div>
             </div>
             <div class="form-group">
-              <label>贷款年限</label>
+              <label>Kredi vadesi</label>
               <div class="input-group">
                 <input
                   type="number"
@@ -653,14 +669,14 @@
                   min="1"
                   max="30"
                   step="1"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <span class="unit">年</span>
+                <span class="unit">yıl</span>
               </div>
             </div>
             <div class="form-group">
-              <label>年利率</label>
+              <label>yıllık faiz oranı</label>
               <div class="input-group">
                 <input
                   type="number"
@@ -669,23 +685,23 @@
                   min="0"
                   max="20"
                   step="0.01"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span class="unit">%</span>
               </div>
             </div>
             <div class="form-group">
-              <label>还款方式</label>
+              <label>Geri ödeme yöntemi</label>
               <select id="loanType">
-                <option value="equal-payment">等额本息</option>
-                <option value="equal-principal">等额本金</option>
+                <option value="equal-payment">Anapara ve faizin eşit olması</option>
+                <option value="equal-principal">Eşit miktarda ana para</option>
               </select>
             </div>
 
-            <div class="section-title">提前还款信息</div>
+            <div class="section-title">Erken geri ödeme bilgileri</div>
             <div class="form-group">
-              <label>已还期数</label>
+              <label>Geri ödenen taksit sayısı</label>
               <div class="input-group">
                 <input
                   type="number"
@@ -693,20 +709,20 @@
                   value="24"
                   min="0"
                   step="1"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <span class="unit">期</span>
+                <span class="unit">dönem</span>
               </div>
               <div class="quick-btns">
-                <button class="quick-btn" data-paid="12">1年</button>
-                <button class="quick-btn" data-paid="24">2年</button>
-                <button class="quick-btn" data-paid="36">3年</button>
-                <button class="quick-btn" data-paid="60">5年</button>
+                <button class="quick-btn" data-paid="12">1yıl</button>
+                <button class="quick-btn" data-paid="24">2yıl</button>
+                <button class="quick-btn" data-paid="36">3yıl</button>
+                <button class="quick-btn" data-paid="60">5yıl</button>
               </div>
             </div>
             <div class="form-group">
-              <label>提前还款金额</label>
+              <label>Erken geri ödeme tutarı</label>
               <div class="input-group">
                 <input
                   type="number"
@@ -714,78 +730,81 @@
                   value="10"
                   min="0"
                   step="1"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <span class="unit">万元</span>
+                <span class="unit">On bin yuan</span>
               </div>
               <div class="quick-btns">
-                <button class="quick-btn" data-prepay="5">5万</button>
-                <button class="quick-btn" data-prepay="10">10万</button>
-                <button class="quick-btn" data-prepay="20">20万</button>
-                <button class="quick-btn" data-prepay="50">50万</button>
+                <button class="quick-btn" data-prepay="5">5milyon</button>
+                <button class="quick-btn" data-prepay="10">10milyon</button>
+                <button class="quick-btn" data-prepay="20">20milyon</button>
+                <button class="quick-btn" data-prepay="50">50milyon</button>
               </div>
             </div>
           </div>
 
           <div>
             <div class="result-hero">
-              <div class="label">节省利息</div>
-              <div class="big" id="savedInterest">¥0.00万</div>
-              <div class="note" id="savedNote">提前还款后可节省的利息总额</div>
+              <div class="label">Faizden tasarruf edin</div>
+              <div class="big" id="savedInterest">¥0.00milyon</div>
+              <div class="note" id="savedNote">
+                Erken geri ödeme sonrasında toplam faiz tasarrufu
+              </div>
             </div>
 
             <div class="card">
-              <div class="card-title">当前还款状态</div>
+              <div class="card-title">Mevcut geri ödeme durumu</div>
               <div class="result-row">
-                <span class="label">原月供</span>
+                <span class="label">Orijinal aylık ödeme</span>
                 <span class="value" id="originalMonthly">¥0.00</span>
               </div>
               <div class="result-row">
-                <span class="label">已还本金</span>
-                <span class="value" id="paidPrincipal">¥0.00万</span>
+                <span class="label">Anapara geri ödendi</span>
+                <span class="value" id="paidPrincipal">¥0.00milyon</span>
               </div>
               <div class="result-row">
-                <span class="label">已还利息</span>
-                <span class="value" id="paidInterest">¥0.00万</span>
+                <span class="label">Ödenen faiz</span>
+                <span class="value" id="paidInterest">¥0.00milyon</span>
               </div>
               <div class="result-row">
-                <span class="label">剩余本金</span>
-                <span class="value" id="remainingPrincipal">¥0.00万</span>
+                <span class="label">kalan anapara</span>
+                <span class="value" id="remainingPrincipal">¥0.00milyon</span>
               </div>
 
-              <div class="section-title">提前还款后</div>
+              <div class="section-title">Erken ödeme sonrasında</div>
               <div class="compare-grid">
                 <div class="compare-card before">
-                  <div class="title">原剩余期数</div>
-                  <div class="value" id="oldRemainMonths">0 期</div>
+                  <div class="title">Kalan periyotların orijinal sayısı</div>
+                  <div class="value" id="oldRemainMonths">0 dönem</div>
                 </div>
                 <div class="compare-card after">
-                  <div class="title">新剩余期数</div>
-                  <div class="value" id="newRemainMonths">0 期</div>
+                  <div class="title">Yeni kalan dönemler</div>
+                  <div class="value" id="newRemainMonths">0 dönem</div>
                 </div>
                 <div class="compare-card before">
-                  <div class="title">原月供</div>
+                  <div class="title">Orijinal aylık ödeme</div>
                   <div class="value" id="oldMonthly">¥0.00</div>
                 </div>
                 <div class="compare-card after">
-                  <div class="title">新月供</div>
+                  <div class="title">yeni aylık ödeme</div>
                   <div class="value" id="newMonthly">¥0.00</div>
                 </div>
               </div>
 
-              <div class="section-title">利息对比</div>
+              <div class="section-title">İlgi karşılaştırması</div>
               <div class="result-row danger">
-                <span class="label">不提前还款总利息</span>
-                <span class="value" id="totalInterestWithout">¥0.00万</span>
+                <span class="label">Erken geri ödeme olmadan toplam faiz</span>
+                <span class="value" id="totalInterestWithout">¥0.00milyon</span>
               </div>
               <div class="result-row highlight">
-                <span class="label">提前还款后总利息</span>
-                <span class="value" id="totalInterestWith">¥0.00万</span>
+                <span class="label">Erken ödeme sonrası toplam faiz</span>
+                <span class="value" id="totalInterestWith">¥0.00milyon</span>
               </div>
 
               <div class="tip-box" id="tipBox">
-                提示：提前还款通常需要提前申请，部分银行可能收取违约金，建议提前咨询银行。
+                İpucu: Erken geri ödeme genellikle önceden başvuru gerektirir. Bazı bankalar maddi
+                tazminat talep edebilir. Önceden bankaya danışmanız tavsiye edilir..
               </div>
             </div>
           </div>

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Vaccine Checker - WebUtils</title>
+    <title>Aşı Denetleyicisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Vaccine Checker，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Vaccine Checker, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="vaccine checker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/vaccine-checker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/vaccine-checker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Vaccine Checker - WebUtils" />
+    <meta property="og:title" content="Vaccine Checker - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Vaccine Checker，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Vaccine Checker, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/vaccine-checker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/vaccine-checker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Vaccine Checker - WebUtils" />
+    <meta name="twitter:title" content="Vaccine Checker - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Vaccine Checker，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Vaccine Checker, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Vaccine Checker",
-            "item": "https://tools.realtime-ai.chat/tools/travel/vaccine-checker"
+            "item": "https://tools.veridostu.com/tools/travel/vaccine-checker"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Vaccine Checker - WebUtils",
+        "name": "Vaccine Checker - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -687,42 +687,47 @@
         outline-offset: 2px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Vaccine Checker</h1>
+    <h1 class="tool-page-heading">Aşı Denetleyicisi</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <div class="card">
-            <h2 class="card-title">🌍 选择目的地</h2>
+            <h2 class="card-title">🌍 Hedef seçin</h2>
 
             <div class="region-buttons" id="regionButtons"></div>
 
             <div class="input-group">
-              <label for="destination">目的地国家/地区</label>
+              <label for="destination">hedef ülke/alan</label>
               <select id="destination" onchange="showVaccines()">
-                <option value="">请选择目的地...</option>
+                <option value="">Lütfen bir varış noktası seçin...</option>
               </select>
             </div>
           </div>
 
           <div class="card" id="resultCard" style="display: none">
-            <h2 class="card-title" id="resultTitle">💉 疫苗要求</h2>
+            <h2 class="card-title" id="resultTitle">💉 aşı gereklilikleri</h2>
 
             <div id="vaccineResults"></div>
 
             <div class="disclaimer">
               <div class="disclaimer-title">
                 <span>⚠️</span>
-                <span>重要提示</span>
+                <span>Önemli ipuçları</span>
               </div>
               <div class="disclaimer-text">
-                本工具仅供参考，实际疫苗要求可能随时变化。出行前请咨询专业旅行医学门诊或当地卫生部门获取最新信息。部分疫苗需要提前数周接种才能生效。
+                Bu araç yalnızca referans amaçlıdır ve gerçek aşı gereksinimleri herhangi bir
+                zamanda değişebilir. Seyahate çıkmadan önce en son bilgiler için lütfen uzman bir
+                seyahat tıbbı kliniğine veya yerel sağlık departmanına danışın. Bazı aşıların etkili
+                olabilmesi için haftalar öncesinden aşı yapılması gerekir.
               </div>
             </div>
 
             <div class="button-group">
-              <button onclick="copyVaccineInfo()" class="primary">复制疫苗清单</button>
+              <button onclick="copyVaccineInfo()" class="primary">Aşı listesini kopyala</button>
             </div>
           </div>
         </div>
@@ -737,20 +742,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "疫苗要求查询",
-            "item": "https://tools.realtime-ai.chat/tools/travel/vaccine-checker"
+            "name": "Aşı gereksinimi sorgulama",
+            "item": "https://tools.veridostu.com/tools/travel/vaccine-checker"
           }
         ]
       }

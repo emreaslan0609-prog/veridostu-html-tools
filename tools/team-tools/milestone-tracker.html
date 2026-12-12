@@ -1,40 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>里程碑追踪器 - WebUtils</title>
+    <title>Kilometre Taşı Takibi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="追踪项目里程碑进度" />
-    <meta name="keywords" content="里程碑 项目进度 追踪 时间线" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Proje kilometre taşı ilerlemesini takip edin" />
+    <meta name="keywords" content="Kilometre Taşı Projesi İlerleme Takibi Zaman Çizelgesi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/team-tools/milestone-tracker"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/team-tools/milestone-tracker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="里程碑追踪器 - WebUtils" />
-    <meta property="og:description" content="追踪项目里程碑进度" />
+    <meta property="og:title" content="Kilometre Taşı Takibi - Veridostu Araçlar" />
+    <meta property="og:description" content="Proje kilometre taşı ilerlemesini takip edin" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/team-tools/milestone-tracker"
+      content="https://tools.veridostu.com/tools/team-tools/milestone-tracker"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="里程碑追踪器 - WebUtils" />
-    <meta name="twitter:description" content="追踪项目里程碑进度" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kilometre Taşı Takibi - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Proje kilometre taşı ilerlemesini takip edin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "团队协作",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/"
+            "name": "Ekip çalışması",
+            "item": "https://tools.veridostu.com/tools/team-tools/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "里程碑追踪器",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/milestone-tracker"
+            "name": "Kilometre Taşı Takibi",
+            "item": "https://tools.veridostu.com/tools/team-tools/milestone-tracker"
           }
         ]
       }
@@ -75,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "里程碑追踪器 - WebUtils",
+        "name": "Kilometre Taşı Takibi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -769,31 +766,35 @@
         opacity: 0.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-          <h1>里程碑追踪器</h1>
-          <p>项目进度可视化管理</p>
-          <button class="theme-toggle" onclick="toggleTheme()">🌓 切换主题</button>
+          <a href="../.." data-file-href="../../index.html" class="back-link">
+            ← Araç listesine dön
+          </a>
+          <h1>Kilometre Taşı Takibi</h1>
+          <p>Proje ilerleme görsel yönetimi</p>
+          <button class="theme-toggle" onclick="toggleTheme()">🌓 temayı değiştir</button>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📊 项目概览</div>
+          <div class="panel-title">📊 Projeye genel bakış</div>
           <div class="form-row" style="margin-bottom: 20px">
             <div class="form-group" style="margin-bottom: 0">
-              <label>项目名称</label>
+              <label>Proje adı</label>
               <input
                 type="text"
                 id="projectName"
-                placeholder="输入项目名称"
+                placeholder="Proje adını girin"
                 onchange="saveToStorage()"
               />
             </div>
             <div class="form-group" style="margin-bottom: 0">
-              <label>项目截止日期</label>
+              <label>Proje son tarihi</label>
               <input
                 type="date"
                 id="projectDeadline"
@@ -809,83 +810,89 @@
             <div class="legend">
               <div class="legend-item">
                 <div class="legend-dot" style="background: var(--success-color)"></div>
-                <span>已完成</span>
+                <span>Tamamlandı</span>
               </div>
               <div class="legend-item">
                 <div class="legend-dot" style="background: var(--accent-color)"></div>
-                <span>进行中</span>
+                <span>Devam ediyor</span>
               </div>
               <div class="legend-item">
                 <div class="legend-dot" style="background: var(--danger-color)"></div>
-                <span>已逾期</span>
+                <span>vadesi geçmiş</span>
               </div>
               <div class="legend-item">
                 <div class="legend-dot" style="background: var(--warning-color)"></div>
-                <span>待开始</span>
+                <span>Başlanacak</span>
               </div>
             </div>
           </div>
           <div class="stats-grid">
             <div class="stat-card">
               <div class="stat-value" id="totalMilestones">0</div>
-              <div class="stat-label">总里程碑</div>
+              <div class="stat-label">genel kilometre taşları</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="completedCount">0</div>
-              <div class="stat-label">已完成</div>
+              <div class="stat-label">Tamamlandı</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="inProgressCount">0</div>
-              <div class="stat-label">进行中</div>
+              <div class="stat-label">Devam ediyor</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="overdueCount">0</div>
-              <div class="stat-label">已逾期</div>
+              <div class="stat-label">vadesi geçmiş</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="daysRemaining">-</div>
-              <div class="stat-label">剩余天数</div>
+              <div class="stat-label">Kalan gün sayısı</div>
             </div>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">🎯 里程碑列表</div>
+          <div class="panel-title">🎯 Kilometre taşı listesi</div>
 
           <div class="filter-tabs">
-            <button class="filter-tab active" onclick="setFilter('all', this)">全部</button>
-            <button class="filter-tab" onclick="setFilter('in-progress', this)">进行中</button>
-            <button class="filter-tab" onclick="setFilter('upcoming', this)">待开始</button>
-            <button class="filter-tab" onclick="setFilter('completed', this)">已完成</button>
-            <button class="filter-tab" onclick="setFilter('overdue', this)">已逾期</button>
+            <button class="filter-tab active" onclick="setFilter('all', this)">Tümü</button>
+            <button class="filter-tab" onclick="setFilter('in-progress', this)">
+              Devam ediyor
+            </button>
+            <button class="filter-tab" onclick="setFilter('upcoming', this)">Başlanacak</button>
+            <button class="filter-tab" onclick="setFilter('completed', this)">Tamamlandı</button>
+            <button class="filter-tab" onclick="setFilter('overdue', this)">vadesi geçmiş</button>
           </div>
 
           <div class="btn-group" style="margin-bottom: 20px">
-            <button class="btn btn-primary" onclick="toggleAddForm()">+ 添加里程碑</button>
+            <button class="btn btn-primary" onclick="toggleAddForm()">+ Kilometre taşı ekle</button>
           </div>
 
           <div class="add-form" id="addForm">
             <div class="form-group">
-              <label>里程碑名称</label>
-              <input type="text" id="newTitle" placeholder="例如：产品原型完成" />
+              <label>Dönüm noktası adı</label>
+              <input type="text" id="newTitle" placeholder="Örneğin: ürün prototipi tamamlandı" />
             </div>
             <div class="form-group">
-              <label>描述</label>
-              <textarea id="newDescription" rows="2" placeholder="里程碑描述..."></textarea>
+              <label>Açıklama</label>
+              <textarea
+                id="newDescription"
+                rows="2"
+                placeholder="Kilometre taşı açıklaması..."
+              ></textarea>
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label>截止日期</label>
+                <label>Son tarih</label>
                 <input type="date" id="newDueDate" />
               </div>
               <div class="form-group">
-                <label>负责人</label>
-                <input type="text" id="newOwner" placeholder="负责人姓名" />
+                <label>sorumlu kişi</label>
+                <input type="text" id="newOwner" placeholder="Sorumlu kişinin adı" />
               </div>
             </div>
             <div class="btn-group">
-              <button class="btn btn-primary" onclick="addMilestone()">添加</button>
-              <button class="btn btn-secondary" onclick="toggleAddForm()">取消</button>
+              <button class="btn btn-primary" onclick="addMilestone()">Ekle</button>
+              <button class="btn btn-secondary" onclick="toggleAddForm()">İptal</button>
             </div>
           </div>
 
@@ -893,11 +900,11 @@
         </div>
 
         <div class="panel">
-          <div class="panel-title">💾 操作</div>
+          <div class="panel-title">💾 Operasyon</div>
           <div class="btn-group">
-            <button class="btn btn-secondary" onclick="exportReport()">📊 导出报告</button>
-            <button class="btn btn-secondary" onclick="shareLink()">🔗 分享链接</button>
-            <button class="btn btn-danger" onclick="clearAll()">🗑️ 清空数据</button>
+            <button class="btn btn-secondary" onclick="exportReport()">📊 Raporu dışa aktar</button>
+            <button class="btn btn-secondary" onclick="shareLink()">🔗 bağlantıyı paylaş</button>
+            <button class="btn btn-danger" onclick="clearAll()">🗑️ Verileri temizle</button>
           </div>
         </div>
       </div>

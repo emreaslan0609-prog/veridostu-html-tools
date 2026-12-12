@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>签署日期格式化器 - WebUtils</title>
+    <title>İmzalı tarih biçimlendirici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="将日期转换为法律文书常用格式" />
-    <meta name="keywords" content="签署日期 日期格式 法律文书 合同日期" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Tarihleri yasal belgeler için yaygın biçimlere dönüştürün" />
+    <meta name="keywords" content="İmza tarihi Tarih formatı Yasal belge Sözleşme tarihi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/legal/signature-date" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/legal/signature-date" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="签署日期格式化器 - WebUtils" />
-    <meta property="og:description" content="将日期转换为法律文书常用格式" />
+    <meta property="og:title" content="İmzalı tarih biçimlendirici - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Tarihleri yasal belgeler için yaygın biçimlere dönüştürün"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/legal/signature-date" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/legal/signature-date" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="签署日期格式化器 - WebUtils" />
-    <meta name="twitter:description" content="将日期转换为法律文书常用格式" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="İmzalı tarih biçimlendirici - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Tarihleri yasal belgeler için yaygın biçimlere dönüştürün"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "法律合规",
-            "item": "https://tools.realtime-ai.chat/tools/legal/"
+            "name": "Hukuk ve uyum",
+            "item": "https://tools.veridostu.com/tools/legal/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "签署日期格式化器",
-            "item": "https://tools.realtime-ai.chat/tools/legal/signature-date"
+            "name": "İmzalı tarih biçimlendirici",
+            "item": "https://tools.veridostu.com/tools/legal/signature-date"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "签署日期格式化器 - WebUtils",
+        "name": "İmzalı tarih biçimlendirici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -590,65 +596,72 @@
         text-decoration: underline;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
-        <h1>签署日期格式化器</h1>
-        <p class="desc">生成法律文件中常用的各种日期格式，支持中英文及多种样式</p>
+        <h1>İmzalı tarih biçimlendirici</h1>
+        <p class="desc">
+          Çince, İngilizce ve birden fazla stili destekleyen, yasal belgelerde yaygın olarak
+          kullanılan çeşitli tarih formatlarını oluşturun
+        </p>
 
         <div class="card">
           <div class="form-row">
             <div class="form-group">
-              <label for="selectedDate">选择日期</label>
+              <label for="selectedDate">Tarih seçin</label>
               <input type="date" id="selectedDate" onchange="generateFormats()" />
             </div>
             <div class="form-group">
-              <label for="location">签署地点</label>
+              <label for="location">İmza yeri</label>
               <input
                 type="text"
                 id="location"
-                placeholder="例如：北京"
+                placeholder="Örneğin: Pekin"
                 oninput="generateFormats()"
               />
             </div>
           </div>
 
           <div class="form-group">
-            <label>快速选择</label>
+            <label>Hızlı seçim</label>
             <div class="quick-dates">
-              <button class="quick-date" onclick="setDate('today')">今天</button>
-              <button class="quick-date" onclick="setDate('tomorrow')">明天</button>
-              <button class="quick-date" onclick="setDate('nextWeek')">下周一</button>
-              <button class="quick-date" onclick="setDate('nextMonth')">下月初</button>
-              <button class="quick-date" onclick="setDate('endOfMonth')">本月末</button>
-              <button class="quick-date" onclick="setDate('endOfYear')">年末</button>
+              <button class="quick-date" onclick="setDate('today')">bugün</button>
+              <button class="quick-date" onclick="setDate('tomorrow')">yarın</button>
+              <button class="quick-date" onclick="setDate('nextWeek')">gelecek pazartesi</button>
+              <button class="quick-date" onclick="setDate('nextMonth')">
+                Gelecek ayın başlarında
+              </button>
+              <button class="quick-date" onclick="setDate('endOfMonth')">bu ayın sonu</button>
+              <button class="quick-date" onclick="setDate('endOfYear')">Yıl sonu</button>
             </div>
           </div>
 
           <div id="status" class="status"></div>
 
           <div class="formats-section">
-            <div class="formats-title">日期格式</div>
+            <div class="formats-title">tarih formatı</div>
             <div id="formatGrid" class="format-grid"></div>
           </div>
 
           <div class="signature-block">
-            <div class="signature-title">签署栏模板</div>
+            <div class="signature-title">İmza çubuğu şablonu</div>
             <div id="signaturePreview" class="signature-preview"></div>
             <div class="signature-actions">
-              <button onclick="copySignatureBlock()">复制签署栏</button>
-              <button onclick="copyAllFormats()">复制所有格式</button>
+              <button onclick="copySignatureBlock()">İmza alanını kopyala</button>
+              <button onclick="copyAllFormats()">Tüm formatları kopyala</button>
             </div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

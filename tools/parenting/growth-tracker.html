@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>儿童生长曲线 - WebUtils</title>
+    <title>çocuk büyüme eğrisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="记录孩子身高体重，对照WHO生长曲线，监测生长发育" />
-    <meta name="keywords" content="儿童 生长 身高 体重 百分位 生长曲线 WHO growth percentile" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Çocuğun boyunu ve kilosunu kaydedin ve karşılaştırınWHOBüyüme ve gelişmeyi izlemek için büyüme eğrisi"
+    />
+    <meta
+      name="keywords"
+      content="Çocukların büyüme boy kilo yüzdelik büyüme eğrisi WHO growth percentile"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/parenting/growth-tracker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/parenting/growth-tracker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="儿童生长曲线 - WebUtils" />
-    <meta property="og:description" content="记录孩子身高体重，对照WHO生长曲线，监测生长发育" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="çocuk büyüme eğrisi - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/parenting/growth-tracker"
+      property="og:description"
+      content="Çocuğun boyunu ve kilosunu kaydedin ve karşılaştırınWHOBüyüme ve gelişmeyi izlemek için büyüme eğrisi"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/parenting/growth-tracker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="儿童生长曲线 - WebUtils" />
-    <meta name="twitter:description" content="记录孩子身高体重，对照WHO生长曲线，监测生长发育" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="çocuk büyüme eğrisi - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Çocuğun boyunu ve kilosunu kaydedin ve karşılaştırınWHOBüyüme ve gelişmeyi izlemek için büyüme eğrisi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "儿童生长曲线",
-            "item": "https://tools.realtime-ai.chat/tools/parenting/growth-tracker"
+            "name": "çocuk büyüme eğrisi",
+            "item": "https://tools.veridostu.com/tools/parenting/growth-tracker"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "儿童生长曲线 - WebUtils",
+        "name": "çocuk büyüme eğrisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -587,87 +596,93 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#parenting" data-file-href="../../index.html#parenting">育儿工具</a>
+          <a href="../..#parenting" data-file-href="../../index.html#parenting">
+            ebeveynlik araçları
+          </a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">生长曲线</span>
+          <span class="breadcrumb-current">büyüme eğrisi</span>
         </nav>
 
-        <h1>📏 儿童生长曲线</h1>
-        <p class="subtitle">记录身高体重，监测生长发育</p>
+        <h1>çocuk büyüme eğrisi</h1>
+        <p class="subtitle">Boy ve kiloyu kaydedin ve büyüme ve gelişmeyi izleyin</p>
 
         <div class="input-card">
           <div class="form-group">
-            <label>性别</label>
+            <label>cinsiyet</label>
             <select id="gender">
-              <option value="male">男孩</option>
-              <option value="female">女孩</option>
+              <option value="male">oğlan</option>
+              <option value="female">kız</option>
             </select>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label>年龄（月）</label>
+              <label>Yaş (ay)</label>
               <input type="number" id="ageMonths" placeholder="24" min="0" max="240" />
             </div>
             <div class="form-group">
-              <label>身高（cm）</label>
+              <label>yükseklik(cm)</label>
               <input type="number" id="height" placeholder="85" step="0.1" />
             </div>
             <div class="form-group">
-              <label>体重（kg）</label>
+              <label>ağırlık(kg)</label>
               <input type="number" id="weight" placeholder="12" step="0.1" />
             </div>
           </div>
 
-          <button class="add-btn" onclick="calculate()">计算百分位 &amp; 保存记录</button>
+          <button class="add-btn" onclick="calculate()">
+            Yüzdelik dilim hesapla &amp; Kayıtları saklayın
+          </button>
         </div>
 
         <div class="result-card" id="resultCard">
-          <div class="result-title">📊 生长评估</div>
+          <div class="result-title">📊 Büyüme değerlendirmesi</div>
 
           <div class="result-grid">
             <div class="result-item">
               <div class="result-value" id="heightPercentile">-</div>
-              <div class="result-label">身高百分位</div>
+              <div class="result-label">Yükseklik yüzdelik dilimi</div>
             </div>
             <div class="result-item">
               <div class="result-value" id="weightPercentile">-</div>
-              <div class="result-label">体重百分位</div>
+              <div class="result-label">ağırlık yüzdelik dilimi</div>
             </div>
           </div>
 
           <div class="info-box">
-            <strong>说明：</strong>
+            <strong>Açıklama:</strong>
             <br />
             •
-            <strong>P50（第50百分位）</strong>
-            ：平均水平，50%的孩子在此线上
+            <strong>P50(Hayır.50yüzdelik dilim)</strong>
+            :ortalama, 50%çocukların oranı çevrimiçi
             <br />
             •
             <strong>P3-P97</strong>
-            ：正常范围，97%的孩子在此区间
+            :normal aralık, 97%bu aralıktaki çocukların
             <br />
             •
-            <strong>&lt;P3 或 &gt;P97</strong>
-            ：建议咨询儿科医生
+            <strong>&lt;P3 veya &gt;P97</strong>
+            :Bir çocuk doktoruna danışmanız tavsiye edilir
             <br />
-            • 每3-6个月测量一次，观察生长趋势
+            • her3-6Büyüme eğilimlerini gözlemlemek için ayda bir kez ölçüm yapın
           </div>
         </div>
 
         <div class="input-card">
-          <div class="result-title">📈 生长记录</div>
+          <div class="result-title">📈 büyüme rekoru</div>
           <div class="history-list" id="historyList">
-            <div class="empty-state">暂无记录</div>
+            <div class="empty-state">Henüz kayıt yok</div>
           </div>
         </div>
 

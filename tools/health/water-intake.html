@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>每日饮水量计算器 - WebUtils</title>
+    <title>Günlük su alımı hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算每日推荐饮水量" />
-    <meta name="keywords" content="饮水 喝水 水分 补水" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Önerilen günlük su alımını hesaplayın" />
+    <meta name="keywords" content="su içmek su içmek hidrasyon hidrasyon" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/water-intake" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/water-intake" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="每日饮水量计算器 - WebUtils" />
-    <meta property="og:description" content="计算每日推荐饮水量" />
+    <meta property="og:title" content="Günlük su alımı hesaplayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Önerilen günlük su alımını hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/health/water-intake" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/water-intake" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="每日饮水量计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算每日推荐饮水量" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Günlük su alımı hesaplayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Önerilen günlük su alımını hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "每日饮水量计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/water-intake"
+            "name": "Günlük su alımı hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/health/water-intake"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "每日饮水量计算器 - WebUtils",
+        "name": "Günlük su alımı hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -633,19 +633,21 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>每日饮水量计算器</h1>
-        <p class="subtitle">计算个人每日所需水分摄入量</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Günlük su alımı hesaplayıcısı</h1>
+        <p class="subtitle">Bireysel günlük su alım gereksinimlerini hesaplayın</p>
 
         <div class="grid">
           <div class="card">
-            <div class="card-title">个人信息</div>
+            <div class="card-title">kişisel bilgiler</div>
             <div class="form-group">
-              <label for="input-----kg-">体重 (kg)</label>
+              <label for="input-----kg-">ağırlık (kg)</label>
               <input
                 type="number"
                 id="weight"
@@ -653,40 +655,40 @@
                 min="30"
                 max="200"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>运动量</label>
+              <label>egzersiz miktarı</label>
               <select id="activity" onchange="calculate()">
-                <option value="1">久坐（几乎不运动）</option>
-                <option value="1.2">轻度（每周1-2次轻运动）</option>
-                <option value="1.4" selected="">中度（每周3-5次运动）</option>
-                <option value="1.6">高强度（每天运动）</option>
-                <option value="1.8">专业运动员</option>
+                <option value="1">Hareketsiz (az egzersiz))</option>
+                <option value="1.2">Hafif (haftalık1-2hafif egzersiz)</option>
+                <option value="1.4" selected="">Orta (haftalık3-5hareket)</option>
+                <option value="1.6">Yüksek yoğunluk (her gün egzersiz)</option>
+                <option value="1.8">profesyonel atlet</option>
               </select>
             </div>
             <div class="form-group">
-              <label>气候环境</label>
+              <label>iklim ortamı</label>
               <select id="climate" onchange="calculate()">
-                <option value="1">温和</option>
-                <option value="1.1">炎热</option>
-                <option value="1.2">非常炎热/干燥</option>
+                <option value="1">hafif</option>
+                <option value="1.1">sıcak</option>
+                <option value="1.2">çok sıcak/kuru</option>
               </select>
             </div>
             <div class="form-group">
-              <label>特殊情况</label>
+              <label>özel durumlar</label>
               <select id="special" onchange="calculate()">
-                <option value="0">无</option>
-                <option value="500">孕期（+500ml）</option>
-                <option value="700">哺乳期（+700ml）</option>
-                <option value="300">发烧/生病（+300ml）</option>
+                <option value="0">Yok</option>
+                <option value="500">Hamilelik(+500ml)</option>
+                <option value="700">emzirme(+700ml)</option>
+                <option value="300">ateş/hasta(+300ml)</option>
               </select>
             </div>
 
             <div class="tracker">
-              <div class="tracker-title">今日饮水追踪</div>
+              <div class="tracker-title">Bugünkü içme suyu takibi</div>
               <div class="tracker-progress">
                 <div class="tracker-fill" id="trackerFill" style="width: 0%"></div>
                 <div class="tracker-text" id="trackerText">0 / 0 ml</div>
@@ -701,8 +703,8 @@
                 <button class="tracker-btn" onclick="addWater(100)" aria-label="+100ml">
                   +100ml
                 </button>
-                <button class="tracker-btn reset" onclick="resetTracker()" aria-label="重置">
-                  重置
+                <button class="tracker-btn reset" onclick="resetTracker()" aria-label="Sıfırla">
+                  Sıfırla
                 </button>
               </div>
             </div>
@@ -710,70 +712,82 @@
 
           <div>
             <div class="result-hero">
-              <div class="label">每日建议饮水量</div>
+              <div class="label">Önerilen günlük su alımı</div>
               <div class="big">
                 <span id="totalWater">0</span>
                 <span class="unit">ml</span>
               </div>
-              <div class="sub" id="glassCount">约 0 杯 (250ml/杯)</div>
+              <div class="sub" id="glassCount">yaklaşık. 0 fincan (250ml/fincan)</div>
               <div class="water-visual" id="waterVisual"></div>
             </div>
 
             <div class="card">
-              <div class="card-title">饮水量详情</div>
+              <div class="card-title">Su tüketimi ayrıntıları</div>
               <div class="result-row">
-                <span class="label">基础需求</span>
+                <span class="label">Temel ihtiyaçlar</span>
                 <span class="value" id="baseWater">0 ml</span>
               </div>
               <div class="result-row">
-                <span class="label">运动补充</span>
+                <span class="label">Egzersiz takviyesi</span>
                 <span class="value" id="activityWater">0 ml</span>
               </div>
               <div class="result-row">
-                <span class="label">气候调整</span>
+                <span class="label">iklim ayarı</span>
                 <span class="value" id="climateWater">0 ml</span>
               </div>
               <div class="result-row">
-                <span class="label">特殊情况</span>
+                <span class="label">özel durumlar</span>
                 <span class="value" id="specialWater">0 ml</span>
               </div>
             </div>
 
             <div class="card">
-              <div class="card-title">建议饮水时间表</div>
+              <div class="card-title">Önerilen su içme programı</div>
               <div class="schedule" id="schedule"></div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">饮水小贴士</div>
+          <div class="card-title">İçme suyu ipuçları</div>
           <div class="tips-grid">
             <div class="tip">
               <div class="tip-icon">🌅</div>
-              <div class="tip-title">晨起一杯水</div>
-              <div class="tip-text">早上起床后喝一杯温水，有助于唤醒身体，促进肠道蠕动</div>
+              <div class="tip-title">Sabahları bir bardak su</div>
+              <div class="tip-text">
+                Sabah kalktıktan sonra bir bardak ılık su içmek vücudun uyanmasına ve bağırsak
+                hareketliliğinin desteklenmesine yardımcı olacaktır.
+              </div>
             </div>
             <div class="tip">
               <div class="tip-icon">🍽️</div>
-              <div class="tip-title">餐前半小时</div>
-              <div class="tip-text">饭前30分钟喝水有助于消化，但避免边吃边喝大量水</div>
+              <div class="tip-title">yemekten yarım saat önce</div>
+              <div class="tip-text">
+                yemekten önce30Her dakika su içmek sindirime yardımcı olur ancak yemek yerken çok
+                miktarda su içmekten kaçının.
+              </div>
             </div>
             <div class="tip">
               <div class="tip-icon">⏰</div>
-              <div class="tip-title">少量多次</div>
-              <div class="tip-text">不要等到口渴才喝水，每小时喝150-200ml效果更好</div>
+              <div class="tip-title">Az miktarda kez</div>
+              <div class="tip-text">
+                Su içmek için susamayı beklemeyin, her saat başı su için150-200mldaha iyi etki
+              </div>
             </div>
             <div class="tip">
               <div class="tip-icon">🌙</div>
-              <div class="tip-title">睡前适量</div>
-              <div class="tip-text">睡前1-2小时适量饮水，避免夜间频繁起夜</div>
+              <div class="tip-title">Yatmadan önce orta miktarda</div>
+              <div class="tip-text">
+                yatmadan önce1-2Her saat başı bol su içirin ve geceleri sık sık kalkmaktan kaçının
+              </div>
             </div>
           </div>
         </div>
 
         <div class="note">
-          以上建议基于一般健康成人，实际需求因人而异。如有肾脏疾病或其他健康问题，请咨询医生确定适合您的饮水量。
+          Yukarıdaki öneriler genel olarak sağlıklı yetişkinlere dayanmaktadır ve gerçek ihtiyaçlar
+          kişiden kişiye değişir. Böbrek hastalığınız veya başka sağlık sorunlarınız varsa, ne kadar
+          suyun sizin için uygun olduğunu belirlemek için doktorunuzla konuşun..
         </div>
       </div>
     </div>

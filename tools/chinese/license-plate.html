@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>车牌号归属地查询 - WebUtils</title>
+    <title>Plaka numarası sahipliği sorgulaması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="查询车牌号归属地" />
-    <meta name="keywords" content="车牌 归属地 查询 省份" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Plaka numarasının nereye ait olduğunu kontrol edin" />
+    <meta name="keywords" content="Plaka sahipliği sorgulama ili" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/chinese/license-plate" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/chinese/license-plate" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="车牌号归属地查询 - WebUtils" />
-    <meta property="og:description" content="查询车牌号归属地" />
+    <meta property="og:title" content="Plaka numarası sahipliği sorgulaması - Veridostu Araçlar" />
+    <meta property="og:description" content="Plaka numarasının nereye ait olduğunu kontrol edin" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/chinese/license-plate" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/chinese/license-plate" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="车牌号归属地查询 - WebUtils" />
-    <meta name="twitter:description" content="查询车牌号归属地" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Plaka numarası sahipliği sorgulaması - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Plaka numarasının nereye ait olduğunu kontrol edin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "中文工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/"
+            "name": "Çince araçları",
+            "item": "https://tools.veridostu.com/tools/chinese/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "车牌号归属地查询",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/license-plate"
+            "name": "Plaka numarası sahipliği sorgulaması",
+            "item": "https://tools.veridostu.com/tools/chinese/license-plate"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "车牌号归属地查询 - WebUtils",
+        "name": "Plaka numarası sahipliği sorgulaması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -555,48 +555,50 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>车牌号归属地查询</h1>
-        <p class="subtitle">输入车牌号查询归属地信息</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Plaka numarası sahipliği sorgulaması</h1>
+        <p class="subtitle">Konum bilgisini kontrol etmek için plaka numarasını girin</p>
 
         <div class="card">
-          <div class="card-title">输入车牌号</div>
+          <div class="card-title">Plaka numarasını girin</div>
           <div class="input-group">
             <input
               type="text"
               id="plateInput"
-              placeholder="如：京A12345"
+              placeholder="Mesela: PekinA12345"
               maxlength="8"
               oninput="formatInput()"
             />
-            <button class="btn btn-primary" onclick="query()">查询</button>
+            <button class="btn btn-primary" onclick="query()">Sorgu</button>
           </div>
         </div>
 
         <div class="card hidden" id="resultCard">
           <div class="result-box">
             <div class="plate-display">
-              <div class="plate" id="plateDisplay">京A12345</div>
+              <div class="plate" id="plateDisplay">PekinA12345</div>
             </div>
             <div class="info-grid">
               <div class="info-item">
-                <div class="label">省份/直辖市</div>
+                <div class="label">İl/belediye</div>
                 <div class="value highlight" id="province">-</div>
               </div>
               <div class="info-item">
-                <div class="label">城市/区域</div>
+                <div class="label">şehir/alan</div>
                 <div class="value" id="city">-</div>
               </div>
               <div class="info-item">
-                <div class="label">车牌类型</div>
+                <div class="label">plaka türü</div>
                 <div class="value" id="plateType">-</div>
               </div>
               <div class="info-item">
-                <div class="label">车辆类型</div>
+                <div class="label">araç tipi</div>
                 <div class="value" id="vehicleType">-</div>
               </div>
             </div>
@@ -605,7 +607,7 @@
 
         <div class="card">
           <div class="province-list">
-            <h3>省份简称对照表</h3>
+            <h3>İl kısaltma karşılaştırma tablosu</h3>
             <div class="province-grid" id="provinceGrid"></div>
           </div>
         </div>

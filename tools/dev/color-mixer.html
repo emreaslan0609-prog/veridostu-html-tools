@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>颜色混合器 - WebUtils</title>
+    <title>Renk karıştırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="两种颜色混合工具，支持多种混合模式和比例调节" />
-    <meta name="keywords" content="颜色 混合 color mixer rgb hsl 正片叠底 滤色" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Çoklu karıştırma modlarını ve oran ayarlamalarını destekleyen iki renk karıştırma aracı"
+    />
+    <meta name="keywords" content="renk karışımı color mixer rgb hsl Renk Filtresini Çarp" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/color-mixer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/color-mixer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="颜色混合器 - WebUtils" />
-    <meta property="og:description" content="两种颜色混合工具，支持多种混合模式和比例调节" />
+    <meta property="og:title" content="renk karıştırıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Çoklu karıştırma modlarını ve oran ayarlamalarını destekleyen iki renk karıştırma aracı"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/color-mixer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/color-mixer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="颜色混合器 - WebUtils" />
-    <meta name="twitter:description" content="两种颜色混合工具，支持多种混合模式和比例调节" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="renk karıştırıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Çoklu karıştırma modlarını ve oran ayarlamalarını destekleyen iki renk karıştırma aracı"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "颜色混合器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/color-mixer"
+            "name": "renk karıştırıcı",
+            "item": "https://tools.veridostu.com/tools/dev/color-mixer"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "颜色混合器 - WebUtils",
+        "name": "renk karıştırıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -493,52 +502,54 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🎨 颜色混合器</h1>
+          <h1>Renk karıştırıcı</h1>
           <button id="themeToggle" class="outline">🌙</button>
         </header>
         <div class="mixer-section">
           <div class="color-input">
-            <h3>颜色 A</h3>
+            <h3>renk A</h3>
             <div class="color-preview" id="previewA"></div>
             <input type="color" id="colorA" value="#3b82f6" />
             <input type="text" id="hexA" value="#3b82f6" placeholder="#000000" />
             <div class="presets">
-              <h4>预设色</h4>
+              <h4>Varsayılan renk</h4>
               <div class="preset-colors" id="presetsA"></div>
             </div>
           </div>
           <div class="mix-controls">
             <div class="icon">⟷</div>
             <select id="mixMode">
-              <option value="rgb">RGB 混合</option>
-              <option value="hsl">HSL 混合</option>
-              <option value="multiply">正片叠底</option>
-              <option value="screen">滤色</option>
+              <option value="rgb">RGB karıştır</option>
+              <option value="hsl">HSL karıştır</option>
+              <option value="multiply">Çarp</option>
+              <option value="screen">filtre rengi</option>
             </select>
           </div>
           <div class="color-input">
-            <h3>颜色 B</h3>
+            <h3>renk B</h3>
             <div class="color-preview" id="previewB"></div>
             <input type="color" id="colorB" value="#22c55e" />
             <input type="text" id="hexB" value="#22c55e" placeholder="#000000" />
             <div class="presets">
-              <h4>预设色</h4>
+              <h4>Varsayılan renk</h4>
               <div class="preset-colors" id="presetsB"></div>
             </div>
           </div>
         </div>
         <div class="result-section">
-          <h3>混合结果</h3>
+          <h3>karışık sonuçlar</h3>
           <div class="ratio-slider">
             <label>
-              <span>颜色 A</span>
+              <span>renk A</span>
               <span id="ratioLabel">50%</span>
-              <span>颜色 B</span>
+              <span>renk B</span>
             </label>
             <input type="range" id="ratio" min="0" max="100" value="50" />
           </div>

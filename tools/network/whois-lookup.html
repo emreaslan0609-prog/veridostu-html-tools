@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>WHOIS查询 - WebUtils</title>
+    <title>WHOISSorgu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="域名WHOIS信息查询" />
-    <meta name="keywords" content="whois 域名 注册 查询" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="alan adıWHOISBilgi sorgulama" />
+    <meta name="keywords" content="whois Alan adı kayıt sorgusu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/network/whois-lookup" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/network/whois-lookup" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="WHOIS查询 - WebUtils" />
-    <meta property="og:description" content="域名WHOIS信息查询" />
+    <meta property="og:title" content="WHOISSorgu - Veridostu Araçlar" />
+    <meta property="og:description" content="alan adıWHOISBilgi sorgulama" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/network/whois-lookup" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/network/whois-lookup" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="WHOIS查询 - WebUtils" />
-    <meta name="twitter:description" content="域名WHOIS信息查询" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="WHOISSorgu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="alan adıWHOISBilgi sorgulama" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "网络工具",
-            "item": "https://tools.realtime-ai.chat/tools/network/"
+            "name": "Ağ araçları",
+            "item": "https://tools.veridostu.com/tools/network/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "WHOIS查询",
-            "item": "https://tools.realtime-ai.chat/tools/network/whois-lookup"
+            "name": "WHOISSorgu",
+            "item": "https://tools.veridostu.com/tools/network/whois-lookup"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "WHOIS查询 - WebUtils",
+        "name": "WHOISSorgu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -447,26 +447,31 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🔍 WHOIS查询</h1>
+        <h1>WHOISSorgu</h1>
         <div class="card">
           <div class="search-box">
             <input
               type="text"
               id="domain"
-              placeholder="输入域名，如 example.com"
+              placeholder="gibi alan adını girin example.com"
               onkeypress="if (event.key === 'Enter') lookup();"
             />
-            <button onclick="lookup()">查询</button>
+            <button onclick="lookup()">Sorgu</button>
           </div>
           <div class="result" id="result">
-            <p style="text-align: center; color: #999; padding: 40px">输入域名进行查询</p>
+            <p style="text-align: center; color: #999; padding: 40px">
+              Sorgulanacak alan adını girin
+            </p>
           </div>
           <div class="info">
-            💡 注意：由于浏览器安全限制，此工具显示的是模拟数据。实际WHOIS查询需要服务器端支持。
+            💡 Not: Tarayıcı güvenlik kısıtlamaları nedeniyle bu araç simüle edilmiş verileri
+            görüntüler. gerçekWHOISSorgu, sunucu tarafı desteği gerektirir.
           </div>
         </div>
       </div>

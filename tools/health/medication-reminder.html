@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>服药提醒器 - WebUtils</title>
+    <title>İlaç Hatırlatma | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="药物管理和服药提醒" />
-    <meta name="keywords" content="服药 提醒 药物 健康管理" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="İlaç yönetimi ve ilaç hatırlatmaları" />
+    <meta name="keywords" content="İlaç Hatırlatma İlaç Sağlık Yönetimi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/medication-reminder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/medication-reminder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="服药提醒器 - WebUtils" />
-    <meta property="og:description" content="药物管理和服药提醒" />
+    <meta property="og:title" content="İlaç Hatırlatma - Veridostu Araçlar" />
+    <meta property="og:description" content="İlaç yönetimi ve ilaç hatırlatmaları" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/health/medication-reminder"
+      content="https://tools.veridostu.com/tools/health/medication-reminder"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="服药提醒器 - WebUtils" />
-    <meta name="twitter:description" content="药物管理和服药提醒" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="İlaç Hatırlatma - Veridostu Araçlar" />
+    <meta name="twitter:description" content="İlaç yönetimi ve ilaç hatırlatmaları" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "服药提醒器",
-            "item": "https://tools.realtime-ai.chat/tools/health/medication-reminder"
+            "name": "İlaç Hatırlatma",
+            "item": "https://tools.veridostu.com/tools/health/medication-reminder"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "服药提醒器 - WebUtils",
+        "name": "İlaç Hatırlatma - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -667,33 +667,35 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>服药提醒器</h1>
-        <p class="subtitle">管理药物服用计划，按时服药</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>İlaç Hatırlatma</h1>
+        <p class="subtitle">İlaç alma planını yönetin ve ilaçları zamanında alın</p>
 
         <div class="stats">
           <div class="stat">
             <div class="value" id="totalMeds">0</div>
-            <div class="label">药物总数</div>
+            <div class="label">toplam ilaç sayısı</div>
           </div>
           <div class="stat">
             <div class="value" id="todayDone">0</div>
-            <div class="label">今日已服</div>
+            <div class="label">Zaten bugün hizmet verildi</div>
           </div>
           <div class="stat">
             <div class="value" id="todayRemaining">0</div>
-            <div class="label">今日待服</div>
+            <div class="label">Bugün servis edilecek</div>
           </div>
         </div>
 
         <div class="grid">
           <div class="card">
             <div class="card-title">
-              <span>今日服药计划</span>
+              <span>Bugünün ilaç planı</span>
               <span style="font-size: 0.85rem; color: var(--text-secondary)" id="todayDate"></span>
             </div>
             <div id="todayReminders"></div>
@@ -701,9 +703,9 @@
 
           <div class="card">
             <div class="card-title">
-              <span>我的药物</span>
+              <span>ilaçlarım</span>
               <button onclick="showAddModal()" style="padding: 8px 16px; font-size: 0.9rem">
-                + 添加
+                + Ekle
               </button>
             </div>
             <div class="med-list" id="medList"></div>
@@ -711,7 +713,9 @@
         </div>
 
         <div class="note">
-          本工具仅作为服药提醒辅助，不构成医疗建议。请严格按照医嘱服药，如有疑问请咨询医生或药师。
+          Bu araç yalnızca ilaç almayı hatırlatmak amacıyla kullanılır ve tıbbi tavsiye niteliği
+          taşımaz. Lütfen ilacı kesinlikle doktorun talimatlarına göre alın. Sorularınız varsa
+          lütfen doktorunuza veya eczacınıza danışınız..
         </div>
 
         <div
@@ -722,37 +726,41 @@
           aria-labelledby="modalTitle"
         >
           <div class="modal-content">
-            <div class="modal-title" id="modalTitle">添加药物</div>
+            <div class="modal-title" id="modalTitle">İlaç ekle</div>
             <div class="form-group">
-              <label for="medName">药物名称</label>
-              <input type="text" id="medName" placeholder="例如：维生素 C" />
+              <label for="medName">İlaç adı</label>
+              <input type="text" id="medName" placeholder="Örneğin: vitaminler C" />
             </div>
             <div class="form-group">
-              <label for="medDose">剂量</label>
-              <input type="text" id="medDose" placeholder="例如：1 片" />
+              <label for="medDose">doz</label>
+              <input type="text" id="medDose" placeholder="örneğin:1 filmi" />
             </div>
             <div class="form-group">
-              <label for="medFrequency">每日次数</label>
+              <label for="medFrequency">Günde kaç kez</label>
               <select id="medFrequency" onchange="updateTimeSlots()">
-                <option value="1">1 次</option>
-                <option value="2">2 次</option>
-                <option value="3">3 次</option>
-                <option value="4">4 次</option>
-                <option value="custom">自定义</option>
+                <option value="1">1 kez</option>
+                <option value="2">2 kez</option>
+                <option value="3">3 kez</option>
+                <option value="4">4 kez</option>
+                <option value="custom">Özelleştir</option>
               </select>
             </div>
             <div class="form-group">
-              <label>提醒时间</label>
+              <label>hatırlatma zamanı</label>
               <div id="timeSlots"></div>
-              <button type="button" class="add-time" onclick="addTimeSlot()">+ 添加时间</button>
+              <button type="button" class="add-time" onclick="addTimeSlot()">+ Zaman ekle</button>
             </div>
             <div class="form-group">
-              <label for="medNotes">备注</label>
-              <textarea id="medNotes" rows="3" placeholder="例如：饭后服用"></textarea>
+              <label for="medNotes">Açıklamalar</label>
+              <textarea
+                id="medNotes"
+                rows="3"
+                placeholder="Örneğin: yemeklerden sonra alın"
+              ></textarea>
             </div>
             <div class="form-actions">
-              <button type="button" onclick="hideAddModal()">取消</button>
-              <button type="button" onclick="saveMed()">保存</button>
+              <button type="button" onclick="hideAddModal()">İptal</button>
+              <button type="button" onclick="saveMed()">kaydet</button>
             </div>
           </div>
         </div>

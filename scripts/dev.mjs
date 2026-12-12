@@ -20,7 +20,7 @@ exec('npm run build', (err, stdout, stderr) => {
   }
   console.log('✅ [Dev] Initial sync complete.');
   startServer();
-  startWatcher();
+  if (process.env.WATCH !== '0') startWatcher();
 });
 
 // 2. Start HTTP Server
@@ -85,19 +85,33 @@ function startServer() {
 // 3. Watch for changes
 function startWatcher() {
   let debounceTimer;
+  let building = false;
+  const registered = new Set(
+    Object.values(JSON.parse(fs.readFileSync(path.join(ROOT_DIR, 'tools.json'), 'utf8')).tools).map(
+      (tool) => tool.path.replace(/^tools\//, '')
+    )
+  );
 
   const triggerRebuild = (eventType, filename) => {
     if (!filename) return;
 
     // Ignore dotfiles and temp files
     if (filename.startsWith('.') || filename.endsWith('~')) return;
+    // Sync rewrites generated category pages; those changes must not trigger another build.
+    if (!registered.has(filename.replaceAll(path.sep, '/'))) return;
 
     clearTimeout(debounceTimer);
     debounceTimer = setTimeout(() => {
+      if (building) {
+        triggerRebuild(eventType, filename);
+        return;
+      }
+      building = true;
       console.log(`\n🔄 [Dev] Detected change in ${filename}. Rebuilding...`);
       const startTime = Date.now();
 
       exec('npm run build', (err, stdout, stderr) => {
+        building = false;
         if (err) {
           console.error(`❌ [Dev] Build failed:`);
           console.error(stderr);

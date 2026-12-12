@@ -1,46 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Css Gradient Generator - WebUtils</title>
+    <title>Css Degrade Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Css Gradient Generator，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Css Gradient Generator, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="css gradient generator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-gradient-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-gradient-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Css Gradient Generator - WebUtils" />
+    <meta property="og:title" content="Css Gradient Generator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Css Gradient Generator，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Css Gradient Generator, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/css-gradient-generator"
+      content="https://tools.veridostu.com/tools/dev/css-gradient-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Css Gradient Generator - WebUtils" />
+    <meta name="twitter:title" content="Css Gradient Generator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Css Gradient Generator，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Css Gradient Generator, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Css Gradient Generator",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-gradient-generator"
+            "item": "https://tools.veridostu.com/tools/dev/css-gradient-generator"
           }
         ]
       }
@@ -81,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Css Gradient Generator - WebUtils",
+        "name": "Css Gradient Generator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -528,48 +528,54 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🎨 CSS渐变生成器</h1>
+        <h1>Css Degrade Oluşturucu</h1>
         <div class="card">
-          <h3 style="margin-bottom: 12px">预设渐变</h3>
+          <h3 style="margin-bottom: 12px">Önceden ayarlanmış degrade</h3>
           <div class="presets" id="presets"></div>
         </div>
         <div class="card">
           <div class="preview" id="preview"></div>
           <div class="controls">
             <div class="control-row">
-              <label>类型</label>
+              <label>Tür</label>
               <select id="gradientType">
-                <option value="linear">线性渐变</option>
-                <option value="radial">径向渐变</option>
-                <option value="conic">锥形渐变</option>
+                <option value="linear">doğrusal gradyan</option>
+                <option value="radial">radyal eğim</option>
+                <option value="conic">konik gradyan</option>
               </select>
-              <label for="input---">角度</label>
+              <label for="input---">açı</label>
               <input type="range" id="angle" min="0" max="360" value="135" />
               <span id="angleValue">135°</span>
             </div>
             <div class="control-row">
-              <label>颜色节点</label>
+              <label>renk düğümü</label>
               <button
                 class="btn btn-primary btn-sm"
                 onclick="addColorStop()"
-                aria-label="+ 添加颜色"
+                aria-label="+ renk ekle"
               >
-                + 添加颜色
+                + renk ekle
               </button>
             </div>
             <div class="color-stops" id="colorStops"></div>
           </div>
           <div class="output" id="output"></div>
           <div class="actions">
-            <button class="btn btn-primary" onclick="copyCSS()" aria-label="📋 复制CSS">
-              📋 复制CSS
+            <button class="btn btn-primary" onclick="copyCSS()" aria-label="📋 KopyalaCSS">
+              📋 KopyalaCSS
             </button>
-            <button class="btn btn-primary" onclick="randomGradient()" aria-label="🎲 随机生成">
-              🎲 随机生成
+            <button
+              class="btn btn-primary"
+              onclick="randomGradient()"
+              aria-label="🎲 rastgele oluşturulmuş"
+            >
+              🎲 rastgele oluşturulmuş
             </button>
           </div>
         </div>

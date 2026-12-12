@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Baggage Tracker - WebUtils</title>
+    <title>Bagaj Takibi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Baggage Tracker，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Baggage Tracker, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="baggage tracker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/baggage-tracker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/baggage-tracker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Baggage Tracker - WebUtils" />
+    <meta property="og:title" content="Baggage Tracker - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Baggage Tracker，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Baggage Tracker, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/baggage-tracker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/baggage-tracker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Baggage Tracker - WebUtils" />
+    <meta name="twitter:title" content="Baggage Tracker - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Baggage Tracker，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Baggage Tracker, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Baggage Tracker",
-            "item": "https://tools.realtime-ai.chat/tools/travel/baggage-tracker"
+            "item": "https://tools.veridostu.com/tools/travel/baggage-tracker"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Baggage Tracker - WebUtils",
+        "name": "Baggage Tracker - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -479,79 +479,88 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">行李追踪器</span>
+            <span class="breadcrumb-current">bagaj takip cihazı</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">🧳</span>
-              行李追踪器
-            </h1>
-            <p>记录和追踪您的行李状态</p>
+            <h1>Bagaj Takibi</h1>
+            <p>Bagaj durumunuzu kaydedin ve takip edin</p>
           </div>
         </header>
 
         <main class="main-content">
-          <div class="section-title">添加行李</div>
+          <div class="section-title">Bagaj ekle</div>
           <div class="form-grid">
             <div class="form-group">
-              <label class="form-label">行李牌号</label>
-              <input type="text" class="form-input" id="tagNumber" placeholder="例如: AA123456" />
+              <label class="form-label">Bagaj etiketi numarası</label>
+              <input
+                type="text"
+                class="form-input"
+                id="tagNumber"
+                placeholder="örneğin: AA123456"
+              />
             </div>
             <div class="form-group">
-              <label class="form-label">航班号</label>
-              <input type="text" class="form-input" id="flightNumber" placeholder="例如: CA1234" />
+              <label class="form-label">uçuş numarası</label>
+              <input
+                type="text"
+                class="form-input"
+                id="flightNumber"
+                placeholder="örneğin: CA1234"
+              />
             </div>
             <div class="form-group">
-              <label class="form-label">出发地</label>
-              <input type="text" class="form-input" id="origin" placeholder="例如: PEK 北京" />
+              <label class="form-label">başlangıç noktası</label>
+              <input type="text" class="form-input" id="origin" placeholder="örneğin: PEK Pekin" />
             </div>
             <div class="form-group">
-              <label class="form-label">目的地</label>
+              <label class="form-label">hedef</label>
               <input
                 type="text"
                 class="form-input"
                 id="destination"
-                placeholder="例如: LAX 洛杉矶"
+                placeholder="örneğin: LAX Los Angeles"
               />
             </div>
             <div class="form-group">
-              <label class="form-label">行李描述</label>
+              <label class="form-label">Bagaj açıklaması</label>
               <input
                 type="text"
                 class="form-input"
                 id="description"
-                placeholder="例如: 黑色大号行李箱"
+                placeholder="örneğin: Siyah büyük bavul"
               />
             </div>
             <div class="form-group">
-              <label class="form-label">状态</label>
+              <label class="form-label">Durum</label>
               <select class="form-select" id="status">
-                <option value="checked">已托运</option>
-                <option value="transit">中转中</option>
-                <option value="arrived">已到达</option>
-                <option value="delayed">延误</option>
-                <option value="lost">丢失</option>
+                <option value="checked">İşaretlendi</option>
+                <option value="transit">Transit halinde</option>
+                <option value="arrived">Geldi</option>
+                <option value="delayed">gecikme</option>
+                <option value="lost">kayıp</option>
               </select>
             </div>
           </div>
           <div class="btn-row">
-            <button class="btn btn-primary" onclick="addBaggage()">➕ 添加行李</button>
-            <button class="btn btn-secondary" onclick="clearForm()">🔄 清空表单</button>
+            <button class="btn btn-primary" onclick="addBaggage()">➕ Bagaj ekle</button>
+            <button class="btn btn-secondary" onclick="clearForm()">🔄 Formu temizle</button>
           </div>
 
-          <div class="section-title">我的行李</div>
+          <div class="section-title">bagajım</div>
           <div class="baggage-list" id="baggageList">
             <div class="empty-state">
               <div class="empty-state-icon">🧳</div>
-              <p>暂无行李记录，添加您的第一件行李吧！</p>
+              <p>Henüz bagaj kaydı yok, ilk bagajınızı ekleyin!</p>
             </div>
           </div>
         </main>

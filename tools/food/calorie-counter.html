@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>食物卡路里查询 - WebUtils</title>
+    <title>Gıda kalori araması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="查询常见食物热量和营养成分" />
-    <meta name="keywords" content="卡路里 热量 食物 营养 减肥 蛋白质 碳水 脂肪" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Yaygın gıdaların kalorilerini ve besin içeriğini kontrol edin"
+    />
+    <meta
+      name="keywords"
+      content="kalori kalori gıda beslenme kilo kaybı protein karbonhidrat yağ"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/food/calorie-counter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/food/calorie-counter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="食物卡路里查询 - WebUtils" />
-    <meta property="og:description" content="查询常见食物热量和营养成分" />
+    <meta property="og:title" content="Gıda kalori araması - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Yaygın gıdaların kalorilerini ve besin içeriğini kontrol edin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/food/calorie-counter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/food/calorie-counter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="食物卡路里查询 - WebUtils" />
-    <meta name="twitter:description" content="查询常见食物热量和营养成分" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Gıda kalori araması - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Yaygın gıdaların kalorilerini ve besin içeriğini kontrol edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "餐饮食品",
-            "item": "https://tools.realtime-ai.chat/tools/food/"
+            "name": "Yemek",
+            "item": "https://tools.veridostu.com/tools/food/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "食物卡路里查询",
-            "item": "https://tools.realtime-ai.chat/tools/food/calorie-counter"
+            "name": "Gıda kalori araması",
+            "item": "https://tools.veridostu.com/tools/food/calorie-counter"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "食物卡路里查询 - WebUtils",
+        "name": "Gıda kalori araması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -604,20 +616,22 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>食物卡路里查询</h1>
-        <p class="subtitle">查询常见食物热量和营养成分</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Gıda kalori araması</h1>
+        <p class="subtitle">Yaygın gıdaların kalorilerini ve besin içeriğini kontrol edin</p>
 
         <div class="card">
           <div class="search-box">
             <input
               type="search"
               id="searchInput"
-              placeholder="搜索食物名称..."
+              placeholder="Yiyecek adını ara..."
               oninput="searchFood()"
             />
           </div>
@@ -625,37 +639,37 @@
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 16px">食物列表</h3>
+          <h3 style="margin-bottom: 16px">yemek listesi</h3>
           <div class="food-list" id="foodList"></div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 16px">已选食物</h3>
+          <h3 style="margin-bottom: 16px">Seçilen yiyecek</h3>
           <div class="selected-list" id="selectedList">
-            <div class="no-result">点击上方食物添加到列表</div>
+            <div class="no-result">Listeye eklemek için yukarıdaki yiyeceğe tıklayın</div>
           </div>
-          <button class="clear-btn" onclick="clearSelected()">清空列表</button>
+          <button class="clear-btn" onclick="clearSelected()">Listeyi temizle</button>
         </div>
 
         <div class="card">
           <div class="summary-hero">
-            <div class="label">总热量</div>
+            <div class="label">Toplam kalori</div>
             <div class="big" id="totalCalories">0</div>
-            <div class="sub">千卡 (kcal)</div>
+            <div class="sub">kilokalori (kcal)</div>
           </div>
 
           <div class="nutrition-grid">
             <div class="nutrition-item">
               <div class="value" id="totalProtein">0g</div>
-              <div class="label">蛋白质</div>
+              <div class="label">protein</div>
             </div>
             <div class="nutrition-item">
               <div class="value" id="totalCarbs">0g</div>
-              <div class="label">碳水化合物</div>
+              <div class="label">karbonhidratlar</div>
             </div>
             <div class="nutrition-item">
               <div class="value" id="totalFat">0g</div>
-              <div class="label">脂肪</div>
+              <div class="label">şişman</div>
             </div>
           </div>
         </div>

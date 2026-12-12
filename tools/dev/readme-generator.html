@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>README 生成器 - WebUtils</title>
+    <title>README Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="快速生成项目 README.md，支持徽章、特性、安装说明等" />
-    <meta name="keywords" content="readme markdown 文档 徽章 badge 项目说明" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Hızla proje oluşturun README.md, Destek rozetleri, özellikler, kurulum talimatları ve daha fazlası"
+    />
+    <meta name="keywords" content="readme markdown Dokümantasyon Rozeti badge Proje açıklaması" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/readme-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/readme-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="README 生成器 - WebUtils" />
-    <meta property="og:description" content="快速生成项目 README.md，支持徽章、特性、安装说明等" />
+    <meta property="og:title" content="README Oluşturucular - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Hızla proje oluşturun README.md, Destek rozetleri, özellikler, kurulum talimatları ve daha fazlası"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/readme-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/readme-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="README 生成器 - WebUtils" />
-    <meta name="twitter:description" content="快速生成项目 README.md，支持徽章、特性、安装说明等" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="README Oluşturucular - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Hızla proje oluşturun README.md, Destek rozetleri, özellikler, kurulum talimatları ve daha fazlası"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "README 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/readme-generator"
+            "name": "README Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/readme-generator"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "README 生成器 - WebUtils",
+        "name": "README Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -567,12 +576,14 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>📝 README 生成器</h1>
+          <h1>README Oluşturucular</h1>
           <button id="themeToggle" class="outline">🌙</button>
         </header>
 
@@ -580,23 +591,23 @@
           <div class="panel" style="max-height: 85vh; overflow-y: auto">
             <!-- Basic Info -->
             <div class="section">
-              <div class="section-title">基本信息</div>
+              <div class="section-title">Temel bilgiler</div>
               <input
                 type="text"
                 id="projectName"
-                placeholder="项目名称"
+                placeholder="Proje adı"
                 value="My Awesome Project"
               />
-              <textarea id="projectDesc" placeholder="项目简介">
+              <textarea id="projectDesc" placeholder="Proje tanıtımı">
 一个非常棒的开源项目，帮助开发者提高效率。</textarea>
-              <input type="url" id="projectUrl" placeholder="项目 URL (可选)" />
+              <input type="url" id="projectUrl" placeholder="Proje URL (İsteğe bağlı)" />
             </div>
 
             <!-- Badges -->
             <div class="section">
               <label class="section-title">
                 <input type="checkbox" id="showBadges" checked="" />
-                徽章
+                rozet
               </label>
               <div id="badgeList" class="badge-row"></div>
               <div class="add-badge">
@@ -613,7 +624,7 @@
                   <option value="issues">GitHub Issues</option>
                   <option value="prs">PRs Welcome</option>
                 </select>
-                <button onclick="addBadge()">添加</button>
+                <button onclick="addBadge()">Ekle</button>
               </div>
             </div>
 
@@ -621,7 +632,7 @@
             <div class="section">
               <label class="section-title">
                 <input type="checkbox" id="showFeatures" checked="" />
-                特性
+                Özellikler
               </label>
               <div id="featureList" class="feature-list">
                 <div class="feature-item">
@@ -637,14 +648,14 @@
                   <button onclick="removeFeature(this)">✕</button>
                 </div>
               </div>
-              <button onclick="addFeature()" style="width: 100%">+ 添加特性</button>
+              <button onclick="addFeature()" style="width: 100%">+ Özellik ekle</button>
             </div>
 
             <!-- Tech Stack -->
             <div class="section">
               <label class="section-title">
                 <input type="checkbox" id="showTech" checked="" />
-                技术栈
+                teknoloji yığını
               </label>
               <div class="tech-tags">
                 <span class="tech-tag selected" data-tech="JavaScript">JavaScript</span>
@@ -666,7 +677,7 @@
             <div class="section">
               <label class="section-title">
                 <input type="checkbox" id="showInstall" checked="" />
-                安装
+                Kurulum
               </label>
               <select id="packageManager">
                 <option value="npm">npm</option>
@@ -676,14 +687,14 @@
                 <option value="go">go get</option>
                 <option value="cargo">cargo</option>
               </select>
-              <input type="text" id="packageName" placeholder="包名" value="my-package" />
+              <input type="text" id="packageName" placeholder="paket adı" value="my-package" />
             </div>
 
             <!-- Usage -->
             <div class="section">
               <label class="section-title">
                 <input type="checkbox" id="showUsage" checked="" />
-                使用示例
+                Kullanım örneği
               </label>
               <textarea id="usageCode" style="min-height: 120px; font-family: monospace">
 import myPackage from 'my-package';
@@ -696,9 +707,9 @@ console.log(result);</textarea>
             <div class="section">
               <label class="section-title">
                 <input type="checkbox" id="showApi" />
-                API 文档
+                API Dokümantasyon
               </label>
-              <textarea id="apiDoc" placeholder="API 文档内容...">
+              <textarea id="apiDoc" placeholder="API Belge içeriği...">
 ### doSomething(options)
 
 执行主要操作。
@@ -714,7 +725,7 @@ console.log(result);</textarea>
             <div class="section">
               <label class="section-title">
                 <input type="checkbox" id="showContrib" checked="" />
-                贡献指南
+                Katkı Kılavuzu
               </label>
             </div>
 
@@ -722,7 +733,7 @@ console.log(result);</textarea>
             <div class="section">
               <label class="section-title">
                 <input type="checkbox" id="showLicense" checked="" />
-                许可证
+                lisans
               </label>
               <select id="licenseType">
                 <option value="MIT">MIT</option>
@@ -732,21 +743,21 @@ console.log(result);</textarea>
                 <option value="ISC">ISC</option>
                 <option value="Unlicense">Unlicense</option>
               </select>
-              <input type="text" id="authorName" placeholder="作者名" />
+              <input type="text" id="authorName" placeholder="Yazar adı" />
             </div>
 
-            <button onclick="generate()" style="width: 100%">生成 README</button>
+            <button onclick="generate()" style="width: 100%">Oluştur README</button>
           </div>
 
           <div class="panel output-area">
             <div class="tabs">
               <button class="active" data-tab="code">Markdown</button>
-              <button data-tab="preview">预览</button>
+              <button data-tab="preview">Önizleme</button>
             </div>
             <div id="codeTab">
               <div class="btn-group">
-                <button id="copyBtn">📋 复制</button>
-                <button id="downloadBtn">💾 下载</button>
+                <button id="copyBtn">📋 Kopyala</button>
+                <button id="downloadBtn">💾 İndir</button>
               </div>
               <textarea id="output" readonly=""></textarea>
             </div>

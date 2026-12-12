@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>速度单位转换器 - WebUtils</title>
+    <title>hız birimi dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="速度单位转换器，多格式互转，转换器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="速度单位转换器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Hız birimi dönüştürücü, çoklu format dönüştürme, dönüştürücü, yükleme yapmadan tarayıcıda yerel işlem"
+    />
+    <meta name="keywords" content="hız birimi dönüştürücü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/speed" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/speed" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="速度单位转换器 - WebUtils" />
+    <meta property="og:title" content="hız birimi dönüştürücü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="速度单位转换器，多格式互转，转换器，浏览器本地运行无需上传"
+      content="Hız birimi dönüştürücü, çoklu format dönüştürme, dönüştürücü, yükleme yapmadan tarayıcıda yerel işlem"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/converter/speed" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/converter/speed" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="速度单位转换器 - WebUtils" />
+    <meta name="twitter:title" content="hız birimi dönüştürücü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="速度单位转换器，多格式互转，转换器，浏览器本地运行无需上传"
+      content="Hız birimi dönüştürücü, çoklu format dönüştürme, dönüştürücü, yükleme yapmadan tarayıcıda yerel işlem"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "速度单位转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/speed"
+            "name": "hız birimi dönüştürücü",
+            "item": "https://tools.veridostu.com/tools/converter/speed"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "速度单位转换器 - WebUtils",
+        "name": "hız birimi dönüştürücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -520,14 +523,16 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">速度单位转换器</h1>
+    <h1 class="tool-page-heading">hız birimi dönüştürücü</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
           <div class="input-group">
-            <label>输入数值和单位</label>
+            <label>Değeri ve birimi girin</label>
             <div class="input-row">
               <input
                 type="number"
@@ -535,17 +540,17 @@
                 value="100"
                 step="any"
                 oninput="convert()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
               <select id="inputUnit" onchange="convert()">
-                <option value="kmh">千米/时 (km/h)</option>
-                <option value="ms">米/秒 (m/s)</option>
-                <option value="mph">英里/时 (mph)</option>
-                <option value="knot">节 (knot)</option>
-                <option value="mach">马赫 (Mach)</option>
-                <option value="fps">英尺/秒 (ft/s)</option>
-                <option value="c">光速 (c)</option>
+                <option value="kmh">kilometre/zaman (km/h)</option>
+                <option value="ms">metre/saniye (m/s)</option>
+                <option value="mph">mil/zaman (mph)</option>
+                <option value="knot">Festival (knot)</option>
+                <option value="mach">Mak (Mach)</option>
+                <option value="fps">ayaklar/saniye (ft/s)</option>
+                <option value="c">ışık hızı (c)</option>
               </select>
             </div>
           </div>
@@ -553,7 +558,7 @@
         <div class="card">
           <div class="results-grid" id="results"></div>
           <div class="speed-comparison">
-            <h4>速度参考</h4>
+            <h4>hız referansı</h4>
             <div id="comparisons"></div>
           </div>
         </div>

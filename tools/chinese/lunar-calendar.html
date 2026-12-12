@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>农历阳历转换 - WebUtils</title>
+    <title>Ay takvimi dönüşümü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="农历阳历日期互转" />
-    <meta name="keywords" content="农历 阳历 公历 转换 日期" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Ay takvimi tarihi dönüşümü" />
+    <meta name="keywords" content="Ay Takvimi Gregoryen Takvimi Dönüşüm Tarihi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/chinese/lunar-calendar" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/chinese/lunar-calendar" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="农历阳历转换 - WebUtils" />
-    <meta property="og:description" content="农历阳历日期互转" />
+    <meta property="og:title" content="Ay takvimi dönüşümü - Veridostu Araçlar" />
+    <meta property="og:description" content="Ay takvimi tarihi dönüşümü" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/chinese/lunar-calendar" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/chinese/lunar-calendar" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="农历阳历转换 - WebUtils" />
-    <meta name="twitter:description" content="农历阳历日期互转" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Ay takvimi dönüşümü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Ay takvimi tarihi dönüşümü" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "中文工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/"
+            "name": "Çince araçları",
+            "item": "https://tools.veridostu.com/tools/chinese/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "农历阳历转换",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/lunar-calendar"
+            "name": "Ay takvimi dönüşümü",
+            "item": "https://tools.veridostu.com/tools/chinese/lunar-calendar"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "农历阳历转换 - WebUtils",
+        "name": "Ay takvimi dönüşümü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -576,34 +576,43 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>农历阳历转换</h1>
-        <p class="subtitle">公历农历相互转换，查看传统历法信息</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Ay takvimi dönüşümü</h1>
+        <p class="subtitle">
+          Gregoryen ve ay takvimleri arasında dönüştürme yapın ve geleneksel takvim bilgilerini
+          görüntüleyin
+        </p>
 
         <div class="card">
           <div class="tabs">
-            <div class="tab active" data-mode="solar" onclick="switchMode('solar')">公历转农历</div>
-            <div class="tab" data-mode="lunar" onclick="switchMode('lunar')">农历转公历</div>
+            <div class="tab active" data-mode="solar" onclick="switchMode('solar')">
+              Gregoryen takviminden ay takvimine
+            </div>
+            <div class="tab" data-mode="lunar" onclick="switchMode('lunar')">
+              Ay takvimini Gregoryen takvimine dönüştürün
+            </div>
           </div>
 
-          <button class="today-btn" onclick="setToday()" aria-label="今天">今天</button>
+          <button class="today-btn" onclick="setToday()" aria-label="bugün">bugün</button>
 
           <div id="solarForm">
             <div class="form-row">
               <div class="form-group">
-                <label>公历年</label>
+                <label>takvim yılı</label>
                 <select id="solarYear"></select>
               </div>
               <div class="form-group">
-                <label>公历月</label>
+                <label>Gregoryen takvimi ayı</label>
                 <select id="solarMonth"></select>
               </div>
               <div class="form-group">
-                <label>公历日</label>
+                <label>takvim günü</label>
                 <select id="solarDay"></select>
               </div>
             </div>
@@ -612,49 +621,49 @@
           <div id="lunarForm" class="hidden">
             <div class="form-row">
               <div class="form-group">
-                <label>农历年</label>
+                <label>ay yılı</label>
                 <select id="lunarYear"></select>
               </div>
               <div class="form-group">
-                <label>农历月</label>
+                <label>ay ayı</label>
                 <select id="lunarMonth"></select>
               </div>
               <div class="form-group">
-                <label>农历日</label>
+                <label>ay günü</label>
                 <select id="lunarDay"></select>
               </div>
             </div>
             <div class="checkbox-group">
               <input type="checkbox" id="isLeapMonth" />
-              <label for="isLeapMonth">闰月</label>
+              <label for="isLeapMonth">artık ay</label>
             </div>
           </div>
 
-          <button class="btn" onclick="convert()" aria-label="转换">转换</button>
+          <button class="btn" onclick="convert()" aria-label="Dönüştür">Dönüştür</button>
         </div>
 
         <div class="card hidden" id="resultCard">
           <div class="result-hero">
-            <div class="label" id="resultLabel">农历日期</div>
+            <div class="label" id="resultLabel">Ay tarihi</div>
             <div class="main" id="resultMain">-</div>
             <div class="sub" id="resultSub">-</div>
           </div>
 
           <div class="info-grid">
             <div class="info-item">
-              <div class="label">天干地支</div>
+              <div class="label">Göksel gövdeler ve dünyevi dallar</div>
               <div class="value highlight" id="ganzhi">-</div>
             </div>
             <div class="info-item">
-              <div class="label">生肖</div>
+              <div class="label">burç</div>
               <div class="value" id="zodiac">-</div>
             </div>
             <div class="info-item">
-              <div class="label">节气</div>
+              <div class="label">güneş terimleri</div>
               <div class="value" id="solarTerm">-</div>
             </div>
             <div class="info-item">
-              <div class="label">星期</div>
+              <div class="label">hafta</div>
               <div class="value" id="weekday">-</div>
             </div>
           </div>

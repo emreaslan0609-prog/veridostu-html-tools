@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>骰子模拟器 - WebUtils</title>
+    <title>Zar Simülatörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="多种骰子类型模拟器，支持多骰子投掷和统计" />
-    <meta name="keywords" content="骰子 dice roller D4 D6 D8 D10 D12 D20 D100 TRPG 桌游" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Çoklu zar atma ve istatistik desteğine sahip çoklu zar tipi simülatör"
+    />
+    <meta name="keywords" content="Zar dice roller D4 D6 D8 D10 D12 D20 D100 TRPG masa oyunları" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fun/dice-roller" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fun/dice-roller" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="骰子模拟器 - WebUtils" />
-    <meta property="og:description" content="多种骰子类型模拟器，支持多骰子投掷和统计" />
+    <meta property="og:title" content="Zar Simülatörü - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Çoklu zar atma ve istatistik desteğine sahip çoklu zar tipi simülatör"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fun/dice-roller" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fun/dice-roller" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="骰子模拟器 - WebUtils" />
-    <meta name="twitter:description" content="多种骰子类型模拟器，支持多骰子投掷和统计" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Zar Simülatörü - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Çoklu zar atma ve istatistik desteğine sahip çoklu zar tipi simülatör"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "趣味工具",
-            "item": "https://tools.realtime-ai.chat/tools/fun/"
+            "name": "Eğlence",
+            "item": "https://tools.veridostu.com/tools/fun/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "骰子模拟器",
-            "item": "https://tools.realtime-ai.chat/tools/fun/dice-roller"
+            "name": "Zar Simülatörü",
+            "item": "https://tools.veridostu.com/tools/fun/dice-roller"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "骰子模拟器 - WebUtils",
+        "name": "Zar Simülatörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -723,14 +732,16 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">骰子模拟器</h1>
+    <h1 class="tool-page-heading">Zar Simülatörü</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="controls">
           <div class="control-row">
-            <span class="control-label">骰子类型</span>
+            <span class="control-label">Zar türü</span>
             <div class="dice-type-selector">
               <button class="dice-type-btn active" data-sides="6">D6</button>
               <button class="dice-type-btn" data-sides="4">D4</button>
@@ -742,7 +753,7 @@
             </div>
           </div>
           <div class="control-row">
-            <span class="control-label">骰子数量</span>
+            <span class="control-label">Zar sayısı</span>
             <div class="control-value">
               <button class="num-btn" onclick="changeDiceCount(-1)">−</button>
               <span class="num-display" id="diceCount">1</span>
@@ -750,7 +761,7 @@
             </div>
           </div>
           <div class="control-row">
-            <span class="control-label">修正值</span>
+            <span class="control-label">düzeltme değeri</span>
             <div class="control-value">
               <button class="num-btn" onclick="changeModifier(-1)">−</button>
               <span class="num-display" id="modifier">+0</span>
@@ -763,38 +774,38 @@
           <div class="dice-container" id="diceContainer"></div>
           <div class="result-breakdown" id="resultBreakdown"></div>
           <div class="result-display" id="resultDisplay">-</div>
-          <button class="roll-btn" id="rollBtn" onclick="rollDice()">🎲 掷骰子</button>
-          <div class="shake-hint">💡 也可以摇动手机来掷骰子</div>
+          <button class="roll-btn" id="rollBtn" onclick="rollDice()">🎲 Zar at</button>
+          <div class="shake-hint">💡 Zar atmak için telefonu da sallayabilirsiniz.</div>
         </div>
 
         <div class="stats-panel">
-          <div class="stats-title">📊 统计数据</div>
+          <div class="stats-title">📊 İstatistikler</div>
           <div class="stats-grid">
             <div class="stat-card">
               <div class="stat-value" id="totalRolls">0</div>
-              <div class="stat-label">总投掷次数</div>
+              <div class="stat-label">toplam atış</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="totalSum">0</div>
-              <div class="stat-label">累计点数</div>
+              <div class="stat-label">birikmiş puanlar</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="maxRoll">-</div>
-              <div class="stat-label">最大值</div>
+              <div class="stat-label">maksimum değer</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="minRoll">-</div>
-              <div class="stat-label">最小值</div>
+              <div class="stat-label">minimum değer</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="avgRoll">-</div>
-              <div class="stat-label">平均值</div>
+              <div class="stat-label">ortalama</div>
             </div>
           </div>
 
           <div class="history-section">
             <div class="stats-title" style="margin-bottom: 10px">
-              <span>📜 历史记录</span>
+              <span>📜 Tarih</span>
               <button
                 style="
                   margin-left: auto;
@@ -806,11 +817,13 @@
                 "
                 onclick="clearStats()"
               >
-                清空
+                Temizle
               </button>
             </div>
             <div class="history-list" id="historyList">
-              <span style="color: var(--color-text-secondary); font-size: 13px">暂无记录</span>
+              <span style="color: var(--color-text-secondary); font-size: 13px">
+                Henüz kayıt yok
+              </span>
             </div>
           </div>
         </div>

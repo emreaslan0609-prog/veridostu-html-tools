@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Tic Tac Toe - WebUtils</title>
+    <title>Tic Tac Toe | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Tic Tac Toe，在线使用，小游戏，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Tic Tac Toe, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="tic tac toe" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/game/tic-tac-toe" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/game/tic-tac-toe" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Tic Tac Toe - WebUtils" />
+    <meta property="og:title" content="Tic Tac Toe - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Tic Tac Toe，在线使用，小游戏，浏览器本地运行无需上传"
+      content="Tic Tac Toe, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/game/tic-tac-toe" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/game/tic-tac-toe" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Tic Tac Toe - WebUtils" />
+    <meta name="twitter:title" content="Tic Tac Toe - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Tic Tac Toe，在线使用，小游戏，浏览器本地运行无需上传"
+      content="Tic Tac Toe, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "小游戏",
-            "item": "https://tools.realtime-ai.chat/tools/game/"
+            "name": "Oyunlar",
+            "item": "https://tools.veridostu.com/tools/game/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Tic Tac Toe",
-            "item": "https://tools.realtime-ai.chat/tools/game/tic-tac-toe"
+            "item": "https://tools.veridostu.com/tools/game/tic-tac-toe"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Tic Tac Toe - WebUtils",
+        "name": "Tic Tac Toe - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -524,6 +527,8 @@
         margin: -10px -20px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <h1 class="tool-page-heading">Tic Tac Toe</h1>
@@ -533,32 +538,32 @@
           <div class="score-item">
             <div class="symbol x">✕</div>
             <div class="value" id="scoreX">0</div>
-            <div class="label">玩家 X</div>
+            <div class="label">oyuncu X</div>
           </div>
           <div class="score-item">
             <div class="symbol" style="color: var(--color-text-secondary)">—</div>
             <div class="value" id="scoreDraw">0</div>
-            <div class="label">平局</div>
+            <div class="label">çizmek</div>
           </div>
           <div class="score-item">
             <div class="symbol o">○</div>
             <div class="value" id="scoreO">0</div>
-            <div class="label">玩家 O</div>
+            <div class="label">oyuncu O</div>
           </div>
         </div>
 
         <div class="mode-select">
           <label>
             <input type="radio" name="mode" value="pvp" checked="" />
-            <span>👥 双人对战</span>
+            <span>👥 İki oyunculu savaş</span>
           </label>
           <label>
             <input type="radio" name="mode" value="pve" />
-            <span>🤖 人机对战</span>
+            <span>🤖 İnsan-makine savaşı</span>
           </label>
         </div>
 
-        <div class="status" id="status">轮到 ✕ 下棋</div>
+        <div class="status" id="status">sıra sende ✕ satranç oyna</div>
 
         <div class="board" id="board">
           <div class="cell" data-index="0"></div>
@@ -573,8 +578,8 @@
         </div>
 
         <div class="controls">
-          <button class="btn" onclick="resetGame()">🔄 新游戏</button>
-          <button class="btn secondary" onclick="resetScore()">重置比分</button>
+          <button class="btn" onclick="resetGame()">🔄 yeni oyunlar</button>
+          <button class="btn secondary" onclick="resetScore()">Puanı sıfırla</button>
         </div>
       </div>
     </div>

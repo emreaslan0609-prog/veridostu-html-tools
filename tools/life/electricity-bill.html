@@ -1,34 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>阶梯电费计算器 - WebUtils</title>
+    <title>Merdiven elektrik faturası hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="根据各地阶梯电价政策计算居民用电费用" />
-    <meta name="keywords" content="电费 阶梯电价 居民用电 峰谷电价 电费计算" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Yerel kademeli elektrik fiyat politikalarına göre konut elektrik maliyetlerini hesaplayın"
+    />
+    <meta
+      name="keywords"
+      content="Elektrik ücretleri, kademeli elektrik fiyatları, konut elektrik tüketimi, zirve ve vadi elektrik fiyatları, elektrik faturası hesaplamaları"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/electricity-bill" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/electricity-bill" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="阶梯电费计算器 - WebUtils" />
-    <meta property="og:description" content="根据各地阶梯电价政策计算居民用电费用" />
+    <meta
+      property="og:title"
+      content="Merdiven elektrik faturası hesaplayıcı - Veridostu Araçlar"
+    />
+    <meta
+      property="og:description"
+      content="Yerel kademeli elektrik fiyat politikalarına göre konut elektrik maliyetlerini hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/electricity-bill" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/electricity-bill" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="阶梯电费计算器 - WebUtils" />
-    <meta name="twitter:description" content="根据各地阶梯电价政策计算居民用电费用" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="Merdiven elektrik faturası hesaplayıcı - Veridostu Araçlar"
+    />
+    <meta
+      name="twitter:description"
+      content="Yerel kademeli elektrik fiyat politikalarına göre konut elektrik maliyetlerini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "阶梯电费计算器",
-            "item": "https://tools.realtime-ai.chat/tools/life/electricity-bill"
+            "name": "Merdiven elektrik faturası hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/life/electricity-bill"
           }
         ]
       }
@@ -69,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "阶梯电费计算器 - WebUtils",
+        "name": "Merdiven elektrik faturası hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -794,69 +812,73 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>⚡ 阶梯电费计算器</h1>
-        <p class="subtitle">根据各地阶梯电价政策计算居民用电费用</p>
+        <h1>Merdiven elektrik faturası hesaplayıcı</h1>
+        <p class="subtitle">
+          Yerel kademeli elektrik fiyat politikalarına göre konut elektrik maliyetlerini hesaplayın
+        </p>
 
         <!-- 地区和类型选择 -->
         <div class="card">
           <div class="card-title">
             <span>📍</span>
-            选择地区和用电类型
+            Bölge ve elektrik türünü seçin
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label>选择省份/城市</label>
+              <label>İl seçin/şehir</label>
               <select id="province" onchange="updatePriceTable()">
-                <option value="beijing">北京</option>
-                <option value="shanghai">上海</option>
-                <option value="guangdong">广东</option>
-                <option value="jiangsu">江苏</option>
-                <option value="zhejiang">浙江</option>
-                <option value="shandong">山东</option>
-                <option value="sichuan">四川</option>
-                <option value="hubei">湖北</option>
-                <option value="hunan">湖南</option>
-                <option value="henan">河南</option>
-                <option value="hebei">河北</option>
-                <option value="fujian">福建</option>
-                <option value="anhui">安徽</option>
-                <option value="liaoning">辽宁</option>
-                <option value="shaanxi">陕西</option>
-                <option value="chongqing">重庆</option>
-                <option value="tianjin">天津</option>
-                <option value="default" selected="">全国通用</option>
+                <option value="beijing">Pekin</option>
+                <option value="shanghai">Şangay</option>
+                <option value="guangdong">Guangdong</option>
+                <option value="jiangsu">Jiangsu</option>
+                <option value="zhejiang">Zhejiang</option>
+                <option value="shandong">Şandong</option>
+                <option value="sichuan">Siçuan</option>
+                <option value="hubei">hubei</option>
+                <option value="hunan">Hunan</option>
+                <option value="henan">Henan</option>
+                <option value="hebei">Hebei</option>
+                <option value="fujian">Fujian</option>
+                <option value="anhui">Anhui</option>
+                <option value="liaoning">Liaoning</option>
+                <option value="shaanxi">Şaanksi</option>
+                <option value="chongqing">Çongçing</option>
+                <option value="tianjin">Tianjin</option>
+                <option value="default" selected="">Ülke çapında evrensel</option>
               </select>
             </div>
             <div class="form-group">
-              <label>结算周期</label>
+              <label>faturalandırma döngüsü</label>
               <select id="period" onchange="updatePriceTable()">
-                <option value="monthly">按月结算</option>
-                <option value="yearly">按年结算</option>
+                <option value="monthly">Aylık olarak ödenir</option>
+                <option value="yearly">Yıllık olarak düzenlenir</option>
               </select>
             </div>
           </div>
 
           <div class="card-title" style="margin-top: 16px">
             <span>🏠</span>
-            用电类型
+            Elektrik türü
           </div>
           <div class="type-selector">
             <button class="type-btn active" data-type="ladder" onclick="switchType('ladder')">
               <div class="icon">📊</div>
-              <div class="label">阶梯电价</div>
+              <div class="label">Merdiven elektriği fiyatı</div>
             </button>
             <button class="type-btn" data-type="peakvalley" onclick="switchType('peakvalley')">
               <div class="icon">🌙</div>
-              <div class="label">峰谷电价</div>
+              <div class="label">Pik ve pik dışı elektrik fiyatları</div>
             </button>
             <button class="type-btn" data-type="fixed" onclick="switchType('fixed')">
               <div class="icon">📌</div>
-              <div class="label">固定电价</div>
+              <div class="label">Sabit elektrik fiyatı</div>
             </button>
           </div>
         </div>
@@ -865,17 +887,22 @@
         <div class="card">
           <div class="card-title">
             <span>🔌</span>
-            输入用电量
+            Elektrik kullanımını girin
           </div>
 
           <!-- 普通阶梯电价输入 -->
           <div id="ladderInput">
             <div class="form-row">
               <div class="form-group">
-                <label>本期用电量</label>
+                <label>Bu dönemdeki elektrik tüketimi</label>
                 <div class="input-with-unit">
-                  <input type="number" id="totalUsage" placeholder="输入用电度数" min="0" />
-                  <span class="unit">度(kWh)</span>
+                  <input
+                    type="number"
+                    id="totalUsage"
+                    placeholder="Elektrik tüketimini girin"
+                    min="0"
+                  />
+                  <span class="unit">derece(kWh)</span>
                 </div>
               </div>
             </div>
@@ -884,21 +911,26 @@
           <!-- 峰谷电价输入 -->
           <div class="peak-valley-section" id="peakValleyInput">
             <div class="peak-valley-row">
-              <span class="period-label peak">⚡ 峰时</span>
+              <span class="period-label peak">⚡ yoğun zaman</span>
               <div class="form-group">
                 <div class="input-with-unit">
-                  <input type="number" id="peakUsage" placeholder="峰时用电" min="0" />
-                  <span class="unit">度</span>
+                  <input type="number" id="peakUsage" placeholder="Pik elektrik tüketimi" min="0" />
+                  <span class="unit">derece</span>
                 </div>
               </div>
               <span style="color: var(--color-text-secondary); font-size: 0.85rem">8:00-22:00</span>
             </div>
             <div class="peak-valley-row">
-              <span class="period-label valley">🌙 谷时</span>
+              <span class="period-label valley">🌙 Vadi zamanı</span>
               <div class="form-group">
                 <div class="input-with-unit">
-                  <input type="number" id="valleyUsage" placeholder="谷时用电" min="0" />
-                  <span class="unit">度</span>
+                  <input
+                    type="number"
+                    id="valleyUsage"
+                    placeholder="Vadi saatlerinde elektrik tüketimi"
+                    min="0"
+                  />
+                  <span class="unit">derece</span>
                 </div>
               </div>
               <span style="color: var(--color-text-secondary); font-size: 0.85rem">22:00-8:00</span>
@@ -909,14 +941,19 @@
           <div id="fixedInput" style="display: none">
             <div class="form-row">
               <div class="form-group">
-                <label>用电量</label>
+                <label>Elektrik tüketimi</label>
                 <div class="input-with-unit">
-                  <input type="number" id="fixedUsage" placeholder="输入用电度数" min="0" />
-                  <span class="unit">度(kWh)</span>
+                  <input
+                    type="number"
+                    id="fixedUsage"
+                    placeholder="Elektrik tüketimini girin"
+                    min="0"
+                  />
+                  <span class="unit">derece(kWh)</span>
                 </div>
               </div>
               <div class="form-group">
-                <label>单价（元/度）</label>
+                <label>Birim fiyatı (yuan/derece)</label>
                 <input type="number" id="fixedPrice" placeholder="0.52" step="0.01" min="0" />
               </div>
             </div>
@@ -924,11 +961,13 @@
 
           <div class="checkbox-group">
             <input type="checkbox" id="includeBaseFee" />
-            <label for="includeBaseFee">包含基本电费（部分地区收取，约5-10元/月）</label>
+            <label for="includeBaseFee">
+              Temel elektrik ücretlerini içerir (bazı bölgelerde ücretlendirilir, yakl.5-10yuan/ay)
+            </label>
           </div>
 
           <button class="btn btn-primary" onclick="calculate()" style="margin-top: 20px">
-            🧮 计算电费
+            🧮 Elektrik faturalarını hesaplayın
           </button>
         </div>
 
@@ -936,7 +975,7 @@
         <div class="result-section" id="resultSection">
           <div class="card">
             <div class="result-main">
-              <div class="total-label">本期电费</div>
+              <div class="total-label">Bu döneme ait elektrik faturası</div>
               <div class="total-bill">
                 <span class="currency">¥</span>
                 <span id="totalBill">0.00</span>
@@ -945,22 +984,22 @@
               <div class="result-summary">
                 <div class="summary-item">
                   <div class="summary-value" id="totalKwh">0</div>
-                  <div class="summary-label">总用电量(度)</div>
+                  <div class="summary-label">toplam elektrik tüketimi(derece)</div>
                 </div>
                 <div class="summary-item">
                   <div class="summary-value" id="avgPrice">0.00</div>
-                  <div class="summary-label">平均电价(元/度)</div>
+                  <div class="summary-label">ortalama elektrik fiyatı(yuan/derece)</div>
                 </div>
                 <div class="summary-item">
                   <div class="summary-value" id="dailyAvg">0.0</div>
-                  <div class="summary-label">日均用电(度)</div>
+                  <div class="summary-label">Ortalama günlük elektrik tüketimi(derece)</div>
                 </div>
               </div>
             </div>
 
             <div class="card-title">
               <span>📋</span>
-              费用明细
+              Maliyet ayrıntıları
             </div>
             <div class="tier-breakdown" id="tierBreakdown">
               <!-- 动态生成 -->
@@ -972,14 +1011,14 @@
         <div class="card">
           <div class="card-title">
             <span>📜</span>
-            当前地区电价标准
+            Mevcut bölgesel elektrik fiyatı standartları
           </div>
           <table class="price-table" id="priceTable">
             <thead>
               <tr>
-                <th>档位</th>
-                <th>用电范围（月）</th>
-                <th>电价（元/度）</th>
+                <th>dişli</th>
+                <th>Elektrik tüketim aralığı (ay)</th>
+                <th>Elektrik fiyatı (yuan/derece)</th>
               </tr>
             </thead>
             <tbody id="priceTableBody">
@@ -988,12 +1027,24 @@
           </table>
 
           <div class="info-box">
-            <strong>💡 说明：</strong>
+            <strong>💡 Açıklama:</strong>
             <ul style="margin: 8px 0 0 16px; line-height: 1.8">
-              <li>阶梯电价分为三档，用电量越多单价越高</li>
-              <li>部分省市支持按年累计计算，阶梯标准按12个月汇总</li>
-              <li>峰谷电价需申请安装峰谷分时电表</li>
-              <li>电价标准可能会调整，请以当地供电公司公布为准</li>
+              <li>
+                Kademeli elektrik fiyatı üç seviyeye ayrılmıştır. Ne kadar çok elektrik tüketilirse
+                birim fiyat da o kadar yüksek olur.
+              </li>
+              <li>
+                Bazı iller ve şehirler yıllık kümülatif hesaplamayı desteklemektedir ve merdiven
+                standardı12Aylık özet
+              </li>
+              <li>
+                Puant ve düşüş elektrik fiyatları için puant ve düşüş kullanım süresi sayacı
+                kurulumu için başvuruda bulunmanız gerekmektedir.
+              </li>
+              <li>
+                Elektrik fiyat standartları ayarlanabilir; lütfen yerel elektrik tedarik şirketinin
+                duyurusuna bakın.
+              </li>
             </ul>
           </div>
         </div>

@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>IP 地址工具 - WebUtils</title>
+    <title>IP Adres aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="IP 地址工具集" />
-    <meta name="keywords" content="ip 地址工具" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="IP Adres araç seti" />
+    <meta name="keywords" content="ip Adres aracı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/network/ip-tools" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/network/ip-tools" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="IP 地址工具 - WebUtils" />
-    <meta property="og:description" content="IP 地址工具集" />
+    <meta property="og:title" content="IP Adres aracı - Veridostu Araçlar" />
+    <meta property="og:description" content="IP Adres araç seti" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/network/ip-tools" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/network/ip-tools" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="IP 地址工具 - WebUtils" />
-    <meta name="twitter:description" content="IP 地址工具集" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="IP Adres aracı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="IP Adres araç seti" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "网络工具",
-            "item": "https://tools.realtime-ai.chat/tools/network/"
+            "name": "Ağ araçları",
+            "item": "https://tools.veridostu.com/tools/network/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "IP 地址工具",
-            "item": "https://tools.realtime-ai.chat/tools/network/ip-tools"
+            "name": "IP Adres aracı",
+            "item": "https://tools.veridostu.com/tools/network/ip-tools"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "IP 地址工具 - WebUtils",
+        "name": "IP Adres aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -682,61 +682,68 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
-        <h1>IP 地址工具</h1>
-        <p class="desc">IP 地址分析、子网计算、CIDR 转换等网络工具</p>
+        <h1>IP Adres aracı</h1>
+        <p class="desc">IP Adres analizi, alt ağ hesaplaması, CIDR Dönüşüm ve diğer ağ araçları</p>
 
         <div class="card">
           <div class="input-section">
-            <label>IP 地址 / CIDR</label>
+            <label>IP adres / CIDR</label>
             <div class="ip-input-group">
               <input
                 type="text"
                 id="input"
-                placeholder="192.168.1.1 或 192.168.1.0/24"
+                placeholder="192.168.1.1 veya 192.168.1.0/24"
                 value="192.168.1.1"
-                aria-label="文本输入框"
+                aria-label="Metin giriş kutusu"
               />
-              <button id="btnAnalyze" class="primary">分析</button>
+              <button id="btnAnalyze" class="primary">analiz</button>
             </div>
           </div>
 
           <div class="options-grid">
             <div class="option-group">
-              <label>转换类型</label>
+              <label>dönüşüm türü</label>
               <select id="conversionType">
-                <option value="auto">自动检测</option>
+                <option value="auto">Otomatik algılama</option>
                 <option value="ipv4">IPv4</option>
                 <option value="ipv6">IPv6</option>
-                <option value="cidr">CIDR 计算</option>
+                <option value="cidr">CIDR Hesapla</option>
               </select>
             </div>
             <div class="option-group">
-              <label for="input-------">子网掩码位数</label>
+              <label for="input-------">Alt ağ maskesi bitlerinin sayısı</label>
               <input
                 type="number"
                 id="subnetBits"
                 value="24"
                 min="0"
                 max="32"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="option-group">
-              <label>格式</label>
+              <label>Biçimlendir</label>
               <select id="outputFormat">
-                <option value="decimal">十进制</option>
-                <option value="binary">二进制</option>
-                <option value="hex">十六进制</option>
+                <option value="decimal">ondalık sayı</option>
+                <option value="binary">ikili</option>
+                <option value="hex">onaltılık</option>
               </select>
             </div>
           </div>
@@ -744,29 +751,31 @@
           <div class="results-grid" id="resultsGrid"></div>
 
           <div class="subnet-info" id="subnetInfo" style="display: none">
-            <h3>子网信息</h3>
+            <h3>Alt ağ bilgileri</h3>
             <div class="subnet-details" id="subnetDetails"></div>
           </div>
 
           <div class="binary-view" id="binaryView" style="display: none">
-            <div class="binary-label">二进制表示</div>
+            <div class="binary-label">ikili gösterim</div>
             <div class="binary-content" id="binaryContent"></div>
           </div>
 
           <div class="actions">
-            <button id="btnCopy">复制结果</button>
-            <button id="btnPaste">粘贴 IP</button>
-            <button id="btnRandom">随机 IP</button>
-            <button id="btnClear">清空</button>
+            <button id="btnCopy">Sonuçları kopyala</button>
+            <button id="btnPaste">Yapıştır IP</button>
+            <button id="btnRandom">rastgele IP</button>
+            <button id="btnClear">Temizle</button>
           </div>
 
           <div id="status" class="status"></div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

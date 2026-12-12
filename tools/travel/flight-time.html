@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Flight Time - WebUtils</title>
+    <title>Uçuş Süresi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Flight Time，在线使用，旅行工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Flight Time, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="flight time" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/flight-time" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/flight-time" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Flight Time - WebUtils" />
+    <meta property="og:title" content="Flight Time - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Flight Time，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Flight Time, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/flight-time" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/flight-time" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Flight Time - WebUtils" />
+    <meta name="twitter:title" content="Flight Time - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Flight Time，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Flight Time, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Flight Time",
-            "item": "https://tools.realtime-ai.chat/tools/travel/flight-time"
+            "item": "https://tools.veridostu.com/tools/travel/flight-time"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Flight Time - WebUtils",
+        "name": "Flight Time - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -526,29 +529,31 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Flight Time</h1>
+    <h1 class="tool-page-heading">Uçuş Süresi</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <div class="card">
-            <h2 class="card-title">飞行时间估算器</h2>
+            <h2 class="card-title">uçuş süresi tahmincisi</h2>
 
             <div class="input-mode-tabs">
-              <button class="tab-btn active" onclick="switchMode('cities')">选择城市</button>
-              <button class="tab-btn" onclick="switchMode('distance')">输入距离</button>
+              <button class="tab-btn active" onclick="switchMode('cities')">Şehir seçin</button>
+              <button class="tab-btn" onclick="switchMode('distance')">Mesafeyi girin</button>
             </div>
 
             <!-- City Selection Mode -->
             <div id="citiesPanel" class="mode-panel active">
               <div class="flight-grid">
                 <div class="input-group">
-                  <label>出发城市</label>
+                  <label>Kalkış şehri</label>
                   <select id="fromCity"></select>
                 </div>
                 <div class="input-group">
-                  <label>到达城市</label>
+                  <label>Şehre varış</label>
                   <select id="toCity"></select>
                 </div>
               </div>
@@ -558,37 +563,44 @@
             <!-- Distance Input Mode -->
             <div id="distancePanel" class="mode-panel">
               <div class="input-group">
-                <label>飞行距离 (公里)</label>
-                <input type="number" id="distanceInput" min="0" step="1" placeholder="例如: 1000" />
+                <label>uçuş mesafesi (kilometre)</label>
+                <input
+                  type="number"
+                  id="distanceInput"
+                  min="0"
+                  step="1"
+                  placeholder="örneğin: 1000"
+                />
               </div>
             </div>
 
             <div class="btn-row">
-              <button onclick="clearAll()">清除</button>
-              <button class="primary" onclick="calculate()">计算飞行时间</button>
+              <button onclick="clearAll()">Temizle</button>
+              <button class="primary" onclick="calculate()">Uçuş süresini hesapla</button>
             </div>
 
             <div class="result-display" id="resultDisplay" style="display: none">
               <div class="result-time" id="resultTime">0h 0m</div>
               <div class="result-breakdown">
                 <div class="breakdown-item">
-                  <div class="breakdown-label">起飞阶段</div>
-                  <div class="breakdown-value" id="takeoffTime">30 分钟</div>
+                  <div class="breakdown-label">Kalkış aşaması</div>
+                  <div class="breakdown-value" id="takeoffTime">30 dakika</div>
                 </div>
                 <div class="breakdown-item">
-                  <div class="breakdown-label">巡航飞行</div>
-                  <div class="breakdown-value" id="cruiseTime">0 分钟</div>
+                  <div class="breakdown-label">seyir uçuşu</div>
+                  <div class="breakdown-value" id="cruiseTime">0 dakika</div>
                 </div>
                 <div class="breakdown-item">
-                  <div class="breakdown-label">降落阶段</div>
-                  <div class="breakdown-value" id="landingTime">20 分钟</div>
+                  <div class="breakdown-label">iniş aşaması</div>
+                  <div class="breakdown-value" id="landingTime">20 dakika</div>
                 </div>
               </div>
             </div>
 
             <div class="info-note">
-              提示: 估算基于平均巡航速度 850 km/h，起飞阶段约 30 分钟，降落阶段约 20
-              分钟。实际飞行时间可能因天气、航线和机型而异。
+              İpuçları: Ortalama seyir hızına dayalı tahminler 850 km/h, Kalkış aşamasında yakl. 30
+              dakika, iniş aşaması yakl. 20 dakika. Gerçek uçuş süresi hava durumuna, rotaya ve uçak
+              tipine bağlı olarak değişebilir.
             </div>
           </div>
         </div>

@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Itinerary Planner - WebUtils</title>
+    <title>Seyahat Programı Planlayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Itinerary Planner，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Itinerary Planner, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="itinerary planner" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/itinerary-planner" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/itinerary-planner" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Itinerary Planner - WebUtils" />
+    <meta property="og:title" content="Itinerary Planner - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Itinerary Planner，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Itinerary Planner, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/travel/itinerary-planner"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/itinerary-planner" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Itinerary Planner - WebUtils" />
+    <meta name="twitter:title" content="Itinerary Planner - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Itinerary Planner，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Itinerary Planner, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Itinerary Planner",
-            "item": "https://tools.realtime-ai.chat/tools/travel/itinerary-planner"
+            "item": "https://tools.veridostu.com/tools/travel/itinerary-planner"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Itinerary Planner - WebUtils",
+        "name": "Itinerary Planner - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -791,6 +788,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -799,8 +798,11 @@
           <div class="tool-header">
             <div class="tool-icon">🗓️</div>
             <div class="tool-info">
-              <h1>行程规划器</h1>
-              <p class="desc">创建和管理旅行行程，支持多天活动安排</p>
+              <h1>Seyahat Programı Planlayıcısı</h1>
+              <p class="desc">
+                Çok günlük etkinlik düzenlemelerini destekleyen seyahat programları oluşturun ve
+                yönetin
+              </p>
             </div>
           </div>
           <div class="trip-name-section">
@@ -808,33 +810,37 @@
               type="text"
               id="tripName"
               class="trip-name-input"
-              placeholder="输入行程名称（如：东京5日游）"
+              placeholder="Seyahat planı adını girin (ör. Tokyo5Günlük gezi)"
               maxlength="100"
             />
           </div>
           <div class="toolbar">
-            <button id="btnAddDay" class="btn btn-primary">+ 添加天</button>
-            <button id="btnPrint" class="btn">打印</button>
-            <button id="btnExport" class="btn">导出</button>
-            <button id="btnClear" class="btn btn-danger">清空</button>
+            <button id="btnAddDay" class="btn btn-primary">+ Gün ekle</button>
+            <button id="btnPrint" class="btn">Yazdır</button>
+            <button id="btnExport" class="btn">İhracat</button>
+            <button id="btnClear" class="btn btn-danger">Temizle</button>
           </div>
           <div id="itinerary" class="itinerary-container">
             <div class="empty-state" id="emptyState">
               <div class="empty-state-icon">📋</div>
-              <div class="empty-state-text">还没有行程安排</div>
-              <button class="btn btn-primary" id="btnEmptyAdd">+ 添加第一天</button>
+              <div class="empty-state-text">Henüz güzergah yok</div>
+              <button class="btn btn-primary" id="btnEmptyAdd">+ İlk günü ekle</button>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -848,20 +854,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "行程规划器",
-            "item": "https://tools.realtime-ai.chat/tools/travel/itinerary-planner"
+            "name": "gezi planlayıcısı",
+            "item": "https://tools.veridostu.com/tools/travel/itinerary-planner"
           }
         ]
       }

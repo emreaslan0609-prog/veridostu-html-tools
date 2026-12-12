@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>波浪背景生成器 - WebUtils</title>
+    <title>Dalgalı arka plan oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="波浪背景生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Dalga arka planı oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="keywords" content="波浪背景生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="Dalgalı arka plan oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/wave-bg" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/wave-bg" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="波浪背景生成器 - WebUtils" />
+    <meta property="og:title" content="Dalgalı arka plan oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="波浪背景生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Dalga arka planı oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/wave-bg" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/wave-bg" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="波浪背景生成器 - WebUtils" />
+    <meta name="twitter:title" content="Dalgalı arka plan oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="波浪背景生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Dalga arka planı oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "波浪背景生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/wave-bg"
+            "name": "Dalgalı arka plan oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/wave-bg"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "波浪背景生成器 - WebUtils",
+        "name": "Dalgalı arka plan oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -436,13 +436,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>波浪背景生成器</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>Dalgalı arka plan oluşturucu</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </header>
 
         <div class="preview-area">
@@ -462,53 +464,53 @@
 
         <div class="controls">
           <div class="control-group">
-            <label>波浪颜色起始</label>
+            <label>dalga rengi başlangıcı</label>
             <div class="color-inputs">
-              <input type="color" id="colorStart" value="#4F46E5" aria-label="颜色选择器" />
+              <input type="color" id="colorStart" value="#4F46E5" aria-label="renk seçici" />
               <input
                 type="text"
                 id="colorStartText"
                 value="#4F46E5"
                 maxlength="7"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="control-group">
-            <label>波浪颜色结束</label>
+            <label>dalga rengi sonu</label>
             <div class="color-inputs">
-              <input type="color" id="colorEnd" value="#7C3AED" aria-label="颜色选择器" />
+              <input type="color" id="colorEnd" value="#7C3AED" aria-label="renk seçici" />
               <input
                 type="text"
                 id="colorEndText"
                 value="#7C3AED"
                 maxlength="7"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="control-group">
-            <label>背景颜色</label>
+            <label>arka plan rengi</label>
             <div class="color-inputs">
-              <input type="color" id="bgColor" value="#ffffff" aria-label="颜色选择器" />
+              <input type="color" id="bgColor" value="#ffffff" aria-label="renk seçici" />
               <input
                 type="text"
                 id="bgColorText"
                 value="#ffffff"
                 maxlength="7"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="control-group">
             <label>
-              振幅:
+              Genlik:
               <span class="range-value" id="amplitudeValue">50</span>
             </label>
             <input type="range" id="amplitude" min="10" max="150" value="50" />
@@ -516,7 +518,7 @@
 
           <div class="control-group">
             <label>
-              频率:
+              Frekans:
               <span class="range-value" id="frequencyValue">2</span>
             </label>
             <input type="range" id="frequency" min="1" max="10" value="2" step="0.5" />
@@ -524,7 +526,7 @@
 
           <div class="control-group">
             <label>
-              波浪层数:
+              dalga katmanlarının sayısı:
               <span class="range-value" id="layersValue">3</span>
             </label>
             <input type="range" id="layers" min="1" max="5" value="3" />
@@ -532,27 +534,27 @@
 
           <div class="control-group">
             <label>
-              波浪高度:
+              dalga yüksekliği:
               <span class="range-value" id="heightValue">200</span>
             </label>
             <input type="range" id="waveHeight" min="50" max="350" value="200" />
           </div>
 
           <div class="control-group">
-            <label>波浪位置</label>
+            <label>dalga konumu</label>
             <select id="wavePosition">
-              <option value="bottom">底部</option>
-              <option value="top">顶部</option>
+              <option value="bottom">alt</option>
+              <option value="top">üst</option>
             </select>
           </div>
         </div>
 
         <div class="btn-group">
-          <button id="generateBtn">生成波浪</button>
-          <button id="randomBtn" class="secondary">随机生成</button>
-          <button id="downloadSvg" class="outline">下载 SVG</button>
-          <button id="downloadPng" class="outline">下载 PNG</button>
-          <button id="copyCode" class="outline">复制代码</button>
+          <button id="generateBtn">dalgalar oluşturmak</button>
+          <button id="randomBtn" class="secondary">rastgele oluşturulmuş</button>
+          <button id="downloadSvg" class="outline">İndir SVG</button>
+          <button id="downloadPng" class="outline">İndir PNG</button>
+          <button id="copyCode" class="outline">Kodu kopyala</button>
         </div>
       </div>
     </div>

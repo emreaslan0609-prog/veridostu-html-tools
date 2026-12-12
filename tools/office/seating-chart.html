@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Seating Chart - WebUtils</title>
+    <title>Oturma Tablosu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Seating Chart，在线使用，办公效率，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Seating Chart, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="seating chart" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/seating-chart" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/seating-chart" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Seating Chart - WebUtils" />
+    <meta property="og:title" content="Seating Chart - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Seating Chart，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Seating Chart, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/seating-chart" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/seating-chart" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Seating Chart - WebUtils" />
+    <meta name="twitter:title" content="Seating Chart - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Seating Chart，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Seating Chart, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Seating Chart",
-            "item": "https://tools.realtime-ai.chat/tools/office/seating-chart"
+            "item": "https://tools.veridostu.com/tools/office/seating-chart"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Seating Chart - WebUtils",
+        "name": "Seating Chart - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -690,65 +693,67 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">座位图生成器</span>
+            <span class="breadcrumb-current">Oturma haritası oluşturucu</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">💺</span>
-              座位图生成器
-            </h1>
-            <p>创建座位安排图，支持多种桌型、分配座位、可视化布局</p>
+            <h1>Oturma Tablosu</h1>
+            <p>
+              Birden fazla masa türünü, koltuk atamasını ve görsel düzeni destekleyen bir oturma
+              düzeni haritası oluşturun
+            </p>
           </div>
         </header>
 
         <main class="main-content">
           <!-- Print Header -->
           <div class="chart-header-print">
-            <div class="print-title">座位安排图</div>
+            <div class="print-title">Oturma planı</div>
             <div class="print-event" id="printEventName"></div>
           </div>
 
           <!-- Event Info -->
           <div class="tool-section no-print">
-            <div class="section-title">活动信息</div>
+            <div class="section-title">Etkinlik bilgileri</div>
             <div class="form-grid">
               <div class="input-group">
-                <label class="input-label">活动名称</label>
-                <input type="text" id="eventName" placeholder="会议/活动名称" />
+                <label class="input-label">Etkinlik adı</label>
+                <input type="text" id="eventName" placeholder="toplantı/Etkinlik adı" />
               </div>
             </div>
           </div>
 
           <!-- Add Table -->
           <div class="tool-section no-print">
-            <div class="section-title">添加桌子</div>
+            <div class="section-title">tablo ekle</div>
             <div class="form-grid">
               <div class="input-group">
-                <label class="input-label">桌子名称</label>
-                <input type="text" id="tableName" placeholder="如: A桌, 主桌" />
+                <label class="input-label">tablo adı</label>
+                <input type="text" id="tableName" placeholder="Mesela: Amasa, ana masa" />
               </div>
               <div class="input-group">
-                <label class="input-label">桌型</label>
+                <label class="input-label">Masa tipi</label>
                 <select id="tableType">
-                  <option value="round">圆桌</option>
-                  <option value="rect">长桌</option>
+                  <option value="round">yuvarlak masa</option>
+                  <option value="rect">uzun masa</option>
                 </select>
               </div>
               <div class="input-group">
-                <label class="input-label">座位数</label>
+                <label class="input-label">Koltuk sayısı</label>
                 <input type="number" id="seatCount" value="8" min="2" max="20" />
               </div>
             </div>
             <div class="btn-row">
-              <button class="btn btn-secondary btn-sm" onclick="addTable()">+ 添加桌子</button>
+              <button class="btn btn-secondary btn-sm" onclick="addTable()">+ tablo ekle</button>
             </div>
           </div>
 
@@ -756,15 +761,15 @@
           <div class="tool-section">
             <div class="stats-row">
               <div class="stat-item">
-                桌子数:
+                Tablo sayısı:
                 <span id="tableCount">0</span>
               </div>
               <div class="stat-item">
-                总座位:
+                toplam koltuk:
                 <span id="totalSeats">0</span>
               </div>
               <div class="stat-item">
-                已分配:
+                atanmış:
                 <span id="assignedSeats">0</span>
               </div>
             </div>
@@ -772,12 +777,12 @@
 
           <!-- Seating Canvas -->
           <div class="tool-section">
-            <div class="section-title">座位布局</div>
+            <div class="section-title">Oturma düzeni</div>
             <div class="seating-canvas">
               <div class="tables-container" id="tablesContainer">
                 <!-- Tables will be rendered here -->
                 <div style="text-align: center; color: var(--color-text-muted); padding: 60px 0">
-                  点击"添加桌子"开始创建座位图
+                  Tıklayın"tablo ekle"Oturma haritası oluşturmaya başlayın
                 </div>
               </div>
             </div>
@@ -786,8 +791,10 @@
           <!-- Actions -->
           <div class="tool-section no-print">
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="printChart()">🖨️ 打印座位图</button>
-              <button class="btn btn-secondary" onclick="clearAll()">🔄 清空重置</button>
+              <button class="btn btn-primary" onclick="printChart()">
+                🖨️ Oturma şemasını yazdır
+              </button>
+              <button class="btn btn-secondary" onclick="clearAll()">🔄 Sıfırlamayı temizle</button>
             </div>
           </div>
         </main>
@@ -800,17 +807,17 @@
           aria-labelledby="seatModalTitle"
         >
           <div class="modal-content">
-            <div class="modal-title" id="seatModalTitle">分配座位</div>
+            <div class="modal-title" id="seatModalTitle">Koltuk atayın</div>
             <div class="input-group">
-              <label class="input-label" for="seatPersonName">姓名</label>
-              <input type="text" id="seatPersonName" placeholder="输入姓名" />
+              <label class="input-label" for="seatPersonName">isim</label>
+              <input type="text" id="seatPersonName" placeholder="Ad girin" />
             </div>
             <div class="btn-row">
-              <button type="button" class="btn btn-secondary" onclick="closeModal()">取消</button>
+              <button type="button" class="btn btn-secondary" onclick="closeModal()">İptal</button>
               <button type="button" class="btn btn-secondary" onclick="clearSeat()">
-                清空座位
+                Koltukları temizle
               </button>
-              <button type="button" class="btn btn-primary" onclick="assignSeat()">保存</button>
+              <button type="button" class="btn btn-primary" onclick="assignSeat()">kaydet</button>
             </div>
           </div>
         </div>
@@ -827,20 +834,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "座位图生成器",
-            "item": "https://tools.realtime-ai.chat/tools/office/seating-chart"
+            "name": "Oturma haritası oluşturucu",
+            "item": "https://tools.veridostu.com/tools/office/seating-chart"
           }
         ]
       }

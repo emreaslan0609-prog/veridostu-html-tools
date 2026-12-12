@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片裁剪 - WebUtils</title>
+    <title>Resim kırpma | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="在线裁剪图片，支持自由裁剪和预设比例" />
-    <meta name="keywords" content="图片 裁剪 crop 剪切 比例" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Ücretsiz kırpmayı ve önceden ayarlanmış oranları destekleyerek resimleri çevrimiçi kırpın"
+    />
+    <meta name="keywords" content="resim kırpma crop Kesim oranı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-crop" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-crop" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片裁剪 - WebUtils" />
-    <meta property="og:description" content="在线裁剪图片，支持自由裁剪和预设比例" />
+    <meta property="og:title" content="Resim kırpma - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Ücretsiz kırpmayı ve önceden ayarlanmış oranları destekleyerek resimleri çevrimiçi kırpın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-crop" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-crop" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片裁剪 - WebUtils" />
-    <meta name="twitter:description" content="在线裁剪图片，支持自由裁剪和预设比例" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Resim kırpma - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Ücretsiz kırpmayı ve önceden ayarlanmış oranları destekleyerek resimleri çevrimiçi kırpın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片裁剪",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-crop"
+            "name": "Resim kırpma",
+            "item": "https://tools.veridostu.com/tools/media/image-crop"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片裁剪 - WebUtils",
+        "name": "Resim kırpma - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -654,19 +663,23 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>图片裁剪</h1>
-        <p class="subtitle">在线裁剪图片，支持自由裁剪和预设比例</p>
+        <h1>Resim kırpma</h1>
+        <p class="subtitle">
+          Ücretsiz kırpmayı ve önceden ayarlanmış oranları destekleyerek resimleri çevrimiçi kırpın
+        </p>
 
         <div class="card">
           <div class="upload-area" id="uploadArea">
             <div class="upload-icon">📷</div>
-            <p>点击或拖拽图片到此处</p>
+            <p>Resmi buraya tıklayın veya sürükleyin</p>
             <p style="font-size: 12px; color: var(--color-text-secondary); margin-top: 8px">
-              支持 JPG、PNG、WebP、GIF 格式
+              destek JPG, PNG, WebP, GIF Biçim
             </p>
             <input type="file" id="fileInput" accept="image/*" />
           </div>
@@ -690,22 +703,22 @@
 
           <div class="image-info" id="imageInfo" style="display: none">
             <div class="info-item">
-              <span>原始尺寸：</span>
+              <span>orijinal boyut:</span>
               <strong id="originalSize">-</strong>
             </div>
             <div class="info-item">
-              <span>裁剪区域：</span>
+              <span>mahsul alanı:</span>
               <strong id="cropSize">-</strong>
             </div>
             <div class="info-item">
-              <span>文件大小：</span>
+              <span>dosya boyutu:</span>
               <strong id="fileSize">-</strong>
             </div>
           </div>
         </div>
 
         <div class="card" id="controlsCard" style="display: none">
-          <h3 style="margin-bottom: 16px; font-size: 16px">裁剪设置</h3>
+          <h3 style="margin-bottom: 16px; font-size: 16px">Kırpma ayarları</h3>
 
           <div style="margin-bottom: 16px">
             <label
@@ -716,67 +729,67 @@
                 display: block;
               "
             >
-              预设比例
+              Varsayılan oran
             </label>
             <div class="presets" id="presets">
-              <button class="preset-btn active" data-ratio="free">自由裁剪</button>
-              <button class="preset-btn" data-ratio="1:1">1:1 正方形</button>
+              <button class="preset-btn active" data-ratio="free">Serbest kesim</button>
+              <button class="preset-btn" data-ratio="1:1">1:1 kare</button>
               <button class="preset-btn" data-ratio="4:3">4:3</button>
               <button class="preset-btn" data-ratio="16:9">16:9</button>
               <button class="preset-btn" data-ratio="3:2">3:2</button>
-              <button class="preset-btn" data-ratio="2:3">2:3 竖版</button>
-              <button class="preset-btn" data-ratio="9:16">9:16 手机</button>
-              <button class="preset-btn" data-ratio="21:9">21:9 超宽</button>
+              <button class="preset-btn" data-ratio="2:3">2:3 dikey versiyon</button>
+              <button class="preset-btn" data-ratio="9:16">9:16 cep telefonu</button>
+              <button class="preset-btn" data-ratio="21:9">21:9 Ekstra geniş</button>
             </div>
           </div>
 
           <div class="controls">
             <div class="control-group">
-              <label for="input-x---">X 坐标</label>
+              <label for="input-x---">X koordinatlar</label>
               <input
                 type="number"
                 id="cropX"
                 min="0"
                 value="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="control-group">
-              <label for="input-y---">Y 坐标</label>
+              <label for="input-y---">Y koordinatlar</label>
               <input
                 type="number"
                 id="cropY"
                 min="0"
                 value="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="control-group">
-              <label for="input---">宽度</label>
+              <label for="input---">Genişlik</label>
               <input
                 type="number"
                 id="cropW"
                 min="1"
                 value="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="control-group">
-              <label for="input---">高度</label>
+              <label for="input---">yükseklik</label>
               <input
                 type="number"
                 id="cropH"
                 min="1"
                 value="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="control-group">
-              <label>输出格式</label>
+              <label>Çıkış formatı</label>
               <select id="outputFormat">
                 <option value="image/png">PNG</option>
                 <option value="image/jpeg">JPEG</option>
@@ -784,19 +797,19 @@
               </select>
             </div>
             <div class="control-group">
-              <label for="input-------jpeg-webp-">输出质量 (JPEG/WebP)</label>
+              <label for="input-------jpeg-webp-">Çıktı kalitesi (JPEG/WebP)</label>
               <input type="range" id="quality" min="0.1" max="1" step="0.1" value="0.9" />
             </div>
           </div>
 
           <div class="btn-row">
-            <button class="btn btn-secondary" id="resetBtn">重置选区</button>
-            <button class="btn btn-primary" id="cropBtn">裁剪并下载</button>
+            <button class="btn btn-secondary" id="resetBtn">Seçimi sıfırla</button>
+            <button class="btn btn-primary" id="cropBtn">Kırp ve indir</button>
           </div>
         </div>
 
         <div class="card preview-section" id="previewSection">
-          <h3 style="margin-bottom: 16px; font-size: 16px">预览</h3>
+          <h3 style="margin-bottom: 16px; font-size: 16px">Önizleme</h3>
           <canvas id="previewCanvas" class="preview-canvas"></canvas>
         </div>
       </div>

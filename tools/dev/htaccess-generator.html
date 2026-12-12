@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Htaccess 生成器 - WebUtils</title>
+    <title>Htaccess Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Htaccess 生成器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Htaccess Jeneratör, çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalışma"
     />
-    <meta name="keywords" content="htaccess generator Htaccess 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="htaccess generator Htaccess Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/htaccess-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/htaccess-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Htaccess 生成器 - WebUtils" />
+    <meta property="og:title" content="Htaccess Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Htaccess 生成器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Htaccess Jeneratör, çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalışma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/htaccess-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/htaccess-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Htaccess 生成器 - WebUtils" />
+    <meta name="twitter:title" content="Htaccess Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Htaccess 生成器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Htaccess Jeneratör, çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalışma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Htaccess 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/htaccess-generator"
+            "name": "Htaccess Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/htaccess-generator"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Htaccess 生成器 - WebUtils",
+        "name": "Htaccess Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -564,45 +564,47 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()">☀️</button>
-        <h1>.htaccess 生成器</h1>
-        <p class="desc">生成 Apache .htaccess 配置文件</p>
+        <h1>Htaccess Oluşturucular</h1>
+        <p class="desc">Oluştur Apache .htaccess Yapılandırma dosyası</p>
 
         <div class="card">
           <div class="grid">
             <div>
               <div class="section">
-                <h4>基本设置</h4>
+                <h4>Temel ayarlar</h4>
                 <div class="checkbox-group">
                   <label>
                     <input type="checkbox" id="forceHttps" onchange="generate()" checked="" />
-                    强制 HTTPS
-                    <span>重定向 HTTP 到 HTTPS</span>
+                    kuvvet HTTPS
+                    <span>Yönlendir HTTP varış HTTPS</span>
                   </label>
                   <label>
                     <input type="checkbox" id="forceWww" onchange="generate()" />
-                    强制 www
-                    <span>重定向到 www 子域名</span>
+                    kuvvet www
+                    <span>yönlendirmek www alt alan adı</span>
                   </label>
                   <label>
                     <input type="checkbox" id="removeWww" onchange="generate()" />
-                    移除 www
-                    <span>重定向到非 www 域名</span>
+                    Kaldır www
+                    <span>olmayanlara yönlendir www alan adı</span>
                   </label>
                   <label>
                     <input type="checkbox" id="removeTrailingSlash" onchange="generate()" />
-                    移除尾部斜杠
+                    Sondaki eğik çizgiyi kaldır
                   </label>
                 </div>
               </div>
 
               <div class="section">
-                <h4>安全设置</h4>
+                <h4>Güvenlik ayarları</h4>
                 <div class="checkbox-group">
                   <label>
                     <input
@@ -611,7 +613,7 @@
                       onchange="generate()"
                       checked=""
                     />
-                    禁止目录浏览
+                    Dizin taramayı devre dışı bırak
                   </label>
                   <label>
                     <input
@@ -620,39 +622,39 @@
                       onchange="generate()"
                       checked=""
                     />
-                    保护敏感文件
-                    <span>.env, .git, .htaccess 等</span>
+                    Hassas dosyaları koruyun
+                    <span>.env, .git, .htaccess Bekle</span>
                   </label>
                   <label>
                     <input type="checkbox" id="preventHotlinking" onchange="generate()" />
-                    防止盗链
-                    <span>保护图片资源</span>
+                    Sıcak bağlantıları önleyin
+                    <span>Görüntü kaynaklarını koruyun</span>
                   </label>
                   <label>
                     <input type="checkbox" id="securityHeaders" onchange="generate()" />
-                    安全响应头
-                    <span>XSS, CSP 等</span>
+                    Güvenlik yanıtı başlığı
+                    <span>XSS, CSP Bekle</span>
                   </label>
                 </div>
               </div>
 
               <div class="section">
-                <h4>缓存设置</h4>
+                <h4>Önbellek ayarları</h4>
                 <div class="checkbox-group">
                   <label>
                     <input type="checkbox" id="enableCaching" onchange="generate()" />
-                    启用浏览器缓存
-                    <span>提高性能</span>
+                    Tarayıcı önbelleğini etkinleştir
+                    <span>Performansı artırın</span>
                   </label>
                   <label>
                     <input type="checkbox" id="gzipCompression" onchange="generate()" checked="" />
-                    Gzip 压缩
+                    Gzip Sıkıştırma
                   </label>
                 </div>
               </div>
 
               <div class="section">
-                <h4>自定义重定向</h4>
+                <h4>Özel yönlendirme</h4>
                 <div class="redirect-list" id="redirectList">
                   <div class="redirect-item">
                     <input type="text" placeholder="/old-page" class="from" />
@@ -661,36 +663,36 @@
                     <button onclick="removeRedirect(this)">×</button>
                   </div>
                 </div>
-                <button class="add-btn" onclick="addRedirect()">+ 添加重定向</button>
+                <button class="add-btn" onclick="addRedirect()">+ Yönlendirme ekle</button>
               </div>
 
               <div class="section">
-                <h4>错误页面</h4>
+                <h4>hata sayfası</h4>
                 <div class="form-group">
-                  <label>404 错误页面</label>
+                  <label>404 hata sayfası</label>
                   <input type="text" id="error404" placeholder="/404.html" oninput="generate()" />
                 </div>
                 <div class="form-group">
-                  <label>500 错误页面</label>
+                  <label>500 hata sayfası</label>
                   <input type="text" id="error500" placeholder="/500.html" oninput="generate()" />
                 </div>
               </div>
             </div>
 
             <div>
-              <h4>生成的 .htaccess</h4>
+              <h4>oluşturulan .htaccess</h4>
               <div class="output-code" id="output"></div>
               <div class="btn-row">
-                <button class="btn primary" onclick="copyCode()">复制</button>
-                <button class="btn" onclick="downloadFile()">下载</button>
+                <button class="btn primary" onclick="copyCode()">Kopyala</button>
+                <button class="btn" onclick="downloadFile()">İndir</button>
               </div>
             </div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>
@@ -715,7 +717,7 @@
       }
 
       function generate() {
-        let code = "# Generated by WebUtils .htaccess Generator\n\n";
+        let code = "# Generated by Veridostu Araçlar .htaccess Generator\n\n";
 
         // Rewrite Engine
         code += "RewriteEngine On\n\n";

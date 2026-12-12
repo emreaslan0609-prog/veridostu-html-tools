@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>URL Slug 生成器 - WebUtils</title>
+    <title>URL Slug Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="将文本转换为 URL 友好的 slug" />
-    <meta name="keywords" content="url slug seo 网址 生成" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Metni şuna dönüştür: URL dost canlısı slug" />
+    <meta name="keywords" content="url slug seo URL oluşturma" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/slug-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/slug-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="URL Slug 生成器 - WebUtils" />
-    <meta property="og:description" content="将文本转换为 URL 友好的 slug" />
+    <meta property="og:title" content="URL Slug Oluşturucular - Veridostu Araçlar" />
+    <meta property="og:description" content="Metni şuna dönüştür: URL dost canlısı slug" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/slug-generator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/slug-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="URL Slug 生成器 - WebUtils" />
-    <meta name="twitter:description" content="将文本转换为 URL 友好的 slug" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="URL Slug Oluşturucular - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Metni şuna dönüştür: URL dost canlısı slug" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "URL Slug 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/slug-generator"
+            "name": "URL Slug Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/slug-generator"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "URL Slug 生成器 - WebUtils",
+        "name": "URL Slug Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -515,52 +512,54 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">URL Slug 生成器</h1>
+    <h1 class="tool-page-heading">URL Slug Oluşturucular</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
           <div class="input-group">
-            <label>输入文本</label>
-            <textarea id="input" placeholder="输入标题或文本..." oninput="generate()">
+            <label>Metni girin</label>
+            <textarea id="input" placeholder="Başlık veya metni girin..." oninput="generate()">
 Hello World - 这是一个示例标题!</textarea>
           </div>
 
           <div class="options">
             <label class="option">
               <input type="checkbox" id="lowercase" checked="" onchange="generate()" />
-              小写
+              küçük harf
             </label>
             <label class="option">
               <input type="checkbox" id="removeChinese" onchange="generate()" />
-              移除中文
+              Çince'yi kaldır
             </label>
             <label class="option">
               <input type="checkbox" id="removeNumbers" onchange="generate()" />
-              移除数字
+              Numaraları kaldır
             </label>
             <label class="option">
-              <span>分隔符:</span>
+              <span>sınırlayıcı:</span>
               <select
                 id="separator"
                 onchange="generate()"
                 style="width: auto; padding: 0.25rem 0.5rem"
               >
-                <option value="-">连字符 (-)</option>
-                <option value="_">下划线 (_)</option>
-                <option value="">无</option>
+                <option value="-">kısa çizgi (-)</option>
+                <option value="_">Altı çizili (_)</option>
+                <option value="">Yok</option>
               </select>
             </label>
           </div>
 
           <div class="input-group">
-            <label>生成的 Slug (点击复制)</label>
+            <label>oluşturulan Slug (Kopyalamak için tıklayın)</label>
             <div class="output-box" id="output" onclick="copySlug()"></div>
           </div>
 
           <div class="preview">
-            <div class="preview-label">URL 预览</div>
+            <div class="preview-label">URL Önizleme</div>
             <div class="preview-url">
               https://example.com/blog/
               <span id="urlPreview"></span>
@@ -568,7 +567,7 @@ Hello World - 这是一个示例标题!</textarea>
           </div>
 
           <div class="examples">
-            <div class="examples-title">示例文本</div>
+            <div class="examples-title">örnek metin</div>
             <div class="example-list">
               <button class="example-btn" onclick="setExample('How to Build a REST API')">
                 How to Build a REST API
@@ -577,10 +576,10 @@ Hello World - 这是一个示例标题!</textarea>
                 10 Tips for Better Code
               </button>
               <button class="example-btn" onclick="setExample('React vs Vue: 2024 比较')">
-                React vs Vue: 2024 比较
+                React vs Vue: 2024 karşılaştırmak
               </button>
               <button class="example-btn" onclick="setExample('JavaScript 入门教程 #1')">
-                JavaScript 入门教程 #1
+                JavaScript Başlangıç Eğitimi #1
               </button>
             </div>
           </div>

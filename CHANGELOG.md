@@ -7,7 +7,7 @@
 
 ## [2.2.0] - 2026-08-26
 
-本版本将 WebUtils 从“大量工具页面”收口为可持续维护的本地优先工具集，强化独立导出、隐私边界、浏览器验收和开源贡献入口。
+本版本将 Veridostu Araçlar 从“大量工具页面”收口为可持续维护的本地优先工具集，强化独立导出、隐私边界、浏览器验收和开源贡献入口。
 
 ### 新增
 
@@ -252,4 +252,4 @@
 
 ---
 
-[在线体验](https://tools.realtime-ai.chat) | [GitHub](https://github.com/chicogong/html-tools)
+[在线体验](https://tools.veridostu.com) | [GitHub](https://github.com/emreaslan0609-prog/veridostu-html-tools)

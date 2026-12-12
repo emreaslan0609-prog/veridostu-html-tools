@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Favicon 检测器 - WebUtils</title>
+    <title>Favicon denetleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Favicon 检测器，在线分析，开发工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="favicon 检测器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Favicon Dedektörler, çevrimiçi analizler, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="favicon dedektör" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/favicon-checker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/favicon-checker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Favicon 检测器 - WebUtils" />
+    <meta property="og:title" content="Favicon dedektör - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Favicon 检测器，在线分析，开发工具，浏览器本地运行无需上传"
+      content="Favicon Dedektörler, çevrimiçi analizler, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/favicon-checker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/favicon-checker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Favicon 检测器 - WebUtils" />
+    <meta name="twitter:title" content="Favicon dedektör - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Favicon 检测器，在线分析，开发工具，浏览器本地运行无需上传"
+      content="Favicon Dedektörler, çevrimiçi analizler, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Favicon 检测器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/favicon-checker"
+            "name": "Favicon dedektör",
+            "item": "https://tools.veridostu.com/tools/dev/favicon-checker"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Favicon 检测器 - WebUtils",
+        "name": "Favicon dedektör - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -740,48 +743,51 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>Favicon 检测器</h1>
-          <p class="subtitle">检测网站的 Favicon 图标</p>
+          <h1>Favicon denetleyici</h1>
+          <p class="subtitle">Web sitesini kontrol edin Favicon simge</p>
         </header>
 
         <div class="panel">
-          <h2 class="panel-title">输入网站地址</h2>
+          <h2 class="panel-title">Web sitesi adresini girin</h2>
           <div class="input-group">
             <input
               type="url"
               id="urlInput"
-              placeholder="输入网站URL，如 https://example.com"
+              placeholder="Web sitesine girinURL, Mesela https://example.com"
               onkeypress="if (event.key === 'Enter') checkFavicon();"
             />
             <button class="btn btn-primary" id="checkBtn" onclick="checkFavicon()">
               <span>🔍</span>
-              检测
+              Algılama
             </button>
           </div>
           <div class="info-box">
-            <strong>说明：</strong>
-            由于浏览器安全限制，本工具使用 Google Favicon 服务和常见路径猜测来检测网站图标。
-            支持检测的格式包括：
+            <strong>Açıklama:</strong>
+            Tarayıcı güvenlik kısıtlamaları nedeniyle bu araç şunları kullanır: Google Favicon
+            Favicon'u tespit etmek için hizmetler ve ortak yol tahmini. Desteklenen algılama
+            formatları şunları içerir::
             <code>favicon.ico</code>
-            、
+            ,
             <code>favicon.png</code>
-            、
+            ,
             <code>apple-touch-icon.png</code>
-            等。
+            Bekle.
           </div>
         </div>
 
         <div class="panel results" id="results">
-          <h2 class="panel-title">检测结果</h2>
+          <h2 class="panel-title">Test sonuçları</h2>
 
           <div class="loading" id="loading">
             <div class="spinner"></div>
-            <p>正在检测 Favicon...</p>
+            <p>Tespit Favicon...</p>
           </div>
 
           <div id="resultContent" style="display: none">
@@ -796,11 +802,11 @@
             <div class="summary" id="summary">
               <div class="summary-item">
                 <span class="summary-value" id="foundCount">0</span>
-                <span class="summary-label">检测到</span>
+                <span class="summary-label">tespit edildi</span>
               </div>
               <div class="summary-item">
                 <span class="summary-value" id="totalCount">0</span>
-                <span class="summary-label">总检测数</span>
+                <span class="summary-label">Toplam test sayısı</span>
               </div>
             </div>
 

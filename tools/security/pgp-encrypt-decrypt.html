@@ -1,52 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>PGP 消息加密解密 - WebUtils</title>
+    <title>PGP Mesaj şifreleme ve şifre çözme | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="浏览器端使用 OpenPGP.js 对文本进行 PGP 公钥加密和私钥解密，无需安装 GPG 客户端。"
+      content="Tarayıcı kullanımı OpenPGP.js mesaj atmak PGP Genel anahtar şifreleme ve özel anahtar şifre çözme, kurulum gerektirmez GPG müşteri."
     />
     <meta
       name="keywords"
-      content="pgp gpg openpgp encrypt decrypt message 公钥 私钥 加密 解密 end-to-end"
+      content="pgp gpg openpgp encrypt decrypt message Genel anahtar Özel anahtar Şifreleme Şifre çözme end-to-end"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/security/pgp-encrypt-decrypt"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/security/pgp-encrypt-decrypt" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="PGP 消息加密解密 - WebUtils" />
+    <meta property="og:title" content="PGP Mesaj şifreleme ve şifre çözme - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="浏览器端使用 OpenPGP.js 对文本进行 PGP 公钥加密和私钥解密，无需安装 GPG 客户端。"
+      content="Tarayıcı kullanımı OpenPGP.js mesaj atmak PGP Genel anahtar şifreleme ve özel anahtar şifre çözme, kurulum gerektirmez GPG müşteri."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/security/pgp-encrypt-decrypt"
+      content="https://tools.veridostu.com/tools/security/pgp-encrypt-decrypt"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="PGP 消息加密解密 - WebUtils" />
+    <meta name="twitter:title" content="PGP Mesaj şifreleme ve şifre çözme - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="浏览器端使用 OpenPGP.js 对文本进行 PGP 公钥加密和私钥解密，无需安装 GPG 客户端。"
+      content="Tarayıcı kullanımı OpenPGP.js mesaj atmak PGP Genel anahtar şifreleme ve özel anahtar şifre çözme, kurulum gerektirmez GPG müşteri."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "安全工具",
-            "item": "https://tools.realtime-ai.chat/tools/security/"
+            "name": "Güvenlik araçları",
+            "item": "https://tools.veridostu.com/tools/security/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "PGP 消息加密解密",
-            "item": "https://tools.realtime-ai.chat/tools/security/pgp-encrypt-decrypt"
+            "name": "PGP Mesaj şifreleme ve şifre çözme",
+            "item": "https://tools.veridostu.com/tools/security/pgp-encrypt-decrypt"
           }
         ]
       }
@@ -87,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "PGP 消息加密解密 - WebUtils",
+        "name": "PGP Mesaj şifreleme ve şifre çözme - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -934,6 +931,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -942,9 +941,10 @@
           <div class="tool-header">
             <div class="tool-icon">🔐</div>
             <div class="tool-info">
-              <h1>PGP 消息加密解密</h1>
+              <h1>PGP Mesaj şifreleme ve şifre çözme</h1>
               <p class="desc">
-                浏览器端 OpenPGP 公钥加密 / 私钥解密，所有操作本地完成，私钥不离开设备
+                Tarayıcı tarafı OpenPGP genel anahtar şifreleme / Özel anahtar şifre çözme, tüm
+                işlemler yerel olarak tamamlanır ve özel anahtar cihazdan ayrılmaz
               </p>
             </div>
           </div>
@@ -952,49 +952,51 @@
           <!-- Mode tabs -->
           <div class="pgp-tabs" role="tablist">
             <button id="tabEncrypt" class="pgp-tab active" role="tab" aria-selected="true">
-              加密
+              Şifreleme
             </button>
-            <button id="tabDecrypt" class="pgp-tab" role="tab" aria-selected="false">解密</button>
+            <button id="tabDecrypt" class="pgp-tab" role="tab" aria-selected="false">
+              Şifreyi çöz
+            </button>
             <button id="tabKeygen" class="pgp-tab" role="tab" aria-selected="false">
-              生成密钥
+              Anahtar oluştur
             </button>
           </div>
 
           <!-- Encrypt section -->
           <div id="sectionEncrypt" class="pgp-section active">
             <div class="pgp-field">
-              <span class="pgp-label">接收方公钥（PEM/Armored）</span>
+              <span class="pgp-label">Alıcı ortak anahtarı(PEM/Armored)</span>
               <textarea
                 id="encPublicKey"
                 class="panel-textarea"
                 style="min-height: 160px"
-                placeholder="粘贴 -----BEGIN PGP PUBLIC KEY BLOCK----- 开头的公钥..."
+                placeholder="Yapıştır -----BEGIN PGP PUBLIC KEY BLOCK----- ortak anahtar başlatılıyor..."
                 spellcheck="false"
               ></textarea>
             </div>
             <div class="pgp-field">
-              <span class="pgp-label">明文消息</span>
+              <span class="pgp-label">kısa mesajı temizle</span>
               <textarea
                 id="encPlaintext"
                 class="panel-textarea"
                 style="min-height: 120px"
-                placeholder="输入要加密的消息..."
+                placeholder="Şifrelenecek mesajı girin..."
                 spellcheck="false"
               ></textarea>
             </div>
             <div class="pgp-action-row">
-              <button id="btnEncrypt" class="btn btn-primary">加密</button>
-              <button id="btnEncCopy" class="btn">复制结果</button>
-              <button id="btnEncClear" class="btn">清空</button>
+              <button id="btnEncrypt" class="btn btn-primary">Şifreleme</button>
+              <button id="btnEncCopy" class="btn">Sonuçları kopyala</button>
+              <button id="btnEncClear" class="btn">Temizle</button>
             </div>
             <div class="pgp-field">
-              <span class="pgp-label">加密结果（PGP Message）</span>
+              <span class="pgp-label">Şifreleme sonucu(PGP Message)</span>
               <textarea
                 id="encResult"
                 class="panel-textarea"
                 style="min-height: 180px"
                 readonly=""
-                placeholder="加密后的 PGP 消息将显示在这里..."
+                placeholder="şifrelenmiş PGP Mesaj burada görünecek..."
                 spellcheck="false"
               ></textarea>
             </div>
@@ -1004,49 +1006,49 @@
           <div id="sectionDecrypt" class="pgp-section">
             <div class="pgp-two-col">
               <div class="pgp-field">
-                <span class="pgp-label">私钥（PEM/Armored）</span>
+                <span class="pgp-label">özel anahtar(PEM/Armored)</span>
                 <textarea
                   id="decPrivateKey"
                   class="panel-textarea"
                   style="min-height: 200px"
-                  placeholder="粘贴 -----BEGIN PGP PRIVATE KEY BLOCK----- 开头的私钥..."
+                  placeholder="Yapıştır -----BEGIN PGP PRIVATE KEY BLOCK----- başlangıçta özel anahtar..."
                   spellcheck="false"
                 ></textarea>
               </div>
               <div class="pgp-field">
-                <span class="pgp-label">PGP 密文消息</span>
+                <span class="pgp-label">PGP şifreli metin mesajı</span>
                 <textarea
                   id="decCiphertext"
                   class="panel-textarea"
                   style="min-height: 200px"
-                  placeholder="粘贴 -----BEGIN PGP MESSAGE----- 开头的密文..."
+                  placeholder="Yapıştır -----BEGIN PGP MESSAGE----- başındaki şifreli metin..."
                   spellcheck="false"
                 ></textarea>
               </div>
             </div>
             <div class="pgp-field">
-              <span class="pgp-label">私钥密码（若有）</span>
+              <span class="pgp-label">Özel anahtar şifresi (varsa))</span>
               <input
                 type="password"
                 id="decPassphrase"
                 class="pgp-input"
-                placeholder="私钥保护密码，无密码则留空"
+                placeholder="Özel anahtar koruma şifresi, şifre yoksa boş bırakın"
                 autocomplete="off"
               />
             </div>
             <div class="pgp-action-row">
-              <button id="btnDecrypt" class="btn btn-primary">解密</button>
-              <button id="btnDecCopy" class="btn">复制结果</button>
-              <button id="btnDecClear" class="btn">清空</button>
+              <button id="btnDecrypt" class="btn btn-primary">Şifreyi çöz</button>
+              <button id="btnDecCopy" class="btn">Sonuçları kopyala</button>
+              <button id="btnDecClear" class="btn">Temizle</button>
             </div>
             <div class="pgp-field">
-              <span class="pgp-label">解密结果</span>
+              <span class="pgp-label">Şifre çözme sonucu</span>
               <textarea
                 id="decResult"
                 class="panel-textarea"
                 style="min-height: 140px"
                 readonly=""
-                placeholder="解密后的明文将显示在这里..."
+                placeholder="Şifresi çözülmüş düz metin burada görüntülenecektir..."
                 spellcheck="false"
               ></textarea>
             </div>
@@ -1055,64 +1057,65 @@
           <!-- Keygen section -->
           <div id="sectionKeygen" class="pgp-section">
             <div class="keygen-info">
-              <strong>说明：</strong>
-              在浏览器中生成 PGP 密钥对（使用
-              OpenPGP.js）。生成的密钥仅显示在页面上，不会上传至任何服务器。请妥善保管私钥，切勿泄露。
+              <strong>Açıklama:</strong>
+              tarayıcıda oluşturuldu PGP anahtar çifti (kullanarak OpenPGP.js).Oluşturulan anahtar
+              yalnızca sayfada görüntülenir ve herhangi bir sunucuya yüklenmez. Lütfen özel
+              anahtarınızı uygun şekilde saklayın ve ifşa etmeyin.
             </div>
             <div class="pgp-two-col">
               <div class="pgp-field">
-                <span class="pgp-label">姓名</span>
+                <span class="pgp-label">isim</span>
                 <input
                   type="text"
                   id="keyName"
                   class="pgp-input"
-                  placeholder="例如：Alice"
+                  placeholder="örneğin:Alice"
                   value="User"
                 />
               </div>
               <div class="pgp-field">
-                <span class="pgp-label">邮箱</span>
+                <span class="pgp-label">E-posta</span>
                 <input
                   type="email"
                   id="keyEmail"
                   class="pgp-input"
-                  placeholder="例如：alice@example.com"
+                  placeholder="örneğin:alice@example.com"
                   value="user@example.com"
                 />
               </div>
             </div>
             <div class="pgp-two-col">
               <div class="pgp-field">
-                <span class="pgp-label">密钥类型</span>
+                <span class="pgp-label">Anahtar türü</span>
                 <select id="keyType" class="pgp-input" style="cursor: pointer">
-                  <option value="ecc">ECC (curve25519) — 推荐，更快</option>
-                  <option value="rsa">RSA 4096 — 兼容性更好</option>
+                  <option value="ecc">ECC (curve25519) — Önerilen, daha hızlı</option>
+                  <option value="rsa">RSA 4096 — Daha iyi uyumluluk</option>
                 </select>
               </div>
               <div class="pgp-field">
-                <span class="pgp-label">私钥保护密码（可选）</span>
+                <span class="pgp-label">Özel anahtar koruma şifresi (isteğe bağlı))</span>
                 <input
                   type="password"
                   id="keyPassphrase"
                   class="pgp-input"
-                  placeholder="留空则不加密私钥"
+                  placeholder="Özel anahtarı şifrelememek için boş bırakın"
                   autocomplete="new-password"
                 />
               </div>
             </div>
             <div class="pgp-action-row">
-              <button id="btnGenKey" class="btn btn-primary">生成密钥对</button>
+              <button id="btnGenKey" class="btn btn-primary">Anahtar çifti oluştur</button>
             </div>
             <div class="pgp-two-col">
               <div class="pgp-field">
                 <div class="panel-header">
-                  <span class="pgp-label">公钥</span>
+                  <span class="pgp-label">genel anahtar</span>
                   <button
                     id="btnCopyPubKey"
                     class="btn"
                     style="height: 28px; padding: 0 10px; font-size: 0.75rem"
                   >
-                    复制
+                    Kopyala
                   </button>
                 </div>
                 <textarea
@@ -1120,19 +1123,19 @@
                   class="panel-textarea"
                   style="min-height: 280px"
                   readonly=""
-                  placeholder="生成的公钥将显示在这里..."
+                  placeholder="Oluşturulan genel anahtar burada görünecek..."
                   spellcheck="false"
                 ></textarea>
               </div>
               <div class="pgp-field">
                 <div class="panel-header">
-                  <span class="pgp-label">私钥（保密）</span>
+                  <span class="pgp-label">Özel anahtar (gizli)</span>
                   <button
                     id="btnCopyPrivKey"
                     class="btn"
                     style="height: 28px; padding: 0 10px; font-size: 0.75rem"
                   >
-                    复制
+                    Kopyala
                   </button>
                 </div>
                 <textarea
@@ -1140,7 +1143,7 @@
                   class="panel-textarea"
                   style="min-height: 280px"
                   readonly=""
-                  placeholder="生成的私钥将显示在这里..."
+                  placeholder="Oluşturulan özel anahtar burada görünecek..."
                   spellcheck="false"
                 ></textarea>
               </div>
@@ -1154,13 +1157,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器 · 私钥不离开设备</span>
+            <span>Saf ön uç · Sunucusuz · Özel anahtar cihazdan ayrılmaz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1175,20 +1182,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "安全工具",
-            "item": "https://tools.realtime-ai.chat/#security"
+            "name": "Güvenlik araçları",
+            "item": "https://tools.veridostu.com/#security"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "PGP 消息加密解密",
-            "item": "https://tools.realtime-ai.chat/tools/security/pgp-encrypt-decrypt"
+            "name": "PGP Mesaj şifreleme ve şifre çözme",
+            "item": "https://tools.veridostu.com/tools/security/pgp-encrypt-decrypt"
           }
         ]
       }

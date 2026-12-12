@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>礼物灵感记录 - WebUtils</title>
+    <title>hediye ilham kaydı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="记录亲友喜好和礼物灵感，节日送礼不再烦恼" />
-    <meta name="keywords" content="礼物 送礼 灵感 记录 gift present idea tracker" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Akrabalarınızın ve arkadaşlarınızın tercihlerini ve hediye ilhamlarını kaydedin, böylece artık tatil hediyesi verme konusunda endişelenmenize gerek kalmaz"
+    />
+    <meta name="keywords" content="hediye hediye veren ilham kaydı gift present idea tracker" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/social/gift-idea-tracker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/social/gift-idea-tracker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="礼物灵感记录 - WebUtils" />
-    <meta property="og:description" content="记录亲友喜好和礼物灵感，节日送礼不再烦恼" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="hediye ilham kaydı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/social/gift-idea-tracker"
+      property="og:description"
+      content="Akrabalarınızın ve arkadaşlarınızın tercihlerini ve hediye ilhamlarını kaydedin, böylece artık tatil hediyesi verme konusunda endişelenmenize gerek kalmaz"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/social/gift-idea-tracker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="礼物灵感记录 - WebUtils" />
-    <meta name="twitter:description" content="记录亲友喜好和礼物灵感，节日送礼不再烦恼" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="hediye ilham kaydı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Akrabalarınızın ve arkadaşlarınızın tercihlerini ve hediye ilhamlarını kaydedin, böylece artık tatil hediyesi verme konusunda endişelenmenize gerek kalmaz"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "礼物灵感记录",
-            "item": "https://tools.realtime-ai.chat/tools/social/gift-idea-tracker"
+            "name": "hediye ilham kaydı",
+            "item": "https://tools.veridostu.com/tools/social/gift-idea-tracker"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "礼物灵感记录 - WebUtils",
+        "name": "hediye ilham kaydı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -588,49 +594,54 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#social" data-file-href="../../index.html#social">社交工具</a>
+          <a href="../..#social" data-file-href="../../index.html#social">sosyal araçlar</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">礼物灵感</span>
+          <span class="breadcrumb-current">hediye ilham</span>
         </nav>
 
-        <h1>🎁 礼物灵感记录</h1>
-        <p class="subtitle">记录亲友喜好，节日送礼不再烦恼</p>
+        <h1>hediye ilham kaydı</h1>
+        <p class="subtitle">
+          Akrabalarınızın ve arkadaşlarınızın tercihlerini kaydedin, böylece artık festivallerde
+          hediye verme konusunda endişelenmenize gerek yok
+        </p>
 
         <div class="add-form">
           <div class="form-row">
-            <input type="text" id="personName" placeholder="姓名" />
+            <input type="text" id="personName" placeholder="isim" />
             <select id="relation">
-              <option value="家人">家人</option>
-              <option value="朋友">朋友</option>
-              <option value="同事">同事</option>
-              <option value="恋人">恋人</option>
-              <option value="长辈">长辈</option>
-              <option value="晚辈">晚辈</option>
-              <option value="其他">其他</option>
+              <option value="家人">aile</option>
+              <option value="朋友">arkadaşlar</option>
+              <option value="同事">iş arkadaşları</option>
+              <option value="恋人">aşıklar</option>
+              <option value="长辈">yaşlılar</option>
+              <option value="晚辈">Genç</option>
+              <option value="其他">Diğerleri</option>
             </select>
           </div>
           <div class="form-row">
-            <textarea id="interests" placeholder="兴趣爱好（可选）"></textarea>
+            <textarea id="interests" placeholder="Hobiler (isteğe bağlı))"></textarea>
           </div>
-          <button class="add-btn" onclick="addPerson()">+ 添加人员</button>
+          <button class="add-btn" onclick="addPerson()">+ Kişi ekle</button>
         </div>
 
         <div class="people-list" id="peopleList">
           <div class="empty-state">
             <div class="icon">📝</div>
             <div>
-              还没有添加人员
+              Henüz kimse eklenmedi
               <br />
-              添加亲友信息，记录礼物灵感！
+              Hediye fikirlerini kaydetmek için arkadaşlarınız ve ailenizle ilgili bilgiler ekleyin!
             </div>
           </div>
         </div>

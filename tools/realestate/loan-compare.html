@@ -1,37 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>贷款方案对比 - WebUtils</title>
+    <title>Kredi Planı Karşılaştırması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="对比不同贷款方案的成本" />
-    <meta name="keywords" content="贷款对比 商贷 公积金 利率" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Farklı kredi seçeneklerinin maliyetlerini karşılaştırın" />
+    <meta name="keywords" content="Kredi Karşılaştırma Ticari Kredi İhtiyat Fonu Faiz Oranı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/realestate/loan-compare" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/realestate/loan-compare" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="贷款方案对比 - WebUtils" />
-    <meta property="og:description" content="对比不同贷款方案的成本" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kredi Planı Karşılaştırması - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/realestate/loan-compare"
+      property="og:description"
+      content="Farklı kredi seçeneklerinin maliyetlerini karşılaştırın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/realestate/loan-compare" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="贷款方案对比 - WebUtils" />
-    <meta name="twitter:description" content="对比不同贷款方案的成本" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kredi Planı Karşılaştırması - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Farklı kredi seçeneklerinin maliyetlerini karşılaştırın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "房产工具",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/"
+            "name": "Gayrimenkul",
+            "item": "https://tools.veridostu.com/tools/realestate/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "贷款方案对比",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/loan-compare"
+            "name": "Kredi Planı Karşılaştırması",
+            "item": "https://tools.veridostu.com/tools/realestate/loan-compare"
           }
         ]
       }
@@ -72,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "贷款方案对比 - WebUtils",
+        "name": "Kredi Planı Karşılaştırması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -754,44 +757,46 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📊 贷款方案对比</h1>
-        <p class="subtitle">对比不同贷款方案，找到最优选择</p>
+        <h1>Kredi Planı Karşılaştırması</h1>
+        <p class="subtitle">En iyi seçeneği bulmak için farklı kredi seçeneklerini karşılaştırın</p>
 
         <div class="plans-grid" id="plansGrid"></div>
 
         <div class="card">
-          <div class="card-title">对比分析</div>
+          <div class="card-title">Karşılaştırmalı analiz</div>
 
           <div class="chart-container">
-            <div class="chart-title">月供对比</div>
+            <div class="chart-title">Aylık ödeme karşılaştırması</div>
             <div class="bar-chart" id="monthlyChart"></div>
           </div>
 
           <div class="chart-container">
-            <div class="chart-title">总利息对比</div>
+            <div class="chart-title">Toplam faiz karşılaştırması</div>
             <div class="bar-chart" id="interestChart"></div>
           </div>
 
           <div class="legend">
             <div class="legend-item">
               <div class="legend-dot" style="background: #6366f1"></div>
-              方案一
+              Seçenek 1
             </div>
             <div class="legend-item">
               <div class="legend-dot" style="background: #f59e0b"></div>
-              方案二
+              Seçenek 2
             </div>
             <div class="legend-item">
               <div class="legend-dot" style="background: #10b981"></div>
-              方案三
+              Üçüncü seçenek
             </div>
             <div class="legend-item">
               <div class="legend-dot" style="background: #ec4899"></div>
-              方案四
+              Seçenek 4
             </div>
           </div>
 
@@ -800,38 +805,38 @@
 
         <div class="modal-overlay" id="modalOverlay">
           <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-            <div class="modal-title" id="modalTitle">贷款方案</div>
+            <div class="modal-title" id="modalTitle">kredi seçenekleri</div>
             <div class="input-group">
-              <label for="modalName">方案名称</label>
+              <label for="modalName">Şema adı</label>
               <input id="modalName" type="text" />
             </div>
             <div class="input-group">
-              <label for="modalAmount">贷款金额（万元）</label>
+              <label for="modalAmount">Kredi tutarı (10.000 yuan)</label>
               <input id="modalAmount" type="number" min="1" step="1" />
             </div>
             <div class="input-group">
-              <label for="modalYears">贷款年限（年）</label>
+              <label for="modalYears">Kredi vadesi (yıl)</label>
               <input id="modalYears" type="number" min="1" max="40" step="1" />
             </div>
             <div class="input-group">
-              <label for="modalRate">年利率（%）</label>
+              <label for="modalRate">yıllık faiz oranı(%)</label>
               <input id="modalRate" type="number" min="0" step="0.01" />
               <div class="quick-btns">
-                <button type="button" class="quick-btn" data-rate="2.85">首套 2.85%</button>
-                <button type="button" class="quick-btn" data-rate="3.1">基准 3.1%</button>
-                <button type="button" class="quick-btn" data-rate="3.55">二套 3.55%</button>
+                <button type="button" class="quick-btn" data-rate="2.85">ilk set 2.85%</button>
+                <button type="button" class="quick-btn" data-rate="3.1">kıyaslama 3.1%</button>
+                <button type="button" class="quick-btn" data-rate="3.55">İkinci set 3.55%</button>
               </div>
             </div>
             <div class="input-group">
-              <label for="modalType">还款方式</label>
+              <label for="modalType">Geri ödeme yöntemi</label>
               <select id="modalType">
-                <option value="equal-payment">等额本息</option>
-                <option value="equal-principal">等额本金</option>
+                <option value="equal-payment">Anapara ve faizin eşit olması</option>
+                <option value="equal-principal">Eşit miktarda ana para</option>
               </select>
             </div>
             <div class="modal-btns">
-              <button type="button" class="modal-btn" id="modalCancel">取消</button>
-              <button type="button" class="modal-btn primary" id="modalConfirm">保存</button>
+              <button type="button" class="modal-btn" id="modalCancel">İptal</button>
+              <button type="button" class="modal-btn primary" id="modalConfirm">kaydet</button>
             </div>
           </div>
         </div>

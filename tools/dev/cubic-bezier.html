@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Cubic Bezier 编辑器 - WebUtils</title>
+    <title>Cubic Bezier düzenleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Cubic Bezier 编辑器，在线编辑，开发工具，浏览器本地运行无需上传"
+      content="Cubic Bezier Düzenleyici, çevrimiçi düzenleme, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="cubic bezier 编辑器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="cubic bezier Editör" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/cubic-bezier" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/cubic-bezier" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Cubic Bezier 编辑器 - WebUtils" />
+    <meta property="og:title" content="Cubic Bezier Editör - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Cubic Bezier 编辑器，在线编辑，开发工具，浏览器本地运行无需上传"
+      content="Cubic Bezier Düzenleyici, çevrimiçi düzenleme, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/cubic-bezier" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/cubic-bezier" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Cubic Bezier 编辑器 - WebUtils" />
+    <meta name="twitter:title" content="Cubic Bezier Editör - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Cubic Bezier 编辑器，在线编辑，开发工具，浏览器本地运行无需上传"
+      content="Cubic Bezier Düzenleyici, çevrimiçi düzenleme, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Cubic Bezier 编辑器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/cubic-bezier"
+            "name": "Cubic Bezier Editör",
+            "item": "https://tools.veridostu.com/tools/dev/cubic-bezier"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Cubic Bezier 编辑器 - WebUtils",
+        "name": "Cubic Bezier Editör - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -703,15 +703,25 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="☀️">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="☀️"
+        >
           ☀️
         </button>
-        <h1>Cubic Bezier 编辑器</h1>
-        <p class="desc">可视化编辑 CSS cubic-bezier 缓动函数，拖拽控制点实时预览动画效果</p>
+        <h1>Cubic Bezier düzenleyici</h1>
+        <p class="desc">
+          Görsel düzenleme CSS cubic-bezier Kolaylaştırma işlevi, animasyon efektlerini gerçek
+          zamanlı olarak önizlemek için kontrol noktalarını sürükleyin
+        </p>
 
         <div class="card">
           <div class="main-layout">
@@ -731,8 +741,8 @@
                       min="0"
                       max="1"
                       step="0.01"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
                   </div>
                   <div class="control-item">
@@ -744,8 +754,8 @@
                       min="-1"
                       max="2"
                       step="0.01"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
                   </div>
                   <div class="control-item">
@@ -757,8 +767,8 @@
                       min="0"
                       max="1"
                       step="0.01"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
                   </div>
                   <div class="control-item">
@@ -770,15 +780,15 @@
                       min="-1"
                       max="2"
                       step="0.01"
-                      aria-label="数字输入框"
-                      placeholder="请输入数字输入框"
+                      aria-label="Numara giriş kutusu"
+                      placeholder="Lütfen numara giriş kutusuna girin"
                     />
                   </div>
                 </div>
               </div>
 
               <div class="presets">
-                <h3>预设曲线</h3>
+                <h3>Önceden ayarlanmış eğri</h3>
                 <div class="preset-grid">
                   <button class="preset-btn" data-values="0,0,1,1">linear</button>
                   <button class="preset-btn" data-values="0.25,0.1,0.25,1">ease</button>
@@ -801,20 +811,20 @@
             </div>
 
             <div class="preview-section">
-              <h3>动画预览</h3>
+              <h3>Animasyon önizlemesi</h3>
               <div class="preview-track">
                 <div class="preview-ball" id="previewBall"></div>
               </div>
 
               <div class="btn-row">
-                <button class="primary" id="btnPlay">播放动画</button>
-                <button id="btnCopy">复制代码</button>
-                <button id="btnShare">分享链接</button>
-                <button id="btnReset">重置</button>
+                <button class="primary" id="btnPlay">Animasyonu oynat</button>
+                <button id="btnCopy">Kodu kopyala</button>
+                <button id="btnShare">bağlantıyı paylaş</button>
+                <button id="btnReset">Sıfırla</button>
               </div>
 
               <div class="output-section">
-                <h3>CSS 代码</h3>
+                <h3>CSS kod</h3>
                 <div class="code-block" id="codeOutput">
                   transition-timing-function: cubic-bezier(0.25, 0.1, 0.25, 1);
                 </div>
@@ -844,7 +854,7 @@
                   </div>
                 </div>
                 <div class="comparison-item">
-                  <h4>当前曲线</h4>
+                  <h4>akım eğrisi</h4>
                   <div class="comparison-track">
                     <div class="comparison-ball" id="currentBall" data-compare=""></div>
                   </div>
@@ -855,11 +865,15 @@
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+          <a
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+            target="_blank"
+            rel="noreferrer"
+          >
             GitHub
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

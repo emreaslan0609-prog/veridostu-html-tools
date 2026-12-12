@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>占位文本生成器 - WebUtils</title>
+    <title>yer tutucu metin oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="占位文本生成器，一键在线生成，文本工具，浏览器本地运行无需上传"
+      content="Yer tutucu metin oluşturucu, tek tıklamayla çevrimiçi oluşturma, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="占位文本生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="yer tutucu metin oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/placeholder-text" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/placeholder-text" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="占位文本生成器 - WebUtils" />
+    <meta property="og:title" content="yer tutucu metin oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="占位文本生成器，一键在线生成，文本工具，浏览器本地运行无需上传"
+      content="Yer tutucu metin oluşturucu, tek tıklamayla çevrimiçi oluşturma, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/placeholder-text" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/placeholder-text" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="占位文本生成器 - WebUtils" />
+    <meta name="twitter:title" content="yer tutucu metin oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="占位文本生成器，一键在线生成，文本工具，浏览器本地运行无需上传"
+      content="Yer tutucu metin oluşturucu, tek tıklamayla çevrimiçi oluşturma, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "占位文本生成器",
-            "item": "https://tools.realtime-ai.chat/tools/text/placeholder-text"
+            "name": "yer tutucu metin oluşturucu",
+            "item": "https://tools.veridostu.com/tools/text/placeholder-text"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "占位文本生成器 - WebUtils",
+        "name": "yer tutucu metin oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -675,131 +675,143 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>占位文本生成器</h1>
-          <p class="subtitle">生成多语言占位文本，用于设计和开发</p>
+          <h1>yer tutucu metin oluşturucu</h1>
+          <p class="subtitle">
+            Tasarım ve geliştirmede kullanılmak üzere çok dilli yer tutucu metinler oluşturun
+          </p>
         </header>
 
         <div class="panel">
-          <h2 class="panel-title">选择文本类型</h2>
+          <h2 class="panel-title">Metin türünü seçin</h2>
           <div class="type-cards">
             <div class="type-card active" data-type="lorem">
               <div class="icon">🔤</div>
               <div class="name">Lorem Ipsum</div>
-              <div class="desc">经典拉丁文假文</div>
+              <div class="desc">klasik Latince sözde metin</div>
             </div>
             <div class="type-card" data-type="chinese">
-              <div class="icon">中</div>
-              <div class="name">中文假文</div>
-              <div class="desc">随机中文段落</div>
+              <div class="icon">içinde</div>
+              <div class="name">Çince sahte metin</div>
+              <div class="desc">Rastgele Çince paragraflar</div>
             </div>
             <div class="type-card" data-type="poetry">
               <div class="icon">📜</div>
-              <div class="name">古诗词</div>
-              <div class="desc">唐诗宋词名句</div>
+              <div class="name">antik şiir</div>
+              <div class="desc">Tang şiirinden ve Şarkı sözlerinden ünlü satırlar</div>
             </div>
             <div class="type-card" data-type="pangram">
               <div class="icon">🅰️</div>
-              <div class="name">全字母句</div>
-              <div class="desc">包含所有字母</div>
+              <div class="name">tam alfabetik cümle</div>
+              <div class="desc">Tüm harfleri içerir</div>
             </div>
             <div class="type-card" data-type="random">
               <div class="icon">🎲</div>
-              <div class="name">随机字符</div>
-              <div class="desc">字母数字混合</div>
+              <div class="name">rastgele karakterler</div>
+              <div class="desc">alfanümerik karışım</div>
             </div>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">生成选项</h2>
+          <h2 class="panel-title">Oluşturma seçenekleri</h2>
           <div class="options-grid">
             <div class="option-group">
-              <label>生成单位</label>
+              <label>üretim ünitesi</label>
               <select id="unit">
-                <option value="paragraphs">段落</option>
-                <option value="sentences">句子</option>
-                <option value="words">单词/词语</option>
-                <option value="characters">字符</option>
+                <option value="paragraphs">paragraf</option>
+                <option value="sentences">cümle</option>
+                <option value="words">kelime/kelimeler</option>
+                <option value="characters">karakter</option>
               </select>
             </div>
             <div class="option-group">
-              <label for="input---">数量</label>
+              <label for="input---">miktar</label>
               <input
                 type="number"
                 id="amount"
                 value="3"
                 min="1"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="option-group">
-              <label>格式</label>
+              <label>Biçimlendir</label>
               <select id="format">
-                <option value="plain">纯文本</option>
-                <option value="html-p">HTML 段落 (&lt;p&gt;)</option>
-                <option value="html-li">HTML 列表 (&lt;li&gt;)</option>
+                <option value="plain">düz metin</option>
+                <option value="html-p">HTML paragraf (&lt;p&gt;)</option>
+                <option value="html-li">HTML liste (&lt;li&gt;)</option>
                 <option value="html-div">HTML Div</option>
               </select>
             </div>
           </div>
 
           <div class="presets">
-            <button class="preset-btn" onclick="applyPreset(1, 'paragraphs')" aria-label="1 段落">
-              1 段落
+            <button
+              class="preset-btn"
+              onclick="applyPreset(1, 'paragraphs')"
+              aria-label="1 paragraf"
+            >
+              1 paragraf
             </button>
-            <button class="preset-btn" onclick="applyPreset(3, 'paragraphs')" aria-label="3 段落">
-              3 段落
+            <button
+              class="preset-btn"
+              onclick="applyPreset(3, 'paragraphs')"
+              aria-label="3 paragraf"
+            >
+              3 paragraf
             </button>
-            <button class="preset-btn" onclick="applyPreset(5, 'sentences')" aria-label="5 句子">
-              5 句子
+            <button class="preset-btn" onclick="applyPreset(5, 'sentences')" aria-label="5 cümle">
+              5 cümle
             </button>
-            <button class="preset-btn" onclick="applyPreset(50, 'words')" aria-label="50 词">
-              50 词
+            <button class="preset-btn" onclick="applyPreset(50, 'words')" aria-label="50 kelime">
+              50 kelime
             </button>
             <button
               class="preset-btn"
               onclick="applyPreset(100, 'characters')"
-              aria-label="100 字符"
+              aria-label="100 karakter"
             >
-              100 字符
+              100 karakter
             </button>
           </div>
 
           <div class="btn-row">
             <button class="btn btn-primary" onclick="generate()">
               <span>⚡</span>
-              生成文本
+              metin oluştur
             </button>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">生成结果</h2>
+          <h2 class="panel-title">Sonuç oluştur</h2>
           <textarea
             class="output-area"
             id="output"
             readonly=""
-            placeholder="点击生成文本按钮生成占位文本..."
+            placeholder="Yer tutucu metin oluşturmak için Metin Oluştur düğmesini tıklayın..."
           ></textarea>
 
           <div class="stats">
             <div class="stat-item">
-              <span>字符数:</span>
+              <span>Karakter sayısı:</span>
               <span class="stat-value" id="charCount">0</span>
             </div>
             <div class="stat-item">
-              <span>词数:</span>
+              <span>Kelime sayısı:</span>
               <span class="stat-value" id="wordCount">0</span>
             </div>
             <div class="stat-item">
-              <span>段落数:</span>
+              <span>Paragraf sayısı:</span>
               <span class="stat-value" id="paraCount">0</span>
             </div>
           </div>
@@ -807,15 +819,15 @@
           <div class="btn-row" style="margin-top: 15px">
             <button class="btn btn-secondary" onclick="copyOutput()">
               <span>📋</span>
-              复制
+              Kopyala
             </button>
             <button class="btn btn-secondary" onclick="downloadOutput()">
               <span>💾</span>
-              下载
+              İndir
             </button>
             <button class="btn btn-secondary" onclick="clearOutput()">
               <span>🗑️</span>
-              清空
+              Temizle
             </button>
           </div>
         </div>

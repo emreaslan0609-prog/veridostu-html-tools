@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>颜色选择器(设计版) - WebUtils</title>
+    <title>renk seçici(Tasarım versiyonu) | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="可视化颜色选择工具，支持 HEX、RGB、HSL 等格式" />
-    <meta name="keywords" content="color picker 颜色 选择器 hex rgb hsl 颜色选择器(设计版)" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Görsel renk seçim aracı, destek HEX, RGB, HSL vb formatı" />
+    <meta
+      name="keywords"
+      content="color picker renk seçici hex rgb hsl renk seçici(Tasarım versiyonu)"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/design/color-picker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/color-picker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="颜色选择器(设计版) - WebUtils" />
-    <meta property="og:description" content="可视化颜色选择工具，支持 HEX、RGB、HSL 等格式" />
+    <meta property="og:title" content="renk seçici(Tasarım versiyonu) - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Görsel renk seçim aracı, destek HEX, RGB, HSL vb formatı"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/design/color-picker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/design/color-picker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="颜色选择器(设计版) - WebUtils" />
-    <meta name="twitter:description" content="可视化颜色选择工具，支持 HEX、RGB、HSL 等格式" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="renk seçici(Tasarım versiyonu) - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Görsel renk seçim aracı, destek HEX, RGB, HSL vb formatı"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "颜色选择器(设计版)",
-            "item": "https://tools.realtime-ai.chat/tools/design/color-picker"
+            "name": "renk seçici(Tasarım versiyonu)",
+            "item": "https://tools.veridostu.com/tools/design/color-picker"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "颜色选择器(设计版) - WebUtils",
+        "name": "renk seçici(Tasarım versiyonu) - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -482,24 +491,26 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>颜色选择器</h1>
-        <p class="desc">选择颜色并获取 HEX、RGB、HSL、HSV 格式值</p>
+        <h1>renk seçici(Tasarım versiyonu)</h1>
+        <p class="desc">Rengini seç ve al HEX, RGB, HSL, HSV biçim değeri</p>
 
         <div class="card">
           <div class="picker-container">
             <div class="color-area">
               <div class="color-preview">
                 <div class="color-preview-inner" id="colorPreview"></div>
-                <input type="color" id="colorPicker" value="#0d6efd" aria-label="颜色选择器" />
+                <input type="color" id="colorPicker" value="#0d6efd" aria-label="renk seçici" />
               </div>
               <p style="font-size: 0.85rem; color: var(--text-muted); text-align: center">
-                点击上方区域选择颜色
+                Bir renk seçmek için yukarıdaki alana tıklayın
               </p>
               <div class="swatches" id="swatches"></div>
             </div>
@@ -510,10 +521,12 @@
                   type="text"
                   id="hexValue"
                   value="#0d6efd"
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
-                <button class="copy-btn" onclick="copyValue('hex')" aria-label="复制">复制</button>
+                <button class="copy-btn" onclick="copyValue('hex')" aria-label="Kopyala">
+                  Kopyala
+                </button>
               </div>
               <div class="color-input">
                 <label for="input-rgb">RGB</label>
@@ -521,10 +534,12 @@
                   type="text"
                   id="rgbValue"
                   readonly=""
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
-                <button class="copy-btn" onclick="copyValue('rgb')" aria-label="复制">复制</button>
+                <button class="copy-btn" onclick="copyValue('rgb')" aria-label="Kopyala">
+                  Kopyala
+                </button>
               </div>
               <div class="color-input">
                 <label for="input-hsl">HSL</label>
@@ -532,10 +547,12 @@
                   type="text"
                   id="hslValue"
                   readonly=""
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
-                <button class="copy-btn" onclick="copyValue('hsl')" aria-label="复制">复制</button>
+                <button class="copy-btn" onclick="copyValue('hsl')" aria-label="Kopyala">
+                  Kopyala
+                </button>
               </div>
               <div class="color-input">
                 <label for="input-hsv-hsb">HSV/HSB</label>
@@ -543,10 +560,12 @@
                   type="text"
                   id="hsvValue"
                   readonly=""
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
-                <button class="copy-btn" onclick="copyValue('hsv')" aria-label="复制">复制</button>
+                <button class="copy-btn" onclick="copyValue('hsv')" aria-label="Kopyala">
+                  Kopyala
+                </button>
               </div>
             </div>
           </div>
@@ -554,8 +573,8 @@
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

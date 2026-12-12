@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>保密协议生成器 - WebUtils</title>
+    <title>Gizlilik Sözleşmesi Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成保密协议/NDA文档" />
-    <meta name="keywords" content="保密协议 NDA 保密条款 商业秘密" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Gizlilik sözleşmesi oluştur/NDADokümantasyon" />
+    <meta name="keywords" content="gizlilik sözleşmesi NDA Gizlilik Maddesi Ticari Sırlar" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/legal/nda-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/legal/nda-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="保密协议生成器 - WebUtils" />
-    <meta property="og:description" content="生成保密协议/NDA文档" />
+    <meta property="og:title" content="Gizlilik Sözleşmesi Oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="Gizlilik sözleşmesi oluştur/NDADokümantasyon" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/legal/nda-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/legal/nda-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="保密协议生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成保密协议/NDA文档" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Gizlilik Sözleşmesi Oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Gizlilik sözleşmesi oluştur/NDADokümantasyon" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "法律合规",
-            "item": "https://tools.realtime-ai.chat/tools/legal/"
+            "name": "Hukuk ve uyum",
+            "item": "https://tools.veridostu.com/tools/legal/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "保密协议生成器",
-            "item": "https://tools.realtime-ai.chat/tools/legal/nda-generator"
+            "name": "Gizlilik Sözleşmesi Oluşturucu",
+            "item": "https://tools.veridostu.com/tools/legal/nda-generator"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "保密协议生成器 - WebUtils",
+        "name": "Gizlilik Sözleşmesi Oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -538,143 +538,155 @@
         text-decoration: underline;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
-        <h1>保密协议生成器</h1>
-        <p class="desc">快速生成 NDA (Non-Disclosure Agreement) 保密协议文档</p>
+        <h1>Gizlilik Sözleşmesi Oluşturucu</h1>
+        <p class="desc">
+          Hızla oluştur NDA (Non-Disclosure Agreement) Gizlilik Sözleşmesi Dokümanı
+        </p>
 
         <div class="card">
-          <div class="section-title">协议类型</div>
+          <div class="section-title">protokol türü</div>
           <div class="form-row">
             <div class="form-group">
-              <label for="ndaType">协议类型</label>
+              <label for="ndaType">protokol türü</label>
               <select id="ndaType">
-                <option value="mutual">双向保密协议</option>
-                <option value="unilateral">单向保密协议</option>
+                <option value="mutual">iki yönlü gizlilik anlaşması</option>
+                <option value="unilateral">tek yönlü gizlilik anlaşması</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="language">输出语言</label>
+              <label for="language">Çıkış dili</label>
               <select id="language">
-                <option value="zh">中文</option>
+                <option value="zh">Çince</option>
                 <option value="en">English</option>
               </select>
             </div>
           </div>
 
-          <div class="section-title">披露方信息</div>
+          <div class="section-title">Taraf Bilgilerinin Açıklanması</div>
           <div class="form-row">
             <div class="form-group">
-              <label for="discloserName">披露方名称 *</label>
-              <input type="text" id="discloserName" placeholder="公司或个人名称" />
+              <label for="discloserName">İfşa eden tarafın adı *</label>
+              <input type="text" id="discloserName" placeholder="Şirket veya şahıs adı" />
             </div>
             <div class="form-group">
-              <label for="discloserAddress">披露方地址</label>
-              <input type="text" id="discloserAddress" placeholder="注册地址" />
+              <label for="discloserAddress">Parti Adresinin Açıklanması</label>
+              <input type="text" id="discloserAddress" placeholder="Kayıtlı adres" />
             </div>
           </div>
           <div class="form-group">
-            <label for="discloserRep">披露方代表人</label>
-            <input type="text" id="discloserRep" placeholder="法定代表人或授权代表" />
+            <label for="discloserRep">İfşa eden tarafın temsilcisi</label>
+            <input
+              type="text"
+              id="discloserRep"
+              placeholder="Yasal temsilci veya yetkili temsilci"
+            />
           </div>
 
-          <div class="section-title">接收方信息</div>
+          <div class="section-title">Alıcı bilgileri</div>
           <div class="form-row">
             <div class="form-group">
-              <label for="receiverName">接收方名称 *</label>
-              <input type="text" id="receiverName" placeholder="公司或个人名称" />
+              <label for="receiverName">Alıcı adı *</label>
+              <input type="text" id="receiverName" placeholder="Şirket veya şahıs adı" />
             </div>
             <div class="form-group">
-              <label for="receiverAddress">接收方地址</label>
-              <input type="text" id="receiverAddress" placeholder="注册地址" />
+              <label for="receiverAddress">Alıcı adresi</label>
+              <input type="text" id="receiverAddress" placeholder="Kayıtlı adres" />
             </div>
           </div>
           <div class="form-group">
-            <label for="receiverRep">接收方代表人</label>
-            <input type="text" id="receiverRep" placeholder="法定代表人或授权代表" />
+            <label for="receiverRep">Alıcı tarafın temsilcisi</label>
+            <input
+              type="text"
+              id="receiverRep"
+              placeholder="Yasal temsilci veya yetkili temsilci"
+            />
           </div>
 
-          <div class="section-title">协议条款</div>
+          <div class="section-title">Sözleşme Şartları</div>
           <div class="form-row">
             <div class="form-group">
-              <label for="effectiveDate">生效日期</label>
+              <label for="effectiveDate">Geçerlilik tarihi</label>
               <input type="date" id="effectiveDate" />
             </div>
             <div class="form-group">
-              <label for="duration">保密期限（年）</label>
+              <label for="duration">Gizlilik süresi (yıl))</label>
               <select id="duration">
-                <option value="1">1 年</option>
-                <option value="2">2 年</option>
-                <option value="3" selected="">3 年</option>
-                <option value="5">5 年</option>
-                <option value="10">10 年</option>
-                <option value="permanent">永久</option>
+                <option value="1">1 yıl</option>
+                <option value="2">2 yıl</option>
+                <option value="3" selected="">3 yıl</option>
+                <option value="5">5 yıl</option>
+                <option value="10">10 yıl</option>
+                <option value="permanent">kalıcı</option>
               </select>
             </div>
           </div>
 
           <div class="form-group">
-            <label for="purpose">披露目的 *</label>
+            <label for="purpose">Açıklama amacı *</label>
             <textarea
               id="purpose"
               rows="2"
-              placeholder="例如：双方就潜在的商业合作进行讨论和评估"
+              placeholder="Örneğin: her iki taraf da potansiyel ticari işbirliğini tartışır ve değerlendirir"
             ></textarea>
           </div>
 
           <div class="form-group">
-            <label for="confidentialInfo">保密信息范围</label>
+            <label for="confidentialInfo">Gizli bilgilerin kapsamı</label>
             <textarea
               id="confidentialInfo"
               rows="3"
-              placeholder="例如：商业计划、技术资料、客户数据、财务信息等"
+              placeholder="Örneğin: iş planı, teknik bilgiler, müşteri verileri, finansal bilgiler vb."
             ></textarea>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="jurisdiction">管辖法律</label>
+              <label for="jurisdiction">Geçerli hukuk</label>
               <select id="jurisdiction">
-                <option value="cn">中华人民共和国法律</option>
-                <option value="hk">中国香港法律</option>
-                <option value="us">美国法律</option>
-                <option value="uk">英国法律</option>
+                <option value="cn">Çin Halk Cumhuriyeti Kanunları</option>
+                <option value="hk">Hong Kong Kanunları</option>
+                <option value="us">ABD hukuku</option>
+                <option value="uk">Birleşik Krallık hukuku</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="penalty">违约金（选填）</label>
-              <input type="text" id="penalty" placeholder="例如：人民币100万元" />
+              <label for="penalty">Manevi zararlar (isteğe bağlı))</label>
+              <input type="text" id="penalty" placeholder="Örneğin: RMB100On bin yuan" />
             </div>
           </div>
 
           <div class="btn-row">
-            <button class="primary" onclick="generateNDA()">生成保密协议</button>
-            <button onclick="copyOutput()">复制</button>
-            <button onclick="downloadNDA()">下载</button>
-            <button onclick="clearForm()">清空</button>
+            <button class="primary" onclick="generateNDA()">Gizlilik sözleşmesi oluştur</button>
+            <button onclick="copyOutput()">Kopyala</button>
+            <button onclick="downloadNDA()">İndir</button>
+            <button onclick="clearForm()">Temizle</button>
           </div>
 
           <div id="status" class="status"></div>
 
           <div class="output-section">
-            <label for="output">生成的保密协议</label>
+            <label for="output">oluşturulan gizlilik sözleşmesi</label>
             <textarea
               id="output"
               class="output-area"
               readonly=""
-              placeholder="点击【生成保密协议】按钮生成内容..."
+              placeholder="İçerik oluşturmak için [Gizlilik Sözleşmesi Oluştur] düğmesine tıklayın..."
             ></textarea>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

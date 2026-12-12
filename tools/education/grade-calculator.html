@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>成绩计算器 - WebUtils</title>
+    <title>Not Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="加权平均成绩计算" />
-    <meta name="keywords" content="成绩 分数 加权 平均分" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Ağırlıklı ortalama not hesaplaması" />
+    <meta name="keywords" content="Not Puanı Ağırlıklı Ortalama Puan" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/education/grade-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/education/grade-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="成绩计算器 - WebUtils" />
-    <meta property="og:description" content="加权平均成绩计算" />
+    <meta property="og:title" content="Not Hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Ağırlıklı ortalama not hesaplaması" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/education/grade-calculator"
+      content="https://tools.veridostu.com/tools/education/grade-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="成绩计算器 - WebUtils" />
-    <meta name="twitter:description" content="加权平均成绩计算" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Not Hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Ağırlıklı ortalama not hesaplaması" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "成绩计算器",
-            "item": "https://tools.realtime-ai.chat/tools/education/grade-calculator"
+            "name": "Not Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/education/grade-calculator"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "成绩计算器 - WebUtils",
+        "name": "Not Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -602,25 +602,29 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📊 成绩计算器</h1>
-        <p class="subtitle">计算加权平均分，支持多种评分组件</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Not Hesaplayıcı</h1>
+        <p class="subtitle">
+          Ağırlıklı ortalama puanı hesaplayın ve birden fazla puanlama bileşenini destekleyin
+        </p>
 
         <div class="result-hero">
-          <div class="label">当前成绩</div>
+          <div class="label">şimdiki not</div>
           <div class="big" id="finalGrade">0.00</div>
           <div class="stats">
             <div class="stat">
               <div class="value" id="letterGrade">-</div>
-              <div class="label">等级</div>
+              <div class="label">seviye</div>
             </div>
             <div class="stat">
               <div class="value" id="totalWeight">0%</div>
-              <div class="label">已计算权重</div>
+              <div class="label">Hesaplanan ağırlık</div>
             </div>
           </div>
           <div class="progress-container">
@@ -633,26 +637,26 @@
 
         <div class="card">
           <div class="card-title">
-            <span>成绩组件</span>
+            <span>Sınıf bileşeni</span>
             <div class="btn-group">
-              <button class="btn btn-outline" onclick="clearAll()">清空</button>
-              <button class="btn btn-primary" onclick="addComponent()">+ 添加组件</button>
+              <button class="btn btn-outline" onclick="clearAll()">Temizle</button>
+              <button class="btn btn-primary" onclick="addComponent()">+ Bileşen ekle</button>
             </div>
           </div>
 
           <div class="preset-btns">
-            <button class="preset-btn" onclick="loadPreset('exam')">期末考试制</button>
-            <button class="preset-btn" onclick="loadPreset('homework')">作业+考试制</button>
-            <button class="preset-btn" onclick="loadPreset('project')">项目制</button>
+            <button class="preset-btn" onclick="loadPreset('exam')">Final sınav sistemi</button>
+            <button class="preset-btn" onclick="loadPreset('homework')">Ödev+sınav sistemi</button>
+            <button class="preset-btn" onclick="loadPreset('project')">proje sistemi</button>
           </div>
 
           <div id="componentList"></div>
           <div class="weight-warning" id="weightWarning" style="display: none"></div>
 
           <div class="target-section">
-            <div class="card-title">目标计算</div>
+            <div class="card-title">hedef hesaplama</div>
             <div class="target-row">
-              <label>目标分数：</label>
+              <label>hedef puan:</label>
               <input
                 type="number"
                 id="targetGrade"
@@ -661,7 +665,7 @@
                 max="100"
                 oninput="calculateTarget()"
               />
-              <label>剩余权重：</label>
+              <label>kalan ağırlık:</label>
               <span id="remainingWeight">0%</span>
             </div>
             <div class="target-result" id="targetResult"></div>

@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>习惯追踪 - WebUtils</title>
+    <title>Alışkanlık takibi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="记录和追踪每日习惯养成" />
-    <meta name="keywords" content="习惯 追踪 habit tracker routine" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Günlük alışkanlıkları kaydedin ve takip edin" />
+    <meta name="keywords" content="Alışkanlık Takibi habit tracker routine" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/productivity/habit-tracker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/productivity/habit-tracker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="习惯追踪 - WebUtils" />
-    <meta property="og:description" content="记录和追踪每日习惯养成" />
+    <meta property="og:title" content="Alışkanlık takibi - Veridostu Araçlar" />
+    <meta property="og:description" content="Günlük alışkanlıkları kaydedin ve takip edin" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/productivity/habit-tracker"
+      content="https://tools.veridostu.com/tools/productivity/habit-tracker"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="习惯追踪 - WebUtils" />
-    <meta name="twitter:description" content="记录和追踪每日习惯养成" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Alışkanlık takibi - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Günlük alışkanlıkları kaydedin ve takip edin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "效率工具",
-            "item": "https://tools.realtime-ai.chat/tools/productivity/"
+            "name": "Verimlilik",
+            "item": "https://tools.veridostu.com/tools/productivity/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "习惯追踪",
-            "item": "https://tools.realtime-ai.chat/tools/productivity/habit-tracker"
+            "name": "Alışkanlık takibi",
+            "item": "https://tools.veridostu.com/tools/productivity/habit-tracker"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "习惯追踪 - WebUtils",
+        "name": "Alışkanlık takibi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -632,31 +632,37 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">习惯打卡器</span>
+          <span class="breadcrumb-current">Saate alışın</span>
         </nav>
 
-        <h1>✨ 习惯打卡器</h1>
-        <p class="subtitle">每日打卡，养成好习惯</p>
+        <h1>Alışkanlık takibi</h1>
+        <p class="subtitle">Her gün check-in yapın ve iyi alışkanlıklar geliştirin</p>
 
         <div class="date-header">
-          <div class="date-display" id="dateDisplay">2024年1月1日 周一</div>
-          <div class="streak-display" id="streakDisplay">🔥 连续打卡 0 天</div>
+          <div class="date-display" id="dateDisplay">2024yıl1ay1gün pazartesi</div>
+          <div class="streak-display" id="streakDisplay">🔥 Sürekli giriş yapın 0 gün</div>
         </div>
 
         <div class="add-habit" id="addHabitForm">
-          <input type="text" id="habitInput" placeholder="输入习惯名称，如：早起、运动、阅读..." />
+          <input
+            type="text"
+            id="habitInput"
+            placeholder="Alışkanlığın adını girin, örneğin: erken kalkmak, egzersiz yapmak, okumak..."
+          />
           <div class="add-habit-btns">
-            <button class="btn btn-secondary" onclick="hideAddForm()">取消</button>
-            <button class="btn btn-primary" onclick="addHabit()">添加</button>
+            <button class="btn btn-secondary" onclick="hideAddForm()">İptal</button>
+            <button class="btn btn-primary" onclick="addHabit()">Ekle</button>
           </div>
         </div>
 
@@ -666,11 +672,11 @@
 
         <button class="add-btn" onclick="showAddForm()">
           <span>+</span>
-          添加新习惯
+          Yeni alışkanlıklar ekleyin
         </button>
 
         <div class="stats-card">
-          <div class="stats-title">📅 本月打卡记录</div>
+          <div class="stats-title">📅 Bu ay giriş kaydı</div>
           <div class="calendar" id="calendar">
             <!-- Calendar will be rendered here -->
           </div>

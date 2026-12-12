@@ -1,46 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Overtime Calculator - WebUtils</title>
+    <title>Fazla Mesai Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Overtime Calculator，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Overtime Calculator, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta name="keywords" content="overtime calculator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/overtime-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/overtime-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Overtime Calculator - WebUtils" />
+    <meta property="og:title" content="Overtime Calculator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Overtime Calculator，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Overtime Calculator, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/office/overtime-calculator"
+      content="https://tools.veridostu.com/tools/office/overtime-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Overtime Calculator - WebUtils" />
+    <meta name="twitter:title" content="Overtime Calculator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Overtime Calculator，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Overtime Calculator, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Overtime Calculator",
-            "item": "https://tools.realtime-ai.chat/tools/office/overtime-calculator"
+            "item": "https://tools.veridostu.com/tools/office/overtime-calculator"
           }
         ]
       }
@@ -81,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Overtime Calculator - WebUtils",
+        "name": "Overtime Calculator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -621,6 +621,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -629,20 +631,23 @@
           <div class="tool-header">
             <div class="tool-icon">💰</div>
             <div class="tool-info">
-              <h1>加班费计算器</h1>
-              <p class="desc">计算正常工资与加班工资，支持周末/节假日费率</p>
+              <h1>Fazla Mesai Hesaplayıcı</h1>
+              <p class="desc">
+                Düzenli ücretleri ve fazla mesai ücretlerini hesaplayın, hafta sonları
+                destekleyin/Tatil oranları
+              </p>
             </div>
           </div>
 
           <!-- 基础信息 -->
-          <div class="section-title">💵 基础信息</div>
+          <div class="section-title">💵 Temel bilgiler</div>
           <div class="form-group">
-            <label class="form-label">时薪 (元/小时)</label>
+            <label class="form-label">Saatlik ücret (yuan/saat)</label>
             <input
               type="number"
               id="hourlyRate"
               class="form-input"
-              placeholder="例如: 50"
+              placeholder="örneğin: 50"
               min="0"
               step="0.01"
               value="50"
@@ -651,24 +656,24 @@
 
           <div class="form-row">
             <div class="form-group">
-              <label class="form-label">正常工时 (小时)</label>
+              <label class="form-label">normal çalışma saatleri (saat)</label>
               <input
                 type="number"
                 id="regularHours"
                 class="form-input"
-                placeholder="例如: 8"
+                placeholder="örneğin: 8"
                 min="0"
                 step="0.5"
                 value="8"
               />
             </div>
             <div class="form-group">
-              <label class="form-label">加班工时 (小时)</label>
+              <label class="form-label">fazla mesai saatleri (saat)</label>
               <input
                 type="number"
                 id="overtimeHours"
                 class="form-input"
-                placeholder="例如: 2"
+                placeholder="örneğin: 2"
                 min="0"
                 step="0.5"
                 value="2"
@@ -677,7 +682,7 @@
           </div>
 
           <div class="form-group">
-            <label class="form-label">加班倍率</label>
+            <label class="form-label">Fazla mesai oranı</label>
             <div class="multiplier-group">
               <button
                 class="multiplier-btn active"
@@ -699,26 +704,26 @@
           <div class="optional-section">
             <div class="checkbox-row">
               <input type="checkbox" id="enableWeekend" onchange="toggleWeekend()" />
-              <label for="enableWeekend">🗓️ 计算周末加班</label>
+              <label for="enableWeekend">🗓️ Hafta sonu fazla mesaisini hesapla</label>
             </div>
             <div id="weekendSection" class="hidden-section">
               <div class="form-row">
                 <div class="form-group">
-                  <label class="form-label">周末工时 (小时)</label>
+                  <label class="form-label">hafta sonu saatleri (saat)</label>
                   <input
                     type="number"
                     id="weekendHours"
                     class="form-input"
-                    placeholder="例如: 8"
+                    placeholder="örneğin: 8"
                     min="0"
                     step="0.5"
                     value="0"
                   />
                 </div>
                 <div class="form-group">
-                  <label class="form-label">周末倍率</label>
+                  <label class="form-label">hafta sonu büyütme</label>
                   <select id="weekendMultiplier" class="form-select">
-                    <option value="2" selected="">2x (标准)</option>
+                    <option value="2" selected="">2x (Standart)</option>
                     <option value="2.5">2.5x</option>
                     <option value="3">3x</option>
                   </select>
@@ -731,26 +736,26 @@
           <div class="optional-section">
             <div class="checkbox-row">
               <input type="checkbox" id="enableHoliday" onchange="toggleHoliday()" />
-              <label for="enableHoliday">🎉 计算节假日加班</label>
+              <label for="enableHoliday">🎉 Tatil günlerinde fazla mesaiyi hesaplayın</label>
             </div>
             <div id="holidaySection" class="hidden-section">
               <div class="form-row">
                 <div class="form-group">
-                  <label class="form-label">节假日工时 (小时)</label>
+                  <label class="form-label">Tatil çalışma saatleri (saat)</label>
                   <input
                     type="number"
                     id="holidayHours"
                     class="form-input"
-                    placeholder="例如: 8"
+                    placeholder="örneğin: 8"
                     min="0"
                     step="0.5"
                     value="0"
                   />
                 </div>
                 <div class="form-group">
-                  <label class="form-label">节假日倍率</label>
+                  <label class="form-label">Tatil çarpanı</label>
                   <select id="holidayMultiplier" class="form-select">
-                    <option value="3" selected="">3x (标准)</option>
+                    <option value="3" selected="">3x (Standart)</option>
                     <option value="2.5">2.5x</option>
                     <option value="2">2x</option>
                   </select>
@@ -762,46 +767,46 @@
 
         <!-- 计算结果 -->
         <div class="tool-card">
-          <div class="section-title">📊 计算结果</div>
+          <div class="section-title">📊 Hesaplama sonucu</div>
           <div class="results">
             <div class="result-row">
-              <span class="result-label">正常工资</span>
+              <span class="result-label">normal maaş</span>
               <span id="regularPay" class="result-value">¥400.00</span>
             </div>
             <div class="result-row">
-              <span class="result-label">工作日加班费</span>
+              <span class="result-label">Çalışma günü fazla mesai ücreti</span>
               <span id="overtimePay" class="result-value">¥150.00</span>
             </div>
             <div class="result-row" id="weekendPayRow" style="display: none">
-              <span class="result-label">周末加班费</span>
+              <span class="result-label">Hafta sonu fazla mesai ücreti</span>
               <span id="weekendPay" class="result-value weekend">¥0.00</span>
             </div>
             <div class="result-row" id="holidayPayRow" style="display: none">
-              <span class="result-label">节假日加班费</span>
+              <span class="result-label">Tatil günlerinde fazla mesai ücreti</span>
               <span id="holidayPay" class="result-value holiday">¥0.00</span>
             </div>
             <div class="result-row total">
-              <span class="result-label">总计</span>
+              <span class="result-label">toplam</span>
               <span id="totalPay" class="result-value">¥550.00</span>
             </div>
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="copyResults()">📋 复制结果</button>
-            <button class="btn btn-danger" onclick="clearInputs()">🗑️ 清空</button>
+            <button class="btn btn-primary" onclick="copyResults()">📋 Sonuçları kopyala</button>
+            <button class="btn btn-danger" onclick="clearInputs()">🗑️ Temizle</button>
           </div>
         </div>
 
         <footer class="footer">
           <p>
             <a
-              href="https://github.com/chicogong/html-tools/blob/main/tools/office/overtime-calculator.html"
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools/blob/main/tools/office/overtime-calculator.html"
               target="_blank"
             >
               View source
             </a>
-            · 纯前端 · 无服务器 ·
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            · Saf ön uç · sunucusuz ·
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>

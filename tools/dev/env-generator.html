@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Env Generator - WebUtils</title>
+    <title>Zarf Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Env Generator，在线使用，开发工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Env Generator, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="env generator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/env-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/env-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Env Generator - WebUtils" />
+    <meta property="og:title" content="Env Generator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Env Generator，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Env Generator, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/env-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/env-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Env Generator - WebUtils" />
+    <meta name="twitter:title" content="Env Generator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Env Generator，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Env Generator, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Env Generator",
-            "item": "https://tools.realtime-ai.chat/tools/dev/env-generator"
+            "item": "https://tools.veridostu.com/tools/dev/env-generator"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Env Generator - WebUtils",
+        "name": "Env Generator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -550,17 +553,19 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()">☀️</button>
-        <h1>.env 文件生成器</h1>
-        <p class="desc">快速生成环境变量配置文件</p>
+        <h1>Zarf Oluşturucu</h1>
+        <p class="desc">Ortam değişkeni yapılandırma dosyalarını hızla oluşturun</p>
 
         <div class="card">
-          <h4>快速模板</h4>
+          <h4>hızlı şablon</h4>
           <div class="templates">
             <button class="template-btn" onclick="loadTemplate('node')">Node.js</button>
             <button class="template-btn" onclick="loadTemplate('react')">React</button>
@@ -570,52 +575,62 @@
             <button class="template-btn" onclick="loadTemplate('docker')">Docker</button>
           </div>
 
-          <div class="section-title">环境变量</div>
+          <div class="section-title">ortam değişkenleri</div>
           <div class="env-list" id="envList">
             <div class="env-item">
-              <input type="text" class="key" placeholder="变量名" value="NODE_ENV" />
-              <input type="text" class="value" placeholder="值" value="development" />
-              <input type="text" class="comment" placeholder="注释（可选）" value="运行环境" />
+              <input type="text" class="key" placeholder="değişken adı" value="NODE_ENV" />
+              <input type="text" class="value" placeholder="değer" value="development" />
+              <input
+                type="text"
+                class="comment"
+                placeholder="Yorum (isteğe bağlı)"
+                value="运行环境"
+              />
               <button onclick="removeEnv(this)">×</button>
             </div>
             <div class="env-item">
-              <input type="text" class="key" placeholder="变量名" value="PORT" />
-              <input type="text" class="value" placeholder="值" value="3000" />
-              <input type="text" class="comment" placeholder="注释（可选）" value="服务端口" />
+              <input type="text" class="key" placeholder="değişken adı" value="PORT" />
+              <input type="text" class="value" placeholder="değer" value="3000" />
+              <input
+                type="text"
+                class="comment"
+                placeholder="Yorum (isteğe bağlı)"
+                value="服务端口"
+              />
               <button onclick="removeEnv(this)">×</button>
             </div>
           </div>
-          <button class="add-btn" onclick="addEnv()">+ 添加变量</button>
+          <button class="add-btn" onclick="addEnv()">+ Değişken ekle</button>
 
           <div class="checkbox-group">
             <label>
               <input type="checkbox" id="addComments" checked="" onchange="generate()" />
-              添加注释
+              Yorum ekle
             </label>
             <label>
               <input type="checkbox" id="quoteValues" onchange="generate()" />
-              值加引号
+              tırnak içindeki değer
             </label>
             <label>
               <input type="checkbox" id="sortKeys" onchange="generate()" />
-              按字母排序
+              Alfabetik olarak sırala
             </label>
           </div>
 
           <div class="output">
-            <h4>生成的 .env 文件</h4>
+            <h4>oluşturulan .env Dosya</h4>
             <div class="output-code" id="output"></div>
             <div class="btn-row">
-              <button class="btn primary" onclick="copyCode()">复制</button>
-              <button class="btn" onclick="downloadFile('.env')">下载 .env</button>
-              <button class="btn" onclick="downloadFile('.env.example')">下载 .env.example</button>
+              <button class="btn primary" onclick="copyCode()">Kopyala</button>
+              <button class="btn" onclick="downloadFile('.env')">İndir .env</button>
+              <button class="btn" onclick="downloadFile('.env.example')">İndir .env.example</button>
             </div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

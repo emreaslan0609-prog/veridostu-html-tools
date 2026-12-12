@@ -1,43 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Robots Generator - WebUtils</title>
+    <title>Robot Jeneratörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Robots Generator，在线使用，生成器，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Robots Generator, Çevrimiçi kullanın, oluşturucuyu kullanın, yüklemeden tarayıcıda yerel olarak çalıştırın"
+    />
     <meta name="keywords" content="robots generator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/robots-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/robots-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Robots Generator - WebUtils" />
+    <meta property="og:title" content="Robots Generator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Robots Generator，在线使用，生成器，浏览器本地运行无需上传"
+      content="Robots Generator, Çevrimiçi kullanın, oluşturucuyu kullanın, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/robots-generator"
+      content="https://tools.veridostu.com/tools/generator/robots-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Robots Generator - WebUtils" />
+    <meta name="twitter:title" content="Robots Generator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Robots Generator，在线使用，生成器，浏览器本地运行无需上传"
+      content="Robots Generator, Çevrimiçi kullanın, oluşturucuyu kullanın, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Robots Generator",
-            "item": "https://tools.realtime-ai.chat/tools/generator/robots-generator"
+            "item": "https://tools.veridostu.com/tools/generator/robots-generator"
           }
         ]
       }
@@ -78,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Robots Generator - WebUtils",
+        "name": "Robots Generator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -489,24 +492,26 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🤖 Robots.txt生成器</h1>
+        <h1>Robot Jeneratörü</h1>
         <div class="card">
-          <div class="card-title">基本设置</div>
+          <div class="card-title">Temel ayarlar</div>
           <div class="input-group">
             <label>Sitemap URL</label>
             <input type="url" id="sitemap" placeholder="https://example.com/sitemap.xml" />
           </div>
           <div class="input-group">
-            <label>爬虫延迟 (秒，可选)</label>
+            <label>tarayıcı gecikmesi (saniye, isteğe bağlı)</label>
             <input type="number" id="crawlDelay" placeholder="10" min="0" />
           </div>
         </div>
         <div class="card">
-          <div class="card-title">快速预设</div>
+          <div class="card-title">Hızlı ön ayar</div>
           <div class="checkbox-group">
             <label class="checkbox-item">
               <input
@@ -516,7 +521,7 @@
                 checked=""
                 onchange="applyPreset('allow')"
               />
-              允许所有
+              hepsine izin ver
             </label>
             <label class="checkbox-item">
               <input
@@ -525,24 +530,24 @@
                 value="disallow"
                 onchange="applyPreset('disallow')"
               />
-              禁止所有
+              hepsini yasakla
             </label>
             <label class="checkbox-item">
               <input type="radio" name="preset" value="custom" onchange="applyPreset('custom')" />
-              自定义规则
+              Özel kurallar
             </label>
           </div>
         </div>
         <div class="card" id="rulesCard">
-          <div class="card-title">自定义规则</div>
+          <div class="card-title">Özel kurallar</div>
           <div class="input-group">
             <label>User-Agent</label>
             <select id="userAgent">
-              <option value="*">所有爬虫 (*)</option>
+              <option value="*">Tüm tarayıcılar (*)</option>
               <option value="Googlebot">Googlebot</option>
               <option value="Bingbot">Bingbot</option>
-              <option value="Baiduspider">百度蜘蛛</option>
-              <option value="Sogou">搜狗蜘蛛</option>
+              <option value="Baiduspider">Baidu Örümcek</option>
+              <option value="Sogou">Sogou Örümcek</option>
             </select>
           </div>
           <div class="rule-list" id="ruleList">
@@ -551,16 +556,16 @@
                 <option value="Allow">Allow</option>
                 <option value="Disallow">Disallow</option>
               </select>
-              <input type="text" placeholder="路径，如 /admin/" />
-              <button onclick="removeRule(this)">删除</button>
+              <input type="text" placeholder="yol gibi /admin/" />
+              <button onclick="removeRule(this)">Sil</button>
             </div>
           </div>
-          <button class="add-btn" onclick="addRule()">+ 添加规则</button>
+          <button class="add-btn" onclick="addRule()">+ Kural ekle</button>
         </div>
         <div class="card">
-          <div class="card-title">生成的robots.txt</div>
+          <div class="card-title">oluşturulanrobots.txt</div>
           <div class="output" id="output"></div>
-          <button class="copy-btn" onclick="copyCode()">复制代码</button>
+          <button class="copy-btn" onclick="copyCode()">Kodu kopyala</button>
         </div>
       </div>
     </div>

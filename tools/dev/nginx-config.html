@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Nginx 配置生成器 - WebUtils</title>
+    <title>Nginx Yapılandırma oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Nginx 配置生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Nginx Konfigürasyon oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="nginx 配置生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="nginx Yapılandırma oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/nginx-config" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/nginx-config" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Nginx 配置生成器 - WebUtils" />
+    <meta property="og:title" content="Nginx Yapılandırma oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Nginx 配置生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Nginx Konfigürasyon oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/nginx-config" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/nginx-config" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Nginx 配置生成器 - WebUtils" />
+    <meta name="twitter:title" content="Nginx Yapılandırma oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Nginx 配置生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Nginx Konfigürasyon oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Nginx 配置生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/nginx-config"
+            "name": "Nginx Yapılandırma oluşturucu",
+            "item": "https://tools.veridostu.com/tools/dev/nginx-config"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Nginx 配置生成器 - WebUtils",
+        "name": "Nginx Yapılandırma oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -460,22 +460,24 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
-        <h1>⚙️ Nginx 配置生成器</h1>
-        <p>可视化创建 nginx.conf 配置文件</p>
+        <h1>Nginx Yapılandırma oluşturucu</h1>
+        <p>Görsel yaratım nginx.conf Yapılandırma dosyası</p>
 
         <div class="grid-layout">
           <section>
             <article>
               <header>
-                <h3>全局配置</h3>
+                <h3>Genel yapılandırma</h3>
               </header>
               <div class="grid">
                 <label>
-                  Worker 进程数
+                  Worker Süreç sayısı
                   <input
                     type="text"
                     id="workerProcesses"
@@ -484,7 +486,7 @@
                   />
                 </label>
                 <label>
-                  Worker 连接数
+                  Worker Bağlantı sayısı
                   <input
                     type="number"
                     id="workerConnections"
@@ -495,33 +497,35 @@
               </div>
               <label>
                 <input type="checkbox" id="sendfile" checked="" onchange="generateConfig()" />
-                启用 sendfile
+                etkinleştir sendfile
               </label>
               <label>
                 <input type="checkbox" id="tcpNopush" checked="" onchange="generateConfig()" />
-                启用 tcp_nopush
+                etkinleştir tcp_nopush
               </label>
               <label>
                 <input type="checkbox" id="gzip" checked="" onchange="generateConfig()" />
-                启用 Gzip 压缩
+                etkinleştir Gzip Sıkıştırma
               </label>
             </article>
 
             <article>
               <header>
-                <h3>快速模板</h3>
+                <h3>hızlı şablon</h3>
               </header>
               <div class="btn-group">
                 <button class="template-btn outline" onclick="addTemplate('static')">
-                  静态网站
+                  statik web sitesi
                 </button>
-                <button class="template-btn outline" onclick="addTemplate('spa')">SPA应用</button>
+                <button class="template-btn outline" onclick="addTemplate('spa')">
+                  SPABaşvuru
+                </button>
                 <button class="template-btn outline" onclick="addTemplate('proxy')">
-                  反向代理
+                  ters vekil
                 </button>
                 <button class="template-btn outline" onclick="addTemplate('php')">PHP-FPM</button>
                 <button class="template-btn outline" onclick="addTemplate('loadbalance')">
-                  负载均衡
+                  yük dengeleme
                 </button>
                 <button class="template-btn outline" onclick="addTemplate('ssl')">HTTPS</button>
               </div>
@@ -530,8 +534,8 @@
             <article>
               <header>
                 <div style="display: flex; justify-content: space-between; align-items: center">
-                  <h3>Upstream 配置</h3>
-                  <button class="outline" onclick="addUpstream()">+ 添加</button>
+                  <h3>Upstream Yapılandırma</h3>
+                  <button class="outline" onclick="addUpstream()">+ Ekle</button>
                 </div>
               </header>
               <div id="upstreamsContainer"></div>
@@ -540,8 +544,8 @@
             <article>
               <header>
                 <div style="display: flex; justify-content: space-between; align-items: center">
-                  <h3>Server 配置</h3>
-                  <button class="outline" onclick="addServer()">+ 添加 Server</button>
+                  <h3>Server Yapılandırma</h3>
+                  <button class="outline" onclick="addServer()">+ Ekle Server</button>
                 </div>
               </header>
               <div id="serversContainer"></div>
@@ -552,10 +556,10 @@
             <article>
               <header>
                 <div style="display: flex; justify-content: space-between; align-items: center">
-                  <h3>生成结果</h3>
+                  <h3>Sonuç oluştur</h3>
                   <div class="btn-group">
-                    <button class="outline" onclick="copyOutput()">📋 复制</button>
-                    <button class="outline" onclick="downloadFile()">💾 下载</button>
+                    <button class="outline" onclick="copyOutput()">📋 Kopyala</button>
+                    <button class="outline" onclick="downloadFile()">💾 İndir</button>
                   </div>
                 </div>
               </header>

@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>紧急联系方式 - WebUtils</title>
+    <title>Acil durum iletişim bilgileri | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="旅行紧急联系信息" />
-    <meta name="keywords" content="emergency contact 紧急" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Seyahat acil durum iletişim bilgileri" />
+    <meta name="keywords" content="emergency contact acil" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/emergency-contacts" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/emergency-contacts" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="紧急联系方式 - WebUtils" />
-    <meta property="og:description" content="旅行紧急联系信息" />
+    <meta property="og:title" content="Acil durum iletişim bilgileri - Veridostu Araçlar" />
+    <meta property="og:description" content="Seyahat acil durum iletişim bilgileri" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/travel/emergency-contacts"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/emergency-contacts" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="紧急联系方式 - WebUtils" />
-    <meta name="twitter:description" content="旅行紧急联系信息" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Acil durum iletişim bilgileri - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Seyahat acil durum iletişim bilgileri" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "紧急联系方式",
-            "item": "https://tools.realtime-ai.chat/tools/travel/emergency-contacts"
+            "name": "Acil durum iletişim bilgileri",
+            "item": "https://tools.veridostu.com/tools/travel/emergency-contacts"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "紧急联系方式 - WebUtils",
+        "name": "Acil durum iletişim bilgileri - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -508,42 +505,47 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">紧急电话查询</span>
+            <span class="breadcrumb-current">Acil telefon sorgulama</span>
           </nav>
           <div class="title-section">
-            <h1>🚨 紧急电话查询</h1>
-            <p>查询各国紧急求助电话和中国驻外大使馆联系方式</p>
+            <h1>Acil durum iletişim bilgileri</h1>
+            <p>
+              Çeşitli ülkelerin acil yardım hattı numaralarını ve yurtdışındaki Çin
+              büyükelçiliklerinin iletişim bilgilerini kontrol edin
+            </p>
           </div>
         </header>
 
         <main class="main-content">
-          <div class="section-title">热门目的地</div>
+          <div class="section-title">Popüler destinasyonlar</div>
 
           <div class="presets" id="presets">
-            <button class="preset-btn" data-country="US">🇺🇸 美国</button>
-            <button class="preset-btn" data-country="GB">🇬🇧 英国</button>
-            <button class="preset-btn" data-country="JP">🇯🇵 日本</button>
-            <button class="preset-btn" data-country="KR">🇰🇷 韩国</button>
-            <button class="preset-btn" data-country="TH">🇹🇭 泰国</button>
-            <button class="preset-btn" data-country="AU">🇦🇺 澳大利亚</button>
-            <button class="preset-btn" data-country="DE">🇩🇪 德国</button>
-            <button class="preset-btn" data-country="FR">🇫🇷 法国</button>
-            <button class="preset-btn" data-country="SG">🇸🇬 新加坡</button>
-            <button class="preset-btn" data-country="MY">🇲🇾 马来西亚</button>
+            <button class="preset-btn" data-country="US">🇺🇸 Amerika Birleşik Devletleri</button>
+            <button class="preset-btn" data-country="GB">🇬🇧 Birleşik Krallık</button>
+            <button class="preset-btn" data-country="JP">🇯🇵 Japonya</button>
+            <button class="preset-btn" data-country="KR">🇰🇷 Güney Kore</button>
+            <button class="preset-btn" data-country="TH">🇹🇭 Tayland</button>
+            <button class="preset-btn" data-country="AU">🇦🇺 Avustralya</button>
+            <button class="preset-btn" data-country="DE">🇩🇪 Almanya</button>
+            <button class="preset-btn" data-country="FR">🇫🇷 Fransa</button>
+            <button class="preset-btn" data-country="SG">🇸🇬 Singapur</button>
+            <button class="preset-btn" data-country="MY">🇲🇾 malezya</button>
           </div>
 
           <div class="input-group">
-            <label class="input-label">或从列表选择国家/地区</label>
+            <label class="input-label">Veya listeden bir ülke seçin/alan</label>
             <select id="countrySelect">
-              <option value="">-- 请选择国家/地区 --</option>
+              <option value="">-- Lütfen bir ülke seçin/alan --</option>
             </select>
           </div>
 
@@ -558,13 +560,13 @@
             <div class="embassy-section" id="embassySection" style="display: none">
               <div class="embassy-header">
                 <span>🇨🇳</span>
-                <span class="embassy-title">中国驻外大使馆/领事馆</span>
+                <span class="embassy-title">Yurtdışındaki Çin Büyükelçiliği/Konsolosluk</span>
               </div>
               <div class="embassy-info" id="embassyInfo"></div>
             </div>
 
             <div class="notes" id="notes" style="display: none">
-              <div class="notes-title">⚠️ 注意事项</div>
+              <div class="notes-title">⚠️ Dikkat edilmesi gerekenler</div>
               <div id="notesContent"></div>
             </div>
           </div>
@@ -572,14 +574,14 @@
 
         <footer class="footer">
           <a
-            href="https://github.com/chicogong/html-tools/blob/main/tools/travel/emergency-contacts.html"
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools/blob/main/tools/travel/emergency-contacts.html"
             target="_blank"
             rel="noreferrer"
           >
             View Source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON 压缩和美化器 - WebUtils</title>
+    <title>JSON sıkıştırıcı ve düzenleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="JSON 压缩和美化器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JSON Kompresör ve güzelleştirici, çevrimiçi kullanım, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="json minifier json 压缩和美化器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="json minifier json Kompresör ve güzelleştirici" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-minifier" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-minifier" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON 压缩和美化器 - WebUtils" />
+    <meta property="og:title" content="JSON Kompresör ve güzelleştirici - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="JSON 压缩和美化器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JSON Kompresör ve güzelleştirici, çevrimiçi kullanım, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-minifier" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-minifier" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON 压缩和美化器 - WebUtils" />
+    <meta name="twitter:title" content="JSON Kompresör ve güzelleştirici - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="JSON 压缩和美化器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JSON Kompresör ve güzelleştirici, çevrimiçi kullanım, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON 压缩和美化器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-minifier"
+            "name": "JSON Kompresör ve güzelleştirici",
+            "item": "https://tools.veridostu.com/tools/dev/json-minifier"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON 压缩和美化器 - WebUtils",
+        "name": "JSON Kompresör ve güzelleştirici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -557,35 +557,37 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>JSON 压缩和美化器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <h1>JSON sıkıştırıcı ve düzenleyici</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
         </header>
 
         <div class="options-panel">
           <label>
-            缩进:
+            girinti:
             <select id="indent-size">
-              <option value="2" selected="">2 空格</option>
-              <option value="4">4 空格</option>
+              <option value="2" selected="">2 uzay</option>
+              <option value="4">4 uzay</option>
               <option value="tab">Tab</option>
             </select>
           </label>
           <label>
             <input type="checkbox" id="opt-sort-keys" />
-            按键排序
+            Anahtara göre sırala
           </label>
           <label>
             <input type="checkbox" id="opt-escape-unicode" />
-            转义 Unicode
+            kaçış Unicode
           </label>
           <label>
             <input type="checkbox" id="opt-trailing-comma" />
-            允许尾随逗号
+            Sondaki virgüllere izin veriliyor
           </label>
         </div>
 
@@ -595,34 +597,34 @@
         <div class="compression-info">
           <div class="info-item">
             <div class="value" id="original-size">0</div>
-            <div class="label">原始大小</div>
+            <div class="label">orijinal boyut</div>
           </div>
           <div class="info-item">
             <div class="value" id="minified-size">0</div>
-            <div class="label">压缩后</div>
+            <div class="label">Sıkıştırmadan sonra</div>
           </div>
           <div class="info-item">
             <div class="value savings-positive" id="savings">0%</div>
-            <div class="label">节省</div>
+            <div class="label">kaydet</div>
           </div>
           <div class="info-item">
             <div class="value" id="key-count">0</div>
-            <div class="label">键数量</div>
+            <div class="label">anahtar sayısı</div>
           </div>
           <div class="info-item">
             <div class="value" id="depth">0</div>
-            <div class="label">嵌套深度</div>
+            <div class="label">Yuvalama derinliği</div>
           </div>
           <div class="info-item">
             <div class="value" id="array-count">0</div>
-            <div class="label">数组数量</div>
+            <div class="label">Dizi sayısı</div>
           </div>
         </div>
 
         <div class="editor-container">
           <div class="editor-panel">
-            <label for="json-input">JSON 输入</label>
-            <textarea id="json-input" placeholder="在此输入或粘贴 JSON 数据...">
+            <label for="json-input">JSON Girdi</label>
+            <textarea id="json-input" placeholder="Buraya yazın veya yapıştırın JSON veri...">
 {
     "name": "JSON 工具",
     "version": "1.0.0",
@@ -655,70 +657,73 @@
     "license": "MIT",
     "repository": null
 }</textarea>
-            <div class="stats" id="input-stats">行数: 0 | 字符: 0</div>
+            <div class="stats" id="input-stats">Satır sayısı: 0 | karakter: 0</div>
           </div>
 
           <div class="editor-panel">
-            <label>输出结果</label>
+            <label>Çıktı sonuçları</label>
             <div class="tabs">
-              <button id="tab-text" onclick="switchTab('text')">文本</button>
-              <button id="tab-tree" class="secondary" onclick="switchTab('tree')">树形视图</button>
+              <button id="tab-text" onclick="switchTab('text')">metin</button>
+              <button id="tab-tree" class="secondary" onclick="switchTab('tree')">
+                ağaç görünümü
+              </button>
             </div>
             <div id="text-content" class="tab-content active">
               <textarea
                 id="json-output"
                 readonly=""
-                placeholder="处理后的 JSON 将显示在这里..."
+                placeholder="işlenmiş JSON burada gösterilecek..."
               ></textarea>
             </div>
             <div id="tree-content" class="tab-content">
-              <div class="path-display" id="json-path">点击节点查看路径</div>
+              <div class="path-display" id="json-path">Yolu görüntülemek için düğüme tıklayın</div>
               <div class="json-tree" id="json-tree"></div>
             </div>
-            <div class="stats" id="output-stats">行数: 0 | 字符: 0</div>
+            <div class="stats" id="output-stats">Satır sayısı: 0 | karakter: 0</div>
           </div>
         </div>
 
         <div class="button-group">
-          <button onclick="minifyJSON()">压缩</button>
-          <button onclick="beautifyJSON()">美化</button>
-          <button class="secondary" onclick="validateJSON()">验证</button>
-          <button class="secondary" onclick="copyJSON()">复制结果</button>
-          <button class="secondary" onclick="downloadJSON()">下载文件</button>
-          <button class="secondary" onclick="clearAll()">清空</button>
-          <button class="secondary" onclick="loadSample()">加载示例</button>
+          <button onclick="minifyJSON()">Sıkıştırma</button>
+          <button onclick="beautifyJSON()">güzelleştirmek</button>
+          <button class="secondary" onclick="validateJSON()">Doğrula</button>
+          <button class="secondary" onclick="copyJSON()">Sonuçları kopyala</button>
+          <button class="secondary" onclick="downloadJSON()">Dosyayı indir</button>
+          <button class="secondary" onclick="clearAll()">Temizle</button>
+          <button class="secondary" onclick="loadSample()">Örnekler yükleniyor</button>
         </div>
 
         <details>
-          <summary>功能说明</summary>
+          <summary>Fonksiyon açıklaması</summary>
           <ul>
             <li>
-              <strong>压缩</strong>
-              - 移除所有空白字符，生成最小化的 JSON
+              <strong>Sıkıştırma</strong>
+              - Tüm boşluk karakterlerini kaldırın, böylece simge durumuna küçültülmüş bir sonuç
+              elde edilir. JSON
             </li>
             <li>
-              <strong>美化</strong>
-              - 格式化 JSON，添加缩进使其易于阅读
+              <strong>güzelleştirmek</strong>
+              - Biçim JSON, Okumayı kolaylaştırmak için girinti ekleyin
             </li>
             <li>
-              <strong>验证</strong>
-              - 检查 JSON 语法是否正确
+              <strong>Doğrula</strong>
+              - Kontrol et JSON Gramer doğru mu?
             </li>
             <li>
-              <strong>树形视图</strong>
-              - 以可折叠的树形结构显示 JSON
+              <strong>ağaç görünümü</strong>
+              - Katlanabilir bir ağaç yapısında görüntülenir JSON
             </li>
             <li>
-              <strong>按键排序</strong>
-              - 按字母顺序排列对象的键
+              <strong>Anahtara göre sırala</strong>
+              - Nesnelerin tuşlarını alfabetik olarak düzenleyin
             </li>
             <li>
-              <strong>转义 Unicode</strong>
-              - 将非 ASCII 字符转换为 \uXXXX 格式
+              <strong>kaçış Unicode</strong>
+              - olmayacak ASCII dönüştürülen karakterler \uXXXX Biçim
             </li>
             <li>
-              <strong>允许尾随逗号</strong>
-              - 解析时忽略数组和对象末尾的逗号
+              <strong>Sondaki virgüllere izin veriliyor</strong>
+              - Ayrıştırma sırasında dizilerin ve nesnelerin sonundaki virgülleri dikkate almayın
             </li>
           </ul>
         </details>

@@ -1,43 +1,55 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>配色方案生成器(设计版) - WebUtils</title>
+    <title>Renk şeması oluşturucu(Tasarım versiyonu) | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成协调的配色方案，支持多种配色规则" />
+    <meta
+      name="description"
+      content="Koordineli renk şemaları oluşturun ve birden fazla renk eşleştirme kuralını destekleyin"
+    />
     <meta
       name="keywords"
-      content="配色 色板 调色板 设计 color palette scheme generator design 配色方案生成器(设计版)"
+      content="renk paleti renk paleti tasarımı color palette scheme generator design Renk şeması oluşturucu(Tasarım versiyonu)"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/design/color-palette-generator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/color-palette-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="配色方案生成器(设计版) - WebUtils" />
-    <meta property="og:description" content="生成协调的配色方案，支持多种配色规则" />
+    <meta
+      property="og:title"
+      content="Renk şeması oluşturucu(Tasarım versiyonu) - Veridostu Araçlar"
+    />
+    <meta
+      property="og:description"
+      content="Koordineli renk şemaları oluşturun ve birden fazla renk eşleştirme kuralını destekleyin"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/color-palette-generator"
+      content="https://tools.veridostu.com/tools/design/color-palette-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="配色方案生成器(设计版) - WebUtils" />
-    <meta name="twitter:description" content="生成协调的配色方案，支持多种配色规则" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="Renk şeması oluşturucu(Tasarım versiyonu) - Veridostu Araçlar"
+    />
+    <meta
+      name="twitter:description"
+      content="Koordineli renk şemaları oluşturun ve birden fazla renk eşleştirme kuralını destekleyin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +68,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "配色方案生成器(设计版)",
-            "item": "https://tools.realtime-ai.chat/tools/design/color-palette-generator"
+            "name": "Renk şeması oluşturucu(Tasarım versiyonu)",
+            "item": "https://tools.veridostu.com/tools/design/color-palette-generator"
           }
         ]
       }
@@ -78,7 +90,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "配色方案生成器(设计版) - WebUtils",
+        "name": "Renk şeması oluşturucu(Tasarım versiyonu) - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -553,45 +565,54 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#art" data-file-href="../../index.html#art">艺术工具</a>
+          <a href="../..#art" data-file-href="../../index.html#art">sanat araçları</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">配色生成器</span>
+          <span class="breadcrumb-current">renk eşleştirme jeneratörü</span>
         </nav>
 
-        <h1>🎨 配色方案生成器</h1>
-        <p class="subtitle">基于色彩理论生成协调的配色方案</p>
+        <h1>Renk şeması oluşturucu(Tasarım versiyonu)</h1>
+        <p class="subtitle">Renk teorisine dayalı koordineli renk şemaları oluşturun</p>
 
         <div class="controls">
           <div class="color-picker-wrapper">
-            <label for="input----">基础色</label>
+            <label for="input----">temel renk</label>
             <input
               type="color"
               class="color-picker"
               id="baseColor"
               value="#4d9fff"
               onchange="generate()"
-              aria-label="颜色选择器"
+              aria-label="renk seçici"
             />
           </div>
           <select class="scheme-select" id="schemeType" onchange="generate()">
-            <option value="analogous">类似色</option>
-            <option value="complementary">互补色</option>
-            <option value="triadic">三色组</option>
-            <option value="tetradic">四色组</option>
-            <option value="monochromatic">单色</option>
+            <option value="analogous">Benzer renkler</option>
+            <option value="complementary">tamamlayıcı renkler</option>
+            <option value="triadic">renk üçlüsü</option>
+            <option value="tetradic">renk grubu</option>
+            <option value="monochromatic">Tek renkli</option>
           </select>
-          <button class="btn" onclick="randomColor()" aria-label="🎲 随机颜色">🎲 随机颜色</button>
+          <button class="btn" onclick="randomColor()" aria-label="🎲 rastgele renk">
+            🎲 rastgele renk
+          </button>
         </div>
 
         <div class="palette" id="palette">
@@ -599,7 +620,7 @@
         </div>
 
         <div class="export-section">
-          <div class="export-title">📤 导出配色</div>
+          <div class="export-title">📤 Renk eşleştirmeyi dışa aktar</div>
           <div class="export-formats">
             <button class="export-btn" onclick="exportCSS()" aria-label="CSS">CSS</button>
             <button class="export-btn" onclick="exportJSON()" aria-label="JSON">JSON</button>

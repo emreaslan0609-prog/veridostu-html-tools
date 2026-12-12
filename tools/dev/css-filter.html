@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS 滤镜生成器 - WebUtils</title>
+    <title>CSS filtre aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CSS 滤镜生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Filtre oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışan"
     />
-    <meta name="keywords" content="css 滤镜生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="css filtre üreteci" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-filter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-filter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS 滤镜生成器 - WebUtils" />
+    <meta property="og:title" content="CSS filtre üreteci - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="CSS 滤镜生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Filtre oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-filter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-filter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS 滤镜生成器 - WebUtils" />
+    <meta name="twitter:title" content="CSS filtre üreteci - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="CSS 滤镜生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Filtre oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS 滤镜生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-filter"
+            "name": "CSS filtre üreteci",
+            "item": "https://tools.veridostu.com/tools/dev/css-filter"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS 滤镜生成器 - WebUtils",
+        "name": "CSS filtre üreteci - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -665,12 +665,14 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🎭 CSS 滤镜生成器</h1>
+          <h1>CSS filtre aracı</h1>
           <div class="header-actions">
             <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓">🌓</button>
           </div>
@@ -679,15 +681,15 @@
         <div class="main-layout">
           <div class="controls-panel">
             <h3>
-              滤镜控制
-              <button class="reset-btn secondary outline" onclick="resetAll()" aria-label="重置">
-                重置
+              Filtre kontrolü
+              <button class="reset-btn secondary outline" onclick="resetAll()" aria-label="Sıfırla">
+                Sıfırla
               </button>
             </h3>
 
             <div class="control-group">
               <label>
-                模糊 (blur)
+                bulanık (blur)
                 <span id="blurValue">0px</span>
               </label>
               <input
@@ -703,7 +705,7 @@
 
             <div class="control-group">
               <label>
-                亮度 (brightness)
+                parlaklık (brightness)
                 <span id="brightnessValue">100%</span>
               </label>
               <input
@@ -718,7 +720,7 @@
 
             <div class="control-group">
               <label>
-                对比度 (contrast)
+                Kontrast (contrast)
                 <span id="contrastValue">100%</span>
               </label>
               <input
@@ -733,7 +735,7 @@
 
             <div class="control-group">
               <label>
-                灰度 (grayscale)
+                Gri tonlamalı (grayscale)
                 <span id="grayscaleValue">0%</span>
               </label>
               <input
@@ -748,7 +750,7 @@
 
             <div class="control-group">
               <label>
-                色相旋转 (hue-rotate)
+                Ton döndürme (hue-rotate)
                 <span id="hueRotateValue">0deg</span>
               </label>
               <input
@@ -763,7 +765,7 @@
 
             <div class="control-group">
               <label>
-                反色 (invert)
+                ters renk (invert)
                 <span id="invertValue">0%</span>
               </label>
               <input
@@ -778,7 +780,7 @@
 
             <div class="control-group">
               <label>
-                透明度 (opacity)
+                Şeffaflık (opacity)
                 <span id="opacityValue">100%</span>
               </label>
               <input
@@ -793,7 +795,7 @@
 
             <div class="control-group">
               <label>
-                饱和度 (saturate)
+                doygunluk (saturate)
                 <span id="saturateValue">100%</span>
               </label>
               <input
@@ -808,14 +810,14 @@
 
             <div class="control-group">
               <label>
-                褐色 (sepia)
+                kahverengi (sepia)
                 <span id="sepiaValue">0%</span>
               </label>
               <input type="range" id="sepia" min="0" max="100" value="0" oninput="updateFilter()" />
             </div>
 
             <div class="control-group">
-              <label>阴影 (drop-shadow)</label>
+              <label>gölge (drop-shadow)</label>
               <div class="control-row">
                 <input
                   type="range"
@@ -824,7 +826,7 @@
                   max="20"
                   value="0"
                   oninput="updateFilter()"
-                  title="X偏移"
+                  title="Xofset"
                   style="flex: 1"
                 />
                 <input
@@ -834,7 +836,7 @@
                   max="20"
                   value="0"
                   oninput="updateFilter()"
-                  title="Y偏移"
+                  title="Yofset"
                   style="flex: 1"
                 />
                 <input
@@ -844,7 +846,7 @@
                   max="20"
                   value="0"
                   oninput="updateFilter()"
-                  title="模糊"
+                  title="bulanık"
                   style="flex: 1"
                 />
                 <input
@@ -852,37 +854,41 @@
                   id="shadowColor"
                   value="#000000"
                   oninput="updateFilter()"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
               </div>
             </div>
 
             <div class="presets-section">
-              <h3>预设效果</h3>
+              <h3>Önceden ayarlanmış efektler</h3>
               <div class="presets-grid">
-                <button class="preset-btn" onclick="applyPreset('vintage')" aria-label="复古">
-                  复古
+                <button class="preset-btn" onclick="applyPreset('vintage')" aria-label="retro">
+                  retro
                 </button>
-                <button class="preset-btn" onclick="applyPreset('noir')" aria-label="黑白">
-                  黑白
+                <button
+                  class="preset-btn"
+                  onclick="applyPreset('noir')"
+                  aria-label="siyah ve beyaz"
+                >
+                  siyah ve beyaz
                 </button>
-                <button class="preset-btn" onclick="applyPreset('warm')" aria-label="暖色">
-                  暖色
+                <button class="preset-btn" onclick="applyPreset('warm')" aria-label="sıcak renk">
+                  sıcak renk
                 </button>
-                <button class="preset-btn" onclick="applyPreset('cold')" aria-label="冷色">
-                  冷色
+                <button class="preset-btn" onclick="applyPreset('cold')" aria-label="güzel renk">
+                  güzel renk
                 </button>
-                <button class="preset-btn" onclick="applyPreset('dramatic')" aria-label="戏剧">
-                  戏剧
+                <button class="preset-btn" onclick="applyPreset('dramatic')" aria-label="dram">
+                  dram
                 </button>
-                <button class="preset-btn" onclick="applyPreset('fade')" aria-label="褪色">
-                  褪色
+                <button class="preset-btn" onclick="applyPreset('fade')" aria-label="solmak">
+                  solmak
                 </button>
-                <button class="preset-btn" onclick="applyPreset('vivid')" aria-label="鲜艳">
-                  鲜艳
+                <button class="preset-btn" onclick="applyPreset('vivid')" aria-label="parlak">
+                  parlak
                 </button>
-                <button class="preset-btn" onclick="applyPreset('dreamy')" aria-label="梦幻">
-                  梦幻
+                <button class="preset-btn" onclick="applyPreset('dreamy')" aria-label="rüya gibi">
+                  rüya gibi
                 </button>
               </div>
             </div>
@@ -890,15 +896,17 @@
 
           <div class="preview-panel">
             <div class="preview-tabs">
-              <button class="active" onclick="setPreviewType('image')" aria-label="图片">
-                图片
+              <button class="active" onclick="setPreviewType('image')" aria-label="resimler">
+                resimler
               </button>
-              <button onclick="setPreviewType('text')" aria-label="文字">文字</button>
-              <button onclick="setPreviewType('box')" aria-label="元素">元素</button>
+              <button onclick="setPreviewType('text')" aria-label="metin">metin</button>
+              <button onclick="setPreviewType('box')" aria-label="eleman">eleman</button>
               <span style="margin-left: auto"></span>
-              <button onclick="setBg('checker')" aria-label="棋盘">棋盘</button>
-              <button onclick="setBg('light-bg')" aria-label="浅色">浅色</button>
-              <button onclick="setBg('dark-bg')" aria-label="深色">深色</button>
+              <button onclick="setBg('checker')" aria-label="satranç tahtası">
+                satranç tahtası
+              </button>
+              <button onclick="setBg('light-bg')" aria-label="açık renk">açık renk</button>
+              <button onclick="setBg('dark-bg')" aria-label="Karanlık">Karanlık</button>
             </div>
 
             <div class="preview-container checker" id="previewContainer">
@@ -908,18 +916,18 @@
                 src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600"
                 alt="Preview"
               />
-              <div id="previewText" class="preview-text" style="display: none">示例文字</div>
+              <div id="previewText" class="preview-text" style="display: none">örnek metin</div>
               <div id="previewBox" class="preview-box" style="display: none"></div>
             </div>
 
             <div class="upload-zone" onclick="document.getElementById('fileInput').click()">
               <input type="file" id="fileInput" accept="image/*" onchange="handleUpload(event)" />
-              <p>📷 点击上传自定义图片，或拖拽图片到此处</p>
+              <p>📷 Özel bir görsel yüklemek için tıklayın veya görseli buraya sürükleyin</p>
             </div>
 
             <div class="comparison">
               <div class="comparison-item">
-                <div class="label">原图</div>
+                <div class="label">Orijinal resim</div>
                 <div class="preview">
                   <img
                     id="originalImage"
@@ -929,7 +937,7 @@
                 </div>
               </div>
               <div class="comparison-item">
-                <div class="label">效果</div>
+                <div class="label">Etki</div>
                 <div class="preview">
                   <img
                     id="filteredImage"
@@ -942,8 +950,8 @@
 
             <div class="code-output">
               <h3>
-                CSS 代码
-                <button class="copy-btn" onclick="copyCode()" aria-label="复制">复制</button>
+                CSS kod
+                <button class="copy-btn" onclick="copyCode()" aria-label="Kopyala">Kopyala</button>
               </h3>
               <pre id="codeOutput">filter: none;</pre>
             </div>

@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>健身记录 - WebUtils</title>
+    <title>Spor kayıtları | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="记录每日健身运动，追踪卡路里消耗" />
-    <meta name="keywords" content="健身 运动 记录 卡路里 fitness workout logger exercise" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Günlük fitness aktivitelerini kaydedin ve kalori tüketimini takip edin"
+    />
+    <meta name="keywords" content="fitness egzersiz rekor kalori fitness workout logger exercise" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fitness/workout-logger" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fitness/workout-logger" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="健身记录 - WebUtils" />
-    <meta property="og:description" content="记录每日健身运动，追踪卡路里消耗" />
+    <meta property="og:title" content="Spor kayıtları - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Günlük fitness aktivitelerini kaydedin ve kalori tüketimini takip edin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fitness/workout-logger" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fitness/workout-logger" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="健身记录 - WebUtils" />
-    <meta name="twitter:description" content="记录每日健身运动，追踪卡路里消耗" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Spor kayıtları - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Günlük fitness aktivitelerini kaydedin ve kalori tüketimini takip edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "健身记录",
-            "item": "https://tools.realtime-ai.chat/tools/fitness/workout-logger"
+            "name": "Spor kayıtları",
+            "item": "https://tools.veridostu.com/tools/fitness/workout-logger"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "健身记录 - WebUtils",
+        "name": "Spor kayıtları - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -514,70 +523,72 @@
         color: var(--text-muted);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#fitness" data-file-href="../../index.html#fitness">健身工具</a>
+          <a href="../..#fitness" data-file-href="../../index.html#fitness">fitness araçları</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">健身记录</span>
+          <span class="breadcrumb-current">Spor kayıtları</span>
         </nav>
 
-        <h1>💪 健身记录</h1>
-        <p class="subtitle">追踪您的运动进度</p>
+        <h1>Spor kayıtları</h1>
+        <p class="subtitle">Egzersiz ilerlemenizi takip edin</p>
 
         <div class="stats-grid">
           <div class="stat-card">
             <div class="stat-value" id="totalWorkouts">0</div>
-            <div class="stat-label">总次数</div>
+            <div class="stat-label">Toplam süre</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="totalDuration">0</div>
-            <div class="stat-label">总时长（分钟）</div>
+            <div class="stat-label">Toplam süre (dakika)</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="totalCalories">0</div>
-            <div class="stat-label">总卡路里</div>
+            <div class="stat-label">toplam kalori</div>
           </div>
         </div>
 
         <div class="add-form">
           <div class="form-row">
             <div class="form-group">
-              <label>运动类型</label>
+              <label>egzersiz türü</label>
               <select id="type">
-                <option value="跑步">跑步</option>
-                <option value="骑行">骑行</option>
-                <option value="游泳">游泳</option>
-                <option value="力量训练">力量训练</option>
-                <option value="瑜伽">瑜伽</option>
+                <option value="跑步">koşu</option>
+                <option value="骑行">binicilik</option>
+                <option value="游泳">yüzme</option>
+                <option value="力量训练">kuvvet antrenmanı</option>
+                <option value="瑜伽">yoga</option>
                 <option value="HIIT">HIIT</option>
-                <option value="走路">走路</option>
-                <option value="其他">其他</option>
+                <option value="走路">yürümek</option>
+                <option value="其他">Diğerleri</option>
               </select>
             </div>
             <div class="form-group">
-              <label>时长（分钟）</label>
+              <label>Süre (dakika))</label>
               <input type="number" id="duration" placeholder="30" min="1" />
             </div>
             <div class="form-group">
-              <label>卡路里（可选）</label>
+              <label>Kalori (isteğe bağlı)</label>
               <input type="number" id="calories" placeholder="200" min="0" />
             </div>
           </div>
-          <button class="add-btn" onclick="addWorkout()">➕ 添加记录</button>
+          <button class="add-btn" onclick="addWorkout()">➕ Kayıt ekle</button>
         </div>
 
         <div class="workout-list" id="workoutList">
           <div class="empty-state">
-            还没有运动记录
+            Henüz egzersiz kaydı yok
             <br />
-            开始您的第一次运动吧！
+            İlk egzersizinize başlayın!
           </div>
         </div>
       </div>

@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>租房vs买房分析 - WebUtils</title>
+    <title>ev kiralamakvsEv satın alma analizi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="分析租房和买房的长期成本对比" />
-    <meta name="keywords" content="租房 买房 对比 分析 决策" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Ev satın alma ve kiralamanın uzun vadeli maliyetlerini analiz edin"
+    />
+    <meta
+      name="keywords"
+      content="Ev kiralayın, ev alın, karşılaştırın, analiz edin ve karar verin"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/realestate/rent-vs-buy" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/realestate/rent-vs-buy" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="租房vs买房分析 - WebUtils" />
-    <meta property="og:description" content="分析租房和买房的长期成本对比" />
+    <meta property="og:title" content="ev kiralamakvsEv satın alma analizi - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Ev satın alma ve kiralamanın uzun vadeli maliyetlerini analiz edin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/realestate/rent-vs-buy" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/realestate/rent-vs-buy" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="租房vs买房分析 - WebUtils" />
-    <meta name="twitter:description" content="分析租房和买房的长期成本对比" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="ev kiralamakvsEv satın alma analizi - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Ev satın alma ve kiralamanın uzun vadeli maliyetlerini analiz edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "房产工具",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/"
+            "name": "Gayrimenkul",
+            "item": "https://tools.veridostu.com/tools/realestate/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "租房vs买房分析",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/rent-vs-buy"
+            "name": "ev kiralamakvsEv satın alma analizi",
+            "item": "https://tools.veridostu.com/tools/realestate/rent-vs-buy"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "租房vs买房分析 - WebUtils",
+        "name": "ev kiralamakvsEv satın alma analizi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -564,123 +576,130 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>🏠 租房 vs 买房分析</h1>
-        <p class="subtitle">对比租房和买房的长期财务状况，帮助您做出明智决策</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>ev kiralamakvsEv satın alma analizi</h1>
+        <p class="subtitle">
+          Bilinçli kararlar vermenize yardımcı olması için ev kiralamanın ve satın almanın uzun
+          vadeli mali sonuçlarını karşılaştırın
+        </p>
 
         <div class="card">
-          <div class="card-title">📊 输入参数</div>
+          <div class="card-title">📊 giriş parametreleri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input--------">月租金 (元)</label>
+              <label for="input--------">aylık kira (yuan)</label>
               <input
                 type="number"
                 id="monthlyRent"
                 value="5000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">房屋总价 (万元)</label>
+              <label for="input----------">toplam ev fiyatı (On bin yuan)</label>
               <input
                 type="number"
                 id="housePrice"
                 value="300"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">首付比例 (%)</label>
+              <label for="input---------">peşinat oranı (%)</label>
               <input
                 type="number"
                 id="downPaymentRatio"
                 value="30"
                 min="0"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">贷款利率 (%)</label>
+              <label for="input---------">kredi faiz oranı (%)</label>
               <input
                 type="number"
                 id="loanRate"
                 value="4.2"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">贷款年限 (年)</label>
+              <label for="input---------">Kredi vadesi (yıl)</label>
               <input
                 type="number"
                 id="loanYears"
                 value="30"
                 min="1"
                 max="30"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">分析年限 (年)</label>
+              <label for="input---------">Yıllar süren analiz (yıl)</label>
               <input
                 type="number"
                 id="analysisYears"
                 value="10"
                 min="1"
                 max="50"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------------">预期房价年增长率 (%)</label>
+              <label for="input-------------">
+                Konut fiyatlarında beklenen yıllık artış oranı (%)
+              </label>
               <input
                 type="number"
                 id="houseGrowthRate"
                 value="3"
                 step="0.1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">租金年增长率 (%)</label>
+              <label for="input-----------">yıllık kira artış oranı (%)</label>
               <input
                 type="number"
                 id="rentGrowthRate"
                 value="3"
                 step="0.1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input------------">投资年化收益率 (%)</label>
+              <label for="input------------">yıllık yatırım getirisi (%)</label>
               <input
                 type="number"
                 id="investmentRate"
                 value="5"
                 step="0.1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="analyze()" aria-label="开始分析">
-            开始分析
+          <button class="btn btn-primary" onclick="analyze()" aria-label="Analizi başlat">
+            Analizi başlat
           </button>
         </div>
 
@@ -693,47 +712,47 @@
 
           <div class="compare-grid">
             <div class="compare-card rent">
-              <div class="compare-title">🏢 租房方案</div>
+              <div class="compare-title">🏢 Kiralama planı</div>
               <div class="compare-item">
-                <span class="compare-label">累计租金支出</span>
+                <span class="compare-label">Birikmiş kira giderleri</span>
                 <span class="compare-value" id="totalRent"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">首付投资收益</span>
+                <span class="compare-label">Peşinat yatırım geliri</span>
                 <span class="compare-value" id="investmentGain"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">净资产</span>
+                <span class="compare-label">net değer</span>
                 <span class="compare-value" id="rentNetWorth"></span>
               </div>
             </div>
             <div class="compare-card buy">
-              <div class="compare-title">🏠 买房方案</div>
+              <div class="compare-title">🏠 Ev satın alma planı</div>
               <div class="compare-item">
-                <span class="compare-label">首付金额</span>
+                <span class="compare-label">Peşinat tutarı</span>
                 <span class="compare-value" id="downPayment"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">累计月供支出</span>
+                <span class="compare-label">Kümülatif aylık ödeme</span>
                 <span class="compare-value" id="totalMortgage"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">房产预期价值</span>
+                <span class="compare-label">beklenen özellik değeri</span>
                 <span class="compare-value" id="futureHouseValue"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">剩余贷款</span>
+                <span class="compare-label">kalan kredi</span>
                 <span class="compare-value" id="remainingLoan"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">净资产</span>
+                <span class="compare-label">net değer</span>
                 <span class="compare-value" id="buyNetWorth"></span>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">📈 分析说明</div>
+            <div class="card-title">📈 Analiz talimatları</div>
             <p
               style="color: var(--text-secondary); line-height: 1.8; font-size: 0.9rem"
               id="analysisNote"

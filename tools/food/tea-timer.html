@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>泡茶计时器 - WebUtils</title>
+    <title>çay zamanlayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="不同茶类推荐温度和冲泡时间" />
-    <meta name="keywords" content="茶 泡茶 计时器 绿茶 红茶 乌龙茶 普洱 白茶 温度 冲泡" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Farklı çay türleri için önerilen sıcaklıklar ve demleme süreleri"
+    />
+    <meta
+      name="keywords"
+      content="çay çay demleme zamanlayıcısı yeşil çay siyah çay oolong çayı puer beyaz çay sıcaklık demleme"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/food/tea-timer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/food/tea-timer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="泡茶计时器 - WebUtils" />
-    <meta property="og:description" content="不同茶类推荐温度和冲泡时间" />
+    <meta property="og:title" content="çay zamanlayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Farklı çay türleri için önerilen sıcaklıklar ve demleme süreleri"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/food/tea-timer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/food/tea-timer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="泡茶计时器 - WebUtils" />
-    <meta name="twitter:description" content="不同茶类推荐温度和冲泡时间" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="çay zamanlayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Farklı çay türleri için önerilen sıcaklıklar ve demleme süreleri"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "餐饮食品",
-            "item": "https://tools.realtime-ai.chat/tools/food/"
+            "name": "Yemek",
+            "item": "https://tools.veridostu.com/tools/food/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "泡茶计时器",
-            "item": "https://tools.realtime-ai.chat/tools/food/tea-timer"
+            "name": "çay zamanlayıcı",
+            "item": "https://tools.veridostu.com/tools/food/tea-timer"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "泡茶计时器 - WebUtils",
+        "name": "çay zamanlayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -583,109 +595,113 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>泡茶计时器</h1>
-        <p class="subtitle">不同茶类推荐温度和冲泡时间</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>çay zamanlayıcı</h1>
+        <p class="subtitle">Farklı çay türleri için önerilen sıcaklıklar ve demleme süreleri</p>
 
         <div class="card">
-          <h3 style="margin-bottom: 16px">选择茶类</h3>
+          <h3 style="margin-bottom: 16px">Çay seç</h3>
           <div class="tea-grid">
             <button class="tea-btn active" data-tea="green" onclick="setTea('green')">
               <div class="icon">🍵</div>
-              <div class="name">绿茶</div>
+              <div class="name">yeşil çay</div>
             </button>
             <button class="tea-btn" data-tea="white" onclick="setTea('white')">
               <div class="icon">🤍</div>
-              <div class="name">白茶</div>
+              <div class="name">beyaz çay</div>
             </button>
             <button class="tea-btn" data-tea="yellow" onclick="setTea('yellow')">
               <div class="icon">💛</div>
-              <div class="name">黄茶</div>
+              <div class="name">sarı çay</div>
             </button>
             <button class="tea-btn" data-tea="oolong" onclick="setTea('oolong')">
               <div class="icon">🧡</div>
-              <div class="name">乌龙茶</div>
+              <div class="name">Oolong çayı</div>
             </button>
             <button class="tea-btn" data-tea="black" onclick="setTea('black')">
               <div class="icon">🖤</div>
-              <div class="name">红茶</div>
+              <div class="name">siyah çay</div>
             </button>
             <button class="tea-btn" data-tea="puerh" onclick="setTea('puerh')">
               <div class="icon">🫖</div>
-              <div class="name">普洱茶</div>
+              <div class="name">Pu'er çayı</div>
             </button>
             <button class="tea-btn" data-tea="herbal" onclick="setTea('herbal')">
               <div class="icon">🌿</div>
-              <div class="name">花草茶</div>
+              <div class="name">bitkisel çay</div>
             </button>
             <button class="tea-btn" data-tea="matcha" onclick="setTea('matcha')">
               <div class="icon">🍃</div>
-              <div class="name">抹茶</div>
+              <div class="name">Matcha</div>
             </button>
             <button class="tea-btn" data-tea="custom" onclick="setTea('custom')">
               <div class="icon">⚙️</div>
-              <div class="name">自定义</div>
+              <div class="name">Özelleştir</div>
             </button>
           </div>
 
           <div class="steep-count">
-            <span style="color: var(--text-secondary)">第</span>
+            <span style="color: var(--text-secondary)">Hayır.</span>
             <button class="steep-btn" onclick="changeSteep(-1)">−</button>
             <span class="steep-num" id="steepNum">1</span>
             <button class="steep-btn" onclick="changeSteep(1)">+</button>
-            <span style="color: var(--text-secondary)">泡</span>
+            <span style="color: var(--text-secondary)">kabarcık</span>
           </div>
         </div>
 
         <div class="card">
           <div class="timer-display">
             <div class="timer-time" id="timerDisplay">03:00</div>
-            <div class="timer-label" id="timerLabel">准备开始</div>
+            <div class="timer-label" id="timerLabel">başlamaya hazır</div>
           </div>
 
           <div class="control-buttons">
-            <button class="control-btn primary" id="startBtn" onclick="toggleTimer()">开始</button>
-            <button class="control-btn secondary" onclick="resetTimer()">重置</button>
+            <button class="control-btn primary" id="startBtn" onclick="toggleTimer()">
+              başlangıç
+            </button>
+            <button class="control-btn secondary" onclick="resetTimer()">Sıfırla</button>
           </div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 16px">冲泡参数</h3>
+          <h3 style="margin-bottom: 16px">Demleme parametreleri</h3>
           <div class="param-row">
-            <span class="label">推荐水温</span>
+            <span class="label">Önerilen su sıcaklığı</span>
             <span class="value" id="tempValue">80°C</span>
           </div>
           <div class="param-row">
-            <span class="label">首泡时间</span>
-            <span class="value" id="firstSteep">3分钟</span>
+            <span class="label">İlk ıslatma süresi</span>
+            <span class="value" id="firstSteep">3dakika</span>
           </div>
           <div class="param-row">
-            <span class="label">茶水比例</span>
+            <span class="label">Çay/su oranı</span>
             <span class="value" id="ratioValue">1:50</span>
           </div>
           <div class="param-row">
-            <span class="label">可冲泡次数</span>
-            <span class="value" id="steepCount">3-4次</span>
+            <span class="label">Demleme süresi sayısı</span>
+            <span class="value" id="steepCount">3-4kez</span>
           </div>
 
           <div class="steeping-info">
             <div class="steeping-item">
               <div class="value" id="currentTemp">80°C</div>
-              <div class="label">当前泡水温</div>
+              <div class="label">Mevcut ıslatma suyu sıcaklığı</div>
             </div>
             <div class="steeping-item">
               <div class="value" id="currentTime">3:00</div>
-              <div class="label">当前泡时间</div>
+              <div class="label">Mevcut baloncuk zamanı</div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 12px">冲泡技巧</h3>
+          <h3 style="margin-bottom: 12px">Bira Yapma İpuçları</h3>
           <div class="tips-box" id="tips"></div>
         </div>
       </div>

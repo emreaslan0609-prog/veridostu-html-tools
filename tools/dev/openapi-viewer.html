@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>OpenAPI/Swagger查看器 - WebUtils</title>
+    <title>OpenAPI/SwaggerGörüntüleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="解析展示OpenAPI文档" />
-    <meta name="keywords" content="openapi swagger api 文档 查看器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Analitik ekranOpenAPIDokümantasyon" />
+    <meta name="keywords" content="openapi swagger api Belge Görüntüleyici" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/openapi-viewer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/openapi-viewer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="OpenAPI/Swagger查看器 - WebUtils" />
-    <meta property="og:description" content="解析展示OpenAPI文档" />
+    <meta property="og:title" content="OpenAPI/SwaggerGörüntüleyici - Veridostu Araçlar" />
+    <meta property="og:description" content="Analitik ekranOpenAPIDokümantasyon" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/openapi-viewer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/openapi-viewer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="OpenAPI/Swagger查看器 - WebUtils" />
-    <meta name="twitter:description" content="解析展示OpenAPI文档" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="OpenAPI/SwaggerGörüntüleyici - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Analitik ekranOpenAPIDokümantasyon" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "OpenAPI/Swagger查看器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/openapi-viewer"
+            "name": "OpenAPI/SwaggerGörüntüleyici",
+            "item": "https://tools.veridostu.com/tools/dev/openapi-viewer"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "OpenAPI/Swagger查看器 - WebUtils",
+        "name": "OpenAPI/SwaggerGörüntüleyici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -686,26 +686,31 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">OpenAPI/Swagger查看器</h1>
+    <h1 class="tool-page-heading">OpenAPI/SwaggerGörüntüleyici</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="input-section">
-          <h3>输入OpenAPI文档</h3>
+          <h3>GirdiOpenAPIDokümantasyon</h3>
           <div class="input-row">
-            <input type="text" id="urlInput" placeholder="输入OpenAPI JSON/YAML URL..." />
-            <button class="btn" onclick="loadFromUrl()">加载URL</button>
+            <input type="text" id="urlInput" placeholder="GirdiOpenAPI JSON/YAML URL..." />
+            <button class="btn" onclick="loadFromUrl()">YükURL</button>
           </div>
-          <textarea id="specInput" placeholder="或直接粘贴OpenAPI JSON/YAML内容..."></textarea>
+          <textarea
+            id="specInput"
+            placeholder="Veya doğrudan yapıştırınOpenAPI JSON/YAMLiçerik..."
+          ></textarea>
           <div
             style="margin-top: 1rem; display: flex; gap: 1rem; flex-wrap: wrap; align-items: center"
           >
-            <button class="btn" onclick="parseSpec()">解析文档</button>
+            <button class="btn" onclick="parseSpec()">Belgeyi ayrıştır</button>
             <button class="btn btn-secondary" onclick="loadExample('petstore')">
-              Petstore示例
+              PetstoreÖrnek
             </button>
-            <button class="btn btn-secondary" onclick="clearAll()">清空</button>
+            <button class="btn btn-secondary" onclick="clearAll()">Temizle</button>
           </div>
         </div>
 
@@ -715,8 +720,10 @@
         </div>
 
         <div id="emptyState" class="empty-state">
-          <p>📄 请输入或加载OpenAPI文档</p>
-          <p style="margin-top: 0.5rem; font-size: 0.9rem">支持OpenAPI 3.0/3.1和Swagger 2.0格式</p>
+          <p>📄 Lütfen girin veya yükleyinOpenAPIDokümantasyon</p>
+          <p style="margin-top: 0.5rem; font-size: 0.9rem">
+            destekOpenAPI 3.0/3.1veSwagger 2.0Biçim
+          </p>
         </div>
       </div>
     </div>

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>发票/收据生成器 - WebUtils</title>
+    <title>fatura/makbuz oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="发票/收据生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="fatura/Makbuz oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="invoice gen 发票/收据生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="invoice gen fatura/makbuz oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/invoice-gen" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/invoice-gen" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="发票/收据生成器 - WebUtils" />
+    <meta property="og:title" content="fatura/makbuz oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="发票/收据生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="fatura/Makbuz oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/invoice-gen" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/invoice-gen" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="发票/收据生成器 - WebUtils" />
+    <meta name="twitter:title" content="fatura/makbuz oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="发票/收据生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="fatura/Makbuz oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "发票/收据生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/invoice-gen"
+            "name": "fatura/makbuz oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/invoice-gen"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "发票/收据生成器 - WebUtils",
+        "name": "fatura/makbuz oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -638,13 +638,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <div class="header no-print">
-          <h1>📄 发票/收据生成器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>fatura/makbuz oluşturucu</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </div>
 
         <div class="container-grid no-print">
@@ -652,18 +654,18 @@
           <div>
             <!-- 发票类型 -->
             <div class="card">
-              <h3>📋 发票信息</h3>
+              <h3>📋 Fatura bilgileri</h3>
               <div class="form-row">
                 <label>
-                  发票类型
+                  Fatura türü
                   <select id="invoiceType" onchange="updatePreview()">
-                    <option value="invoice">发票</option>
-                    <option value="receipt">收据</option>
-                    <option value="quote">报价单</option>
+                    <option value="invoice">fatura</option>
+                    <option value="receipt">makbuz</option>
+                    <option value="quote">tırnak</option>
                   </select>
                 </label>
                 <label>
-                  发票编号
+                  Fatura numarası
                   <input
                     type="text"
                     id="invoiceNo"
@@ -674,11 +676,11 @@
               </div>
               <div class="form-row">
                 <label>
-                  开票日期
+                  Fatura tarihi
                   <input type="date" id="invoiceDate" onchange="updatePreview()" />
                 </label>
                 <label>
-                  到期日期
+                  son kullanma tarihi
                   <input type="date" id="dueDate" onchange="updatePreview()" />
                 </label>
               </div>
@@ -686,41 +688,41 @@
 
             <!-- 卖方信息 -->
             <div class="card">
-              <h3>🏢 卖方信息</h3>
+              <h3>🏢 Satıcı bilgileri</h3>
               <label>
-                公司名称
+                Şirket adı
                 <input
                   type="text"
                   id="sellerName"
-                  placeholder="您的公司名称"
+                  placeholder="şirketinizin adı"
                   onchange="updatePreview()"
                 />
               </label>
               <label>
-                地址
+                adres
                 <input
                   type="text"
                   id="sellerAddress"
-                  placeholder="公司地址"
+                  placeholder="Şirket adresi"
                   onchange="updatePreview()"
                 />
               </label>
               <div class="form-row">
                 <label>
-                  电话
+                  telefon
                   <input
                     type="text"
                     id="sellerPhone"
-                    placeholder="联系电话"
+                    placeholder="İletişim numarası"
                     onchange="updatePreview()"
                   />
                 </label>
                 <label>
-                  税号
+                  Vergi kimlik numarası
                   <input
                     type="text"
                     id="sellerTaxId"
-                    placeholder="纳税人识别号"
+                    placeholder="vergi mükellefi kimlik numarası"
                     onchange="updatePreview()"
                   />
                 </label>
@@ -729,41 +731,41 @@
 
             <!-- 买方信息 -->
             <div class="card">
-              <h3>👤 买方信息</h3>
+              <h3>👤 Alıcı bilgileri</h3>
               <label>
-                客户名称
+                Müşteri adı
                 <input
                   type="text"
                   id="buyerName"
-                  placeholder="客户/公司名称"
+                  placeholder="Müşteri/Şirket adı"
                   onchange="updatePreview()"
                 />
               </label>
               <label>
-                地址
+                adres
                 <input
                   type="text"
                   id="buyerAddress"
-                  placeholder="客户地址"
+                  placeholder="Müşteri adresi"
                   onchange="updatePreview()"
                 />
               </label>
               <div class="form-row">
                 <label>
-                  电话
+                  telefon
                   <input
                     type="text"
                     id="buyerPhone"
-                    placeholder="联系电话"
+                    placeholder="İletişim numarası"
                     onchange="updatePreview()"
                   />
                 </label>
                 <label>
-                  税号
+                  Vergi kimlik numarası
                   <input
                     type="text"
                     id="buyerTaxId"
-                    placeholder="纳税人识别号"
+                    placeholder="vergi mükellefi kimlik numarası"
                     onchange="updatePreview()"
                   />
                 </label>
@@ -775,24 +777,24 @@
           <div>
             <!-- 商品列表 -->
             <div class="card">
-              <h3>📦 商品/服务明细</h3>
+              <h3>📦 mal/Hizmet ayrıntıları</h3>
               <div class="item-header">
-                <span>名称</span>
-                <span>数量</span>
-                <span>单价</span>
-                <span>小计</span>
+                <span>İsim</span>
+                <span>miktar</span>
+                <span>birim fiyat</span>
+                <span>Ara toplam</span>
                 <span></span>
               </div>
               <div id="itemList"></div>
-              <button class="btn-add secondary" onclick="addItem()">+ 添加商品</button>
+              <button class="btn-add secondary" onclick="addItem()">+ Ürün ekle</button>
             </div>
 
             <!-- 税率和汇总 -->
             <div class="card">
-              <h3>💰 金额汇总</h3>
+              <h3>💰 Tutar özeti</h3>
               <div class="form-row">
                 <label>
-                  税率 (%)
+                  vergi oranı (%)
                   <input
                     type="number"
                     id="taxRate"
@@ -804,7 +806,7 @@
                   />
                 </label>
                 <label>
-                  折扣 (%)
+                  İndirim (%)
                   <input
                     type="number"
                     id="discount"
@@ -818,19 +820,19 @@
               </div>
               <div id="summarySection">
                 <div class="summary-row">
-                  <span>小计</span>
+                  <span>Ara toplam</span>
                   <span id="subtotal">¥0.00</span>
                 </div>
                 <div class="summary-row">
-                  <span>折扣</span>
+                  <span>İndirim</span>
                   <span id="discountAmount">-¥0.00</span>
                 </div>
                 <div class="summary-row">
-                  <span>税额</span>
+                  <span>Vergi miktarı</span>
                   <span id="taxAmount">¥0.00</span>
                 </div>
                 <div class="summary-row total">
-                  <span>总计</span>
+                  <span>toplam</span>
                   <span id="totalAmount">¥0.00</span>
                 </div>
               </div>
@@ -838,28 +840,28 @@
 
             <!-- 备注 -->
             <div class="card">
-              <h3>📝 备注</h3>
+              <h3>📝 Açıklamalar</h3>
               <textarea
                 id="notes"
                 rows="3"
-                placeholder="付款方式、银行账号等信息..."
+                placeholder="Ödeme yöntemi, banka hesap numarası ve diğer bilgiler..."
                 onchange="updatePreview()"
               ></textarea>
             </div>
 
             <!-- 操作按钮 -->
             <div class="action-buttons">
-              <button onclick="printInvoice()">🖨️ 打印</button>
-              <button onclick="exportPDF()" class="secondary">📥 导出PDF</button>
-              <button onclick="saveData()" class="contrast">💾 保存数据</button>
-              <button onclick="loadData()" class="outline">📂 加载数据</button>
+              <button onclick="printInvoice()">🖨️ Yazdır</button>
+              <button onclick="exportPDF()" class="secondary">📥 İhracatPDF</button>
+              <button onclick="saveData()" class="contrast">💾 verileri kaydet</button>
+              <button onclick="loadData()" class="outline">📂 Verileri yükle</button>
             </div>
           </div>
         </div>
 
         <!-- 发票预览 -->
         <div class="card no-print" style="margin-top: 1rem">
-          <h3>👁️ 预览</h3>
+          <h3>👁️ Önizleme</h3>
         </div>
 
         <div class="preview-container" id="invoicePreview">

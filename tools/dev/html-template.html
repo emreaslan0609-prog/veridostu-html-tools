@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>HTML 模板生成器 - WebUtils</title>
+    <title>HTML şablon oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成 HTML5 页面模板，支持多种布局和 CSS 框架" />
-    <meta name="keywords" content="html 模板 template 骨架 landing page 表单 dashboard 邮件" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Oluştur HTML5 Birden çok düzeni destekleyen sayfa şablonları ve CSS çerçeve"
+    />
+    <meta
+      name="keywords"
+      content="html Şablon template iskelet landing page biçim dashboard Posta"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/html-template" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/html-template" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="HTML 模板生成器 - WebUtils" />
-    <meta property="og:description" content="生成 HTML5 页面模板，支持多种布局和 CSS 框架" />
+    <meta property="og:title" content="HTML şablon oluşturucu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Oluştur HTML5 Birden çok düzeni destekleyen sayfa şablonları ve CSS çerçeve"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/html-template" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/html-template" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="HTML 模板生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成 HTML5 页面模板，支持多种布局和 CSS 框架" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="HTML şablon oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Oluştur HTML5 Birden çok düzeni destekleyen sayfa şablonları ve CSS çerçeve"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "HTML 模板生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/html-template"
+            "name": "HTML şablon oluşturucu",
+            "item": "https://tools.veridostu.com/tools/dev/html-template"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "HTML 模板生成器 - WebUtils",
+        "name": "HTML şablon oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -497,63 +509,65 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>📄 HTML 模板生成器</h1>
+          <h1>HTML şablon oluşturucu</h1>
           <button id="themeToggle" class="outline">🌙</button>
         </header>
 
         <div class="main-grid">
           <div class="panel">
             <div class="section">
-              <div class="section-title">选择模板</div>
+              <div class="section-title">Şablon seç</div>
               <div class="template-list">
                 <button class="template-btn active" data-template="basic">
-                  <strong>基础 HTML5</strong>
-                  <small>简洁的 HTML5 骨架</small>
+                  <strong>Temel bilgiler HTML5</strong>
+                  <small>kısa ve öz HTML5 iskelet</small>
                 </button>
                 <button class="template-btn" data-template="landing">
                   <strong>Landing Page</strong>
-                  <small>营销落地页模板</small>
+                  <small>Pazarlama açılış sayfası şablonu</small>
                 </button>
                 <button class="template-btn" data-template="form">
-                  <strong>表单页面</strong>
-                  <small>登录/注册表单模板</small>
+                  <strong>form sayfası</strong>
+                  <small>Giriş yap/Kayıt formu şablonu</small>
                 </button>
                 <button class="template-btn" data-template="dashboard">
                   <strong>Dashboard</strong>
-                  <small>管理后台布局</small>
+                  <small>Yönetim arka uç düzeni</small>
                 </button>
                 <button class="template-btn" data-template="blog">
-                  <strong>博客文章</strong>
-                  <small>文章页面模板</small>
+                  <strong>blog yazısı</strong>
+                  <small>Makale sayfası şablonu</small>
                 </button>
                 <button class="template-btn" data-template="email">
-                  <strong>邮件模板</strong>
-                  <small>兼容性邮件 HTML</small>
+                  <strong>E-posta şablonu</strong>
+                  <small>Uyumluluk e-postası HTML</small>
                 </button>
               </div>
             </div>
 
             <div class="section">
-              <div class="section-title">页面信息</div>
-              <input type="text" id="pageTitle" placeholder="页面标题" value="我的页面" />
-              <input type="text" id="pageDesc" placeholder="页面描述" />
-              <input type="text" id="pageAuthor" placeholder="作者" />
+              <div class="section-title">Sayfa bilgisi</div>
+              <input type="text" id="pageTitle" placeholder="Sayfa başlığı" value="我的页面" />
+              <input type="text" id="pageDesc" placeholder="Sayfa açıklaması" />
+              <input type="text" id="pageAuthor" placeholder="Yazar" />
             </div>
 
             <div class="section">
-              <div class="section-title">功能选项</div>
+              <div class="section-title">Özellik seçenekleri</div>
               <label>
                 <input type="checkbox" id="optViewport" checked="" />
                 Viewport Meta
               </label>
               <label>
                 <input type="checkbox" id="optCharset" checked="" />
-                UTF-8 编码
+                UTF-8 kodlama
               </label>
               <label>
                 <input type="checkbox" id="optFavicon" />
@@ -561,7 +575,7 @@
               </label>
               <label>
                 <input type="checkbox" id="optOG" />
-                Open Graph 标签
+                Open Graph etiket
               </label>
               <label>
                 <input type="checkbox" id="optTwitter" />
@@ -574,9 +588,9 @@
             </div>
 
             <div class="section">
-              <div class="section-title">CSS 框架</div>
+              <div class="section-title">CSS çerçeve</div>
               <select id="cssFramework">
-                <option value="none">无</option>
+                <option value="none">Yok</option>
                 <option value="pico">Pico CSS</option>
                 <option value="bootstrap">Bootstrap 5</option>
                 <option value="tailwind">Tailwind CSS</option>
@@ -586,7 +600,7 @@
             </div>
 
             <div class="section">
-              <div class="section-title">JS 库</div>
+              <div class="section-title">JS Kütüphane</div>
               <label>
                 <input type="checkbox" id="libAlpine" />
                 Alpine.js
@@ -605,19 +619,19 @@
               </label>
             </div>
 
-            <button id="generateBtn" style="width: 100%">生成代码</button>
+            <button id="generateBtn" style="width: 100%">Kod oluştur</button>
           </div>
 
           <div class="panel output-area">
             <div class="tabs">
-              <button class="active" data-tab="code">代码</button>
-              <button data-tab="preview">预览</button>
+              <button class="active" data-tab="code">kod</button>
+              <button data-tab="preview">Önizleme</button>
             </div>
             <div id="codeTab">
               <div class="btn-group">
-                <button id="copyBtn">📋 复制</button>
-                <button id="downloadBtn">💾 下载</button>
-                <button id="formatBtn">🎨 格式化</button>
+                <button id="copyBtn">📋 Kopyala</button>
+                <button id="downloadBtn">💾 İndir</button>
+                <button id="formatBtn">🎨 Biçim</button>
               </div>
               <textarea id="output" readonly=""></textarea>
             </div>
@@ -632,10 +646,10 @@
     <script>
       const templates = {
         basic: () => `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="tr">
 <head>
     ${getMeta()}
-    <title>${getTitle()} - WebUtils</title>
+    <title>${getTitle()} - Veridostu Araçlar</title>
     ${getCSS()}
     <style>
         body {
@@ -654,10 +668,10 @@
 </html>`,
 
         landing: () => `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="tr">
 <head>
     ${getMeta()}
-    <title>${getTitle()} - WebUtils</title>
+    <title>${getTitle()} - Veridostu Araçlar</title>
     ${getCSS()}
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -705,10 +719,10 @@
 </html>`,
 
         form: () => `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="tr">
 <head>
     ${getMeta()}
-    <title>${getTitle()} - WebUtils</title>
+    <title>${getTitle()} - Veridostu Araçlar</title>
     ${getCSS()}
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -762,10 +776,10 @@
 </html>`,
 
         dashboard: () => `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="tr">
 <head>
     ${getMeta()}
-    <title>${getTitle()} - WebUtils</title>
+    <title>${getTitle()} - Veridostu Araçlar</title>
     ${getCSS()}
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -822,10 +836,10 @@
 </html>`,
 
         blog: () => `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="tr">
 <head>
     ${getMeta()}
-    <title>${getTitle()} - WebUtils</title>
+    <title>${getTitle()} - Veridostu Araçlar</title>
     ${getCSS()}
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -880,11 +894,11 @@
 </html>`,
 
         email: () => `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>${getTitle()} - WebUtils</title>
+    <title>${getTitle()} - Veridostu Araçlar</title>
     <!--[if mso]>
     <style type="text/css">
         body, table, td { font-family: Arial, sans-serif !important; }

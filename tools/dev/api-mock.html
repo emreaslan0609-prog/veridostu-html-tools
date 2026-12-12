@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>API 响应模拟器 - WebUtils</title>
+    <title>API yanıt simülatörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="API 响应模拟器，在线模拟，开发工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="api 响应模拟器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="API Yanıt simülatörü, çevrimiçi simülasyon, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
+    />
+    <meta name="keywords" content="api tepki simülatörü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/api-mock" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/api-mock" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="API 响应模拟器 - WebUtils" />
+    <meta property="og:title" content="API tepki simülatörü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="API 响应模拟器，在线模拟，开发工具，浏览器本地运行无需上传"
+      content="API Yanıt simülatörü, çevrimiçi simülasyon, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/api-mock" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/api-mock" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="API 响应模拟器 - WebUtils" />
+    <meta name="twitter:title" content="API tepki simülatörü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="API 响应模拟器，在线模拟，开发工具，浏览器本地运行无需上传"
+      content="API Yanıt simülatörü, çevrimiçi simülasyon, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "API 响应模拟器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/api-mock"
+            "name": "API tepki simülatörü",
+            "item": "https://tools.veridostu.com/tools/dev/api-mock"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "API 响应模拟器 - WebUtils",
+        "name": "API tepki simülatörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -576,13 +579,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">API 响应模拟器</h1>
+    <h1 class="tool-page-heading">API yanıt simülatörü</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
-          <h3 style="margin-bottom: 1rem">创建Mock接口</h3>
+          <h3 style="margin-bottom: 1rem">yaratMockarayüz</h3>
 
           <div class="form-row">
             <select id="method" class="method-select">
@@ -598,25 +603,31 @@
               id="status"
               class="status-input"
               value="200"
-              placeholder="状态码"
+              placeholder="durum kodu"
             />
           </div>
 
           <div class="tabs">
-            <button class="tab active" data-tab="body" onclick="switchTab('body')">响应体</button>
-            <button class="tab" data-tab="headers" onclick="switchTab('headers')">响应头</button>
+            <button class="tab active" data-tab="body" onclick="switchTab('body')">
+              yanıt gövdesi
+            </button>
+            <button class="tab" data-tab="headers" onclick="switchTab('headers')">
+              yanıt başlığı
+            </button>
           </div>
 
           <div id="bodyTab">
             <div class="template-btns">
-              <span style="color: var(--color-text-secondary); margin-right: 0.5rem">模板:</span>
-              <button class="template-btn" onclick="useTemplate('user')">用户数据</button>
-              <button class="template-btn" onclick="useTemplate('list')">列表数据</button>
-              <button class="template-btn" onclick="useTemplate('pagination')">分页数据</button>
-              <button class="template-btn" onclick="useTemplate('error')">错误响应</button>
-              <button class="template-btn" onclick="useTemplate('success')">成功响应</button>
+              <span style="color: var(--color-text-secondary); margin-right: 0.5rem">Şablon:</span>
+              <button class="template-btn" onclick="useTemplate('user')">Kullanıcı verileri</button>
+              <button class="template-btn" onclick="useTemplate('list')">Verileri listele</button>
+              <button class="template-btn" onclick="useTemplate('pagination')">
+                Sayfalandırılmış veriler
+              </button>
+              <button class="template-btn" onclick="useTemplate('error')">hata yanıtı</button>
+              <button class="template-btn" onclick="useTemplate('success')">başarılı yanıt</button>
             </div>
-            <textarea id="responseBody" placeholder="输入JSON响应体...">
+            <textarea id="responseBody" placeholder="GirdiJSONyanıt gövdesi...">
 {
   "id": 1,
   "name": "张三",
@@ -629,37 +640,41 @@
           <div id="headersTab" style="display: none">
             <textarea
               id="responseHeaders"
-              placeholder="输入响应头 (每行一个，格式: Header-Name: value)"
+              placeholder="Giriş yanıtı başlığı (Her satıra bir tane, format: Header-Name: value)"
             >
 Content-Type: application/json
 X-Request-Id: {{uuid}}
 X-Response-Time: {{random:10-100}}ms</textarea>
-            <p class="help-text">支持变量: {{uuid}}, {{timestamp}}, {{random:min-max}}, {{date}}</p>
+            <p class="help-text">
+              Destek değişkenleri: {{uuid}}, {{timestamp}}, {{random:min-max}}, {{date}}
+            </p>
           </div>
 
           <div style="display: flex; gap: 1rem; margin-top: 1rem">
-            <button class="btn btn-primary" onclick="addMock()">➕ 添加Mock</button>
-            <button class="btn btn-secondary" onclick="formatJson()">格式化JSON</button>
+            <button class="btn btn-primary" onclick="addMock()">➕ EkleMock</button>
+            <button class="btn btn-secondary" onclick="formatJson()">BiçimJSON</button>
           </div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 1rem">Mock接口列表</h3>
+          <h3 style="margin-bottom: 1rem">Mockarayüz listesi</h3>
           <div class="mock-list" id="mockList">
             <p style="color: var(--color-text-secondary); text-align: center; padding: 2rem">
-              暂无Mock接口，请添加
+              Henüz yokMockarayüz, lütfen ekleyin
             </p>
           </div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 1rem">导出配置</h3>
+          <h3 style="margin-bottom: 1rem">Yapılandırmayı dışa aktar</h3>
           <div class="template-btns">
-            <button class="btn btn-secondary" onclick="exportConfig('json')">导出JSON</button>
+            <button class="btn btn-secondary" onclick="exportConfig('json')">İhracatJSON</button>
             <button class="btn btn-secondary" onclick="exportConfig('postman')">
-              导出Postman集合
+              İhracatPostmankoleksiyon
             </button>
-            <button class="btn btn-secondary" onclick="importConfig()">导入配置</button>
+            <button class="btn btn-secondary" onclick="importConfig()">
+              Yapılandırmayı içe aktar
+            </button>
           </div>
           <input
             type="file"

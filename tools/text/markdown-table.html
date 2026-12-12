@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Markdown 表格生成器 - WebUtils</title>
+    <title>Markdown masa oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="可视化编辑 Markdown 表格，支持导入 CSV 数据" />
-    <meta name="keywords" content="markdown 表格 table csv excel 生成器 可视化" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Görsel düzenleme Markdown Tablo, içe aktarmayı destekler CSV veri"
+    />
+    <meta name="keywords" content="markdown masa table csv excel jeneratör görselleştirmesi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/markdown-table" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/markdown-table" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Markdown 表格生成器 - WebUtils" />
-    <meta property="og:description" content="可视化编辑 Markdown 表格，支持导入 CSV 数据" />
+    <meta property="og:title" content="Markdown masa oluşturucu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Görsel düzenleme Markdown Tablo, içe aktarmayı destekler CSV veri"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/markdown-table" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/markdown-table" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Markdown 表格生成器 - WebUtils" />
-    <meta name="twitter:description" content="可视化编辑 Markdown 表格，支持导入 CSV 数据" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Markdown masa oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Görsel düzenleme Markdown Tablo, içe aktarmayı destekler CSV veri"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Markdown 表格生成器",
-            "item": "https://tools.realtime-ai.chat/tools/text/markdown-table"
+            "name": "Markdown masa oluşturucu",
+            "item": "https://tools.veridostu.com/tools/text/markdown-table"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Markdown 表格生成器 - WebUtils",
+        "name": "Markdown masa oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -843,18 +852,17 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
+          <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">📊</span>
-              Markdown 表格生成器
-            </h1>
-            <p class="desc">可视化编辑 Markdown 表格，支持导入 CSV 数据</p>
+            <h1>Markdown masa oluşturucu</h1>
+            <p class="desc">Görsel düzenleme Markdown Tablo, içe aktarmayı destekler CSV veri</p>
           </div>
         </div>
 
@@ -862,23 +870,23 @@
           <!-- 编辑面板 -->
           <div class="panel">
             <div class="panel-header">
-              <span class="panel-title">✏️ 表格编辑</span>
+              <span class="panel-title">✏️ Tablo düzenleme</span>
               <div class="toolbar">
-                <button id="import-csv-btn">📥 导入CSV</button>
-                <button id="clear-btn" class="danger">🗑️ 清空</button>
+                <button id="import-csv-btn">📥 ithalatCSV</button>
+                <button id="clear-btn" class="danger">🗑️ Temizle</button>
               </div>
             </div>
 
             <div class="size-control">
               <div class="size-group">
-                <label>列数:</label>
+                <label>Sütun sayısı:</label>
                 <input type="number" id="cols" value="3" min="1" max="20" />
               </div>
               <div class="size-group">
-                <label>行数:</label>
+                <label>Satır sayısı:</label>
                 <input type="number" id="rows" value="3" min="1" max="50" />
               </div>
-              <button id="apply-size">应用尺寸</button>
+              <button id="apply-size">Uygulama boyutu</button>
             </div>
 
             <div class="table-container">
@@ -888,23 +896,23 @@
             </div>
 
             <div class="toolbar">
-              <button id="add-row-btn">➕ 添加行</button>
-              <button id="add-col-btn">➕ 添加列</button>
+              <button id="add-row-btn">➕ Satır ekle</button>
+              <button id="add-col-btn">➕ Sütun ekle</button>
             </div>
           </div>
 
           <!-- 输出面板 -->
           <div class="panel">
             <div class="panel-header">
-              <span class="panel-title">📝 输出结果</span>
+              <span class="panel-title">📝 Çıktı sonuçları</span>
               <div class="toolbar">
-                <button id="copy-btn" class="primary">📋 复制</button>
+                <button id="copy-btn" class="primary">📋 Kopyala</button>
               </div>
             </div>
 
             <div class="tabs">
               <button class="tab active" data-tab="markdown">Markdown</button>
-              <button class="tab" data-tab="preview">预览</button>
+              <button class="tab" data-tab="preview">Önizleme</button>
             </div>
 
             <div class="tab-content active" id="tab-markdown">

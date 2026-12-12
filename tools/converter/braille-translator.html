@@ -1,52 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>盲文翻译器 - WebUtils</title>
+    <title>Braille çevirmeni | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="将英文文本转换为盲文点字符号（Unicode Braille），或将盲文符号反向翻译为英文，支持一级和二级盲文。"
+      content="İngilizce metni Braille sembollerine dönüştürün(Unicode Braille), Veya Braille sembollerini Düzey 1 ve Düzey 2 Braille'i destekleyerek İngilizceye geri çevirin."
     />
     <meta
       name="keywords"
-      content="braille translator 盲文 点字 accessibility 无障碍 braille unicode grade 1 grade 2"
+      content="braille translator Braille Braille accessibility Erişilebilirlik braille unicode grade 1 grade 2"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/converter/braille-translator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/braille-translator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="盲文翻译器 - WebUtils" />
+    <meta property="og:title" content="Braille çevirmeni - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="将英文文本转换为盲文点字符号（Unicode Braille），或将盲文符号反向翻译为英文，支持一级和二级盲文。"
+      content="İngilizce metni Braille sembollerine dönüştürün(Unicode Braille), Veya Braille sembollerini Düzey 1 ve Düzey 2 Braille'i destekleyerek İngilizceye geri çevirin."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/converter/braille-translator"
+      content="https://tools.veridostu.com/tools/converter/braille-translator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="盲文翻译器 - WebUtils" />
+    <meta name="twitter:title" content="Braille çevirmeni - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="将英文文本转换为盲文点字符号（Unicode Braille），或将盲文符号反向翻译为英文，支持一级和二级盲文。"
+      content="İngilizce metni Braille sembollerine dönüştürün(Unicode Braille), Veya Braille sembollerini Düzey 1 ve Düzey 2 Braille'i destekleyerek İngilizceye geri çevirin."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "盲文翻译器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/braille-translator"
+            "name": "Braille çevirmeni",
+            "item": "https://tools.veridostu.com/tools/converter/braille-translator"
           }
         ]
       }
@@ -87,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "盲文翻译器 - WebUtils",
+        "name": "Braille çevirmeni - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -876,6 +873,8 @@
         color: var(--color-accent-primary);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -884,64 +883,65 @@
           <div class="tool-header">
             <div class="tool-icon">⠿</div>
             <div class="tool-info">
-              <h1>盲文翻译器</h1>
+              <h1>Braille çevirmeni</h1>
               <p class="desc">
-                英文 ↔ Unicode 盲文点字，支持 Grade 1（逐字母）和 Grade 2（含缩写），纯本地处理
+                İngilizce ↔ Unicode Braille, destek Grade 1(harf harf) ve Grade 2((kısaltmalar
+                dahil), tamamen yerel işleme
               </p>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnToBraille" class="btn btn-primary">文字 → 盲文</button>
-              <button id="btnFromBraille" class="btn btn-primary">盲文 → 文字</button>
+              <button id="btnToBraille" class="btn btn-primary">metin → Braille alfabesi</button>
+              <button id="btnFromBraille" class="btn btn-primary">Braille alfabesi → metin</button>
             </div>
             <div class="btn-group">
-              <button id="btnSwap" class="btn">交换</button>
-              <button id="btnCopy" class="btn">复制结果</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnSwap" class="btn">Değişim</button>
+              <button id="btnCopy" class="btn">Sonuçları kopyala</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
 
           <div class="options-bar">
             <div class="option-item">
-              <label for="gradeSelect">盲文级别:</label>
+              <label for="gradeSelect">Braille seviyesi:</label>
               <select id="gradeSelect">
-                <option value="1">Grade 1（逐字母）</option>
-                <option value="2" selected="">Grade 2（含缩写）</option>
+                <option value="1">Grade 1(harf harf)</option>
+                <option value="2" selected="">Grade 2(Kısaltmalar içerir)</option>
               </select>
             </div>
             <div class="option-item">
               <input type="checkbox" id="showNumbers" checked="" />
-              <label for="showNumbers">数字转换</label>
+              <label for="showNumbers">dijital dönüşüm</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="showPunctuation" checked="" />
-              <label for="showPunctuation">标点符号</label>
+              <label for="showPunctuation">Noktalama işaretleri</label>
             </div>
           </div>
 
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">输入</span>
+                <span class="panel-label">Girdi</span>
               </div>
               <textarea
                 id="inputText"
                 class="panel-textarea"
-                placeholder="在此输入英文文本或盲文点字..."
+                placeholder="Buraya İngilizce metni veya Braille yazısını girin..."
                 spellcheck="false"
               ></textarea>
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">输出</span>
+                <span class="panel-label">Çıktı</span>
               </div>
               <textarea
                 id="outputText"
                 class="panel-textarea braille-output"
                 readonly=""
-                placeholder="翻译结果..."
+                placeholder="Çeviri sonuçları..."
                 spellcheck="false"
               ></textarea>
             </div>
@@ -952,38 +952,44 @@
             <div id="statsArea" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="statChars">0</span>
-                <span class="stat-label">输入字符</span>
+                <span class="stat-label">Karakterleri girin</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statCells">0</span>
-                <span class="stat-label">盲文格数</span>
+                <span class="stat-label">Braille numarası</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statGrade">G2</span>
-                <span class="stat-label">级别</span>
+                <span class="stat-label">Seviye</span>
               </div>
             </div>
           </div>
 
           <div class="info-box">
-            <strong>盲文说明：</strong>
-            Unicode 盲文点字（U+2800–U+28FF）共 256 个符号，每个符号由 6 个点位（3 列×2 行）组成。
+            <strong>Braille talimatları:</strong>
+            Unicode Braille(U+2800–U+28FF)toplam 256 semboller, her sembol şunlardan oluşur: 6
+            puan(3 Sütun×2 satır) kompozisyon.
             <strong>Grade 1</strong>
-            逐字母转换；
+            Harfi harfe dönüştür;
             <strong>Grade 2</strong>
-            在 Grade 1 基础上使用官方缩写（如 "the"、"and"、"for" 等），是英语盲文主流标准。
-            数字前自动加数字指示符，大写字母前加大写指示符。
+            içinde Grade 1 Temel olarak resmi kısaltmayı kullanın (ör. "the", "and", "for" vb.),
+            İngilizce Braille için ana standarttır. Sayı göstergeleri sayıların önüne otomatik
+            olarak eklenir, büyük harfler ise büyük harflerden önce eklenir..
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -997,20 +1003,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/#converter"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/#converter"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "盲文翻译器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/braille-translator"
+            "name": "Braille çevirmeni",
+            "item": "https://tools.veridostu.com/tools/converter/braille-translator"
           }
         ]
       }

@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Luggage Calculator - WebUtils</title>
+    <title>Bagaj Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Luggage Calculator，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Luggage Calculator, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="luggage calculator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/luggage-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/luggage-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Luggage Calculator - WebUtils" />
+    <meta property="og:title" content="Luggage Calculator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Luggage Calculator，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Luggage Calculator, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/travel/luggage-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/luggage-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Luggage Calculator - WebUtils" />
+    <meta name="twitter:title" content="Luggage Calculator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Luggage Calculator，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Luggage Calculator, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Luggage Calculator",
-            "item": "https://tools.realtime-ai.chat/tools/travel/luggage-calculator"
+            "item": "https://tools.veridostu.com/tools/travel/luggage-calculator"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Luggage Calculator - WebUtils",
+        "name": "Luggage Calculator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -644,22 +641,21 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">行李限额计算</span>
+            <span class="breadcrumb-current">Bagaj hakkı hesaplaması</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">🧳</span>
-              行李限额计算
-            </h1>
-            <p>航班行李重量计算器，避免超重罚款</p>
+            <h1>Bagaj Hesaplayıcı</h1>
+            <p>Aşırı kilo cezalarını önlemek için uçuş bagajı ağırlık hesaplayıcısı</p>
           </div>
         </header>
 
@@ -668,50 +664,50 @@
           <div class="warning-banner" id="warningBanner">
             <span class="warning-icon">⚠️</span>
             <span class="warning-text">
-              行李超重
+              Bagaj aşırı kilolu
               <span class="warning-amount" id="overweightAmount">0</span>
-              kg，可能需要支付额外费用！
+              kg, Ek ücretler geçerli olabilir!
             </span>
           </div>
 
           <!-- Airline Selection -->
           <div class="tool-section">
-            <div class="section-title">选择航空公司</div>
+            <div class="section-title">Havayolunu seçin</div>
             <div class="input-group">
-              <label class="input-label">航空公司</label>
+              <label class="input-label">havayolu</label>
               <select id="airlineSelect" onchange="updateAirlineLimit()">
-                <option value="23">中国国航 (CA) - 23kg</option>
-                <option value="23">中国东方航空 (MU) - 23kg</option>
-                <option value="23">中国南方航空 (CZ) - 23kg</option>
-                <option value="20">海南航空 (HU) - 20kg</option>
-                <option value="23">厦门航空 (MF) - 23kg</option>
-                <option value="20">深圳航空 (ZH) - 20kg</option>
-                <option value="20">四川航空 (3U) - 20kg</option>
-                <option value="20">山东航空 (SC) - 20kg</option>
-                <option value="15">春秋航空 (9C) - 15kg</option>
-                <option value="10">吉祥航空 (HO) - 10kg</option>
-                <option value="23">国泰航空 (CX) - 23kg</option>
-                <option value="30">阿联酋航空 (EK) - 30kg</option>
-                <option value="23">新加坡航空 (SQ) - 23kg</option>
-                <option value="23">全日空 (NH) - 23kg</option>
-                <option value="23">日本航空 (JL) - 23kg</option>
-                <option value="23">大韩航空 (KE) - 23kg</option>
-                <option value="23">韩亚航空 (OZ) - 23kg</option>
-                <option value="23">美国航空 (AA) - 23kg</option>
-                <option value="23">美联航 (UA) - 23kg</option>
-                <option value="23">达美航空 (DL) - 23kg</option>
-                <option value="23">英国航空 (BA) - 23kg</option>
-                <option value="23">法国航空 (AF) - 23kg</option>
-                <option value="23">德国汉莎 (LH) - 23kg</option>
-                <option value="30">卡塔尔航空 (QR) - 30kg</option>
-                <option value="30">土耳其航空 (TK) - 30kg</option>
-                <option value="23">澳洲航空 (QF) - 23kg</option>
-                <option value="7">亚航 (AK) - 7kg (仅手提)</option>
-                <option value="custom">自定义限额...</option>
+                <option value="23">Hava Çin (CA) - 23kg</option>
+                <option value="23">Çin Doğu Havayolları (MU) - 23kg</option>
+                <option value="23">Çin Güney Havayolları (CZ) - 23kg</option>
+                <option value="20">Hainan Havayolları (HU) - 20kg</option>
+                <option value="23">Xiamen Havayolları (MF) - 23kg</option>
+                <option value="20">Shenzhen Havayolları (ZH) - 20kg</option>
+                <option value="20">Siçuan Havayolları (3U) - 20kg</option>
+                <option value="20">Shandong Havayolları (SC) - 20kg</option>
+                <option value="15">Bahar Havayolları (9C) - 15kg</option>
+                <option value="10">Juneyao Havayolları (HO) - 10kg</option>
+                <option value="23">Cathay Pasifik (CX) - 23kg</option>
+                <option value="30">Emirates Havayolları (EK) - 30kg</option>
+                <option value="23">Singapur havayolları (SQ) - 23kg</option>
+                <option value="23">ANA (NH) - 23kg</option>
+                <option value="23">Japonya Havayolları (JL) - 23kg</option>
+                <option value="23">Kore Havayolları (KE) - 23kg</option>
+                <option value="23">Asiana Havayolları (OZ) - 23kg</option>
+                <option value="23">Amerikan Havayolları (AA) - 23kg</option>
+                <option value="23">Birleşik Havayolları (UA) - 23kg</option>
+                <option value="23">Delta Hava Yolları (DL) - 23kg</option>
+                <option value="23">İngiliz Hava Yolları (BA) - 23kg</option>
+                <option value="23">hava fransa (AF) - 23kg</option>
+                <option value="23">Lufthansa (LH) - 23kg</option>
+                <option value="30">Katar Havayolları (QR) - 30kg</option>
+                <option value="30">türk havayolları (TK) - 30kg</option>
+                <option value="23">Qantas (QF) - 23kg</option>
+                <option value="7">AirAsia (AK) - 7kg (Yalnızca taşınabilir)</option>
+                <option value="custom">Özel sınır...</option>
               </select>
             </div>
             <div class="input-group" id="customLimitGroup" style="display: none">
-              <label class="input-label">自定义限额 (kg)</label>
+              <label class="input-label">Özel sınır (kg)</label>
               <input
                 type="number"
                 id="customLimit"
@@ -723,25 +719,25 @@
             </div>
             <div class="airline-info">
               <span class="limit-badge" id="limitBadge">23 kg</span>
-              <span class="limit-label">托运行李限额</span>
+              <span class="limit-label">Kontrol edilmiş bagaj hakkı</span>
             </div>
           </div>
 
           <!-- Add Item -->
           <div class="tool-section">
-            <div class="section-title">添加物品</div>
+            <div class="section-title">Öğe ekle</div>
             <div class="input-row">
               <div class="input-group" style="margin-bottom: 0">
-                <label class="input-label">物品名称</label>
+                <label class="input-label">Öğe adı</label>
                 <input
                   type="text"
                   id="itemName"
-                  placeholder="例如：衣物、电脑..."
+                  placeholder="Örneğin: giyim, bilgisayar..."
                   onkeypress="handleEnter(event)"
                 />
               </div>
               <div class="input-group" style="margin-bottom: 0">
-                <label class="input-label">重量 (kg)</label>
+                <label class="input-label">ağırlık (kg)</label>
                 <input
                   type="number"
                   id="itemWeight"
@@ -751,7 +747,7 @@
                   onkeypress="handleEnter(event)"
                 />
               </div>
-              <button class="btn btn-primary btn-icon" onclick="addItem()" title="添加物品">
+              <button class="btn btn-primary btn-icon" onclick="addItem()" title="Öğe ekle">
                 +
               </button>
             </div>
@@ -760,21 +756,23 @@
           <!-- Items List -->
           <div class="tool-section">
             <div class="section-title">
-              物品清单 (
+              Öğe listesi (
               <span id="itemCount">0</span>
-              件)
+              adet)
             </div>
             <div class="items-list" id="itemsList">
-              <div class="empty-state" id="emptyState">还没有添加物品，开始添加你的行李吧</div>
+              <div class="empty-state" id="emptyState">
+                Henüz hiçbir öğe eklenmedi, bagajınızı eklemeye başlayın
+              </div>
             </div>
             <div class="btn-row" style="margin-top: 16px">
-              <button class="btn btn-secondary" onclick="clearAll()">清空所有</button>
+              <button class="btn btn-secondary" onclick="clearAll()">Tümünü temizle</button>
             </div>
           </div>
 
           <!-- Summary -->
           <div class="tool-section">
-            <div class="section-title">重量统计</div>
+            <div class="section-title">ağırlık istatistikleri</div>
             <div class="progress-container">
               <div class="progress-bar">
                 <div class="progress-fill" id="progressFill" style="width: 0%"></div>
@@ -786,19 +784,19 @@
             </div>
             <div class="summary-card">
               <div class="summary-row">
-                <span class="summary-label">行李限额</span>
+                <span class="summary-label">Bagaj hakkı</span>
                 <span class="summary-value" id="summaryLimit">23 kg</span>
               </div>
               <div class="summary-row">
-                <span class="summary-label">已用重量</span>
+                <span class="summary-label">Kullanılan ağırlık</span>
                 <span class="summary-value" id="summaryUsed">0 kg</span>
               </div>
               <div class="summary-row">
-                <span class="summary-label">剩余额度</span>
+                <span class="summary-label">kalan bakiye</span>
                 <span class="summary-value remaining-ok" id="summaryRemaining">23 kg</span>
               </div>
               <div class="summary-row">
-                <span class="summary-label">总重量</span>
+                <span class="summary-label">toplam ağırlık</span>
                 <span class="summary-value summary-total" id="summaryTotal">0 kg</span>
               </div>
             </div>
@@ -815,20 +813,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "行李限额计算",
-            "item": "https://tools.realtime-ai.chat/tools/travel/luggage-calculator"
+            "name": "Bagaj hakkı hesaplaması",
+            "item": "https://tools.veridostu.com/tools/travel/luggage-calculator"
           }
         ]
       }

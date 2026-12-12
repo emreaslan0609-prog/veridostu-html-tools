@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>随机点名器 - WebUtils</title>
+    <title>Rastgele yoklama makinesi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="随机点名工具，支持滚动动画、不重复抽取、历史记录" />
-    <meta name="keywords" content="随机 点名 抽签 抽人 班级 课堂 教师 班主任" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Rastgele yoklama aracı, kayan animasyonu, tekrarlanmayan çıkarma ve geçmiş kayıtları destekler"
+    />
+    <meta
+      name="keywords"
+      content="Rastgele yoklama, çekiliş, çekiliş, sınıf, sınıf, öğretmen, baş öğretmen"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/random-picker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/random-picker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="随机点名器 - WebUtils" />
-    <meta property="og:description" content="随机点名工具，支持滚动动画、不重复抽取、历史记录" />
+    <meta property="og:title" content="Rastgele yoklama makinesi - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Rastgele yoklama aracı, kayan animasyonu, tekrarlanmayan çıkarma ve geçmiş kayıtları destekler"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/random-picker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/random-picker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="随机点名器 - WebUtils" />
-    <meta name="twitter:description" content="随机点名工具，支持滚动动画、不重复抽取、历史记录" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Rastgele yoklama makinesi - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Rastgele yoklama aracı, kayan animasyonu, tekrarlanmayan çıkarma ve geçmiş kayıtları destekler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "随机点名器",
-            "item": "https://tools.realtime-ai.chat/tools/life/random-picker"
+            "name": "Rastgele yoklama makinesi",
+            "item": "https://tools.veridostu.com/tools/life/random-picker"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "随机点名器 - WebUtils",
+        "name": "Rastgele yoklama makinesi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -747,96 +759,106 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🎯 随机点名器</h1>
-        <p class="subtitle">课堂点名、随机抽签、抽奖必备工具</p>
+        <h1>Rastgele yoklama makinesi</h1>
+        <p class="subtitle">Sınıf yoklaması, rastgele çizim ve piyango için temel araçlar</p>
 
         <div class="card">
           <div class="display-area">
-            <button class="sound-btn" id="soundBtn" title="声音开关">🔊</button>
-            <div class="display-name" id="displayName">准备就绪</div>
-            <div class="display-hint" id="displayHint">请先导入名单，然后点击"开始"</div>
+            <button class="sound-btn" id="soundBtn" title="ses anahtarı">🔊</button>
+            <div class="display-name" id="displayName">hazır</div>
+            <div class="display-hint" id="displayHint">
+              Lütfen önce listeyi içe aktarın, ardından tıklayın"başlangıç"
+            </div>
           </div>
 
           <div class="controls">
             <button class="btn btn-primary" id="startBtn" disabled="">
               <span>▶</span>
-              开始
+              başlangıç
             </button>
             <button class="btn btn-secondary" id="resetBtn">
               <span>↺</span>
-              重置
+              Sıfırla
             </button>
           </div>
 
           <div class="stats">
             <div class="stat-item">
               <div class="stat-value" id="totalCount">0</div>
-              <div class="stat-label">总人数</div>
+              <div class="stat-label">toplam kişi sayısı</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="remainCount">0</div>
-              <div class="stat-label">剩余</div>
+              <div class="stat-label">Kalan</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="pickedCount">0</div>
-              <div class="stat-label">已抽取</div>
+              <div class="stat-label">Çıkarıldı</div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📝 名单管理</div>
+          <div class="card-title">📝 Liste yönetimi</div>
 
           <div class="input-section">
-            <label>输入名单（每行一个名字，或用逗号、空格分隔）</label>
+            <label>
+              Listeyi girin (her satıra bir ad veya virgül veya boşluklarla ayrılmış olarak))
+            </label>
             <textarea
               id="nameInput"
-              placeholder="张三
-李四
-王五
-或者：张三, 李四, 王五"
+              placeholder="Zhang San
+John Doe
+Wang Wu
+Veya: Zhang San, John Doe, Wang Wu"
             ></textarea>
           </div>
 
           <div class="quick-actions">
-            <button class="btn btn-secondary btn-small" id="importBtn">导入名单</button>
-            <button class="btn btn-secondary btn-small" id="clearNamesBtn">清空名单</button>
-            <button class="btn btn-secondary btn-small" id="sampleBtn">示例名单</button>
+            <button class="btn btn-secondary btn-small" id="importBtn">İçe aktarma listesi</button>
+            <button class="btn btn-secondary btn-small" id="clearNamesBtn">listeyi temizle</button>
+            <button class="btn btn-secondary btn-small" id="sampleBtn">Örnek liste</button>
           </div>
 
           <div class="options">
             <label class="option-item">
               <input type="checkbox" id="noRepeat" checked="" />
-              <span>不重复抽取</span>
+              <span>Tekrarlanan ekstraksiyon yok</span>
             </label>
             <label class="option-item">
-              <span>抽取人数</span>
+              <span>Çekilen kişi sayısı</span>
               <input type="number" id="pickCount" value="1" min="1" max="99" />
             </label>
             <label class="option-item">
-              <span>滚动速度(ms)</span>
+              <span>kaydırma hızı(ms)</span>
               <input type="number" id="rollSpeed" value="80" min="30" max="500" step="10" />
             </label>
           </div>
 
           <div id="nameTagsContainer" style="display: none">
-            <div class="card-title" style="margin-top: 16px">👥 当前名单（点击可排除/恢复）</div>
+            <div class="card-title" style="margin-top: 16px">
+              👥 Geçerli liste (hariç tutmak için tıklayın)/geri yükleme)
+            </div>
             <div class="name-tags" id="nameTags"></div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📋 抽取记录</div>
+          <div class="card-title">📋 Kayıtları çıkar</div>
           <div class="history-list" id="historyList">
-            <div class="empty-state">暂无抽取记录</div>
+            <div class="empty-state">Henüz çıkarma kaydı yok</div>
           </div>
           <div class="quick-actions">
-            <button class="btn btn-secondary btn-small" id="clearHistoryBtn">清空记录</button>
-            <button class="btn btn-secondary btn-small" id="exportHistoryBtn">导出记录</button>
+            <button class="btn btn-secondary btn-small" id="clearHistoryBtn">kaydı temizle</button>
+            <button class="btn btn-secondary btn-small" id="exportHistoryBtn">
+              Kayıtları dışa aktar
+            </button>
           </div>
         </div>
       </div>

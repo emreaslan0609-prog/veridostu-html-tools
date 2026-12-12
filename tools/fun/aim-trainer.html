@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>瞄准训练 - WebUtils</title>
+    <title>amaç eğitimi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="训练瞄准速度和精准度，提升手眼协调" />
-    <meta name="keywords" content="瞄准训练 aim trainer 反应 精准度 鼠标" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Hedefleme hızını ve doğruluğunu eğitin ve el-göz koordinasyonunu geliştirin"
+    />
+    <meta name="keywords" content="amaç eğitimi aim trainer reaksiyon hassas fare" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fun/aim-trainer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fun/aim-trainer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="瞄准训练 - WebUtils" />
-    <meta property="og:description" content="训练瞄准速度和精准度，提升手眼协调" />
+    <meta property="og:title" content="amaç eğitimi - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Hedefleme hızını ve doğruluğunu eğitin ve el-göz koordinasyonunu geliştirin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fun/aim-trainer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fun/aim-trainer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="瞄准训练 - WebUtils" />
-    <meta name="twitter:description" content="训练瞄准速度和精准度，提升手眼协调" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="amaç eğitimi - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Hedefleme hızını ve doğruluğunu eğitin ve el-göz koordinasyonunu geliştirin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "趣味工具",
-            "item": "https://tools.realtime-ai.chat/tools/fun/"
+            "name": "Eğlence",
+            "item": "https://tools.veridostu.com/tools/fun/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "瞄准训练",
-            "item": "https://tools.realtime-ai.chat/tools/fun/aim-trainer"
+            "name": "amaç eğitimi",
+            "item": "https://tools.veridostu.com/tools/fun/aim-trainer"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "瞄准训练 - WebUtils",
+        "name": "amaç eğitimi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -649,42 +658,44 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">瞄准训练</h1>
+    <h1 class="tool-page-heading">amaç eğitimi</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="stats-row">
           <div class="stat-box">
-            <div class="stat-label">得分</div>
+            <div class="stat-label">puan</div>
             <div class="stat-value" id="score">0</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">命中率</div>
+            <div class="stat-label">isabet oranı</div>
             <div class="stat-value" id="accuracy">100%</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">平均反应</div>
+            <div class="stat-label">ortalama yanıt</div>
             <div class="stat-value" id="avgTime">-- ms</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">最佳纪录</div>
+            <div class="stat-label">en iyi kayıt</div>
             <div class="stat-value best" id="bestScore">0</div>
           </div>
         </div>
 
         <div class="game-settings">
           <div class="setting-group">
-            <span class="setting-label">目标数量:</span>
+            <span class="setting-label">hedef miktar:</span>
             <button class="setting-btn active" data-targets="30">30</button>
             <button class="setting-btn" data-targets="50">50</button>
             <button class="setting-btn" data-targets="100">100</button>
           </div>
           <div class="setting-group">
-            <span class="setting-label">目标大小:</span>
-            <button class="setting-btn" data-size="large">大</button>
-            <button class="setting-btn active" data-size="medium">中</button>
-            <button class="setting-btn" data-size="small">小</button>
+            <span class="setting-label">hedef boyutu:</span>
+            <button class="setting-btn" data-size="large">Büyük</button>
+            <button class="setting-btn active" data-size="medium">içinde</button>
+            <button class="setting-btn" data-size="small">küçük</button>
           </div>
         </div>
 
@@ -694,22 +705,22 @@
 
         <div class="game-area" id="gameArea">
           <div class="start-overlay" id="startOverlay">
-            <div class="start-title">🎯 瞄准训练</div>
-            <div class="start-subtitle">快速点击红色目标</div>
-            <button class="start-btn" onclick="startGame()">开始训练</button>
+            <div class="start-title">🎯 amaç eğitimi</div>
+            <div class="start-subtitle">Kırmızı hedefe hızlıca tıklayın</div>
+            <button class="start-btn" onclick="startGame()">Eğitime başlayın</button>
           </div>
         </div>
 
         <div class="info-box">
-          <h3>训练说明</h3>
+          <h3>eğitim talimatları</h3>
           <p>
-            尽可能快速且准确地点击出现的红色目标。
+            Mümkün olduğu kadar hızlı ve doğru bir şekilde görünen kırmızı hedefe tıklayın.
             <br />
-            • 点击目标得分，点击空白处会降低命中率
+            • Puan almak için hedefe tıklayın, boş alana tıklamak isabet oranını azaltacaktır
             <br />
-            • 目标越小、数量越多，挑战越大
+            • Hedefler ne kadar küçük ve çok sayıda olursa, zorluk da o kadar büyük olur
             <br />
-            • 训练你的手眼协调能力和反应速度
+            • El-göz koordinasyonunuzu ve reaksiyon hızınızı geliştirin
           </p>
         </div>
       </div>

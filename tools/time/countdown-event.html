@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>纪念日倒计时 - WebUtils</title>
+    <title>Yıl dönümüne geri sayım | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="管理重要日期和纪念日，支持每年重复提醒" />
-    <meta name="keywords" content="纪念日 倒计时 生日 周年 countdown event 提醒" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Yıllık hatırlatıcılarla önemli tarihleri ve yıldönümlerini yönetin"
+    />
+    <meta
+      name="keywords"
+      content="yıldönümü geri sayım doğum günü yıldönümü countdown event hatırlatma"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/time/countdown-event" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/time/countdown-event" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="纪念日倒计时 - WebUtils" />
-    <meta property="og:description" content="管理重要日期和纪念日，支持每年重复提醒" />
+    <meta property="og:title" content="Yıl dönümüne geri sayım - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Yıllık hatırlatıcılarla önemli tarihleri ve yıldönümlerini yönetin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/time/countdown-event" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/time/countdown-event" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="纪念日倒计时 - WebUtils" />
-    <meta name="twitter:description" content="管理重要日期和纪念日，支持每年重复提醒" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Yıl dönümüne geri sayım - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Yıllık hatırlatıcılarla önemli tarihleri ve yıldönümlerini yönetin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "时间工具",
-            "item": "https://tools.realtime-ai.chat/tools/time/"
+            "name": "Zaman araçları",
+            "item": "https://tools.veridostu.com/tools/time/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "纪念日倒计时",
-            "item": "https://tools.realtime-ai.chat/tools/time/countdown-event"
+            "name": "Yıl dönümüne geri sayım",
+            "item": "https://tools.veridostu.com/tools/time/countdown-event"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "纪念日倒计时 - WebUtils",
+        "name": "Yıl dönümüne geri sayım - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -529,14 +541,16 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>📅 纪念日倒计时</h1>
+          <h1>Yıl dönümüne geri sayım</h1>
           <div>
-            <button id="addEventBtn" class="primary">+ 添加纪念日</button>
+            <button id="addEventBtn" class="primary">+ Yıldönümü ekle</button>
             <button id="themeToggle" class="outline">🌙</button>
           </div>
         </header>

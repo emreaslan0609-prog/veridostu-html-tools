@@ -1,7 +1,7 @@
 {
-  "name": "webutils",
+  "name": "veridostu-tools",
   "version": "2.2.0",
-  "description": "浏览器端工具集；多数工具本地处理，网络类工具按需连接用户指定服务",
+  "description": "Türkçe tarayıcı araçları: metin, görsel, hesaplama, dönüştürme ve geliştirici araçları.",
   "type": "module",
   "private": true,
   "scripts": {
@@ -25,7 +25,8 @@
     "format:check": "prettier --check \"**/*.{html,js,json,md}\"",
     "export:standalone": "node scripts/export-standalone.mjs",
     "sync": "node scripts/sync-all.js",
-    "sync:tools": "npm run sync"
+    "sync:tools": "npm run sync",
+    "check:links": "node scripts/check-links.mjs dist"
   },
   "devDependencies": {
     "@playwright/test": "^1.65.1",
@@ -44,13 +45,13 @@
     "vanilla-js",
     "local-first"
   ],
-  "author": "chicogong",
+  "author": "Veridostu",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/chicogong/html-tools.git"
+    "url": "https://github.com/emreaslan0609-prog/veridostu-html-tools.git"
   },
-  "homepage": "https://tools.realtime-ai.chat/",
+  "homepage": "https://tools.veridostu.com/",
   "dependencies": {
     "cheerio": "^1.2.0",
     "ejs": "^6.0.1"

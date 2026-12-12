@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>宏量营养素计算器 - WebUtils</title>
+    <title>Makro Besin Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="根据 TDEE 和目标（减脂/增肌/维持），按比例分配每日蛋白质、脂肪、碳水化合物克数。"
+      content="göre TDEE ve hedefler (yağ kaybı/Kas inşa et/Bakım), günlük protein, yağ ve karbonhidrat gramlarını orantılı olarak dağıtın."
     />
     <meta
       name="keywords"
-      content="宏量营养素 protein fat carbohydrate 蛋白质 脂肪 碳水 macro 减脂 增肌 饮食"
+      content="makro besinler protein fat carbohydrate protein yağ karbonhidrat macro yağ kaybı kas kazanma diyeti"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/macro-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/macro-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="宏量营养素计算器 - WebUtils" />
+    <meta property="og:title" content="Makro Besin Hesaplayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="根据 TDEE 和目标（减脂/增肌/维持），按比例分配每日蛋白质、脂肪、碳水化合物克数。"
+      content="göre TDEE ve hedefler (yağ kaybı/Kas inşa et/Bakım), günlük protein, yağ ve karbonhidrat gramlarını orantılı olarak dağıtın."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/health/macro-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/macro-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="宏量营养素计算器 - WebUtils" />
+    <meta name="twitter:title" content="Makro Besin Hesaplayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="根据 TDEE 和目标（减脂/增肌/维持），按比例分配每日蛋白质、脂肪、碳水化合物克数。"
+      content="göre TDEE ve hedefler (yağ kaybı/Kas inşa et/Bakım), günlük protein, yağ ve karbonhidrat gramlarını orantılı olarak dağıtın."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "宏量营养素计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/macro-calculator"
+            "name": "Makro Besin Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/health/macro-calculator"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "宏量营养素计算器 - WebUtils",
+        "name": "Makro Besin Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1295,6 +1292,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1303,8 +1302,10 @@
           <div class="tool-header">
             <div class="tool-icon">🥗</div>
             <div class="tool-info">
-              <h1>宏量营养素计算器</h1>
-              <p class="desc">根据 TDEE 和目标，按比例分配每日蛋白质、脂肪、碳水化合物克数</p>
+              <h1>Makro Besin Hesaplayıcı</h1>
+              <p class="desc">
+                göre TDEE ve hedefler, orantılı günlük gram protein, yağ ve karbonhidrat
+              </p>
             </div>
           </div>
 
@@ -1313,12 +1314,14 @@
             <div class="input-section">
               <!-- TDEE 输入 -->
               <div class="form-group">
-                <label class="form-label" for="inputTdee">每日总能量消耗 TDEE（千卡）</label>
+                <label class="form-label" for="inputTdee">
+                  toplam günlük enerji harcaması TDEE(kilokalori)
+                </label>
                 <input
                   type="number"
                   id="inputTdee"
                   class="form-input"
-                  placeholder="例如 2000"
+                  placeholder="örneğin 2000"
                   min="800"
                   max="6000"
                   step="10"
@@ -1327,37 +1330,47 @@
 
               <!-- 目标选择 -->
               <div class="form-group">
-                <span class="form-label">饮食目标</span>
+                <span class="form-label">diyet hedefleri</span>
                 <div class="goal-grid">
                   <button class="goal-btn active" id="goalCut" data-goal="cut">
-                    减脂
+                    yağ kaybı
                     <br />
-                    <span style="font-size: 0.6875rem; font-weight: 400">-20% 热量</span>
+                    <span style="font-size: 0.6875rem; font-weight: 400">-20% ısı</span>
                   </button>
                   <button class="goal-btn" id="goalMaintain" data-goal="maintain">
-                    维持
+                    sürdürmek
                     <br />
-                    <span style="font-size: 0.6875rem; font-weight: 400">0% 调整</span>
+                    <span style="font-size: 0.6875rem; font-weight: 400">0% ayarlamak</span>
                   </button>
                   <button class="goal-btn" id="goalBulk" data-goal="bulk">
-                    增肌
+                    Kas inşa et
                     <br />
-                    <span style="font-size: 0.6875rem; font-weight: 400">+10% 热量</span>
+                    <span style="font-size: 0.6875rem; font-weight: 400">+10% ısı</span>
                   </button>
                 </div>
               </div>
 
               <!-- 宏量比例预设 -->
               <div class="form-group">
-                <span class="form-label">宏量比例预设</span>
+                <span class="form-label">Makro ölçek ön ayarı</span>
                 <select id="selectPreset" class="form-select">
-                  <option value="standard-cut">标准减脂（蛋白40 / 脂肪30 / 碳水30）</option>
-                  <option value="low-carb">低碳饮食（蛋白35 / 脂肪45 / 碳水20）</option>
-                  <option value="keto">生酮饮食（蛋白25 / 脂肪70 / 碳水5）</option>
-                  <option value="standard-maintain">标准维持（蛋白30 / 脂肪30 / 碳水40）</option>
-                  <option value="high-carb">高碳增肌（蛋白25 / 脂肪20 / 碳水55）</option>
-                  <option value="zone">区间饮食（蛋白30 / 脂肪30 / 碳水40）</option>
-                  <option value="custom">自定义比例</option>
+                  <option value="standard-cut">
+                    Standart yağ kaybı (protein40 / şişman30 / Karbonhidrat30)
+                  </option>
+                  <option value="low-carb">
+                    Düşük karbonhidrat diyeti (protein35 / şişman45 / Karbonhidrat20)
+                  </option>
+                  <option value="keto">
+                    ketojenik diyet (protein25 / şişman70 / Karbonhidrat5)
+                  </option>
+                  <option value="standard-maintain">
+                    Standart bakım (protein30 / şişman30 / Karbonhidrat40)
+                  </option>
+                  <option value="high-carb">
+                    Yüksek karbonhidratlı kas geliştirme (protein25 / şişman20 / Karbonhidrat55)
+                  </option>
+                  <option value="zone">bölge diyeti (protein30 / şişman30 / Karbonhidrat40)</option>
+                  <option value="custom">Özel ölçek</option>
                 </select>
               </div>
 
@@ -1365,7 +1378,7 @@
               <div id="customRatioBox" style="display: none">
                 <div class="custom-ratio-grid">
                   <div class="custom-ratio-item">
-                    <span class="custom-ratio-label" style="color: #f59e0b">蛋白质 %</span>
+                    <span class="custom-ratio-label" style="color: #f59e0b">protein %</span>
                     <input
                       type="number"
                       id="customProtein"
@@ -1376,7 +1389,7 @@
                     />
                   </div>
                   <div class="custom-ratio-item">
-                    <span class="custom-ratio-label" style="color: #f43f5e">脂肪 %</span>
+                    <span class="custom-ratio-label" style="color: #f43f5e">şişman %</span>
                     <input
                       type="number"
                       id="customFat"
@@ -1387,7 +1400,7 @@
                     />
                   </div>
                   <div class="custom-ratio-item">
-                    <span class="custom-ratio-label" style="color: #4cc9f0">碳水 %</span>
+                    <span class="custom-ratio-label" style="color: #4cc9f0">Karbonhidrat %</span>
                     <input
                       type="number"
                       id="customCarb"
@@ -1406,45 +1419,45 @@
                     gap: var(--space-2);
                   "
                 >
-                  <span class="form-label" style="margin: 0">合计：</span>
+                  <span class="form-label" style="margin: 0">toplam:</span>
                   <span id="ratioSumIndicator" class="ratio-sum-indicator ratio-sum-ok">100%</span>
                 </div>
               </div>
 
               <!-- 餐次分配 -->
               <div class="form-group">
-                <label class="form-label" for="selectMeals">每日餐次</label>
+                <label class="form-label" for="selectMeals">Günlük yemekler</label>
                 <select id="selectMeals" class="form-select">
-                  <option value="2">2 餐</option>
-                  <option value="3" selected="">3 餐</option>
-                  <option value="4">4 餐</option>
-                  <option value="5">5 餐</option>
-                  <option value="6">6 餐</option>
+                  <option value="2">2 yemek</option>
+                  <option value="3" selected="">3 yemek</option>
+                  <option value="4">4 yemek</option>
+                  <option value="5">5 yemek</option>
+                  <option value="6">6 yemek</option>
                 </select>
               </div>
 
               <!-- 计算按钮 -->
               <div class="toolbar" style="margin-bottom: 0">
                 <div class="btn-group">
-                  <button id="btnCalculate" class="btn btn-primary">计算</button>
-                  <button id="btnReset" class="btn">重置</button>
+                  <button id="btnCalculate" class="btn btn-primary">Hesapla</button>
+                  <button id="btnReset" class="btn">Sıfırla</button>
                 </div>
                 <div class="btn-group">
-                  <button id="btnCopy" class="btn">复制结果</button>
+                  <button id="btnCopy" class="btn">Sonuçları kopyala</button>
                 </div>
               </div>
 
               <!-- 提示 -->
               <div class="tip-box">
-                <strong>使用 TDEE 工具？</strong>
-                先用
+                <strong>Kullanım TDEE Araçlar?</strong>
+                İlk önce kullan
                 <a
                   href="tdee-calorie-deficit-calculator"
                   data-file-href="tdee-calorie-deficit-calculator.html"
                 >
-                  TDEE / 热量缺口计算器
+                  TDEE / Kalori açığı hesaplayıcısı
                 </a>
-                计算出你的 TDEE，再粘贴到上方输入框。
+                Hesapla TDEE, Daha sonra yukarıdaki giriş kutusuna yapıştırın.
               </div>
             </div>
 
@@ -1453,16 +1466,16 @@
               <!-- 空状态 -->
               <div id="resultEmpty" class="result-empty">
                 <div class="result-empty-icon">🥗</div>
-                <div class="result-empty-text">输入 TDEE 并点击「计算」</div>
+                <div class="result-empty-text">Girdi TDEE ve tıklayın「Hesapla」</div>
               </div>
 
               <!-- 结果面板 -->
               <div id="resultPanel" class="result-panel">
                 <!-- 目标热量 -->
                 <div class="result-calories">
-                  <div class="result-calories-label">目标每日热量</div>
+                  <div class="result-calories-label">günlük kalorileri hedefle</div>
                   <div class="result-calories-value" id="resultCalories">—</div>
-                  <div class="result-calories-unit">千卡 / 天</div>
+                  <div class="result-calories-unit">kilokalori / gün</div>
                 </div>
 
                 <!-- 宏量三大块 -->
@@ -1471,8 +1484,8 @@
                   <div class="macro-card">
                     <div class="macro-card-icon">🥩</div>
                     <div class="macro-card-grams" id="proteinG" style="color: #f59e0b">—</div>
-                    <div class="macro-card-unit">克 / 天</div>
-                    <div class="macro-card-name">蛋白质</div>
+                    <div class="macro-card-unit">gram / gün</div>
+                    <div class="macro-card-name">protein</div>
                     <div class="macro-card-pct" id="proteinPct">—</div>
                     <div class="macro-card-kcal" id="proteinKcal">—</div>
                   </div>
@@ -1480,8 +1493,8 @@
                   <div class="macro-card">
                     <div class="macro-card-icon">🥑</div>
                     <div class="macro-card-grams" id="fatG" style="color: #f43f5e">—</div>
-                    <div class="macro-card-unit">克 / 天</div>
-                    <div class="macro-card-name">脂肪</div>
+                    <div class="macro-card-unit">gram / gün</div>
+                    <div class="macro-card-name">şişman</div>
                     <div class="macro-card-pct" id="fatPct">—</div>
                     <div class="macro-card-kcal" id="fatKcal">—</div>
                   </div>
@@ -1489,8 +1502,8 @@
                   <div class="macro-card">
                     <div class="macro-card-icon">🍚</div>
                     <div class="macro-card-grams" id="carbG" style="color: #4cc9f0">—</div>
-                    <div class="macro-card-unit">克 / 天</div>
-                    <div class="macro-card-name">碳水化合物</div>
+                    <div class="macro-card-unit">gram / gün</div>
+                    <div class="macro-card-name">karbonhidratlar</div>
                     <div class="macro-card-pct" id="carbPct">—</div>
                     <div class="macro-card-kcal" id="carbKcal">—</div>
                   </div>
@@ -1502,7 +1515,7 @@
                     <div class="macro-bar-header">
                       <span class="macro-bar-name">
                         <span class="macro-dot" style="background: #f59e0b"></span>
-                        蛋白质
+                        protein
                       </span>
                       <span class="macro-bar-stats" id="barProteinLabel">—</span>
                     </div>
@@ -1518,7 +1531,7 @@
                     <div class="macro-bar-header">
                       <span class="macro-bar-name">
                         <span class="macro-dot" style="background: #f43f5e"></span>
-                        脂肪
+                        şişman
                       </span>
                       <span class="macro-bar-stats" id="barFatLabel">—</span>
                     </div>
@@ -1534,7 +1547,7 @@
                     <div class="macro-bar-header">
                       <span class="macro-bar-name">
                         <span class="macro-dot" style="background: #4cc9f0"></span>
-                        碳水
+                        Karbonhidrat
                       </span>
                       <span class="macro-bar-stats" id="barCarbLabel">—</span>
                     </div>
@@ -1550,15 +1563,15 @@
 
                 <!-- 每餐分配 -->
                 <div class="meal-breakdown">
-                  <div class="meal-breakdown-title">每餐参考量</div>
+                  <div class="meal-breakdown-title">Yemek başına referans miktarı</div>
                   <table class="meal-table">
                     <thead>
                       <tr>
-                        <th>餐次</th>
-                        <th>热量</th>
-                        <th>蛋白质</th>
-                        <th>脂肪</th>
-                        <th>碳水</th>
+                        <th>Yemekler</th>
+                        <th>ısı</th>
+                        <th>protein</th>
+                        <th>şişman</th>
+                        <th>Karbonhidrat</th>
                       </tr>
                     </thead>
                     <tbody id="mealTableBody"></tbody>
@@ -1571,20 +1584,24 @@
           <div class="status-bar">
             <div id="statusMsg" class="status"></div>
             <div class="ratio-display" id="ratioDisplay" style="display: none">
-              <span class="preset-tag" id="presetTag">标准减脂</span>
+              <span class="preset-tag" id="presetTag">Standart yağ kaybı</span>
               <span class="ratio-chip" id="ratioChip">P40 / F30 / C30</span>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1598,20 +1615,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/#health"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/#health"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "宏量营养素计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/macro-calculator"
+            "name": "Makro Besin Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/health/macro-calculator"
           }
         ]
       }

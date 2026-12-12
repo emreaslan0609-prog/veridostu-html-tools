@@ -1,3 +1,4 @@
+import { tr } from '../_locale.js';
 import { expect, test } from '@playwright/test';
 
 function collectPageErrors(page) {
@@ -33,7 +34,7 @@ test('MCP guide preserves card/code presentation and config disclosure at 390px 
     await page.setViewportSize(viewport);
     await page.goto('/tools/ai/mcp-guide.html');
 
-    await expect(page.getByRole('heading', { name: 'MCP 配置指南' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: tr('MCP 配置指南') })).toBeVisible();
     await expect(page.locator('.server-grid')).toHaveCSS('display', 'grid');
     await expect(page.locator('.server-card').first()).toBeVisible();
     await expect(page.locator('.code-block').first()).toBeVisible();
@@ -56,9 +57,9 @@ test('MCP guide preserves card/code presentation and config disclosure at 390px 
     const copyStatus = page.getByRole('status');
     await expect(copyStatus).toHaveAttribute('aria-live', 'polite');
     await page.locator('.code-header button').first().click();
-    await expect(copyStatus).toHaveText('代码已复制');
+    await expect(copyStatus).toHaveText(tr('代码已复制'));
     await page.locator('.install-header button').first().click();
-    await expect(copyStatus).toHaveText('安装命令已复制');
+    await expect(copyStatus).toHaveText(tr('安装命令已复制'));
 
     const layout = await page.locator('.server-grid').evaluate((grid) => {
       const documentElement = grid.ownerDocument.documentElement;
@@ -119,7 +120,7 @@ test('MCP guide keeps reduced-motion styles and skip link keyboard focus', async
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/tools/ai/mcp-guide.html');
 
-  const skipLink = page.getByRole('link', { name: '跳到主要内容' });
+  const skipLink = page.getByRole('link', { name: tr('跳到主要内容') });
   await skipLink.focus();
   await expect(skipLink).toBeFocused();
   await expect(skipLink).toHaveCSS('outline-style', 'solid');

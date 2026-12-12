@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>单价对比 - WebUtils</title>
+    <title>Birim fiyat karşılaştırması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="比较不同规格商品的单价" />
-    <meta name="keywords" content="单价 对比 price comparison shopping" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Farklı özelliklerdeki ürünlerin birim fiyatlarını karşılaştırın"
+    />
+    <meta name="keywords" content="Birim fiyat karşılaştırması price comparison shopping" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/shopping/unit-price" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/shopping/unit-price" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="单价对比 - WebUtils" />
-    <meta property="og:description" content="比较不同规格商品的单价" />
+    <meta property="og:title" content="Birim fiyat karşılaştırması - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Farklı özelliklerdeki ürünlerin birim fiyatlarını karşılaştırın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/shopping/unit-price" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/shopping/unit-price" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="单价对比 - WebUtils" />
-    <meta name="twitter:description" content="比较不同规格商品的单价" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Birim fiyat karşılaştırması - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Farklı özelliklerdeki ürünlerin birim fiyatlarını karşılaştırın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "单价对比",
-            "item": "https://tools.realtime-ai.chat/tools/shopping/unit-price"
+            "name": "Birim fiyat karşılaştırması",
+            "item": "https://tools.veridostu.com/tools/shopping/unit-price"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "单价对比 - WebUtils",
+        "name": "Birim fiyat karşılaştırması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -603,57 +612,63 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">单价比较器</span>
+          <span class="breadcrumb-current">birim fiyat karşılaştırıcısı</span>
         </nav>
 
-        <h1>单价比较器</h1>
-        <p class="subtitle">比较不同规格商品，找出最划算的选择</p>
+        <h1>Birim fiyat karşılaştırması</h1>
+        <p class="subtitle">
+          En iyi teklifi bulmak için farklı boyutlardaki ürünleri karşılaştırın
+        </p>
 
         <div class="card">
-          <div class="card-title">📦 计量单位</div>
+          <div class="card-title">📦 ölçü birimi</div>
           <div class="unit-selector">
-            <button class="unit-btn active" onclick="setUnit('g', '克')">克 (g)</button>
-            <button class="unit-btn" onclick="setUnit('kg', '公斤')">公斤 (kg)</button>
-            <button class="unit-btn" onclick="setUnit('ml', '毫升')">毫升 (ml)</button>
-            <button class="unit-btn" onclick="setUnit('L', '升')">升 (L)</button>
-            <button class="unit-btn" onclick="setUnit('个', '个')">个</button>
-            <button class="unit-btn" onclick="setUnit('片', '片')">片</button>
-            <button class="unit-btn" onclick="setUnit('包', '包')">包</button>
+            <button class="unit-btn active" onclick="setUnit('g', '克')">gram (g)</button>
+            <button class="unit-btn" onclick="setUnit('kg', '公斤')">Kilogram (kg)</button>
+            <button class="unit-btn" onclick="setUnit('ml', '毫升')">ml (ml)</button>
+            <button class="unit-btn" onclick="setUnit('L', '升')">ben (L)</button>
+            <button class="unit-btn" onclick="setUnit('个', '个')">bir</button>
+            <button class="unit-btn" onclick="setUnit('片', '片')">filmi</button>
+            <button class="unit-btn" onclick="setUnit('包', '包')">paket</button>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">🛒 商品列表</div>
+          <div class="card-title">🛒 Ürün listesi</div>
           <div class="products-list" id="productsList">
             <!-- Products will be added here -->
           </div>
           <button class="add-btn" onclick="addProduct()">
             <span>+</span>
-            添加商品
+            Ürün ekle
           </button>
         </div>
 
         <div class="result-card" id="resultCard" style="display: none">
-          <div class="result-label">最划算选择</div>
+          <div class="result-label">En iyi değer seçeneği</div>
           <div class="result-value" id="bestChoice">--</div>
           <div class="result-detail" id="bestDetail">--</div>
           <div class="savings" id="savingsBox" style="display: none">
-            <div class="savings-title">相比最贵选项节省</div>
+            <div class="savings-title">En pahalı seçeneğe kıyasla tasarruf edin</div>
             <div class="savings-amount" id="savingsAmount">--</div>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>

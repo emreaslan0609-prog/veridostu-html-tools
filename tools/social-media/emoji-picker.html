@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Emoji选择器 - WebUtils</title>
+    <title>Emojiseçici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="快速搜索和复制Emoji表情" />
-    <meta name="keywords" content="emoji 表情 表情包 社交媒体 复制" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Hızlı arama ve kopyalamaEmojiifade" />
+    <meta name="keywords" content="emoji ifadeler ifadeler sosyal medya kopyası" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/social-media/emoji-picker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/social-media/emoji-picker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Emoji选择器 - WebUtils" />
-    <meta property="og:description" content="快速搜索和复制Emoji表情" />
+    <meta property="og:title" content="Emojiseçici - Veridostu Araçlar" />
+    <meta property="og:description" content="Hızlı arama ve kopyalamaEmojiifade" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/social-media/emoji-picker"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/social-media/emoji-picker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Emoji选择器 - WebUtils" />
-    <meta name="twitter:description" content="快速搜索和复制Emoji表情" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Emojiseçici - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Hızlı arama ve kopyalamaEmojiifade" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "社交媒体",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/"
+            "name": "Sosyal medya",
+            "item": "https://tools.veridostu.com/tools/social-media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Emoji选择器",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/emoji-picker"
+            "name": "Emojiseçici",
+            "item": "https://tools.veridostu.com/tools/social-media/emoji-picker"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Emoji选择器 - WebUtils",
+        "name": "Emojiseçici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -635,23 +632,22 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">Emoji 选择器</span>
+            <span class="breadcrumb-current">Emoji seçici</span>
           </nav>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">😀</span>
-              Emoji 选择器
-            </h1>
-            <p class="desc">快速搜索、选择和复制 Emoji 表情符号</p>
+            <h1>Emojiseçici</h1>
+            <p class="desc">Hızla arayın, seçin ve kopyalayın Emoji İfadeler</p>
           </div>
         </div>
 
@@ -661,25 +657,25 @@
               type="search"
               class="search-input"
               id="search"
-              placeholder="搜索 emoji (例如: smile, heart, 笑脸, 爱心)..."
+              placeholder="Ara emoji (örneğin: smile, heart, gülen yüz, aşk)..."
             />
           </div>
 
           <div class="categories" id="categories"></div>
 
           <div class="recent-section" id="recentSection" style="display: none">
-            <div class="recent-label">最近使用</div>
+            <div class="recent-label">Son kullanılan</div>
             <div class="recent-emojis" id="recentEmojis"></div>
           </div>
 
           <div class="emoji-grid" id="emojiGrid"></div>
 
           <div class="selected-section">
-            <div class="selected-label">已选择的 Emoji</div>
+            <div class="selected-label">seçilmiş Emoji</div>
             <div class="selected-emojis" id="selectedEmojis"></div>
             <div class="selected-actions">
-              <button class="primary" id="btnCopySelected">复制全部</button>
-              <button id="btnClearSelected">清空</button>
+              <button class="primary" id="btnCopySelected">tümünü kopyala</button>
+              <button id="btnClearSelected">Temizle</button>
             </div>
           </div>
         </div>
@@ -690,9 +686,9 @@
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

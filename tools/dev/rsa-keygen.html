@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>RSA 密钥对生成器 - WebUtils</title>
+    <title>RSA anahtar çifti oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成 RSA 公私钥对" />
-    <meta name="keywords" content="rsa 密钥对生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Oluştur RSA kamu-özel anahtar çifti" />
+    <meta name="keywords" content="rsa anahtar çifti oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/rsa-keygen" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/rsa-keygen" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="RSA 密钥对生成器 - WebUtils" />
-    <meta property="og:description" content="生成 RSA 公私钥对" />
+    <meta property="og:title" content="RSA anahtar çifti oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="Oluştur RSA kamu-özel anahtar çifti" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/rsa-keygen" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/rsa-keygen" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="RSA 密钥对生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成 RSA 公私钥对" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="RSA anahtar çifti oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Oluştur RSA kamu-özel anahtar çifti" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "RSA 密钥对生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/rsa-keygen"
+            "name": "RSA anahtar çifti oluşturucu",
+            "item": "https://tools.veridostu.com/tools/dev/rsa-keygen"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "RSA 密钥对生成器 - WebUtils",
+        "name": "RSA anahtar çifti oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -594,30 +594,35 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">☀️</button>
-        <h1>RSA 密钥对生成器</h1>
-        <p class="desc">生成 RSA 公钥和私钥对，支持多种密钥长度</p>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">☀️</button>
+        <h1>RSA anahtar çifti oluşturucu</h1>
+        <p class="desc">
+          Oluştur RSA Birden fazla anahtar uzunluğunu destekleyen genel ve özel anahtar çiftleri
+        </p>
 
         <div class="warning">
-          ⚠️ 密钥仅在浏览器中生成，不会上传到服务器。但请勿在生产环境中使用此工具生成的密钥。
+          ⚠️ Anahtar yalnızca tarayıcıda oluşturulur ve sunucuya yüklenmez. Ancak bu araç tarafından
+          oluşturulan anahtarları üretim ortamında kullanmayın..
         </div>
 
         <div class="card">
           <div class="options">
             <label>
-              密钥长度:
+              Anahtar uzunluğu:
               <select id="keySize">
-                <option value="1024">1024 位 (不安全)</option>
-                <option value="2048" selected="">2048 位 (推荐)</option>
-                <option value="4096">4096 位 (高安全)</option>
+                <option value="1024">1024 Bit (güvenli değil)</option>
+                <option value="2048" selected="">2048 Bit (Önerilen)</option>
+                <option value="4096">4096 Bit (Yüksek güvenlik)</option>
               </select>
             </label>
             <label>
-              格式:
+              Biçim:
               <select id="format">
                 <option value="pkcs8" selected="">PKCS#8 (PEM)</option>
                 <option value="jwk">JWK (JSON)</option>
@@ -626,7 +631,7 @@
           </div>
 
           <div class="btn-row">
-            <button id="btnGenerate" class="primary">生成密钥对</button>
+            <button id="btnGenerate" class="primary">Anahtar çifti oluştur</button>
           </div>
 
           <div id="status" class="status"></div>
@@ -634,35 +639,47 @@
           <div class="key-grid">
             <div class="key-section">
               <h3>
-                公钥
+                genel anahtar
                 <span class="badge public">Public Key</span>
               </h3>
-              <textarea id="publicKey" readonly="" placeholder="公钥将显示在这里..."></textarea>
+              <textarea
+                id="publicKey"
+                readonly=""
+                placeholder="Genel anahtar burada görünecek..."
+              ></textarea>
               <div class="key-actions">
-                <button id="btnCopyPublic">复制</button>
-                <button id="btnDownloadPublic">下载</button>
+                <button id="btnCopyPublic">Kopyala</button>
+                <button id="btnDownloadPublic">İndir</button>
               </div>
             </div>
             <div class="key-section">
               <h3>
-                私钥
+                özel anahtar
                 <span class="badge private">Private Key</span>
               </h3>
-              <textarea id="privateKey" readonly="" placeholder="私钥将显示在这里..."></textarea>
+              <textarea
+                id="privateKey"
+                readonly=""
+                placeholder="Özel anahtar burada görünecek..."
+              ></textarea>
               <div class="key-actions">
-                <button id="btnCopyPrivate">复制</button>
-                <button id="btnDownloadPrivate">下载</button>
+                <button id="btnCopyPrivate">Kopyala</button>
+                <button id="btnDownloadPrivate">İndir</button>
               </div>
             </div>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+          <a
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+            target="_blank"
+            rel="noreferrer"
+          >
             View source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

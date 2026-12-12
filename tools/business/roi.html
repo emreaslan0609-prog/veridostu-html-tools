@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>ROI 计算器 - WebUtils</title>
+    <title>ROI Hesaplayıcılar | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算投资回报率" />
-    <meta name="keywords" content="ROI 投资回报 收益率 ROI 计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="ROI'yi hesaplayın" />
+    <meta name="keywords" content="ROI yatırım getirisi getirisi ROI Hesaplayıcılar" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/business/roi" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/business/roi" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="ROI 计算器 - WebUtils" />
-    <meta property="og:description" content="计算投资回报率" />
+    <meta property="og:title" content="ROI Hesaplayıcılar - Veridostu Araçlar" />
+    <meta property="og:description" content="ROI'yi hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/business/roi" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/business/roi" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="ROI 计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算投资回报率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="ROI Hesaplayıcılar - Veridostu Araçlar" />
+    <meta name="twitter:description" content="ROI'yi hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "商业工具",
-            "item": "https://tools.realtime-ai.chat/tools/business/"
+            "name": "İş araçları",
+            "item": "https://tools.veridostu.com/tools/business/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "ROI 计算器",
-            "item": "https://tools.realtime-ai.chat/tools/business/roi"
+            "name": "ROI Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/business/roi"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "ROI 计算器 - WebUtils",
+        "name": "ROI Hesaplayıcılar - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -480,104 +480,111 @@
         z-index: 100;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌓"
+        >
           🌓
         </button>
-        <h1>📈 投资回报率计算器</h1>
-        <p class="subtitle">计算投资项目的ROI和投资回收期</p>
+        <h1>ROI Hesaplayıcılar</h1>
+        <p class="subtitle">Yatırım projelerini hesaplayınROIve yatırım geri ödeme süresi</p>
 
         <div class="card">
-          <div class="card-title">💰 投资信息</div>
+          <div class="card-title">💰 yatırım bilgileri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-----------">初始投资金额 (元)</label>
+              <label for="input-----------">İlk yatırım tutarı (yuan)</label>
               <input
                 type="number"
                 id="initialInvestment"
                 value="100000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">投资期限 (年)</label>
+              <label for="input---------">yatırım dönemi (yıl)</label>
               <input
                 type="number"
                 id="investmentPeriod"
                 value="3"
                 min="1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📊 收益信息</div>
+          <div class="card-title">📊 Gelir bilgileri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----------">预期总收益 (元)</label>
+              <label for="input----------">beklenen toplam getiri (yuan)</label>
               <input
                 type="number"
                 id="totalReturn"
                 value="150000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">年均收益 (元)</label>
+              <label for="input---------">ortalama yıllık gelir (yuan)</label>
               <input
                 type="number"
                 id="annualReturn"
                 value="50000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算ROI">
-            计算ROI
+          <button class="btn btn-primary" onclick="calculate()" aria-label="HesaplaROI">
+            HesaplaROI
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">投资回报率 (ROI)</div>
+            <div class="highlight-label">yatırım getirisi (ROI)</div>
             <div class="highlight-value" id="roi"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📈 投资分析</div>
+            <div class="card-title">📈 yatırım analizi</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">净收益</div>
+                <div class="result-label">net gelir</div>
                 <div class="result-value" id="netProfit"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">年化ROI</div>
+                <div class="result-label">yıllıklandırılmışROI</div>
                 <div class="result-value" id="annualRoi"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">投资回收期</div>
+                <div class="result-label">geri ödeme süresi</div>
                 <div class="result-value" id="paybackPeriod"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">投资倍数</div>
+                <div class="result-label">yatırım çoklu</div>
                 <div class="result-value" id="multiple"></div>
               </div>
             </div>
 
-            <div class="formula">ROI = (总收益 - 初始投资) / 初始投资 × 100%</div>
+            <div class="formula">ROI = (toplam gelir - ilk yatırım) / ilk yatırım × 100%</div>
           </div>
         </div>
       </div>

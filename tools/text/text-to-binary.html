@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文本二进制转换器 - WebUtils</title>
+    <title>metinden ikiliye dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="文本与二进制、十六进制、八进制等格式互转" />
-    <meta name="keywords" content="binary hex 二进制 十六进制 八进制 转换" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Metni ikili, onaltılı, sekizli ve diğer formatlara dönüştürün"
+    />
+    <meta name="keywords" content="binary hex İkili Onaltılık Sekizli Dönüşüm" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/text-to-binary" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/text-to-binary" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文本二进制转换器 - WebUtils" />
-    <meta property="og:description" content="文本与二进制、十六进制、八进制等格式互转" />
+    <meta property="og:title" content="metinden ikiliye dönüştürücü - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Metni ikili, onaltılı, sekizli ve diğer formatlara dönüştürün"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/text-to-binary" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/text-to-binary" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文本二进制转换器 - WebUtils" />
-    <meta name="twitter:description" content="文本与二进制、十六进制、八进制等格式互转" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="metinden ikiliye dönüştürücü - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Metni ikili, onaltılı, sekizli ve diğer formatlara dönüştürün"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本二进制转换器",
-            "item": "https://tools.realtime-ai.chat/tools/text/text-to-binary"
+            "name": "metinden ikiliye dönüştürücü",
+            "item": "https://tools.veridostu.com/tools/text/text-to-binary"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文本二进制转换器 - WebUtils",
+        "name": "metinden ikiliye dönüştürücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -717,51 +726,53 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>🔢 文本二进制转换器</h1>
-          <p>文本与二进制、十六进制、八进制等格式互转</p>
-          <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓 切换主题">
-            🌓 切换主题
+          <h1>metinden ikiliye dönüştürücü</h1>
+          <p>Metni ikili, onaltılı, sekizli ve diğer formatlara dönüştürün</p>
+          <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓 temayı değiştir">
+            🌓 temayı değiştir
           </button>
         </div>
 
         <div class="panel">
           <div class="tabs">
             <div class="tab active" data-mode="text-to-binary" onclick="setMode('text-to-binary')">
-              文本 → 二进制
+              metin → ikili
             </div>
             <div class="tab" data-mode="binary-to-text" onclick="setMode('binary-to-text')">
-              二进制 → 文本
+              ikili → metin
             </div>
           </div>
 
           <div class="options-row">
             <div class="option-group">
-              <label>输出格式:</label>
+              <label>Çıkış formatı:</label>
               <select id="outputFormat" onchange="convert()">
-                <option value="binary">二进制 (Binary)</option>
-                <option value="hex">十六进制 (Hex)</option>
-                <option value="octal">八进制 (Octal)</option>
-                <option value="decimal">十进制 (Decimal)</option>
+                <option value="binary">ikili (Binary)</option>
+                <option value="hex">onaltılık (Hex)</option>
+                <option value="octal">sekizli (Octal)</option>
+                <option value="decimal">ondalık sayı (Decimal)</option>
               </select>
             </div>
             <div class="option-group">
-              <label>分隔符:</label>
+              <label>sınırlayıcı:</label>
               <select id="separator" onchange="convert()">
-                <option value="space">空格</option>
-                <option value="none">无</option>
-                <option value="comma">逗号</option>
-                <option value="newline">换行</option>
+                <option value="space">uzay</option>
+                <option value="none">Yok</option>
+                <option value="comma">virgül</option>
+                <option value="newline">yeni satır</option>
               </select>
             </div>
             <div class="option-group">
               <label>
                 <input type="checkbox" id="showPrefix" onchange="convert()" />
-                显示前缀 (0b/0x/0o)
+                öneki göster (0b/0x/0o)
               </label>
             </div>
           </div>
@@ -769,38 +780,40 @@
           <div class="converter-area">
             <div class="textarea-container">
               <div class="textarea-label">
-                <span id="inputLabel">📝 文本输入</span>
-                <span class="char-count" id="inputCount">0 字符</span>
+                <span id="inputLabel">📝 Metin girişi</span>
+                <span class="char-count" id="inputCount">0 karakter</span>
               </div>
-              <textarea id="inputText" placeholder="输入文本..." oninput="convert()">
+              <textarea id="inputText" placeholder="Metni girin..." oninput="convert()">
 Hello World</textarea>
               <div class="buttons-row">
-                <button class="btn btn-secondary" onclick="clearInput()" aria-label="🗑️ 清空">
-                  🗑️ 清空
+                <button class="btn btn-secondary" onclick="clearInput()" aria-label="🗑️ Temizle">
+                  🗑️ Temizle
                 </button>
-                <button class="btn btn-secondary" onclick="pasteInput()" aria-label="📋 粘贴">
-                  📋 粘贴
+                <button class="btn btn-secondary" onclick="pasteInput()" aria-label="📋 Yapıştır">
+                  📋 Yapıştır
                 </button>
               </div>
             </div>
 
             <div class="converter-arrow">
-              <button class="arrow-btn" onclick="convert()" title="转换" aria-label="→">→</button>
-              <button class="arrow-btn" onclick="swap()" title="交换" aria-label="⇄">⇄</button>
+              <button class="arrow-btn" onclick="convert()" title="Dönüştür" aria-label="→">
+                →
+              </button>
+              <button class="arrow-btn" onclick="swap()" title="Değişim" aria-label="⇄">⇄</button>
             </div>
 
             <div class="textarea-container">
               <div class="textarea-label">
-                <span id="outputLabel">💻 二进制输出</span>
-                <span class="char-count" id="outputCount">0 字符</span>
+                <span id="outputLabel">💻 ikili çıkış</span>
+                <span class="char-count" id="outputCount">0 karakter</span>
               </div>
-              <textarea id="outputText" placeholder="转换结果..." readonly=""></textarea>
+              <textarea id="outputText" placeholder="Dönüşüm sonucu..." readonly=""></textarea>
               <div class="buttons-row">
-                <button class="btn btn-primary" onclick="copyOutput()" aria-label="📋 复制">
-                  📋 复制
+                <button class="btn btn-primary" onclick="copyOutput()" aria-label="📋 Kopyala">
+                  📋 Kopyala
                 </button>
-                <button class="btn btn-secondary" onclick="downloadOutput()" aria-label="💾 下载">
-                  💾 下载
+                <button class="btn btn-secondary" onclick="downloadOutput()" aria-label="💾 İndir">
+                  💾 İndir
                 </button>
               </div>
             </div>
@@ -808,42 +821,42 @@ Hello World</textarea>
         </div>
 
         <div class="panel">
-          <div class="panel-title">💡 快速示例</div>
+          <div class="panel-title">💡 Hızlı örnek</div>
           <div class="examples-grid" id="examplesGrid"></div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📚 格式参考</div>
+          <div class="panel-title">📚 Referansı biçimlendir</div>
           <table class="format-table">
             <thead>
               <tr>
-                <th>格式</th>
-                <th>基数</th>
-                <th>前缀</th>
-                <th>字符 'A' 示例</th>
+                <th>Biçimlendir</th>
+                <th>Kardinalite</th>
+                <th>önek</th>
+                <th>karakter 'A' Örnek</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>二进制 (Binary)</td>
+                <td>ikili (Binary)</td>
                 <td>2</td>
                 <td><code>0b</code></td>
                 <td><code>01000001</code></td>
               </tr>
               <tr>
-                <td>八进制 (Octal)</td>
+                <td>sekizli (Octal)</td>
                 <td>8</td>
                 <td><code>0o</code></td>
                 <td><code>101</code></td>
               </tr>
               <tr>
-                <td>十进制 (Decimal)</td>
+                <td>ondalık sayı (Decimal)</td>
                 <td>10</td>
-                <td>无</td>
+                <td>Yok</td>
                 <td><code>65</code></td>
               </tr>
               <tr>
-                <td>十六进制 (Hex)</td>
+                <td>onaltılık (Hex)</td>
                 <td>16</td>
                 <td><code>0x</code></td>
                 <td><code>41</code></td>
@@ -852,13 +865,14 @@ Hello World</textarea>
           </table>
 
           <div class="info-box">
-            <div class="info-title">💡 提示</div>
+            <div class="info-title">💡 İpuçları</div>
             <div class="info-content">
-              • 文本使用 UTF-8 编码转换，支持中文、emoji 等 Unicode 字符
+              • Metin kullanımı UTF-8 Kod dönüştürme, Çince desteği, emoji Bekle Unicode karakter
               <br />
-              • 二进制转文本时，请确保输入格式正确（空格或指定分隔符分隔）
+              • İkili metni metne dönüştürürken lütfen giriş biçiminin doğru olduğundan emin olun
+              (boşluklarla veya belirtilen sınırlayıcılarla ayrılmış olarak))
               <br />
-              • 十六进制输入支持带或不带 0x 前缀
+              • Onaltılı giriş desteği olan veya olmayan 0x önek
             </div>
           </div>
         </div>

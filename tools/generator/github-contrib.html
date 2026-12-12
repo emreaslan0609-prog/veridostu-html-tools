@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>GitHub 贡献图生成器 - WebUtils</title>
+    <title>GitHub Katkı grafiği oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="GitHub 贡献图生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="GitHub Katkı grafiği oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="github 贡献图生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="github Katkı grafiği oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/github-contrib" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/github-contrib" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="GitHub 贡献图生成器 - WebUtils" />
+    <meta property="og:title" content="GitHub Katkı grafiği oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="GitHub 贡献图生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="GitHub Katkı grafiği oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/github-contrib"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/github-contrib" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="GitHub 贡献图生成器 - WebUtils" />
+    <meta name="twitter:title" content="GitHub Katkı grafiği oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="GitHub 贡献图生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="GitHub Katkı grafiği oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "GitHub 贡献图生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/github-contrib"
+            "name": "GitHub Katkı grafiği oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/github-contrib"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "GitHub 贡献图生成器 - WebUtils",
+        "name": "GitHub Katkı grafiği oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -521,54 +518,56 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>GitHub 贡献图生成器</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>GitHub Katkı grafiği oluşturucu</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </header>
 
         <div class="preview-area">
           <div class="contrib-graph" id="contribGraph"></div>
           <div class="contrib-labels" id="monthLabels"></div>
           <div class="contrib-legend">
-            <span>少</span>
+            <span>daha az</span>
             <div class="legend-cell" style="background: var(--gh-level-0)"></div>
             <div class="legend-cell" style="background: var(--gh-level-1)"></div>
             <div class="legend-cell" style="background: var(--gh-level-2)"></div>
             <div class="legend-cell" style="background: var(--gh-level-3)"></div>
             <div class="legend-cell" style="background: var(--gh-level-4)"></div>
-            <span>多</span>
+            <span>Çok</span>
           </div>
           <div class="stats" id="stats"></div>
         </div>
 
         <div class="controls">
           <div class="control-group">
-            <label>填充模式</label>
+            <label>Doldurma modu</label>
             <div class="pattern-types">
-              <div class="pattern-type active" data-pattern="random">随机</div>
-              <div class="pattern-type" data-pattern="wave">波浪</div>
-              <div class="pattern-type" data-pattern="gradient">渐变</div>
-              <div class="pattern-type" data-pattern="sparse">稀疏</div>
-              <div class="pattern-type" data-pattern="dense">密集</div>
-              <div class="pattern-type" data-pattern="weekday">工作日</div>
-              <div class="pattern-type" data-pattern="custom">自定义</div>
-              <div class="pattern-type" data-pattern="text">文字</div>
-              <div class="pattern-type" data-pattern="clear">清空</div>
+              <div class="pattern-type active" data-pattern="random">rastgele</div>
+              <div class="pattern-type" data-pattern="wave">dalga</div>
+              <div class="pattern-type" data-pattern="gradient">Gradyan</div>
+              <div class="pattern-type" data-pattern="sparse">seyrek</div>
+              <div class="pattern-type" data-pattern="dense">Yoğun</div>
+              <div class="pattern-type" data-pattern="weekday">iş günü</div>
+              <div class="pattern-type" data-pattern="custom">Özelleştir</div>
+              <div class="pattern-type" data-pattern="text">metin</div>
+              <div class="pattern-type" data-pattern="clear">Temizle</div>
             </div>
           </div>
 
           <div class="control-group">
-            <label>颜色方案</label>
+            <label>renk şeması</label>
             <div class="color-scheme" id="colorSchemes"></div>
           </div>
 
           <div class="control-group">
             <label>
-              活跃度:
+              Etkinlik:
               <span class="range-value" id="activityValue">50</span>
               %
             </label>
@@ -577,7 +576,7 @@
 
           <div class="control-group">
             <label>
-              最大贡献数:
+              Maksimum katkı sayısı:
               <span class="range-value" id="maxContribValue">20</span>
             </label>
             <input type="range" id="maxContrib" min="1" max="50" value="20" />
@@ -585,43 +584,43 @@
 
           <div class="control-group">
             <label>
-              显示周数:
+              Hafta numarasını göster:
               <span class="range-value" id="weeksValue">52</span>
             </label>
             <input type="range" id="weeks" min="12" max="53" value="52" />
           </div>
 
           <div class="control-group">
-            <label>用户名</label>
-            <input type="text" id="username" value="username" placeholder="GitHub 用户名" />
+            <label>Kullanıcı adı</label>
+            <input type="text" id="username" value="username" placeholder="GitHub Kullanıcı adı" />
           </div>
 
           <div class="control-group" id="textPatternGroup" style="display: none">
-            <label>文字图案</label>
+            <label>metin deseni</label>
             <input
               type="text"
               id="textPattern"
               value="HI"
-              placeholder="输入文字 (支持 A-Z, 0-9)"
+              placeholder="Metni girin (destek A-Z, 0-9)"
               maxlength="10"
             />
           </div>
 
           <div class="control-group">
             <label>
-              当前画笔等级:
+              Geçerli fırça düzeyi:
               <span class="range-value" id="brushLevelValue">4</span>
             </label>
             <input type="range" id="brushLevel" min="0" max="4" value="4" />
-            <small>在自定义模式下点击格子绘制</small>
+            <small>Özel modda ızgara çizimine tıklayın</small>
           </div>
         </div>
 
         <div class="btn-group">
-          <button id="generateBtn">生成贡献图</button>
-          <button id="randomBtn" class="secondary">随机生成</button>
-          <button id="downloadPng" class="outline">下载 PNG</button>
-          <button id="downloadSvg" class="outline">下载 SVG</button>
+          <button id="generateBtn">Katkı grafiği oluştur</button>
+          <button id="randomBtn" class="secondary">rastgele oluşturulmuş</button>
+          <button id="downloadPng" class="outline">İndir PNG</button>
+          <button id="downloadSvg" class="outline">İndir SVG</button>
         </div>
       </div>
     </div>

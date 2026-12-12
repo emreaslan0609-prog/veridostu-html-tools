@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Dockerfile 生成器 - WebUtils</title>
+    <title>Dockerfile oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Dockerfile 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Dockerfile Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="dockerfile 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="dockerfile Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/dockerfile-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/dockerfile-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Dockerfile 生成器 - WebUtils" />
+    <meta property="og:title" content="Dockerfile Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Dockerfile 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Dockerfile Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/dockerfile-generator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/dockerfile-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Dockerfile 生成器 - WebUtils" />
+    <meta name="twitter:title" content="Dockerfile Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Dockerfile 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Dockerfile Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Dockerfile 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/dockerfile-generator"
+            "name": "Dockerfile Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/dockerfile-generator"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Dockerfile 生成器 - WebUtils",
+        "name": "Dockerfile Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -728,19 +725,24 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">☀️</button>
-        <h1>Dockerfile 生成器</h1>
-        <p class="desc">可视化生成 Dockerfile，支持多种语言和框架的最佳实践模板</p>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">☀️</button>
+        <h1>Dockerfile oluşturucu</h1>
+        <p class="desc">
+          Görsel nesil Dockerfile, Birden çok dili ve çerçeveyi destekleyen en iyi uygulama
+          şablonları
+        </p>
 
         <div class="card">
           <div class="main-layout">
             <div class="config-panel">
               <div class="templates">
-                <h3>快速模板</h3>
+                <h3>hızlı şablon</h3>
                 <div class="template-grid">
                   <button class="template-btn" data-template="node">
                     <span class="icon">📦</span>
@@ -770,10 +772,10 @@
               </div>
 
               <div class="form-section">
-                <h3>基础配置</h3>
+                <h3>Temel yapılandırma</h3>
 
                 <div class="form-group">
-                  <label>基础镜像</label>
+                  <label>temel resim</label>
                   <select id="baseImage">
                     <option value="node:20-alpine">node:20-alpine</option>
                     <option value="node:20-slim">node:20-slim</option>
@@ -796,26 +798,26 @@
                 </div>
 
                 <div class="form-group">
-                  <label>工作目录</label>
+                  <label>çalışma dizini</label>
                   <input type="text" id="workdir" value="/app" placeholder="/app" />
                 </div>
 
                 <div class="form-group">
-                  <label>暴露端口</label>
+                  <label>açıkta kalan bağlantı noktası</label>
                   <input type="text" id="port" value="3000" placeholder="3000, 8080" />
                 </div>
 
                 <div class="form-group">
-                  <label>启动命令</label>
+                  <label>Komutu başlat</label>
                   <input type="text" id="cmd" value="node server.js" placeholder="node server.js" />
                 </div>
               </div>
 
               <div class="form-section">
-                <h3>高级选项</h3>
+                <h3>Gelişmiş seçenekler</h3>
 
                 <div class="form-group">
-                  <label>环境变量 (每行一个: KEY=value)</label>
+                  <label>ortam değişkenleri (her satıra bir tane: KEY=value)</label>
                   <textarea
                     id="envVars"
                     placeholder="NODE_ENV=production
@@ -824,7 +826,7 @@ PORT=3000"
                 </div>
 
                 <div class="form-group">
-                  <label>额外依赖安装</label>
+                  <label>Ek bağımlılık kurulumu</label>
                   <textarea
                     id="runCommands"
                     placeholder="apk add --no-cache curl
@@ -835,15 +837,15 @@ npm install -g pm2"
                 <div class="form-group checkbox-group">
                   <label class="checkbox-item">
                     <input type="checkbox" id="useMultiStage" />
-                    多阶段构建
+                    Çok aşamalı yapı
                   </label>
                   <label class="checkbox-item">
                     <input type="checkbox" id="nonRoot" checked="" />
-                    非 root 用户
+                    Hayır root Kullanıcı
                   </label>
                   <label class="checkbox-item">
                     <input type="checkbox" id="healthCheck" />
-                    健康检查
+                    sağlık kontrolü
                   </label>
                 </div>
               </div>
@@ -851,25 +853,30 @@ npm install -g pm2"
 
             <div class="output-panel">
               <div class="output-section">
-                <h3>生成的 Dockerfile</h3>
+                <h3>oluşturulan Dockerfile</h3>
                 <div class="btn-row">
-                  <button class="primary" id="btnGenerate">生成</button>
-                  <button id="btnCopy">复制</button>
-                  <button id="btnDownload">下载</button>
-                  <button id="btnShare">分享</button>
+                  <button class="primary" id="btnGenerate">Oluştur</button>
+                  <button id="btnCopy">Kopyala</button>
+                  <button id="btnDownload">İndir</button>
+                  <button id="btnShare">Paylaş</button>
                 </div>
-                <div class="code-block" id="output"># 选择模板或配置选项后点击"生成"</div>
+                <div class="code-block" id="output">
+                  # Bir şablon veya yapılandırma seçeneği seçtikten sonra"Oluştur"
+                </div>
                 <div id="status" class="status"></div>
               </div>
 
               <div class="tips">
-                <h4>最佳实践提示</h4>
+                <h4>En iyi uygulama ipuçları</h4>
                 <ul>
-                  <li>使用 alpine 镜像可以大幅减小镜像体积</li>
-                  <li>多阶段构建可以分离构建环境和运行环境</li>
-                  <li>使用非 root 用户运行以提高安全性</li>
-                  <li>合理使用 .dockerignore 排除不必要的文件</li>
-                  <li>将不常变化的层放在前面以利用缓存</li>
+                  <li>Kullanım alpine Yansıtma görüntünün boyutunu önemli ölçüde azaltabilir</li>
+                  <li>Çok aşamalı yapılar, yapı ortamını ve çalışma zamanı ortamını ayırabilir</li>
+                  <li>olmayanı kullan root Kullanıcı daha fazla güvenlik için çalışır</li>
+                  <li>adil kullanım .dockerignore Gereksiz dosyaları hariç tutun</li>
+                  <li>
+                    Önbelleğe alma avantajından yararlanmak için sık sık değişen katmanları ön
+                    tarafa yerleştirin
+                  </li>
                 </ul>
               </div>
             </div>
@@ -877,11 +884,15 @@ npm install -g pm2"
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+          <a
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+            target="_blank"
+            rel="noreferrer"
+          >
             GitHub
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>LPR利率调整计算器 - WebUtils</title>
+    <title>LPRFaiz Oranı Ayarlama Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算LPR调整后的月供变化" />
-    <meta name="keywords" content="LPR 利率 房贷利率 调整" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="HesaplaLPRAylık ödeme değişiklikleri düzeltildi" />
+    <meta name="keywords" content="LPR Faiz oranı ipotek faiz oranı ayarlaması" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/realestate/lpr-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/realestate/lpr-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="LPR利率调整计算器 - WebUtils" />
-    <meta property="og:description" content="计算LPR调整后的月供变化" />
+    <meta property="og:title" content="LPRFaiz Oranı Ayarlama Hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="HesaplaLPRAylık ödeme değişiklikleri düzeltildi" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/realestate/lpr-calc" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/realestate/lpr-calc" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="LPR利率调整计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算LPR调整后的月供变化" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="LPRFaiz Oranı Ayarlama Hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="HesaplaLPRAylık ödeme değişiklikleri düzeltildi" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "房产工具",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/"
+            "name": "Gayrimenkul",
+            "item": "https://tools.veridostu.com/tools/realestate/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "LPR利率调整计算器",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/lpr-calc"
+            "name": "LPRFaiz Oranı Ayarlama Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/realestate/lpr-calc"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "LPR利率调整计算器 - WebUtils",
+        "name": "LPRFaiz Oranı Ayarlama Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -587,224 +587,230 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📊 LPR利率调整计算器</h1>
-        <p class="subtitle">计算LPR调整后的月供变化和利息节省</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>LPRFaiz Oranı Ayarlama Hesaplayıcı</h1>
+        <p class="subtitle">HesaplaLPRAylık ödeme değişiklikleri ve faiz tasarrufları düzeltildi</p>
 
         <div class="card">
-          <div class="card-title">📈 当前LPR参考利率</div>
+          <div class="card-title">📈 akımLPRreferans faiz oranı</div>
           <div class="lpr-info">
             <div class="lpr-item">
-              <div class="lpr-label">1年期LPR</div>
+              <div class="lpr-label">1dönemLPR</div>
               <div class="lpr-value">3.10%</div>
             </div>
             <div class="lpr-item">
-              <div class="lpr-label">5年期以上LPR</div>
+              <div class="lpr-label">5yıl ve üzeriLPR</div>
               <div class="lpr-value">3.60%</div>
             </div>
           </div>
           <p style="color: var(--text-secondary); font-size: 0.85rem">
-            * LPR每月20日更新，以央行最新公布为准
+            * LPRaylık20Merkez bankasının en son duyurusuna bağlı olarak günlük olarak güncellenir
           </p>
         </div>
 
         <div class="card">
-          <div class="card-title">🏠 贷款信息</div>
+          <div class="card-title">🏠 kredi bilgileri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----------">贷款本金 (万元)</label>
+              <label for="input----------">Kredi anaparası (On bin yuan)</label>
               <input
                 type="number"
                 id="principal"
                 value="100"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">贷款期限 (年)</label>
+              <label for="input---------">kredi vadesi (yıl)</label>
               <input
                 type="number"
                 id="loanYears"
                 value="30"
                 min="1"
                 max="30"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">已还期数 (月)</label>
+              <label for="input---------">Geri ödenen taksit sayısı (ay)</label>
               <input
                 type="number"
                 id="paidMonths"
                 value="24"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>还款方式</label>
+              <label>Geri ödeme yöntemi</label>
               <select id="paymentType">
-                <option value="equal">等额本息</option>
-                <option value="principal">等额本金</option>
+                <option value="equal">Anapara ve faizin eşit olması</option>
+                <option value="principal">Eşit miktarda ana para</option>
               </select>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📊 利率设置</div>
+          <div class="card-title">📊 Faiz oranı ayarı</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----------">原执行利率 (%)</label>
+              <label for="input----------">Orijinal icra faiz oranı (%)</label>
               <input
                 type="number"
                 id="oldRate"
                 value="4.9"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input--lpr------">新LPR利率 (%)</label>
+              <label for="input--lpr------">yeniLPRfaiz oranı (%)</label>
               <input
                 type="number"
                 id="newLpr"
                 value="3.6"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input------bp-">加点数 (BP)</label>
+              <label for="input------bp-">Puan ekle (BP)</label>
               <input
                 type="number"
                 id="bpAdd"
                 value="0"
                 step="1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>重定价周期</label>
+              <label>yeniden fiyatlandırma döngüsü</label>
               <select id="repricingCycle">
-                <option value="yearly">每年1月1日</option>
-                <option value="monthly">每月</option>
+                <option value="yearly">her yıl1ay1gün</option>
+                <option value="monthly">aylık</option>
               </select>
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算利率变化">
-            计算利率变化
+          <button
+            class="btn btn-primary"
+            onclick="calculate()"
+            aria-label="Faiz oranı değişikliklerini hesaplayın"
+          >
+            Faiz oranı değişikliklerini hesaplayın
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">月供变化</div>
+            <div class="highlight-label">Aylık ödeme değişiklikleri</div>
             <div class="highlight-value" id="monthlyChange"></div>
           </div>
 
           <div class="compare-grid">
             <div class="compare-card before">
-              <div class="compare-title">📋 调整前</div>
+              <div class="compare-title">📋 ayarlamadan önce</div>
               <div class="compare-item">
-                <span class="compare-label">执行利率</span>
+                <span class="compare-label">İcra faiz oranı</span>
                 <span class="compare-value" id="oldRateDisplay"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">月供金额</span>
+                <span class="compare-label">Aylık ödeme tutarı</span>
                 <span class="compare-value" id="oldMonthly"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">剩余利息</span>
+                <span class="compare-label">kalan faiz</span>
                 <span class="compare-value" id="oldInterest"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">剩余还款总额</span>
+                <span class="compare-label">Toplam kalan geri ödeme</span>
                 <span class="compare-value" id="oldTotal"></span>
               </div>
             </div>
             <div class="compare-card after">
-              <div class="compare-title">📋 调整后</div>
+              <div class="compare-title">📋 Ayarlamadan sonra</div>
               <div class="compare-item">
-                <span class="compare-label">执行利率</span>
+                <span class="compare-label">İcra faiz oranı</span>
                 <span class="compare-value" id="newRateDisplay"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">月供金额</span>
+                <span class="compare-label">Aylık ödeme tutarı</span>
                 <span class="compare-value" id="newMonthly"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">剩余利息</span>
+                <span class="compare-label">kalan faiz</span>
                 <span class="compare-value" id="newInterest"></span>
               </div>
               <div class="compare-item">
-                <span class="compare-label">剩余还款总额</span>
+                <span class="compare-label">Toplam kalan geri ödeme</span>
                 <span class="compare-value" id="newTotal"></span>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">💰 节省分析</div>
+            <div class="card-title">💰 tasarruf analizi</div>
             <div class="grid">
               <div class="lpr-item">
-                <div class="lpr-label">每月节省</div>
+                <div class="lpr-label">aylık tasarruf</div>
                 <div class="lpr-value" id="savingsMonthly" style="color: var(--accent-green)"></div>
               </div>
               <div class="lpr-item">
-                <div class="lpr-label">每年节省</div>
+                <div class="lpr-label">yıllık tasarruf</div>
                 <div class="lpr-value" id="savingsYearly" style="color: var(--accent-green)"></div>
               </div>
               <div class="lpr-item">
-                <div class="lpr-label">剩余期限总节省</div>
+                <div class="lpr-label">Toplam Tasarruf Kalan Vade</div>
                 <div class="lpr-value" id="savingsTotal" style="color: var(--accent-green)"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">📅 近期LPR调整历史</div>
+            <div class="card-title">📅 Son zamanlardaLPRAyarlama geçmişi</div>
             <div class="timeline">
               <div class="timeline-header">
-                <span>日期</span>
-                <span>5年期LPR</span>
-                <span>变动</span>
+                <span>Tarih</span>
+                <span>5dönemLPR</span>
+                <span>değişiklik</span>
               </div>
               <div class="timeline-row">
-                <span>2024年10月</span>
+                <span>2024yıl10ay</span>
                 <span>3.60%</span>
                 <span class="change-tag down">↓25BP</span>
               </div>
               <div class="timeline-row">
-                <span>2024年7月</span>
+                <span>2024yıl7ay</span>
                 <span>3.85%</span>
                 <span class="change-tag down">↓10BP</span>
               </div>
               <div class="timeline-row">
-                <span>2024年2月</span>
+                <span>2024yıl2ay</span>
                 <span>3.95%</span>
                 <span class="change-tag down">↓25BP</span>
               </div>
               <div class="timeline-row">
-                <span>2023年6月</span>
+                <span>2023yıl6ay</span>
                 <span>4.20%</span>
                 <span class="change-tag down">↓10BP</span>
               </div>
               <div class="timeline-row">
-                <span>2022年8月</span>
+                <span>2022yıl8ay</span>
                 <span>4.30%</span>
                 <span class="change-tag down">↓15BP</span>
               </div>

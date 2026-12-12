@@ -1,40 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>会议成本计算器 - WebUtils</title>
+    <title>Toplantı maliyeti hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算会议的人力成本，优化会议效率" />
-    <meta name="keywords" content="会议 成本 时间 效率 meeting cost calculator productivity" />
-    <meta name="author" content="WebUtils" />
-    <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/office/meeting-cost-calculator"
+    <meta
+      name="description"
+      content="Toplantıların işçilik maliyetini hesaplayın ve toplantı verimliliğini optimize edin"
     />
+    <meta
+      name="keywords"
+      content="Maliyet-zaman verimliliğini karşılama meeting cost calculator productivity"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/meeting-cost-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="会议成本计算器 - WebUtils" />
-    <meta property="og:description" content="计算会议的人力成本，优化会议效率" />
+    <meta property="og:title" content="Toplantı maliyeti hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Toplantıların işçilik maliyetini hesaplayın ve toplantı verimliliğini optimize edin"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/office/meeting-cost-calculator"
+      content="https://tools.veridostu.com/tools/office/meeting-cost-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="会议成本计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算会议的人力成本，优化会议效率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Toplantı maliyeti hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Toplantıların işçilik maliyetini hesaplayın ve toplantı verimliliğini optimize edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "会议成本计算器",
-            "item": "https://tools.realtime-ai.chat/tools/office/meeting-cost-calculator"
+            "name": "Toplantı maliyeti hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/office/meeting-cost-calculator"
           }
         ]
       }
@@ -75,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "会议成本计算器 - WebUtils",
+        "name": "Toplantı maliyeti hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -578,58 +587,62 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#office" data-file-href="../../index.html#office">办公效率</a>
+          <a href="../..#office" data-file-href="../../index.html#office">Ofis araçları</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">会议成本计算</span>
+          <span class="breadcrumb-current">Toplantı maliyetleri</span>
         </nav>
 
-        <h1>💸 会议成本计算器</h1>
-        <p class="subtitle">实时显示会议的人力成本</p>
+        <h1>Toplantı maliyeti hesaplayıcısı</h1>
+        <p class="subtitle">İşçilik maliyetlerinin karşılanmasının gerçek zamanlı gösterimi</p>
 
         <div class="timer-display">
-          <div class="timer-label">会议时长</div>
+          <div class="timer-label">Toplantı süresi</div>
           <div class="timer-value" id="timerValue">00:00:00</div>
-          <div class="timer-label">累计成本</div>
+          <div class="timer-label">Kümülatif maliyet</div>
           <div class="cost-value" id="costValue">¥0.00</div>
         </div>
 
         <div class="controls">
-          <button class="btn btn-primary" id="startBtn" onclick="startTimer()">开始会议</button>
-          <button class="btn btn-secondary" onclick="pauseTimer()">暂停</button>
-          <button class="btn btn-secondary" onclick="resetTimer()">重置</button>
+          <button class="btn btn-primary" id="startBtn" onclick="startTimer()">
+            toplantıyı başlat
+          </button>
+          <button class="btn btn-secondary" onclick="pauseTimer()">duraklatma</button>
+          <button class="btn btn-secondary" onclick="resetTimer()">Sıfırla</button>
         </div>
 
         <div class="card">
-          <div class="card-title">👥 参会人员 (小时工资)</div>
+          <div class="card-title">👥 Katılımcılar (saatlik ücret)</div>
           <div class="participants-list" id="participantsList">
             <!-- Participants will be rendered here -->
           </div>
-          <button class="add-btn" onclick="addParticipant()">+ 添加参会者</button>
+          <button class="add-btn" onclick="addParticipant()">+ Katılımcı ekle</button>
         </div>
 
         <div class="card">
-          <div class="card-title">📊 统计数据</div>
+          <div class="card-title">📊 İstatistikler</div>
           <div class="stats">
             <div class="stat-item">
               <div class="stat-value" id="participantCount">0</div>
-              <div class="stat-label">参会人数</div>
+              <div class="stat-label">Katılımcı sayısı</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="avgSalary">¥0</div>
-              <div class="stat-label">平均时薪</div>
+              <div class="stat-label">ortalama saatlik ücret</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="costPerMinute">¥0</div>
-              <div class="stat-label">每分钟成本</div>
+              <div class="stat-label">dakika başına maliyet</div>
             </div>
           </div>
         </div>

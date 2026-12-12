@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>房产交易税费计算器 - WebUtils</title>
+    <title>Gayrimenkul işlem vergisi hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算房产交易相关税费" />
-    <meta name="keywords" content="房产税 交易税费 个税 增值税" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Gayrimenkul işlemleriyle ilgili vergileri hesaplayın" />
+    <meta name="keywords" content="Emlak vergisi İşlem vergisi Kişisel vergi Katma değer vergisi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/realestate/property-tax" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/realestate/property-tax" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="房产交易税费计算器 - WebUtils" />
-    <meta property="og:description" content="计算房产交易相关税费" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Gayrimenkul işlem vergisi hesaplayıcı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/realestate/property-tax"
+      property="og:description"
+      content="Gayrimenkul işlemleriyle ilgili vergileri hesaplayın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/realestate/property-tax" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="房产交易税费计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算房产交易相关税费" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="Gayrimenkul işlem vergisi hesaplayıcı - Veridostu Araçlar"
+    />
+    <meta
+      name="twitter:description"
+      content="Gayrimenkul işlemleriyle ilgili vergileri hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "房产工具",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/"
+            "name": "Gayrimenkul",
+            "item": "https://tools.veridostu.com/tools/realestate/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "房产交易税费计算器",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/property-tax"
+            "name": "Gayrimenkul işlem vergisi hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/realestate/property-tax"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "房产交易税费计算器 - WebUtils",
+        "name": "Gayrimenkul işlem vergisi hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -736,98 +742,106 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">房产交易税费</span>
+            <span class="breadcrumb-current">Gayrimenkul işlem vergileri</span>
           </nav>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">📋</span>
-              房产交易税费计算器
-            </h1>
-            <p class="desc">综合计算契税、个税、增值税、印花税等费用</p>
+            <h1>Gayrimenkul işlem vergisi hesaplayıcı</h1>
+            <p class="desc">
+              Tapu vergisi, şahsi vergi, katma değer vergisi, damga vergisi ve diğer ücretlerin
+              kapsamlı hesaplanması
+            </p>
           </div>
         </div>
 
         <div class="main-card">
           <div class="form-section">
             <div class="form-group">
-              <span class="form-label">房屋性质</span>
+              <span class="form-label">Ev mülkü</span>
               <div class="radio-group">
                 <div class="radio-item">
                   <input type="radio" name="propertyType" id="newHouse" value="new" checked="" />
-                  <label for="newHouse">新房</label>
+                  <label for="newHouse">yeni ev</label>
                 </div>
                 <div class="radio-item">
                   <input type="radio" name="propertyType" id="secondHand" value="second" />
-                  <label for="secondHand">二手房</label>
+                  <label for="secondHand">İkinci el ev</label>
                 </div>
               </div>
             </div>
 
             <div class="form-group">
-              <span class="form-label">购房套数</span>
+              <span class="form-label">Satın alınan ev sayısı</span>
               <div class="radio-group">
                 <div class="radio-item">
                   <input type="radio" name="houseCount" id="count1" value="1" checked="" />
-                  <label for="count1">首套</label>
+                  <label for="count1">ilk set</label>
                 </div>
                 <div class="radio-item">
                   <input type="radio" name="houseCount" id="count2" value="2" />
-                  <label for="count2">二套</label>
+                  <label for="count2">İkinci set</label>
                 </div>
                 <div class="radio-item">
                   <input type="radio" name="houseCount" id="count3" value="3" />
-                  <label for="count3">三套+</label>
+                  <label for="count3">üç set+</label>
                 </div>
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
-                <label class="form-label" for="area">房屋面积</label>
+                <label class="form-label" for="area">Ev alanı</label>
                 <div class="input-group">
-                  <input type="number" id="area" placeholder="房屋面积" min="0" step="0.01" />
+                  <input type="number" id="area" placeholder="Ev alanı" min="0" step="0.01" />
                   <span class="input-suffix">㎡</span>
                 </div>
               </div>
               <div class="form-group">
-                <label class="form-label" for="price">成交总价</label>
+                <label class="form-label" for="price">Toplam işlem fiyatı</label>
                 <div class="input-group">
-                  <input type="number" id="price" placeholder="成交总价" min="0" step="0.01" />
-                  <span class="input-suffix">万元</span>
+                  <input
+                    type="number"
+                    id="price"
+                    placeholder="Toplam işlem fiyatı"
+                    min="0"
+                    step="0.01"
+                  />
+                  <span class="input-suffix">On bin yuan</span>
                 </div>
               </div>
             </div>
 
             <div class="form-row" id="secondHandFields" style="display: none">
               <div class="form-group">
-                <label class="form-label" for="originalPrice">原购买价</label>
+                <label class="form-label" for="originalPrice">orijinal satın alma fiyatı</label>
                 <div class="input-group">
                   <input
                     type="number"
                     id="originalPrice"
-                    placeholder="原购买价格"
+                    placeholder="orijinal satın alma fiyatı"
                     min="0"
                     step="0.01"
                   />
-                  <span class="input-suffix">万元</span>
+                  <span class="input-suffix">On bin yuan</span>
                 </div>
               </div>
               <div class="form-group">
-                <label class="form-label" for="holdYears">持有年限</label>
+                <label class="form-label" for="holdYears">Bekletme süresi</label>
                 <div class="input-group">
                   <select id="holdYears">
-                    <option value="0">不满2年</option>
-                    <option value="2">满2年不满5年</option>
-                    <option value="5">满5年</option>
+                    <option value="0">memnun değil2yıl</option>
+                    <option value="2">dolu2memnun değil5yıl</option>
+                    <option value="5">dolu5yıl</option>
                   </select>
                 </div>
               </div>
@@ -837,17 +851,17 @@
               <div class="checkbox-group">
                 <label class="checkbox-item">
                   <input type="checkbox" id="isUnique" />
-                  <span>卖方家庭唯一住房</span>
+                  <span>Satıcının ailesinin tek evi</span>
                 </label>
               </div>
             </div>
 
-            <button class="btn-calculate" id="btnCalculate">计算税费</button>
+            <button class="btn-calculate" id="btnCalculate">Vergileri hesapla</button>
           </div>
 
           <div class="result-section" id="resultSection">
             <div class="total-card">
-              <div class="total-label">税费总计</div>
+              <div class="total-label">Toplam vergiler</div>
               <div class="total-value" id="totalValue">¥0</div>
             </div>
 
@@ -856,9 +870,9 @@
             <table class="detail-table">
               <thead>
                 <tr>
-                  <th>税费项目</th>
-                  <th>计算方式</th>
-                  <th>金额</th>
+                  <th>Vergi öğeleri</th>
+                  <th>Hesaplama yöntemi</th>
+                  <th>Tutar</th>
                 </tr>
               </thead>
               <tbody id="detailBody"></tbody>
@@ -870,13 +884,17 @@
 
         <footer>
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

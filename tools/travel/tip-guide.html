@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Tip Guide - WebUtils</title>
+    <title>İpucu Kılavuzu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Tip Guide，在线使用，旅行工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Tip Guide, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="tip guide" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/tip-guide" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/tip-guide" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Tip Guide - WebUtils" />
+    <meta property="og:title" content="Tip Guide - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Tip Guide，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Tip Guide, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/tip-guide" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/tip-guide" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Tip Guide - WebUtils" />
+    <meta name="twitter:title" content="Tip Guide - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Tip Guide，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Tip Guide, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Tip Guide",
-            "item": "https://tools.realtime-ai.chat/tools/travel/tip-guide"
+            "item": "https://tools.veridostu.com/tools/travel/tip-guide"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Tip Guide - WebUtils",
+        "name": "Tip Guide - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -530,17 +533,19 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Tip Guide</h1>
+    <h1 class="tool-page-heading">İpucu Kılavuzu</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- Country Selection -->
           <div class="card">
-            <h2 class="card-title">选择国家/地区</h2>
+            <h2 class="card-title">Ülke seçin/alan</h2>
             <div class="input-group">
-              <label>国家/地区</label>
+              <label>ülke/alan</label>
               <select id="countrySelect" onchange="showTipInfo()"></select>
             </div>
 
@@ -556,10 +561,10 @@
 
           <!-- Tip Calculator -->
           <div class="card">
-            <h2 class="card-title">小费计算器</h2>
+            <h2 class="card-title">Bahşiş Hesaplayıcı</h2>
             <div class="calc-grid">
               <div class="input-group">
-                <label>账单金额</label>
+                <label>fatura tutarı</label>
                 <input
                   type="number"
                   id="billAmount"
@@ -570,7 +575,7 @@
                 />
               </div>
               <div class="input-group">
-                <label>小费比例</label>
+                <label>Uç oranı</label>
                 <input
                   type="number"
                   id="tipPercent"
@@ -591,15 +596,15 @@
 
             <div class="calc-result" id="calcResult">
               <div class="result-row">
-                <span class="result-label">账单金额</span>
+                <span class="result-label">fatura tutarı</span>
                 <span class="result-value" id="resultBill">0.00</span>
               </div>
               <div class="result-row">
-                <span class="result-label">小费金额</span>
+                <span class="result-label">Bahşiş miktarı</span>
                 <span class="result-value" id="resultTip">0.00</span>
               </div>
               <div class="result-row">
-                <span class="result-label">合计</span>
+                <span class="result-label">toplam</span>
                 <span class="result-value result-total" id="resultTotal">0.00</span>
               </div>
             </div>

@@ -1,49 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Data Storage Converter - WebUtils</title>
+    <title>Veri Depolama Dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Data Storage Converter，在线使用，转换器，浏览器本地运行无需上传"
+      content="Data Storage Converter, Çevrimiçi kullanım, dönüştürücü, yükleme yapmadan tarayıcı yerel işlemi"
     />
     <meta name="keywords" content="data storage converter" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/converter/data-storage-converter"
+      href="https://tools.veridostu.com/tools/converter/data-storage-converter"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Data Storage Converter - WebUtils" />
+    <meta property="og:title" content="Data Storage Converter - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Data Storage Converter，在线使用，转换器，浏览器本地运行无需上传"
+      content="Data Storage Converter, Çevrimiçi kullanım, dönüştürücü, yükleme yapmadan tarayıcı yerel işlemi"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/converter/data-storage-converter"
+      content="https://tools.veridostu.com/tools/converter/data-storage-converter"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Data Storage Converter - WebUtils" />
+    <meta name="twitter:title" content="Data Storage Converter - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Data Storage Converter，在线使用，转换器，浏览器本地运行无需上传"
+      content="Data Storage Converter, Çevrimiçi kullanım, dönüştürücü, yükleme yapmadan tarayıcı yerel işlemi"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Data Storage Converter",
-            "item": "https://tools.realtime-ai.chat/tools/converter/data-storage-converter"
+            "item": "https://tools.veridostu.com/tools/converter/data-storage-converter"
           }
         ]
       }
@@ -84,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Data Storage Converter - WebUtils",
+        "name": "Data Storage Converter - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -466,35 +466,37 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📦 数据存储换算器</h1>
+        <h1>Veri Depolama Dönüştürücü</h1>
         <div class="card">
           <div class="input-group">
-            <label for="input-----">输入数值</label>
+            <label for="input-----">Değeri girin</label>
             <input
               type="number"
               id="value"
               value="1"
               min="0"
               step="any"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="input-group">
-            <label>选择单位</label>
+            <label>Birim seçin</label>
             <select id="unit">
-              <option value="bit">比特 (bit)</option>
-              <option value="byte" selected="">字节 (Byte)</option>
-              <option value="kb">千字节 (KB)</option>
-              <option value="mb">兆字节 (MB)</option>
-              <option value="gb">吉字节 (GB)</option>
-              <option value="tb">太字节 (TB)</option>
-              <option value="pb">拍字节 (PB)</option>
-              <option value="kib">KiB (1024字节)</option>
+              <option value="bit">Bitler (bit)</option>
+              <option value="byte" selected="">Bayt (Byte)</option>
+              <option value="kb">Kilobayt (KB)</option>
+              <option value="mb">megabayt (MB)</option>
+              <option value="gb">gigabayt (GB)</option>
+              <option value="tb">terabayt (TB)</option>
+              <option value="pb">petabayt (PB)</option>
+              <option value="kib">KiB (1024Bayt)</option>
               <option value="mib">MiB (1024 KiB)</option>
               <option value="gib">GiB (1024 MiB)</option>
               <option value="tib">TiB (1024 GiB)</option>
@@ -502,7 +504,8 @@
           </div>
           <div class="results" id="results"></div>
           <div class="info">
-            💡 提示：KB/MB/GB 使用 1000 进制（SI标准），KiB/MiB/GiB 使用 1024 进制（IEC标准）
+            💡 İpuçları:KB/MB/GB Kullanım 1000 taban(SIStandart), KiB/MiB/GiB Kullanım 1024
+            taban(IECStandart)
           </div>
         </div>
       </div>

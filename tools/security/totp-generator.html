@@ -1,43 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>TOTP 生成器 - WebUtils</title>
+    <title>TOTP Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="基于时间的一次性密码生成器，兼容 Google Authenticator" />
-    <meta name="keywords" content="totp otp 双因素 2fa 验证码 authenticator 身份验证" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Zamana dayalı tek kullanımlık şifre oluşturucu, Google Authenticator"
+    />
+    <meta
+      name="keywords"
+      content="totp otp İki faktör 2fa Doğrulama kodu authenticator Kimlik doğrulama"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/security/totp-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/security/totp-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="TOTP 生成器 - WebUtils" />
+    <meta property="og:title" content="TOTP Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="基于时间的一次性密码生成器，兼容 Google Authenticator"
+      content="Zamana dayalı tek kullanımlık şifre oluşturucu, Google Authenticator"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/security/totp-generator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/security/totp-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="TOTP 生成器 - WebUtils" />
+    <meta name="twitter:title" content="TOTP Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="基于时间的一次性密码生成器，兼容 Google Authenticator"
+      content="Zamana dayalı tek kullanımlık şifre oluşturucu, Google Authenticator"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "安全工具",
-            "item": "https://tools.realtime-ai.chat/tools/security/"
+            "name": "Güvenlik araçları",
+            "item": "https://tools.veridostu.com/tools/security/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "TOTP 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/security/totp-generator"
+            "name": "TOTP Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/security/totp-generator"
           }
         ]
       }
@@ -78,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "TOTP 生成器 - WebUtils",
+        "name": "TOTP Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -852,20 +855,22 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>🔐 TOTP 生成器</h1>
-          <p>基于时间的一次性密码生成器</p>
+          <h1>TOTP Oluşturucular</h1>
+          <p>Zamana dayalı tek kullanımlık şifre oluşturucu</p>
           <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
         </div>
 
         <div class="tabs">
-          <button class="tab active" onclick="switchTab('generate')">生成密钥</button>
-          <button class="tab" onclick="switchTab('verify')">验证码</button>
-          <button class="tab" onclick="switchTab('saved')">已保存</button>
+          <button class="tab active" onclick="switchTab('generate')">Anahtar oluştur</button>
+          <button class="tab" onclick="switchTab('verify')">Doğrulama kodu</button>
+          <button class="tab" onclick="switchTab('saved')">kaydedildi</button>
         </div>
 
         <!-- Generate Tab -->
@@ -873,57 +878,57 @@
           <div class="card">
             <div class="card-title">
               <span>🔑</span>
-              配置 TOTP 参数
+              Yapılandırma TOTP parametreler
             </div>
 
             <div class="form-group">
-              <label>账户名称</label>
+              <label>Hesap adı</label>
               <input
                 type="text"
                 id="accountName"
-                placeholder="例如：user@example.com"
+                placeholder="örneğin:user@example.com"
                 value="user@example.com"
               />
             </div>
 
             <div class="form-group">
-              <label>发行者 (Issuer)</label>
+              <label>İhraççı (Issuer)</label>
               <input
                 type="text"
                 id="issuer"
-                placeholder="例如：GitHub, Google"
+                placeholder="örneğin:GitHub, Google"
                 value="HTML Tools"
               />
             </div>
 
             <div class="form-row">
               <div class="form-group">
-                <label>密钥长度</label>
+                <label>Anahtar uzunluğu</label>
                 <select id="secretLength">
-                  <option value="16">16 字符 (80 bits)</option>
-                  <option value="20" selected="">20 字符 (100 bits)</option>
-                  <option value="32">32 字符 (160 bits)</option>
+                  <option value="16">16 karakter (80 bits)</option>
+                  <option value="20" selected="">20 karakter (100 bits)</option>
+                  <option value="32">32 karakter (160 bits)</option>
                 </select>
               </div>
               <div class="form-group">
-                <label>验证码位数</label>
+                <label>Doğrulama kodu hane sayısı</label>
                 <select id="digits">
-                  <option value="6" selected="">6 位</option>
-                  <option value="8">8 位</option>
+                  <option value="6" selected="">6 Bit</option>
+                  <option value="8">8 Bit</option>
                 </select>
               </div>
             </div>
 
             <div class="form-row">
               <div class="form-group">
-                <label>时间步长 (秒)</label>
+                <label>zaman adımı (saniye)</label>
                 <select id="period">
-                  <option value="30" selected="">30 秒</option>
-                  <option value="60">60 秒</option>
+                  <option value="30" selected="">30 saniye</option>
+                  <option value="60">60 saniye</option>
                 </select>
               </div>
               <div class="form-group">
-                <label>哈希算法</label>
+                <label>Hash algoritması</label>
                 <select id="algorithm">
                   <option value="SHA1" selected="">SHA-1</option>
                   <option value="SHA256">SHA-256</option>
@@ -946,7 +951,7 @@
                     d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"
                   ></path>
                 </svg>
-                生成新密钥
+                Yeni anahtar oluştur
               </button>
               <button class="btn btn-secondary" onclick="importSecret()">
                 <svg
@@ -959,7 +964,7 @@
                 >
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"></path>
                 </svg>
-                导入密钥
+                Anahtarı içe aktar
               </button>
             </div>
           </div>
@@ -967,12 +972,12 @@
           <div class="card" id="secretCard" style="display: none">
             <div class="card-title">
               <span>📋</span>
-              生成的密钥
+              oluşturulan anahtar
             </div>
 
             <div class="secret-display">
               <span class="secret-value" id="secretValue"></span>
-              <button class="copy-btn" onclick="copySecret()">复制</button>
+              <button class="copy-btn" onclick="copySecret()">Kopyala</button>
             </div>
 
             <div class="qr-section">
@@ -980,7 +985,7 @@
                 <canvas id="qrCanvas"></canvas>
               </div>
               <p style="color: var(--color-text-secondary); font-size: 14px">
-                使用 Google Authenticator 或其他 TOTP 应用扫描
+                Kullanım Google Authenticator veya diğer TOTP Uygulama Taraması
               </p>
             </div>
 
@@ -1000,16 +1005,18 @@
                   <polyline points="17,21 17,13 7,13 7,21"></polyline>
                   <polyline points="7,3 7,8 15,8"></polyline>
                 </svg>
-                保存并查看验证码
+                Doğrulama kodunu kaydedin ve görüntüleyin
               </button>
             </div>
           </div>
 
           <div class="info-box">
-            <h4>💡 什么是 TOTP？</h4>
+            <h4>💡 nedir TOTP?</h4>
             <p>
-              TOTP（基于时间的一次性密码）是一种双因素认证方式。它根据共享密钥和当前时间生成一个短期有效的验证码。
-              常见应用包括 Google Authenticator、Microsoft Authenticator、Authy 等。
+              TOTP(Zamana dayalı tek kullanımlık şifre), iki faktörlü kimlik doğrulamanın bir
+              şeklidir. Paylaşılan gizli anahtara ve geçerli saate göre kısa ömürlü bir doğrulama
+              kodu üretir.. Yaygın uygulamalar şunları içerir: Google Authenticator, Microsoft
+              Authenticator, Authy Bekle.
             </p>
           </div>
         </div>
@@ -1019,14 +1026,14 @@
           <div class="card">
             <div class="card-title">
               <span>⏱️</span>
-              当前验证码
+              Mevcut doğrulama kodu
             </div>
 
             <div
               id="noActiveSecret"
               style="text-align: center; padding: 40px; color: var(--color-text-secondary)"
             >
-              请先生成或选择一个密钥
+              Lütfen önce bir anahtar oluşturun veya seçin
             </div>
 
             <div id="activeSecretInfo" style="display: none">
@@ -1060,7 +1067,7 @@
                     <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                     <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                   </svg>
-                  复制验证码
+                  Doğrulama kodunu kopyala
                 </button>
               </div>
             </div>
@@ -1069,16 +1076,18 @@
           <div class="card">
             <div class="card-title">
               <span>🔍</span>
-              验证输入的密钥
+              Girilen anahtarı doğrulayın
             </div>
 
             <div class="form-group">
-              <label>输入 Base32 密钥</label>
-              <input type="text" id="verifySecretInput" placeholder="例如：JBSWY3DPEHPK3PXP" />
+              <label>Girdi Base32 anahtar</label>
+              <input type="text" id="verifySecretInput" placeholder="örneğin:JBSWY3DPEHPK3PXP" />
             </div>
 
             <div class="btn-group">
-              <button class="btn btn-primary" onclick="verifyInputSecret()">生成验证码</button>
+              <button class="btn btn-primary" onclick="verifyInputSecret()">
+                Doğrulama kodu oluştur
+              </button>
             </div>
 
             <div id="verifyResult" style="display: none; margin-top: 20px">
@@ -1094,22 +1103,25 @@
           <div class="card">
             <div class="card-title">
               <span>📁</span>
-              已保存的密钥
+              Kayıtlı anahtar
             </div>
 
             <div class="history-list" id="savedList">
               <div class="empty-state">
-                <p>暂无保存的密钥</p>
-                <p style="font-size: 12px; margin-top: 8px">生成新密钥后点击"保存"即可添加</p>
+                <p>Henüz kayıtlı anahtar yok</p>
+                <p style="font-size: 12px; margin-top: 8px">
+                  Yeni bir anahtar oluşturduktan sonra tıklayın."kaydet"eklenebilir
+                </p>
               </div>
             </div>
           </div>
 
           <div class="info-box">
-            <h4>⚠️ 安全提示</h4>
+            <h4>⚠️ Güvenlik ipuçları</h4>
             <p>
-              密钥保存在浏览器本地存储中，仅供测试和演示使用。
-              在生产环境中，请使用专业的身份验证器应用存储您的 TOTP 密钥。
+              Anahtarlar tarayıcının yerel deposuna kaydedilir ve yalnızca test ve gösterim
+              amaçlıdır. Üretim ortamında, bilgilerinizi saklamak için profesyonel bir kimlik
+              doğrulama uygulaması kullanın. TOTP anahtar.
             </p>
           </div>
         </div>

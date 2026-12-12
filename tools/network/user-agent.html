@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>User Agent 解析器 - WebUtils</title>
+    <title>User Agent ayrıştırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="User-Agent 检测" />
-    <meta name="keywords" content="user agent 解析器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="User-Agent Algılama" />
+    <meta name="keywords" content="user agent ayrıştırıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/network/user-agent" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/network/user-agent" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="User Agent 解析器 - WebUtils" />
-    <meta property="og:description" content="User-Agent 检测" />
+    <meta property="og:title" content="User Agent ayrıştırıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="User-Agent Algılama" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/network/user-agent" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/network/user-agent" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="User Agent 解析器 - WebUtils" />
-    <meta name="twitter:description" content="User-Agent 检测" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="User Agent ayrıştırıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="User-Agent Algılama" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "网络工具",
-            "item": "https://tools.realtime-ai.chat/tools/network/"
+            "name": "Ağ araçları",
+            "item": "https://tools.veridostu.com/tools/network/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "User Agent 解析器",
-            "item": "https://tools.realtime-ai.chat/tools/network/user-agent"
+            "name": "User Agent ayrıştırıcı",
+            "item": "https://tools.veridostu.com/tools/network/user-agent"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "User Agent 解析器 - WebUtils",
+        "name": "User Agent ayrıştırıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -694,35 +694,40 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
-        <h1>User Agent 解析器</h1>
-        <p class="desc">解析浏览器 User Agent 字符串，显示浏览器、操作系统、设备等详细信息</p>
+        <h1>User Agent ayrıştırıcı</h1>
+        <p class="desc">
+          tarayıcıyı ayrıştır User Agent Tarayıcı, işletim sistemi, cihaz vb. gibi ayrıntılı
+          bilgileri görüntüleyen bir dize.
+        </p>
 
         <div class="card">
           <div class="current-ua">
-            <h3>当前浏览器 User Agent</h3>
+            <h3>Geçerli tarayıcı User Agent</h3>
             <div class="current-ua-content" id="currentUA"></div>
           </div>
 
           <div class="ua-input-section">
-            <label>User Agent 字符串 (可选)</label>
+            <label>User Agent dize (İsteğe bağlı)</label>
             <div class="ua-input-group">
               <textarea
                 id="input"
-                placeholder="粘贴要解析的 User Agent 字符串... 留空则使用当前浏览器 UA"
+                placeholder="Ayrıştırılacak yapıştır User Agent dize... Geçerli tarayıcıyı kullanmak için boş bırakın UA"
               ></textarea>
-              <button id="btnAnalyze" class="primary">解析</button>
+              <button id="btnAnalyze" class="primary">ayrıştırmak</button>
             </div>
           </div>
 
           <div class="examples">
-            <h3>示例 User Agent</h3>
+            <h3>Örnek User Agent</h3>
             <div class="example-buttons">
               <button
                 class="example-btn"
@@ -754,24 +759,26 @@
           <div class="results-grid" id="resultsGrid"></div>
 
           <div class="ua-details" id="uaDetails" style="display: none">
-            <h3>功能检测</h3>
+            <h3>Fonksiyonel test</h3>
             <div class="ua-features-grid" id="uaFeatures"></div>
           </div>
 
           <div class="actions">
-            <button id="btnCopy">复制结果</button>
-            <button id="btnPaste">粘贴 UA</button>
-            <button id="btnCopyCurrent">复制当前 UA</button>
-            <button id="btnClear">清空</button>
+            <button id="btnCopy">Sonuçları kopyala</button>
+            <button id="btnPaste">Yapıştır UA</button>
+            <button id="btnCopyCurrent">akımı kopyala UA</button>
+            <button id="btnClear">Temizle</button>
           </div>
 
           <div id="status" class="status"></div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

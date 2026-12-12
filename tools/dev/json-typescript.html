@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON → TypeScript 类型生成 - WebUtils</title>
+    <title>JSON TypeScript tip oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="JSON 转 TypeScript 类型" />
-    <meta name="keywords" content="json → typescript 类型生成" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="JSON dönüş TypeScript Tür" />
+    <meta name="keywords" content="json → typescript tip üretimi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-typescript" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-typescript" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON → TypeScript 类型生成 - WebUtils" />
-    <meta property="og:description" content="JSON 转 TypeScript 类型" />
+    <meta property="og:title" content="JSON → TypeScript tip üretimi - Veridostu Araçlar" />
+    <meta property="og:description" content="JSON dönüş TypeScript Tür" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-typescript" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-typescript" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON → TypeScript 类型生成 - WebUtils" />
-    <meta name="twitter:description" content="JSON 转 TypeScript 类型" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JSON → TypeScript tip üretimi - Veridostu Araçlar" />
+    <meta name="twitter:description" content="JSON dönüş TypeScript Tür" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON → TypeScript 类型生成",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-typescript"
+            "name": "JSON → TypeScript tip üretimi",
+            "item": "https://tools.veridostu.com/tools/dev/json-typescript"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON → TypeScript 类型生成 - WebUtils",
+        "name": "JSON → TypeScript tip üretimi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -630,72 +630,71 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">TS</span>
-              JSON → TypeScript
-            </h1>
-            <p class="desc">根据 JSON 数据自动生成 TypeScript 类型定义</p>
+            <h1>JSON TypeScript tip oluşturucu</h1>
+            <p class="desc">göre JSON Otomatik olarak oluşturulan veriler TypeScript tip tanımı</p>
           </div>
         </div>
 
         <div class="main-card">
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPaste">粘贴</button>
-              <button id="btnGenerate" class="primary">生成类型</button>
+              <button id="btnPaste">Yapıştır</button>
+              <button id="btnGenerate" class="primary">Tür oluştur</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopy">复制</button>
-              <button id="btnShare">分享</button>
-              <button id="btnClear">清空</button>
+              <button id="btnCopy">Kopyala</button>
+              <button id="btnShare">Paylaş</button>
+              <button id="btnClear">Temizle</button>
             </div>
           </div>
 
           <div class="options">
             <label>
-              类型名称:
+              Adı yazın:
               <input type="text" id="typeName" value="MyType" />
             </label>
             <label>
-              导出方式:
+              Dışa aktarma yöntemi:
               <select id="exportType">
                 <option value="interface">interface</option>
                 <option value="type" selected="">type</option>
               </select>
             </label>
             <label>
-              可选属性:
+              İsteğe bağlı özellikler:
               <select id="optionalProps">
-                <option value="auto">自动推断</option>
-                <option value="all">全部可选</option>
-                <option value="none">全部必填</option>
+                <option value="auto">otomatik çıkarım</option>
+                <option value="all">Hepsi isteğe bağlı</option>
+                <option value="none">Hepsi gerekli</option>
               </select>
             </label>
           </div>
 
           <div class="panels">
             <div class="panel">
-              <div class="panel-label">JSON 输入</div>
+              <div class="panel-label">JSON Girdi</div>
               <textarea
                 id="input"
-                placeholder='在此粘贴 JSON 数据，例如: {"name": "John", "age": 30}'
+                placeholder='buraya yapıştır JSON veriler, ör.: {"name": "John", "age": 30}'
                 spellcheck="false"
               ></textarea>
             </div>
             <div class="panel">
-              <div class="panel-label">TypeScript 输出</div>
+              <div class="panel-label">TypeScript Çıktı</div>
               <textarea
                 id="output"
                 readonly=""
-                placeholder="生成的类型定义..."
+                placeholder="Oluşturulan tür tanımı..."
                 spellcheck="false"
               ></textarea>
             </div>
@@ -705,9 +704,11 @@
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

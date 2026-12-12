@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>License 生成器 - WebUtils</title>
+    <title>Lisans oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成开源许可证文件，支持 MIT、Apache、GPL 等协议" />
-    <meta name="keywords" content="license 许可证 开源 mit apache gpl bsd" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Açık kaynak lisans dosyaları oluşturun, destek MIT, Apache, GPL Anlaşma bekleniyor"
+    />
+    <meta name="keywords" content="license Lisans Açık Kaynak mit apache gpl bsd" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/license-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/license-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="License 生成器 - WebUtils" />
-    <meta property="og:description" content="生成开源许可证文件，支持 MIT、Apache、GPL 等协议" />
+    <meta property="og:title" content="License Oluşturucular - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Açık kaynak lisans dosyaları oluşturun, destek MIT, Apache, GPL Anlaşma bekleniyor"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/license-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/license-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="License 生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成开源许可证文件，支持 MIT、Apache、GPL 等协议" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="License Oluşturucular - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Açık kaynak lisans dosyaları oluşturun, destek MIT, Apache, GPL Anlaşma bekleniyor"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "License 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/license-generator"
+            "name": "License Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/license-generator"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "License 生成器 - WebUtils",
+        "name": "License Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -455,33 +464,35 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>📜 License 生成器</h1>
+          <h1>Lisans oluşturucu</h1>
           <button id="themeToggle" class="outline">🌙</button>
         </header>
         <div class="main-grid">
           <div class="panel">
             <div class="section">
-              <div class="section-title">选择许可证</div>
+              <div class="section-title">Lisansı seçin</div>
               <div class="license-list" id="licenseList"></div>
             </div>
             <div class="section">
-              <div class="section-title">项目信息</div>
-              <input type="text" id="authorName" placeholder="作者/组织名称" />
-              <input type="text" id="projectName" placeholder="项目名称 (可选)" />
-              <input type="number" id="year" placeholder="年份" value="" />
+              <div class="section-title">Proje bilgileri</div>
+              <input type="text" id="authorName" placeholder="Yazar/Kuruluş adı" />
+              <input type="text" id="projectName" placeholder="Proje adı (İsteğe bağlı)" />
+              <input type="number" id="year" placeholder="Yıl" value="" />
             </div>
-            <button onclick="generate()" style="width: 100%">生成 LICENSE</button>
+            <button onclick="generate()" style="width: 100%">Oluştur LICENSE</button>
           </div>
           <div class="panel output">
             <div id="licenseInfo" class="info"></div>
             <div class="btn-group">
-              <button onclick="copy()">📋 复制</button>
-              <button onclick="download()">💾 下载</button>
+              <button onclick="copy()">📋 Kopyala</button>
+              <button onclick="download()">💾 İndir</button>
             </div>
             <textarea id="output" readonly=""></textarea>
           </div>

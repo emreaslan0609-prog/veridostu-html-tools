@@ -1,46 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>矩阵计算器 - WebUtils</title>
+    <title>matris hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="矩阵计算器，快速计算结果，计算器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="矩阵计算器" />
-    <meta name="author" content="WebUtils" />
-    <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/matrix-calculator"
+    <meta
+      name="description"
+      content="Matris hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
+    <meta name="keywords" content="matris hesaplayıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/matrix-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="矩阵计算器 - WebUtils" />
+    <meta property="og:title" content="matris hesaplayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="矩阵计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Matris hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/matrix-calculator"
+      content="https://tools.veridostu.com/tools/calculator/matrix-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="矩阵计算器 - WebUtils" />
+    <meta name="twitter:title" content="matris hesaplayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="矩阵计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Matris hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "矩阵计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/matrix-calculator"
+            "name": "matris hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/matrix-calculator"
           }
         ]
       }
@@ -81,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "矩阵计算器 - WebUtils",
+        "name": "matris hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -604,15 +604,17 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">矩阵计算器</h1>
+    <h1 class="tool-page-heading">matris hesaplayıcı</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="matrices-row">
           <div class="matrix-panel">
             <div class="matrix-header">
-              <h3>矩阵 A</h3>
+              <h3>matris A</h3>
               <div class="size-controls">
                 <input
                   type="number"
@@ -621,8 +623,8 @@
                   min="1"
                   max="6"
                   onchange="resizeMatrix('A')"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>×</span>
                 <input
@@ -632,46 +634,54 @@
                   min="1"
                   max="6"
                   onchange="resizeMatrix('A')"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
             <div class="matrix-grid" id="matrixA"></div>
             <div class="presets">
-              <button class="preset-btn" onclick="setIdentity('A')" aria-label="单位矩阵">
-                单位矩阵
+              <button class="preset-btn" onclick="setIdentity('A')" aria-label="Kimlik matrisi">
+                Kimlik matrisi
               </button>
-              <button class="preset-btn" onclick="setZero('A')" aria-label="零矩阵">零矩阵</button>
-              <button class="preset-btn" onclick="setRandom('A')" aria-label="随机">随机</button>
+              <button class="preset-btn" onclick="setZero('A')" aria-label="sıfır matris">
+                sıfır matris
+              </button>
+              <button class="preset-btn" onclick="setRandom('A')" aria-label="rastgele">
+                rastgele
+              </button>
             </div>
             <div class="single-ops">
               <button
                 class="single-op-btn"
                 onclick="singleOp('transpose', 'A')"
-                aria-label="转置 Aᵀ"
+                aria-label="Transpoze Aᵀ"
               >
-                转置 Aᵀ
+                Transpoze Aᵀ
               </button>
               <button
                 class="single-op-btn"
                 onclick="singleOp('determinant', 'A')"
-                aria-label="行列式 |A|"
+                aria-label="Belirleyici |A|"
               >
-                行列式 |A|
+                Belirleyici |A|
               </button>
               <button
                 class="single-op-btn"
                 onclick="singleOp('inverse', 'A')"
-                aria-label="逆矩阵 A⁻¹"
+                aria-label="ters matris A⁻¹"
               >
-                逆矩阵 A⁻¹
+                ters matris A⁻¹
               </button>
-              <button class="single-op-btn" onclick="singleOp('trace', 'A')" aria-label="迹 tr(A)">
-                迹 tr(A)
+              <button class="single-op-btn" onclick="singleOp('trace', 'A')" aria-label="iz tr(A)">
+                iz tr(A)
               </button>
-              <button class="single-op-btn" onclick="singleOp('rank', 'A')" aria-label="秩 rank(A)">
-                秩 rank(A)
+              <button
+                class="single-op-btn"
+                onclick="singleOp('rank', 'A')"
+                aria-label="rütbe rank(A)"
+              >
+                rütbe rank(A)
               </button>
             </div>
           </div>
@@ -684,7 +694,7 @@
 
           <div class="matrix-panel">
             <div class="matrix-header">
-              <h3>矩阵 B</h3>
+              <h3>matris B</h3>
               <div class="size-controls">
                 <input
                   type="number"
@@ -693,8 +703,8 @@
                   min="1"
                   max="6"
                   onchange="resizeMatrix('B')"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>×</span>
                 <input
@@ -704,60 +714,74 @@
                   min="1"
                   max="6"
                   onchange="resizeMatrix('B')"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
             <div class="matrix-grid" id="matrixB"></div>
             <div class="presets">
-              <button class="preset-btn" onclick="setIdentity('B')" aria-label="单位矩阵">
-                单位矩阵
+              <button class="preset-btn" onclick="setIdentity('B')" aria-label="Kimlik matrisi">
+                Kimlik matrisi
               </button>
-              <button class="preset-btn" onclick="setZero('B')" aria-label="零矩阵">零矩阵</button>
-              <button class="preset-btn" onclick="setRandom('B')" aria-label="随机">随机</button>
+              <button class="preset-btn" onclick="setZero('B')" aria-label="sıfır matris">
+                sıfır matris
+              </button>
+              <button class="preset-btn" onclick="setRandom('B')" aria-label="rastgele">
+                rastgele
+              </button>
             </div>
             <div class="single-ops">
               <button
                 class="single-op-btn"
                 onclick="singleOp('transpose', 'B')"
-                aria-label="转置 Bᵀ"
+                aria-label="Transpoze Bᵀ"
               >
-                转置 Bᵀ
+                Transpoze Bᵀ
               </button>
               <button
                 class="single-op-btn"
                 onclick="singleOp('determinant', 'B')"
-                aria-label="行列式 |B|"
+                aria-label="Belirleyici |B|"
               >
-                行列式 |B|
+                Belirleyici |B|
               </button>
               <button
                 class="single-op-btn"
                 onclick="singleOp('inverse', 'B')"
-                aria-label="逆矩阵 B⁻¹"
+                aria-label="ters matris B⁻¹"
               >
-                逆矩阵 B⁻¹
+                ters matris B⁻¹
               </button>
-              <button class="single-op-btn" onclick="singleOp('trace', 'B')" aria-label="迹 tr(B)">
-                迹 tr(B)
+              <button class="single-op-btn" onclick="singleOp('trace', 'B')" aria-label="iz tr(B)">
+                iz tr(B)
               </button>
-              <button class="single-op-btn" onclick="singleOp('rank', 'B')" aria-label="秩 rank(B)">
-                秩 rank(B)
+              <button
+                class="single-op-btn"
+                onclick="singleOp('rank', 'B')"
+                aria-label="rütbe rank(B)"
+              >
+                rütbe rank(B)
               </button>
             </div>
           </div>
         </div>
 
         <div class="actions">
-          <button class="btn" onclick="calculate()" aria-label="= 计算结果">= 计算结果</button>
-          <button class="btn btn-secondary" onclick="clearAll()" aria-label="清空">清空</button>
+          <button class="btn" onclick="calculate()" aria-label="= Hesaplama sonucu">
+            = Hesaplama sonucu
+          </button>
+          <button class="btn btn-secondary" onclick="clearAll()" aria-label="Temizle">
+            Temizle
+          </button>
         </div>
 
         <div class="result-section">
-          <h3>📊 计算结果</h3>
+          <h3>📊 Hesaplama sonucu</h3>
           <div id="resultArea">
-            <span style="color: var(--color-text-secondary)">点击"计算结果"按钮查看结果</span>
+            <span style="color: var(--color-text-secondary)">
+              Tıklayın"Hesaplama sonucu"sonuçları görüntülemek için düğme
+            </span>
           </div>
         </div>
       </div>

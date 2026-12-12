@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>拼音排序工具 - WebUtils</title>
+    <title>Pinyin sıralama aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="拼音排序工具，在线使用，文本工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="pinyin sort 拼音排序工具" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Pinyin sıralama aracı, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="pinyin sort Pinyin sıralama aracı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/pinyin-sort" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/pinyin-sort" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="拼音排序工具 - WebUtils" />
+    <meta property="og:title" content="Pinyin sıralama aracı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="拼音排序工具，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Pinyin sıralama aracı, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/pinyin-sort" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/pinyin-sort" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="拼音排序工具 - WebUtils" />
+    <meta name="twitter:title" content="Pinyin sıralama aracı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="拼音排序工具，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Pinyin sıralama aracı, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "拼音排序工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/pinyin-sort"
+            "name": "Pinyin sıralama aracı",
+            "item": "https://tools.veridostu.com/tools/text/pinyin-sort"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "拼音排序工具 - WebUtils",
+        "name": "Pinyin sıralama aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -481,108 +484,110 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>拼音排序工具</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>Pinyin sıralama aracı</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </header>
 
         <div class="main-content">
           <div class="panel">
-            <h2>输入内容</h2>
+            <h2>İçeriği girin</h2>
             <div class="options-row">
               <label>
-                分隔符:
+                sınırlayıcı:
                 <select id="delimiter">
-                  <option value="newline">换行符</option>
-                  <option value="comma">逗号</option>
-                  <option value="space">空格</option>
-                  <option value="semicolon">分号</option>
-                  <option value="custom">自定义</option>
+                  <option value="newline">yeni satır karakteri</option>
+                  <option value="comma">virgül</option>
+                  <option value="space">uzay</option>
+                  <option value="semicolon">noktalı virgül</option>
+                  <option value="custom">Özelleştir</option>
                 </select>
               </label>
               <label id="customDelimiterLabel" style="display: none">
-                自定义:
+                Özelleştir:
                 <input
                   type="text"
                   id="customDelimiter"
                   class="delimiter-input"
-                  placeholder="输入分隔符"
+                  placeholder="giriş ayırıcı"
                 />
               </label>
             </div>
             <textarea
               id="inputText"
-              placeholder="请输入要排序的内容，每行一个或使用分隔符分隔..."
+              placeholder="Lütfen sıralamak istediğiniz şeyi, her satıra bir tane olacak şekilde veya sınırlayıcılarla ayırarak girin..."
             ></textarea>
             <div class="action-row">
-              <button id="sortBtn">按拼音排序</button>
-              <button id="reverseBtn" class="secondary">降序排列</button>
-              <button id="clearBtn" class="outline">清空</button>
+              <button id="sortBtn">Pinyin'e göre sırala</button>
+              <button id="reverseBtn" class="secondary">Azalan düzen</button>
+              <button id="clearBtn" class="outline">Temizle</button>
             </div>
             <div class="stats-row">
               <span>
-                条目数:
+                Giriş sayısı:
                 <strong id="itemCount">0</strong>
               </span>
               <span>
-                字符数:
+                Karakter sayısı:
                 <strong id="charCount">0</strong>
               </span>
             </div>
           </div>
 
           <div class="panel">
-            <h2>排序结果</h2>
+            <h2>Sonuçları sırala</h2>
             <div class="options-row">
               <label>
                 <input type="checkbox" id="showPinyin" checked="" />
-                显示拼音
+                Pinyin'i göster
               </label>
               <label>
                 <input type="checkbox" id="groupByInitial" />
-                按首字母分组
+                İlk harfe göre gruplandır
               </label>
               <label>
                 <input type="checkbox" id="removeDuplicates" />
-                去除重复
+                Yinelenenleri kaldır
               </label>
             </div>
             <div class="output-format">
-              <label>输出格式:</label>
+              <label>Çıkış formatı:</label>
               <div class="format-options">
                 <label>
                   <input type="radio" name="outputFormat" value="newline" checked="" />
-                  换行
+                  yeni satır
                 </label>
                 <label>
                   <input type="radio" name="outputFormat" value="comma" />
-                  逗号
+                  virgül
                 </label>
                 <label>
                   <input type="radio" name="outputFormat" value="numbered" />
-                  编号列表
+                  numaralı liste
                 </label>
               </div>
             </div>
             <div class="preview-list" id="previewList" style="margin-top: 1rem"></div>
             <div class="action-row">
-              <button id="copyBtn" class="secondary">复制结果</button>
-              <button id="downloadBtn" class="outline">下载文件</button>
+              <button id="copyBtn" class="secondary">Sonuçları kopyala</button>
+              <button id="downloadBtn" class="outline">Dosyayı indir</button>
             </div>
           </div>
         </div>
 
         <div class="sample-section">
-          <h3>示例数据</h3>
+          <h3>Örnek veriler</h3>
           <div class="sample-buttons">
-            <button class="outline" data-sample="names">姓名列表</button>
-            <button class="outline" data-sample="cities">城市名称</button>
-            <button class="outline" data-sample="words">常用词语</button>
-            <button class="outline" data-sample="food">食物名称</button>
+            <button class="outline" data-sample="names">isim listesi</button>
+            <button class="outline" data-sample="cities">şehir adı</button>
+            <button class="outline" data-sample="words">Yaygın olarak kullanılan kelimeler</button>
+            <button class="outline" data-sample="food">yemek adı</button>
           </div>
         </div>
       </div>

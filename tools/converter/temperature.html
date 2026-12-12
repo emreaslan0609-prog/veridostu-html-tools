@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>温度转换器 - WebUtils</title>
+    <title>sıcaklık dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="温度转换器，多格式互转，转换器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="温度转换器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Sıcaklık dönüştürücü, çoklu format dönüştürme, dönüştürücü, yüklemeden tarayıcı yerel işlemi"
+    />
+    <meta name="keywords" content="sıcaklık dönüştürücü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/temperature" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/temperature" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="温度转换器 - WebUtils" />
+    <meta property="og:title" content="sıcaklık dönüştürücü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="温度转换器，多格式互转，转换器，浏览器本地运行无需上传"
+      content="Sıcaklık dönüştürücü, çoklu format dönüştürme, dönüştürücü, yüklemeden tarayıcı yerel işlemi"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/converter/temperature" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/converter/temperature" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="温度转换器 - WebUtils" />
+    <meta name="twitter:title" content="sıcaklık dönüştürücü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="温度转换器，多格式互转，转换器，浏览器本地运行无需上传"
+      content="Sıcaklık dönüştürücü, çoklu format dönüştürme, dönüştürücü, yüklemeden tarayıcı yerel işlemi"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "温度转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/temperature"
+            "name": "sıcaklık dönüştürücü",
+            "item": "https://tools.veridostu.com/tools/converter/temperature"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "温度转换器 - WebUtils",
+        "name": "sıcaklık dönüştürücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -540,14 +543,16 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-          <h1>🌡️ 温度转换器</h1>
-          <p>摄氏度、华氏度、开尔文互转</p>
+          <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+          <h1>sıcaklık dönüştürücü</h1>
+          <p>Celsius, Fahrenheit, Kelvin dönüşümü</p>
           <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓">🌓</button>
         </div>
 
@@ -560,46 +565,52 @@
           </div>
           <div class="quick-temps">
             <button class="quick-btn" onclick="setTemp(-40)" aria-label="-40°">-40°</button>
-            <button class="quick-btn" onclick="setTemp(0)" aria-label="0° 冰点">0° 冰点</button>
-            <button class="quick-btn" onclick="setTemp(20)" aria-label="20° 室温">20° 室温</button>
-            <button class="quick-btn" onclick="setTemp(37)" aria-label="37° 体温">37° 体温</button>
-            <button class="quick-btn" onclick="setTemp(100)" aria-label="100° 沸点">
-              100° 沸点
+            <button class="quick-btn" onclick="setTemp(0)" aria-label="0° donma noktası">
+              0° donma noktası
+            </button>
+            <button class="quick-btn" onclick="setTemp(20)" aria-label="20° oda sıcaklığı">
+              20° oda sıcaklığı
+            </button>
+            <button class="quick-btn" onclick="setTemp(37)" aria-label="37° vücut sıcaklığı">
+              37° vücut sıcaklığı
+            </button>
+            <button class="quick-btn" onclick="setTemp(100)" aria-label="100° kaynama noktası">
+              100° kaynama noktası
             </button>
           </div>
         </div>
 
         <div class="card">
           <div class="input-group">
-            <label>输入温度</label>
+            <label>Sıcaklığı girin</label>
             <div class="input-row">
               <input
                 type="number"
                 id="inputValue"
                 value="25"
                 oninput="convert()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
               <select id="inputUnit" onchange="convert()">
-                <option value="C">°C 摄氏</option>
-                <option value="F">°F 华氏</option>
-                <option value="K">K 开尔文</option>
+                <option value="C">°C santigrat</option>
+                <option value="F">°F Fahrenhayt</option>
+                <option value="K">K Kelvin</option>
               </select>
             </div>
           </div>
 
           <div class="results">
             <div class="result-item" onclick="copyValue('celsius')">
-              <span class="result-unit">摄氏度 °C</span>
+              <span class="result-unit">santigrat derece °C</span>
               <span class="result-value" id="celsius">25.00</span>
             </div>
             <div class="result-item" onclick="copyValue('fahrenheit')">
-              <span class="result-unit">华氏度 °F</span>
+              <span class="result-unit">Fahrenhayt °F</span>
               <span class="result-value" id="fahrenheit">77.00</span>
             </div>
             <div class="result-item" onclick="copyValue('kelvin')">
-              <span class="result-unit">开尔文 K</span>
+              <span class="result-unit">Kelvin K</span>
               <span class="result-value" id="kelvin">298.15</span>
             </div>
           </div>

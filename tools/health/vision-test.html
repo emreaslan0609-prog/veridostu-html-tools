@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>视力测试工具 - WebUtils</title>
+    <title>görüş testi aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="在线视力测试" />
-    <meta name="keywords" content="视力 眼睛 测试 视力表" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Çevrimiçi görüş testi" />
+    <meta name="keywords" content="görme göz testi göz tablosu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/vision-test" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/vision-test" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="视力测试工具 - WebUtils" />
-    <meta property="og:description" content="在线视力测试" />
+    <meta property="og:title" content="görüş testi aracı - Veridostu Araçlar" />
+    <meta property="og:description" content="Çevrimiçi görüş testi" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/health/vision-test" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/vision-test" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="视力测试工具 - WebUtils" />
-    <meta name="twitter:description" content="在线视力测试" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="görüş testi aracı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Çevrimiçi görüş testi" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "视力测试工具",
-            "item": "https://tools.realtime-ai.chat/tools/health/vision-test"
+            "name": "görüş testi aracı",
+            "item": "https://tools.veridostu.com/tools/health/vision-test"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "视力测试工具 - WebUtils",
+        "name": "görüş testi aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -638,54 +638,73 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>视力测试工具</h1>
-        <p class="subtitle">在线视力自测（仅供参考，不能替代专业检查）</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>görüş testi aracı</h1>
+        <p class="subtitle">
+          Çevrimiçi görüş kendi kendine testi (yalnızca referans amaçlıdır, profesyonel sınavın
+          yerine geçmez))
+        </p>
 
         <div class="tabs">
-          <div class="tab active" data-test="snellen" onclick="setTest('snellen')">视力表测试</div>
-          <div class="tab" data-test="astigmatism" onclick="setTest('astigmatism')">散光测试</div>
-          <div class="tab" data-test="contrast" onclick="setTest('contrast')">对比敏感度</div>
+          <div class="tab active" data-test="snellen" onclick="setTest('snellen')">
+            Göz grafiği testi
+          </div>
+          <div class="tab" data-test="astigmatism" onclick="setTest('astigmatism')">
+            Astigmat testi
+          </div>
+          <div class="tab" data-test="contrast" onclick="setTest('contrast')">
+            kontrast duyarlılığı
+          </div>
         </div>
 
         <div id="testContent"></div>
 
         <div class="card">
-          <div class="card-title">视力知识</div>
+          <div class="card-title">Vizyon bilgisi</div>
           <div class="info-grid">
             <div class="info-item">
-              <div class="info-title">什么是视力</div>
+              <div class="info-title">vizyon nedir</div>
               <div class="info-text">
-                视力指眼睛分辨物体细节的能力。标准视力1.0表示在5米距离能分辨1.45mm高度的细节。
+                Görme, gözün nesnelerdeki ayrıntıları ayırt etme yeteneğini ifade eder. standart
+                görüş1.0olarak ifade edildi5Metrelerce mesafeden ayırt edilebiliyor1.45mmYüksek
+                düzeyde ayrıntı.
               </div>
             </div>
             <div class="info-item">
-              <div class="info-title">护眼建议</div>
+              <div class="info-title">Göz koruma tavsiyesi</div>
               <div class="info-text">
-                遵循20-20-20法则：每20分钟，看20英尺（6米）外，持续20秒。保持充足照明，避免用眼疲劳。
+                takip et20-20-20Kural: her20dakika, izle20ayaklar(6metre) dışarıda, sürekli20saniye.
+                Göz yorgunluğunu önlemek için yeterli aydınlatmayı sağlayın.
               </div>
             </div>
             <div class="info-item">
-              <div class="info-title">何时就医</div>
+              <div class="info-title">Ne zaman tıbbi tavsiye alınmalı</div>
               <div class="info-text">
-                如出现视力模糊、重影、眼痛、闪光感或视野缺损，应及时就医检查。
+                Bulanık görme, çift görme, göz ağrısı, yanıp sönen ışıklar veya görme alanı kaybı
+                yaşıyorsanız derhal tıbbi muayeneye başvurmalısınız..
               </div>
             </div>
             <div class="info-item">
-              <div class="info-title">检查频率</div>
+              <div class="info-title">Frekansı kontrol edin</div>
               <div class="info-text">
-                儿童每年检查一次，成人每2年一次，40岁以上或有眼病史者每年检查。
+                Çocuklar yılda bir, yetişkinler ise yılda bir kontrol edilmeli2Yılda bir kez, 4010
+                yaş üstü veya göz hastalığı öyküsü olanların yıllık muayeneleri.
               </div>
             </div>
           </div>
         </div>
 
         <div class="note">
-          本工具仅供日常自测参考，不能替代专业眼科检查。屏幕测试结果可能因设备、环境光线等因素产生偏差。如有视力问题，请及时到医院进行专业检查。
+          Bu araç yalnızca günlük kendi kendine test referansı içindir ve profesyonel göz
+          muayenesinin yerini alamaz. Ekran testi sonuçları, ekipman ve ortam ışığı gibi
+          faktörlerden dolayı hatalı olabilir. Görme probleminiz varsa lütfen profesyonel muayene
+          için zamanında hastaneye gidin..
         </div>
       </div>
     </div>

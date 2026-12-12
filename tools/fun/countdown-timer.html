@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>倒计时器(趣味) - WebUtils</title>
+    <title>Geri sayım sayacı(ilginç) | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="自定义倒计时工具" />
-    <meta name="keywords" content="倒计时 计时器 定时 倒计时器(趣味)" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Özel geri sayım aracı" />
+    <meta name="keywords" content="geri sayım sayacı zamanlayıcı geri sayım sayacı(ilginç)" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fun/countdown-timer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fun/countdown-timer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="倒计时器(趣味) - WebUtils" />
-    <meta property="og:description" content="自定义倒计时工具" />
+    <meta property="og:title" content="Geri sayım sayacı(ilginç) - Veridostu Araçlar" />
+    <meta property="og:description" content="Özel geri sayım aracı" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fun/countdown-timer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fun/countdown-timer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="倒计时器(趣味) - WebUtils" />
-    <meta name="twitter:description" content="自定义倒计时工具" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Geri sayım sayacı(ilginç) - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Özel geri sayım aracı" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "趣味工具",
-            "item": "https://tools.realtime-ai.chat/tools/fun/"
+            "name": "Eğlence",
+            "item": "https://tools.veridostu.com/tools/fun/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "倒计时器(趣味)",
-            "item": "https://tools.realtime-ai.chat/tools/fun/countdown-timer"
+            "name": "Geri sayım sayacı(ilginç)",
+            "item": "https://tools.veridostu.com/tools/fun/countdown-timer"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "倒计时器(趣味) - WebUtils",
+        "name": "Geri sayım sayacı(ilginç) - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -501,47 +501,56 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>⏱️ 倒计时器</h1>
+        <h1>Geri sayım sayacı(ilginç)</h1>
         <div class="timer-display">
           <div class="time-unit">
             <div class="time-value" id="hours">00</div>
-            <div class="time-label">小时</div>
+            <div class="time-label">saat</div>
           </div>
           <div class="time-unit">
             <div class="time-value" id="minutes">00</div>
-            <div class="time-label">分钟</div>
+            <div class="time-label">dakika</div>
           </div>
           <div class="time-unit">
             <div class="time-value" id="seconds">00</div>
-            <div class="time-label">秒</div>
+            <div class="time-label">saniye</div>
           </div>
         </div>
         <div class="input-group">
           <div class="time-inputs">
-            <input type="number" id="inputHours" value="0" min="0" max="99" placeholder="时" />
+            <input type="number" id="inputHours" value="0" min="0" max="99" placeholder="zaman" />
             <span>:</span>
-            <input type="number" id="inputMinutes" value="5" min="0" max="59" placeholder="分" />
+            <input type="number" id="inputMinutes" value="5" min="0" max="59" placeholder="puan" />
             <span>:</span>
-            <input type="number" id="inputSeconds" value="0" min="0" max="59" placeholder="秒" />
+            <input
+              type="number"
+              id="inputSeconds"
+              value="0"
+              min="0"
+              max="59"
+              placeholder="saniye"
+            />
           </div>
         </div>
         <div class="buttons">
-          <button class="btn btn-start" id="startBtn" onclick="startTimer()">开始</button>
+          <button class="btn btn-start" id="startBtn" onclick="startTimer()">başlangıç</button>
           <button class="btn btn-pause" id="pauseBtn" onclick="pauseTimer()" style="display: none">
-            暂停
+            duraklatma
           </button>
-          <button class="btn btn-reset" onclick="resetTimer()">重置</button>
+          <button class="btn btn-reset" onclick="resetTimer()">Sıfırla</button>
         </div>
         <div class="presets">
-          <button class="preset" onclick="setPreset(1, 0, 0)">1分钟</button>
-          <button class="preset" onclick="setPreset(5, 0, 0)">5分钟</button>
-          <button class="preset" onclick="setPreset(10, 0, 0)">10分钟</button>
-          <button class="preset" onclick="setPreset(25, 0, 0)">25分钟</button>
-          <button class="preset" onclick="setPreset(0, 1, 0)">1小时</button>
+          <button class="preset" onclick="setPreset(1, 0, 0)">1dakika</button>
+          <button class="preset" onclick="setPreset(5, 0, 0)">5dakika</button>
+          <button class="preset" onclick="setPreset(10, 0, 0)">10dakika</button>
+          <button class="preset" onclick="setPreset(25, 0, 0)">25dakika</button>
+          <button class="preset" onclick="setPreset(0, 1, 0)">1saat</button>
         </div>
         <div class="progress">
           <div class="progress-bar" id="progressBar" style="width: 100%"></div>

@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>血压记录日志 - WebUtils</title>
+    <title>Kan basıncı kayıt günlüğü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="按日期记录收缩压/舒张压/心率，绘制折线趋势图，标记高血压区间，支持导出 CSV。"
+      content="Tarihe göre sistolik kan basıncını kaydedin/diyastolik kan basıncı/Kalp atış hızı, bir çizgi trend grafiği çizin, yüksek tansiyon aralıklarını işaretleyin, ihracatı destekleyin CSV."
     />
     <meta
       name="keywords"
-      content="血压 记录 日志 收缩压 舒张压 心率 blood pressure log 高血压 折线图 追踪"
+      content="Kan Basıncı Kayıt Günlüğü Sistolik Kan Basıncı Diastolik Kan Basıncı Kalp Atış Hızı blood pressure log Hipertansiyon Çizgi Grafik Takibi"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/blood-pressure-log" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/blood-pressure-log" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="血压记录日志 - WebUtils" />
+    <meta property="og:title" content="Kan basıncı kayıt günlüğü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="按日期记录收缩压/舒张压/心率，绘制折线趋势图，标记高血压区间，支持导出 CSV。"
+      content="Tarihe göre sistolik kan basıncını kaydedin/diyastolik kan basıncı/Kalp atış hızı, bir çizgi trend grafiği çizin, yüksek tansiyon aralıklarını işaretleyin, ihracatı destekleyin CSV."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/health/blood-pressure-log"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/blood-pressure-log" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="血压记录日志 - WebUtils" />
+    <meta name="twitter:title" content="Kan basıncı kayıt günlüğü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="按日期记录收缩压/舒张压/心率，绘制折线趋势图，标记高血压区间，支持导出 CSV。"
+      content="Tarihe göre sistolik kan basıncını kaydedin/diyastolik kan basıncı/Kalp atış hızı, bir çizgi trend grafiği çizin, yüksek tansiyon aralıklarını işaretleyin, ihracatı destekleyin CSV."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "血压记录日志",
-            "item": "https://tools.realtime-ai.chat/tools/health/blood-pressure-log"
+            "name": "Kan basıncı kayıt günlüğü",
+            "item": "https://tools.veridostu.com/tools/health/blood-pressure-log"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "血压记录日志 - WebUtils",
+        "name": "Kan basıncı kayıt günlüğü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1100,6 +1097,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1108,9 +1107,10 @@
           <div class="tool-header">
             <div class="tool-icon">🩺</div>
             <div class="tool-info">
-              <h1>血压记录日志</h1>
+              <h1>Kan basıncı kayıt günlüğü</h1>
               <p class="desc">
-                记录收缩压 / 舒张压 / 心率，趋势图可视化，支持导出 CSV，数据存于本地
+                Sistolik kan basıncını kaydedin / diyastolik kan basıncı / Kalp atış hızı, trend
+                grafiği görselleştirmesi, dışa aktarma desteği CSV, Veriler yerel olarak depolanır
               </p>
             </div>
           </div>
@@ -1118,47 +1118,47 @@
           <!-- Entry form -->
           <div class="bp-form">
             <div class="bp-field">
-              <label for="fDate">日期</label>
+              <label for="fDate">Tarih</label>
               <input type="date" id="fDate" />
             </div>
             <div class="bp-field">
-              <label for="fTime">时间</label>
+              <label for="fTime">zaman</label>
               <input type="time" id="fTime" />
             </div>
             <div class="bp-field">
-              <label for="fSys">收缩压 (mmHg)</label>
+              <label for="fSys">sistolik kan basıncı (mmHg)</label>
               <input type="number" id="fSys" min="60" max="250" placeholder="120" />
             </div>
             <div class="bp-field">
-              <label for="fDia">舒张压 (mmHg)</label>
+              <label for="fDia">diyastolik kan basıncı (mmHg)</label>
               <input type="number" id="fDia" min="40" max="150" placeholder="80" />
             </div>
             <div class="bp-field">
-              <label for="fHr">心率 (次/分)</label>
+              <label for="fHr">kalp atış hızı (kez/puan)</label>
               <input type="number" id="fHr" min="30" max="250" placeholder="72" />
             </div>
             <div class="bp-field">
-              <label for="fNote">备注</label>
-              <input type="text" id="fNote" maxlength="60" placeholder="可选" />
+              <label for="fNote">Açıklamalar</label>
+              <input type="text" id="fNote" maxlength="60" placeholder="İsteğe bağlı" />
             </div>
             <div class="bp-field" style="justify-content: flex-end">
-              <button id="btnAdd" class="bp-add-btn">添加记录</button>
+              <button id="btnAdd" class="bp-add-btn">Kayıt ekle</button>
             </div>
           </div>
 
           <!-- Toolbar -->
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnExport" class="btn">导出 CSV</button>
-              <button id="btnImport" class="btn">导入 CSV</button>
-              <button id="btnClearAll" class="btn">清空全部</button>
+              <button id="btnExport" class="btn">İhracat CSV</button>
+              <button id="btnImport" class="btn">ithalat CSV</button>
+              <button id="btnClearAll" class="btn">Tümünü temizle</button>
             </div>
             <input
               type="file"
               id="fileInput"
               accept=".csv"
               style="display: none"
-              aria-label="选择 CSV 文件"
+              aria-label="Seç CSV Dosya"
             />
           </div>
 
@@ -1166,77 +1166,79 @@
           <div class="stats-grid" id="statsGrid" style="display: none">
             <div class="stat-card">
               <div class="stat-val" id="avgSys">--</div>
-              <div class="stat-sub">平均收缩压</div>
+              <div class="stat-sub">ortalama sistolik kan basıncı</div>
             </div>
             <div class="stat-card">
               <div class="stat-val" id="avgDia">--</div>
-              <div class="stat-sub">平均舒张压</div>
+              <div class="stat-sub">ortalama diyastolik kan basıncı</div>
             </div>
             <div class="stat-card">
               <div class="stat-val" id="avgHr">--</div>
-              <div class="stat-sub">平均心率</div>
+              <div class="stat-sub">ortalama kalp atış hızı</div>
             </div>
             <div class="stat-card">
               <div class="stat-val" id="maxSys">--</div>
-              <div class="stat-sub">最高收缩压</div>
+              <div class="stat-sub">en yüksek sistolik kan basıncı</div>
             </div>
             <div class="stat-card">
               <div class="stat-val" id="minSys">--</div>
-              <div class="stat-sub">最低收缩压</div>
+              <div class="stat-sub">en düşük sistolik kan basıncı</div>
             </div>
             <div class="stat-card">
               <div class="stat-val" id="totalRec">--</div>
-              <div class="stat-sub">记录条数</div>
+              <div class="stat-sub">Kayıt sayısı</div>
             </div>
           </div>
 
           <!-- Chart -->
           <div class="chart-area" id="chartArea">
-            <div class="chart-empty" id="chartEmpty">暂无数据，添加记录后显示趋势图</div>
+            <div class="chart-empty" id="chartEmpty">
+              Henüz veri yok. Kayıtları ekledikten sonra trend grafiği görüntülenecektir.
+            </div>
             <canvas id="bpChart" style="display: none"></canvas>
             <div class="chart-legend" id="chartLegend" style="display: none">
               <span class="legend-item">
                 <span class="legend-dot" style="background: #f43f5e"></span>
-                收缩压
+                sistolik kan basıncı
               </span>
               <span class="legend-item">
                 <span class="legend-dot" style="background: #4cc9f0"></span>
-                舒张压
+                diyastolik kan basıncı
               </span>
               <span class="legend-item">
                 <span class="legend-dot" style="background: #fbbf24"></span>
-                心率
+                kalp atış hızı
               </span>
               <span class="legend-item">
                 <span class="legend-dot" style="background: rgba(244, 63, 94, 0.18)"></span>
-                高血压区间
+                yüksek tansiyon aralığı
               </span>
             </div>
           </div>
 
           <!-- Reference table -->
           <div class="bp-ref">
-            <h3>血压分类参考（ACC/AHA 2017 标准）</h3>
+            <h3>Kan basıncı sınıflandırma referansı(ACC/AHA 2017 Standart)</h3>
             <div class="bp-ref-grid">
               <span class="bp-ref-item">
                 <span class="ref-dot" style="background: #10b981"></span>
-                正常：&lt;120 / &lt;80
+                normal:&lt;120 / &lt;80
               </span>
               <span class="bp-ref-item">
                 <span class="ref-dot" style="background: #fbbf24"></span>
-                升高：120–129 / &lt;80
+                yükseliş:120–129 / &lt;80
               </span>
               <span class="bp-ref-item">
                 <span class="ref-dot" style="background: #ff9f1c"></span>
-                1 期高血压：130–139 / 80–89
+                1 Hipertansiyon:130–139 / 80–89
               </span>
               <span class="bp-ref-item">
                 <span class="ref-dot" style="background: #f43f5e"></span>
-                2 期高血压：≥140 / ≥90
+                2 Hipertansiyon:≥140 / ≥90
               </span>
               <span class="bp-ref-item">
                 <span class="ref-dot" style="background: #f72585"></span>
-                高血压危象：&gt;180 / &gt;120
+                hipertansif kriz:&gt;180 / &gt;120
               </span>
             </div>
           </div>
@@ -1246,13 +1248,13 @@
             <table class="bp-table">
               <thead>
                 <tr>
-                  <th>日期</th>
-                  <th>时间</th>
-                  <th>收缩压</th>
-                  <th>舒张压</th>
-                  <th>心率</th>
-                  <th>分类</th>
-                  <th>备注</th>
+                  <th>Tarih</th>
+                  <th>zaman</th>
+                  <th>sistolik kan basıncı</th>
+                  <th>diyastolik kan basıncı</th>
+                  <th>kalp atış hızı</th>
+                  <th>sınıflandırma</th>
+                  <th>Açıklamalar</th>
                   <th></th>
                 </tr>
               </thead>
@@ -1266,13 +1268,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1286,20 +1292,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/#health"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/#health"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "血压记录日志",
-            "item": "https://tools.realtime-ai.chat/tools/health/blood-pressure-log"
+            "name": "Kan basıncı kayıt günlüğü",
+            "item": "https://tools.veridostu.com/tools/health/blood-pressure-log"
           }
         ]
       }

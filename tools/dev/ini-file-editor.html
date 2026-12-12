@@ -1,46 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>INI / 配置文件编辑器 - WebUtils</title>
+    <title>INI / Yapılandırma dosyası düzenleyicisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="在线解析和编辑 .ini/.cfg 配置文件，支持分节（section）、键值对增删改，导出格式化后的文件。"
+      content="Çevrimiçi ayrıştırma ve düzenleme .ini/.cfg Yapılandırma dosyası, kesit almayı destekler(section), Anahtar/değer çiftlerini ekleyin, silin ve değiştirin ve biçimlendirilmiş dosyaları dışa aktarın."
     />
     <meta
       name="keywords"
-      content="ini editor cfg config file ini parser 配置文件 section key value"
+      content="ini editor cfg config file ini parser Yapılandırma dosyası section key value"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/ini-file-editor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/ini-file-editor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="INI / 配置文件编辑器 - WebUtils" />
+    <meta
+      property="og:title"
+      content="INI / Yapılandırma dosyası düzenleyicisi - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="在线解析和编辑 .ini/.cfg 配置文件，支持分节（section）、键值对增删改，导出格式化后的文件。"
+      content="Çevrimiçi ayrıştırma ve düzenleme .ini/.cfg Yapılandırma dosyası, kesit almayı destekler(section), Anahtar/değer çiftlerini ekleyin, silin ve değiştirin ve biçimlendirilmiş dosyaları dışa aktarın."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/ini-file-editor" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/ini-file-editor" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="INI / 配置文件编辑器 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="INI / Yapılandırma dosyası düzenleyicisi - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="在线解析和编辑 .ini/.cfg 配置文件，支持分节（section）、键值对增删改，导出格式化后的文件。"
+      content="Çevrimiçi ayrıştırma ve düzenleme .ini/.cfg Yapılandırma dosyası, kesit almayı destekler(section), Anahtar/değer çiftlerini ekleyin, silin ve değiştirin ve biçimlendirilmiş dosyaları dışa aktarın."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "INI / 配置文件编辑器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/ini-file-editor"
+            "name": "INI / Yapılandırma dosyası düzenleyicisi",
+            "item": "https://tools.veridostu.com/tools/dev/ini-file-editor"
           }
         ]
       }
@@ -81,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "INI / 配置文件编辑器 - WebUtils",
+        "name": "INI / Yapılandırma dosyası düzenleyicisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1007,6 +1013,8 @@
         padding: var(--space-4);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1015,35 +1023,37 @@
           <div class="tool-header">
             <div class="tool-icon">⚙️</div>
             <div class="tool-info">
-              <h1>INI / 配置文件编辑器</h1>
+              <h1>INI / Yapılandırma dosyası düzenleyicisi</h1>
               <p class="desc">
-                解析和编辑 .ini/.cfg 配置文件，支持分节、键值对增删改，导出格式化后的文件
+                Ayrıştır ve düzenle .ini/.cfg Yapılandırma dosyası, bölümlerin, anahtar/değer
+                çiftlerinin eklenmesini, silinmesini ve değiştirilmesini ve biçimlendirilmiş
+                dosyaların dışa aktarılmasını destekler.
               </p>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPaste" class="btn">粘贴</button>
-              <button id="btnLoad" class="btn btn-primary">解析</button>
-              <button id="btnAddSection" class="btn">+ 添加节</button>
+              <button id="btnPaste" class="btn">Yapıştır</button>
+              <button id="btnLoad" class="btn btn-primary">ayrıştırmak</button>
+              <button id="btnAddSection" class="btn">+ Bölüm ekle</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopy" class="btn">复制结果</button>
-              <button id="btnDownload" class="btn">下载 .ini</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnCopy" class="btn">Sonuçları kopyala</button>
+              <button id="btnDownload" class="btn">İndir .ini</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
 
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">原始 INI 文本</span>
+                <span class="panel-label">orijinal INI metin</span>
               </div>
               <textarea
                 id="inputArea"
                 class="panel-textarea"
-                placeholder="; 示例 INI 文件
+                placeholder="; Örnek INI Dosya
 [database]
 host = localhost
 port = 3306
@@ -1058,7 +1068,7 @@ debug = true"
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">可视化编辑器</span>
+                <span class="panel-label">görsel editör</span>
               </div>
               <div id="editorArea" style="flex: 1; overflow-y: auto">
                 <div id="sectionList" class="section-list"></div>
@@ -1073,28 +1083,32 @@ debug = true"
             <div id="stats" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="statSections">0</span>
-                <span class="stat-label">节</span>
+                <span class="stat-label">Festival</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statKeys">0</span>
-                <span class="stat-label">键</span>
+                <span class="stat-label">anahtar</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statComments">0</span>
-                <span class="stat-label">注释</span>
+                <span class="stat-label">Yorum</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1108,20 +1122,20 @@ debug = true"
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "INI / 配置文件编辑器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/ini-file-editor"
+            "name": "INI / Yapılandırma dosyası düzenleyicisi",
+            "item": "https://tools.veridostu.com/tools/dev/ini-file-editor"
           }
         ]
       }

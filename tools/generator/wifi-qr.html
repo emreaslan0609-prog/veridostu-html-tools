@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>WiFi 二维码生成器 - WebUtils</title>
+    <title>WiFi QR kod oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成 WiFi 连接二维码，扫码即可连接网络" />
-    <meta name="keywords" content="wifi 二维码 qr code 无线网络 密码分享" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Oluştur WiFi Ağa bağlanmak için QR kodunu bağlayın ve kodu tarayın"
+    />
+    <meta name="keywords" content="wifi QR kodu qr code Kablosuz ağ şifre paylaşımı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/wifi-qr" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/wifi-qr" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="WiFi 二维码生成器 - WebUtils" />
-    <meta property="og:description" content="生成 WiFi 连接二维码，扫码即可连接网络" />
+    <meta property="og:title" content="WiFi QR kod oluşturucu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Oluştur WiFi Ağa bağlanmak için QR kodunu bağlayın ve kodu tarayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/wifi-qr" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/wifi-qr" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="WiFi 二维码生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成 WiFi 连接二维码，扫码即可连接网络" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="WiFi QR kod oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Oluştur WiFi Ağa bağlanmak için QR kodunu bağlayın ve kodu tarayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "WiFi 二维码生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/wifi-qr"
+            "name": "WiFi QR kod oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/wifi-qr"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "WiFi 二维码生成器 - WebUtils",
+        "name": "WiFi QR kod oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -823,13 +832,15 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>📶 WiFi 二维码生成器</h1>
-          <p>生成WiFi连接二维码，扫码即可连接</p>
+          <h1>WiFi QR kod oluşturucu</h1>
+          <p>OluşturWiFiQR kodunu bağlayın, bağlanmak için kodu tarayın</p>
           <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
         </div>
 
@@ -837,21 +848,21 @@
           <div class="card">
             <div class="card-title">
               <span>⚙️</span>
-              WiFi 配置
+              WiFi Yapılandırma
             </div>
 
             <div class="form-group">
-              <label>网络名称 (SSID)</label>
-              <input type="text" id="ssid" placeholder="输入WiFi名称" oninput="generateQR()" />
+              <label>ağ adı (SSID)</label>
+              <input type="text" id="ssid" placeholder="GirdiWiFiİsim" oninput="generateQR()" />
             </div>
 
             <div class="form-group">
-              <label>密码</label>
+              <label>Şifre</label>
               <div class="input-group">
                 <input
                   type="password"
                   id="password"
-                  placeholder="输入WiFi密码"
+                  placeholder="GirdiWiFiŞifre"
                   oninput="generateQR()"
                 />
                 <button class="input-toggle" onclick="togglePassword()">
@@ -872,18 +883,18 @@
             </div>
 
             <div class="form-group">
-              <label>加密方式</label>
+              <label>Şifreleme yöntemi</label>
               <select id="encryption" onchange="generateQR()">
                 <option value="WPA">WPA/WPA2/WPA3</option>
                 <option value="WEP">WEP</option>
-                <option value="nopass">无密码 (开放网络)</option>
+                <option value="nopass">Şifre yok (açık ağ)</option>
               </select>
             </div>
 
             <div class="form-group">
               <div class="checkbox-group">
                 <input type="checkbox" id="hidden" onchange="generateQR()" />
-                <label for="hidden">隐藏网络 (SSID不广播)</label>
+                <label for="hidden">gizli ağ (SSIDYayınlanmıyor)</label>
               </div>
             </div>
 
@@ -891,21 +902,21 @@
 
             <div class="card-title">
               <span>🎨</span>
-              样式设置
+              Stil ayarları
             </div>
 
             <div class="preset-tags">
-              <span class="preset-tag active" onclick="applyPreset('default')">默认</span>
-              <span class="preset-tag" onclick="applyPreset('blue')">蓝色</span>
-              <span class="preset-tag" onclick="applyPreset('green')">绿色</span>
-              <span class="preset-tag" onclick="applyPreset('purple')">紫色</span>
-              <span class="preset-tag" onclick="applyPreset('red')">红色</span>
-              <span class="preset-tag" onclick="applyPreset('orange')">橙色</span>
+              <span class="preset-tag active" onclick="applyPreset('default')">Varsayılan</span>
+              <span class="preset-tag" onclick="applyPreset('blue')">mavi</span>
+              <span class="preset-tag" onclick="applyPreset('green')">yeşil</span>
+              <span class="preset-tag" onclick="applyPreset('purple')">mor</span>
+              <span class="preset-tag" onclick="applyPreset('red')">kırmızı</span>
+              <span class="preset-tag" onclick="applyPreset('orange')">turuncu</span>
             </div>
 
             <div class="color-options">
               <div class="color-option">
-                <label>前景色</label>
+                <label>ön plan rengi</label>
                 <div class="color-picker-wrapper">
                   <input
                     type="color"
@@ -928,7 +939,7 @@
                 </div>
               </div>
               <div class="color-option">
-                <label>背景色</label>
+                <label>arka plan rengi</label>
                 <div class="color-picker-wrapper">
                   <input
                     type="color"
@@ -953,7 +964,7 @@
             </div>
 
             <div class="form-group" style="margin-top: 20px">
-              <label>二维码尺寸</label>
+              <label>QR kodu boyutu</label>
               <div class="size-slider">
                 <input
                   type="range"
@@ -976,15 +987,15 @@
           <div class="card">
             <div class="card-title">
               <span>📱</span>
-              二维码预览
+              QR kodu önizlemesi
             </div>
 
             <div class="qr-section">
               <div id="qrPlaceholder" class="qr-placeholder">
                 <span>
-                  输入WiFi信息后
+                  GirdiWiFiBilgiden sonra
                   <br />
-                  将在此处生成二维码
+                  Burada bir QR kodu oluşturulacak
                 </span>
               </div>
 
@@ -1034,15 +1045,16 @@
             </div>
 
             <div class="info-box">
-              <h4>💡 使用说明</h4>
+              <h4>💡 Kullanım</h4>
               <p>
-                1. 输入您的WiFi名称和密码
+                1. GirinWiFiisim ve şifre
                 <br />
-                2. 选择正确的加密方式
+                2. Doğru şifreleme yöntemini seçin
                 <br />
-                3. 使用手机相机或扫码应用扫描二维码
+                3. Telefonunuzun kamerasını veya QR kod tarama uygulamasını kullanarak QR kodunu
+                tarayın
                 <br />
-                4. 手机将自动连接到WiFi网络
+                4. Telefon otomatik olarak bağlanacaktırWiFiağ
               </p>
             </div>
           </div>

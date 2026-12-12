@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>番茄钟计时器 - WebUtils</title>
+    <title>pomodoro zamanlayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="番茄钟计时器，精准计时，时间工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="番茄钟计时器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Pomodoro zamanlayıcı, doğru zamanlama, zaman aracı, yükleme yapmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="pomodoro zamanlayıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/time/pomodoro" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/time/pomodoro" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="番茄钟计时器 - WebUtils" />
+    <meta property="og:title" content="pomodoro zamanlayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="番茄钟计时器，精准计时，时间工具，浏览器本地运行无需上传"
+      content="Pomodoro zamanlayıcı, doğru zamanlama, zaman aracı, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/time/pomodoro" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/time/pomodoro" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="番茄钟计时器 - WebUtils" />
+    <meta name="twitter:title" content="pomodoro zamanlayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="番茄钟计时器，精准计时，时间工具，浏览器本地运行无需上传"
+      content="Pomodoro zamanlayıcı, doğru zamanlama, zaman aracı, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "时间工具",
-            "item": "https://tools.realtime-ai.chat/tools/time/"
+            "name": "Zaman araçları",
+            "item": "https://tools.veridostu.com/tools/time/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "番茄钟计时器",
-            "item": "https://tools.realtime-ai.chat/tools/time/pomodoro"
+            "name": "pomodoro zamanlayıcı",
+            "item": "https://tools.veridostu.com/tools/time/pomodoro"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "番茄钟计时器 - WebUtils",
+        "name": "pomodoro zamanlayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -789,31 +792,33 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>🍅 番茄钟计时器</h1>
-          <p>专注工作，高效休息</p>
-          <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓 切换主题">
-            🌓 切换主题
+          <h1>pomodoro zamanlayıcı</h1>
+          <p>İşe odaklanın ve verimli bir şekilde dinlenin</p>
+          <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓 temayı değiştir">
+            🌓 temayı değiştir
           </button>
         </div>
 
         <div class="panel">
           <div class="mode-tabs">
             <div class="mode-tab work active" data-mode="work" onclick="setMode('work')">
-              <div class="mode-name">🍅 专注</div>
-              <div class="mode-time" id="workModeTime">25 分钟</div>
+              <div class="mode-name">🍅 odak</div>
+              <div class="mode-time" id="workModeTime">25 dakika</div>
             </div>
             <div class="mode-tab break" data-mode="break" onclick="setMode('break')">
-              <div class="mode-name">☕ 短休息</div>
-              <div class="mode-time" id="breakModeTime">5 分钟</div>
+              <div class="mode-name">☕ kısa dinlenme</div>
+              <div class="mode-time" id="breakModeTime">5 dakika</div>
             </div>
             <div class="mode-tab long-break" data-mode="longBreak" onclick="setMode('longBreak')">
-              <div class="mode-name">🌴 长休息</div>
-              <div class="mode-time" id="longBreakModeTime">15 分钟</div>
+              <div class="mode-name">🌴 uzun dinlenme</div>
+              <div class="mode-time" id="longBreakModeTime">15 dakika</div>
             </div>
           </div>
 
@@ -833,7 +838,7 @@
               </svg>
               <div class="timer-text">
                 <div class="timer-time" id="timerTime">25:00</div>
-                <div class="timer-status" id="timerStatus">准备开始</div>
+                <div class="timer-status" id="timerStatus">başlamaya hazır</div>
               </div>
             </div>
           </div>
@@ -842,7 +847,7 @@
             <button
               class="control-btn secondary"
               onclick="resetTimer()"
-              title="重置"
+              title="Sıfırla"
               aria-label="🔄"
             >
               🔄
@@ -850,7 +855,7 @@
             <button class="control-btn primary" id="playBtn" onclick="toggleTimer()" aria-label="▶">
               ▶
             </button>
-            <button class="control-btn secondary" onclick="skipTimer()" title="跳过" aria-label="⏭">
+            <button class="control-btn secondary" onclick="skipTimer()" title="atla" aria-label="⏭">
               ⏭
             </button>
           </div>
@@ -858,20 +863,20 @@
           <div class="stats-row">
             <div class="stat-item">
               <div class="stat-value" id="completedPomodoros">0</div>
-              <div class="stat-label">完成番茄</div>
+              <div class="stat-label">Bitmiş Domates</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="totalFocusTime">0</div>
-              <div class="stat-label">专注分钟</div>
+              <div class="stat-label">Odak dakikaları</div>
             </div>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">⚙️ 设置</div>
+          <div class="panel-title">⚙️ ayarlar</div>
           <div class="settings-grid">
             <div class="setting-item">
-              <div class="setting-label">专注时长 (分钟)</div>
+              <div class="setting-label">Odaklanma süresi (dakika)</div>
               <input
                 type="number"
                 class="setting-input"
@@ -880,12 +885,12 @@
                 min="1"
                 max="60"
                 onchange="updateSettings()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="setting-item">
-              <div class="setting-label">短休息 (分钟)</div>
+              <div class="setting-label">kısa dinlenme (dakika)</div>
               <input
                 type="number"
                 class="setting-input"
@@ -894,12 +899,12 @@
                 min="1"
                 max="30"
                 onchange="updateSettings()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="setting-item">
-              <div class="setting-label">长休息 (分钟)</div>
+              <div class="setting-label">uzun dinlenme (dakika)</div>
               <input
                 type="number"
                 class="setting-input"
@@ -908,37 +913,39 @@
                 min="1"
                 max="60"
                 onchange="updateSettings()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
           <div class="checkbox-row">
             <input type="checkbox" id="autoStartBreak" checked="" />
-            <label for="autoStartBreak">自动开始休息</label>
+            <label for="autoStartBreak">Otomatik olarak dinlenmeye başla</label>
           </div>
           <div class="checkbox-row">
             <input type="checkbox" id="autoStartWork" />
-            <label for="autoStartWork">休息后自动开始下一个番茄</label>
+            <label for="autoStartWork">
+              Bir aradan sonra bir sonraki Pomodoro'yu otomatik olarak başlat
+            </label>
           </div>
           <div class="checkbox-row">
             <input type="checkbox" id="soundEnabled" checked="" />
-            <label for="soundEnabled">启用提示音</label>
+            <label for="soundEnabled">Bip seslerini etkinleştir</label>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📝 任务</div>
+          <div class="panel-title">📝 Görev</div>
           <div class="task-input-row">
             <input
               type="text"
               class="task-input"
               id="taskInput"
-              placeholder="添加任务..."
+              placeholder="Görev ekle..."
               onkeypress="if (event.key === 'Enter') addTask();"
-              aria-label="文本输入框"
+              aria-label="Metin giriş kutusu"
             />
-            <button class="btn btn-primary" onclick="addTask()" aria-label="添加">添加</button>
+            <button class="btn btn-primary" onclick="addTask()" aria-label="Ekle">Ekle</button>
           </div>
           <div class="task-list" id="taskList"></div>
         </div>

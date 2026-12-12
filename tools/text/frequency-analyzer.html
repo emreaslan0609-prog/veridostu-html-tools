@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文本频率分析器 - WebUtils</title>
+    <title>metin frekans analizörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="分析文本字符/词频分布，支持 N-gram 和词云可视化" />
-    <meta name="keywords" content="频率 统计 字符 词频 ngram 分析 信息熵" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Metin karakterlerini analiz edin/Kelime frekans dağılımı, destek N-gram ve kelime bulutu görselleştirmesi"
+    />
+    <meta
+      name="keywords"
+      content="frekans istatistikleri karakter kelime frekansı ngram Analiz Bilgi Entropisi"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/frequency-analyzer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/frequency-analyzer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文本频率分析器 - WebUtils" />
-    <meta property="og:description" content="分析文本字符/词频分布，支持 N-gram 和词云可视化" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="metin frekans analizörü - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/text/frequency-analyzer"
+      property="og:description"
+      content="Metin karakterlerini analiz edin/Kelime frekans dağılımı, destek N-gram ve kelime bulutu görselleştirmesi"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/frequency-analyzer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文本频率分析器 - WebUtils" />
-    <meta name="twitter:description" content="分析文本字符/词频分布，支持 N-gram 和词云可视化" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="metin frekans analizörü - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Metin karakterlerini analiz edin/Kelime frekans dağılımı, destek N-gram ve kelime bulutu görselleştirmesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本频率分析器",
-            "item": "https://tools.realtime-ai.chat/tools/text/frequency-analyzer"
+            "name": "metin frekans analizörü",
+            "item": "https://tools.veridostu.com/tools/text/frequency-analyzer"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文本频率分析器 - WebUtils",
+        "name": "metin frekans analizörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -523,83 +532,85 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>📊 文本频率分析器</h1>
+          <h1>metin frekans analizörü</h1>
           <button id="themeToggle" class="outline" style="padding: 0.5rem">🌓</button>
         </header>
 
-        <textarea id="textInput" placeholder="输入要分析的文本...">
+        <textarea id="textInput" placeholder="Analiz edilecek metni girin...">
 春眠不觉晓，处处闻啼鸟。夜来风雨声，花落知多少。
 
 The quick brown fox jumps over the lazy dog. The dog was not amused by the fox's antics. Foxes are known for their cunning nature.</textarea>
 
         <div class="controls">
           <label>
-            分析模式：
+            analiz modu:
             <select id="modeSelect">
-              <option value="char">字符频率</option>
-              <option value="word">词频分析</option>
-              <option value="ngram">N-gram 分析</option>
+              <option value="char">karakter frekansı</option>
+              <option value="word">kelime sıklığı analizi</option>
+              <option value="ngram">N-gram analiz</option>
             </select>
           </label>
           <label id="ngramSizeLabel">
-            N 值：
+            N değer:
             <input type="number" id="ngramSize" value="2" min="2" max="5" style="width: 70px" />
           </label>
           <label>
             <input type="checkbox" id="ignoreCase" checked="" />
-            忽略大小写
+            Büyük/küçük harf durumunu yoksay
           </label>
           <label>
             <input type="checkbox" id="ignoreSpaces" checked="" />
-            忽略空白
+            boşlukları görmezden gel
           </label>
           <label>
             <input type="checkbox" id="ignorePunct" />
-            忽略标点
+            Noktalama işaretlerini dikkate almayın
           </label>
-          <button onclick="analyze()">分析</button>
-          <button class="outline export-btn" onclick="exportCSV()">导出 CSV</button>
+          <button onclick="analyze()">analiz</button>
+          <button class="outline export-btn" onclick="exportCSV()">İhracat CSV</button>
         </div>
 
         <div class="stats-grid" id="statsGrid">
           <div class="stat-card">
             <div class="stat-value" id="totalChars">0</div>
-            <div class="stat-label">总字符数</div>
+            <div class="stat-label">Toplam karakter</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="uniqueItems">0</div>
-            <div class="stat-label">唯一项数</div>
+            <div class="stat-label">Benzersiz öğelerin sayısı</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="entropy">0</div>
-            <div class="stat-label">信息熵 (bits)</div>
+            <div class="stat-label">bilgi entropisi (bits)</div>
           </div>
           <div class="stat-card">
             <div class="stat-value" id="topItem">-</div>
-            <div class="stat-label">最高频项</div>
+            <div class="stat-label">En yüksek frekans öğesi</div>
           </div>
         </div>
 
         <div class="tabs">
-          <button class="active" onclick="showView('table')">表格视图</button>
-          <button onclick="showView('chart')">图表视图</button>
-          <button onclick="showView('cloud')">词云视图</button>
+          <button class="active" onclick="showView('table')">tablo görünümü</button>
+          <button onclick="showView('chart')">grafik görünümü</button>
+          <button onclick="showView('cloud')">kelime bulutu görünümü</button>
         </div>
 
         <div id="tableView" class="result-section">
           <table class="freq-table">
             <thead>
               <tr>
-                <th>排名</th>
-                <th>内容</th>
-                <th>频次</th>
-                <th>占比</th>
-                <th>分布</th>
+                <th>Sıralama</th>
+                <th>içerik</th>
+                <th>Frekans</th>
+                <th>Oran</th>
+                <th>Dağıtım</th>
               </tr>
             </thead>
             <tbody id="freqTableBody"></tbody>

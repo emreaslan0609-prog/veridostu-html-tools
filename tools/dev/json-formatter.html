@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON 格式化 - WebUtils</title>
+    <title>JSON biçimlendirici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="JSON 格式化、压缩、校验，支持错误定位和语法高亮" />
-    <meta name="keywords" content="json 格式化 校验 validate format 美化" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="JSON Biçimlendirme, sıkıştırma, doğrulama, hata konumu desteği ve sözdizimi vurgulama"
+    />
+    <meta name="keywords" content="json Biçim Doğrulaması validate format güzelleştirmek" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-formatter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-formatter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON 格式化 - WebUtils" />
-    <meta property="og:description" content="JSON 格式化、压缩、校验，支持错误定位和语法高亮" />
+    <meta property="og:title" content="JSON Biçim - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="JSON Biçimlendirme, sıkıştırma, doğrulama, hata konumu desteği ve sözdizimi vurgulama"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-formatter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-formatter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON 格式化 - WebUtils" />
-    <meta name="twitter:description" content="JSON 格式化、压缩、校验，支持错误定位和语法高亮" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JSON Biçim - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="JSON Biçimlendirme, sıkıştırma, doğrulama, hata konumu desteği ve sözdizimi vurgulama"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON 格式化",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-formatter"
+            "name": "JSON Biçim",
+            "item": "https://tools.veridostu.com/tools/dev/json-formatter"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON 格式化 - WebUtils",
+        "name": "JSON Biçim - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -917,6 +926,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -925,58 +936,60 @@
           <div class="tool-header">
             <div class="tool-icon">{}</div>
             <div class="tool-info">
-              <h1>JSON 格式化</h1>
-              <p class="desc">格式化、压缩、校验，支持错误定位，纯本地处理</p>
+              <h1>JSON biçimlendirici</h1>
+              <p class="desc">
+                Biçimlendirme, sıkıştırma, doğrulama, hata konumu desteği, tamamen yerel işleme
+              </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPaste" class="btn">粘贴</button>
-              <button id="btnFormat" class="btn btn-primary">格式化</button>
-              <button id="btnMinify" class="btn btn-primary">压缩</button>
-              <button id="btnValidate" class="btn">校验</button>
-              <button id="btnSortKeys" class="btn">排序</button>
+              <button id="btnPaste" class="btn">Yapıştır</button>
+              <button id="btnFormat" class="btn btn-primary">Biçimlendir</button>
+              <button id="btnMinify" class="btn btn-primary">Sıkıştırma</button>
+              <button id="btnValidate" class="btn">Doğrulama</button>
+              <button id="btnSortKeys" class="btn">sıralama</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopy" class="btn">复制</button>
-              <button id="btnShare" class="btn">分享</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnCopy" class="btn">Kopyala</button>
+              <button id="btnShare" class="btn">Paylaş</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
           <div class="options-bar">
             <div class="option-item">
-              <label for="indent">缩进:</label>
+              <label for="indent">girinti:</label>
               <select id="indent" name="indent" autocomplete="off">
-                <option value="2">2 空格</option>
-                <option value="4">4 空格</option>
+                <option value="2">2 uzay</option>
+                <option value="4">4 uzay</option>
                 <option value="tab">Tab</option>
               </select>
             </div>
             <div class="option-item">
               <input type="checkbox" id="removeEmpty" />
-              <label for="removeEmpty">移除空值</label>
+              <label for="removeEmpty">Boş değerleri kaldır</label>
             </div>
           </div>
           <div class="panels">
             <div class="panel">
-              <div class="panel-header"><label class="panel-label" for="input">输入</label></div>
+              <div class="panel-header"><label class="panel-label" for="input">Girdi</label></div>
               <textarea
                 id="input"
                 name="json-input"
                 class="panel-textarea"
-                placeholder="在此粘贴 JSON 数据…"
+                placeholder="buraya yapıştır JSON veri…"
                 autocomplete="off"
                 spellcheck="false"
               ></textarea>
             </div>
             <div class="panel">
-              <div class="panel-header"><label class="panel-label" for="output">输出</label></div>
+              <div class="panel-header"><label class="panel-label" for="output">Çıktı</label></div>
               <textarea
                 id="output"
                 name="json-output"
                 class="panel-textarea"
                 readonly=""
-                placeholder="处理结果…"
+                placeholder="Sonuçların işlenmesi…"
                 autocomplete="off"
                 spellcheck="false"
               ></textarea>
@@ -989,69 +1002,82 @@
             <div id="stats" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="statKeys">0</span>
-                <span class="stat-label">键</span>
+                <span class="stat-label">anahtar</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statArrays">0</span>
-                <span class="stat-label">数组</span>
+                <span class="stat-label">dizi</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statDepth">0</span>
-                <span class="stat-label">深度</span>
+                <span class="stat-label">Derinlik</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statSize">0</span>
-                <span class="stat-label">大小</span>
+                <span class="stat-label">boyut</span>
               </div>
             </div>
           </div>
         </div>
         <section class="faq-section">
-          <h2>常见问题</h2>
+          <h2>SSS</h2>
           <details class="faq-item">
-            <summary>这个 JSON 格式化工具安全吗？数据会上传服务器吗？</summary>
+            <summary>
+              bu JSON Biçimlendirme araçları güvenli midir? Veriler sunucuya yüklenecek mi??
+            </summary>
             <p>
-              完全安全。所有格式化、压缩、校验都在你的浏览器本地完成，JSON
-              数据不会上传到任何服务器，也不会被记录。
+              Tamamen güvenli. Tüm biçimlendirme, sıkıştırma ve doğrulama işlemleri tarayıcınızda
+              yerel olarak yapılır, JSON Veriler herhangi bir sunucuya yüklenmez ve günlüğe
+              kaydedilmez.
             </p>
           </details>
           <details class="faq-item">
-            <summary>如何定位并修复 JSON 格式错误？</summary>
+            <summary>Nasıl bulunur ve onarılır JSON Biçim hatası?</summary>
             <p>
-              点击「校验」或「格式化」后，工具会在错误详情区显示出错的行号、列号和原因（如缺少逗号、引号不匹配、多余的尾逗号），按提示修改对应位置即可。
+              Tıklayın「Doğrulama」veya「Biçim」Daha sonra araç, hata ayrıntıları alanında hata
+              satırı numarasını, sütun numarasını ve nedenini (eksik virgüller, eşleşmeyen tırnak
+              işaretleri, fazladan sondaki virgüller gibi) görüntüler. İlgili konumu değiştirmek
+              için talimatları takip etmeniz yeterlidir..
             </p>
           </details>
           <details class="faq-item">
-            <summary>JSON 格式化和压缩有什么区别？</summary>
+            <summary>JSON Biçimlendirme ve sıkıştırma arasındaki fark nedir?</summary>
             <p>
-              格式化（美化）会按缩进展开
-              JSON，便于阅读和调试；压缩（Minify）会去掉所有空格和换行，得到体积最小的单行
-              JSON，适合网络传输和存储。
+              Formatlama (güzelleştirme) küçültme tuşuna basılarak yapılacaktır. JSON, Okunması ve
+              hata ayıklaması kolaydır; sıkıştırılmış(Minify)En küçük tek satırı elde etmek için tüm
+              boşluklar ve satır sonları kaldırılacaktır JSON, Ağ iletimi ve depolama için uygundur.
             </p>
           </details>
           <details class="faq-item">
-            <summary>JSON 格式化工具可以离线使用吗？</summary>
+            <summary>JSON Biçimlendirme aracı çevrimdışı olarak kullanılabilir mi??</summary>
             <p>
-              可以。本工具是单文件 HTML，把页面保存到本地后即使断网也能正常使用，无需安装或注册。
+              Evet. Bu araç tek bir dosyadır HTML, Sayfayı yerel olarak kaydettikten sonra İnternet
+              bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli
+              değildir..
             </p>
           </details>
           <details class="faq-item">
-            <summary>支持多大的 JSON 文件？</summary>
+            <summary>Ne kadar büyük destekliyor? JSON Dosya?</summary>
             <p>
-              没有固定上限，受限于浏览器可用内存。常见的几 MB 级 JSON
-              都能流畅处理；超大文件可能因浏览器性能而变慢。
+              Tarayıcının kullanılabilir belleğiyle sınırlı olan sabit bir üst sınır yoktur. Ortak
+              birkaç MB seviye JSON sorunsuz bir şekilde işlenebilir; çok büyük dosyalar tarayıcı
+              performansı nedeniyle yavaşlayabilir.
             </p>
           </details>
         </section>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1065,20 +1091,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON 格式化",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-formatter"
+            "name": "JSON Biçim",
+            "item": "https://tools.veridostu.com/tools/dev/json-formatter"
           }
         ]
       }
@@ -1090,42 +1116,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "这个 JSON 格式化工具安全吗？数据会上传服务器吗？",
+            "name": "bu JSON Biçimlendirme araçları güvenli midir? Veriler sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有格式化、压缩、校验都在你的浏览器本地完成，JSON 数据不会上传到任何服务器，也不会被记录。"
+              "text": "Tamamen güvenli. Tüm biçimlendirme, sıkıştırma ve doğrulama işlemleri tarayıcınızda yerel olarak yapılır，JSON Veriler herhangi bir sunucuya yüklenmez ve günlüğe kaydedilmez。"
             }
           },
           {
             "@type": "Question",
-            "name": "如何定位并修复 JSON 格式错误？",
+            "name": "Nasıl bulunur ve onarılır JSON Biçim hatası？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "点击「校验」或「格式化」后，工具会在错误详情区显示出错的行号、列号和原因（如缺少逗号、引号不匹配、多余的尾逗号），按提示修改对应位置即可。"
+              "text": "Tıklayın「Doğrulama」veya「Biçim」Daha sonra araç, hata ayrıntıları alanında hata satırı numarasını, sütun numarasını ve nedenini (eksik virgüller, eşleşmeyen tırnak işaretleri, fazladan sondaki virgüller gibi) görüntüler. İlgili konumu değiştirmek için talimatları takip etmeniz yeterlidir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "JSON 格式化和压缩有什么区别？",
+            "name": "JSON Biçimlendirme ve sıkıştırma arasındaki fark nedir？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "格式化（美化）会按缩进展开 JSON，便于阅读和调试；压缩（Minify）会去掉所有空格和换行，得到体积最小的单行 JSON，适合网络传输和存储。"
+              "text": "Formatlama (güzelleştirme) küçültme tuşuna basılarak yapılacaktır. JSON，Okunması ve hata ayıklaması kolaydır; sıkıştırılmış（Minify）En küçük tek satırı elde etmek için tüm boşluklar ve satır sonları kaldırılacaktır JSON，Ağ iletimi ve depolama için uygundur。"
             }
           },
           {
             "@type": "Question",
-            "name": "JSON 格式化工具可以离线使用吗？",
+            "name": "JSON Biçimlendirme aracı çevrimdışı olarak kullanılabilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。本工具是单文件 HTML，把页面保存到本地后即使断网也能正常使用，无需安装或注册。"
+              "text": "Evet. Bu araç tek bir dosyadır HTML，Sayfayı yerel olarak kaydettikten sonra İnternet bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli değildir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "支持多大的 JSON 文件？",
+            "name": "Ne kadar büyük destekliyor? JSON Dosya？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "没有固定上限，受限于浏览器可用内存。常见的几 MB 级 JSON 都能流畅处理；超大文件可能因浏览器性能而变慢。"
+              "text": "Tarayıcının kullanılabilir belleğiyle sınırlı olan sabit bir üst sınır yoktur. Ortak birkaç MB seviye JSON sorunsuz bir şekilde işlenebilir; çok büyük dosyalar tarayıcı performansı nedeniyle yavaşlayabilir。"
             }
           }
         ]

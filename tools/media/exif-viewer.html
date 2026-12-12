@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>EXIF 信息查看 - WebUtils</title>
+    <title>EXIF Bilgi görünümü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="查看图片的 EXIF 元数据和拍摄信息" />
-    <meta name="keywords" content="exif 图片 信息 元数据 相机 gps" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Resimleri görüntüle EXIF Meta veriler ve çekim bilgileri" />
+    <meta name="keywords" content="exif Görüntü Bilgisi Meta Veri Kamerası gps" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/exif-viewer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/exif-viewer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="EXIF 信息查看 - WebUtils" />
-    <meta property="og:description" content="查看图片的 EXIF 元数据和拍摄信息" />
+    <meta property="og:title" content="EXIF Bilgi görünümü - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Resimleri görüntüle EXIF Meta veriler ve çekim bilgileri"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/exif-viewer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/exif-viewer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="EXIF 信息查看 - WebUtils" />
-    <meta name="twitter:description" content="查看图片的 EXIF 元数据和拍摄信息" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="EXIF Bilgi görünümü - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Resimleri görüntüle EXIF Meta veriler ve çekim bilgileri"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "EXIF 信息查看",
-            "item": "https://tools.realtime-ai.chat/tools/media/exif-viewer"
+            "name": "EXIF Bilgi görünümü",
+            "item": "https://tools.veridostu.com/tools/media/exif-viewer"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "EXIF 信息查看 - WebUtils",
+        "name": "EXIF Bilgi görünümü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -595,21 +601,23 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>EXIF 信息查看</h1>
-        <p class="subtitle">查看图片的 EXIF 元数据信息</p>
+        <h1>EXIF Bilgi görünümü</h1>
+        <p class="subtitle">Resimleri görüntüle EXIF meta veri bilgisi</p>
 
         <div class="layout">
           <div class="sidebar">
             <div class="card">
               <div class="upload-area" id="uploadArea">
                 <div class="upload-icon">📷</div>
-                <p>点击或拖拽图片到此处</p>
+                <p>Resmi buraya tıklayın veya sürükleyin</p>
                 <p style="font-size: 12px; color: var(--color-text-secondary); margin-top: 8px">
-                  支持 JPG、JPEG 格式
+                  destek JPG, JPEG Biçim
                 </p>
                 <input type="file" id="fileInput" accept="image/jpeg,image/jpg" />
               </div>
@@ -620,8 +628,8 @@
               </div>
 
               <div class="btn-row" id="btnRow" style="display: none">
-                <button class="btn" id="exportBtn">导出 JSON</button>
-                <button class="btn" id="copyBtn">复制信息</button>
+                <button class="btn" id="exportBtn">İhracat JSON</button>
+                <button class="btn" id="copyBtn">Bilgileri kopyala</button>
               </div>
             </div>
           </div>
@@ -634,8 +642,8 @@
             <div class="card" id="noExifCard">
               <div class="no-exif" id="noExifContent">
                 <div class="icon">📋</div>
-                <p>上传 JPEG 图片以查看 EXIF 信息</p>
-                <p style="font-size: 12px; margin-top: 8px">仅 JPEG 格式支持 EXIF 数据</p>
+                <p>yükle JPEG Görüntülenecek resimler EXIF bilgi</p>
+                <p style="font-size: 12px; margin-top: 8px">sadece JPEG Biçim desteği EXIF veri</p>
               </div>
             </div>
           </div>

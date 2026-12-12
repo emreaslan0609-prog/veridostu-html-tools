@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Claude Code 生态大全 - WebUtils</title>
+    <title>Claude Code Ekolojik Ansiklopedi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Claude Code 生态系统完整指南：MCP Servers、Skills、插件市场"
+      content="Claude Code Ekosistemlere İlişkin Tam Bir Kılavuz:MCP Servers, Skills, eklenti pazarı"
     />
-    <meta name="keywords" content="claude code mcp skills 插件 servers" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="claude code mcp skills eklenti servers" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/ai/claude-code-ecosystem" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/ai/claude-code-ecosystem" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Claude Code 生态大全 - WebUtils" />
+    <meta property="og:title" content="Claude Code Ekolojik Ansiklopedi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Claude Code 生态系统完整指南：MCP Servers、Skills、插件市场"
+      content="Claude Code Ekosistemlere İlişkin Tam Bir Kılavuz:MCP Servers, Skills, eklenti pazarı"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/ai/claude-code-ecosystem"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/ai/claude-code-ecosystem" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Claude Code 生态大全 - WebUtils" />
+    <meta name="twitter:title" content="Claude Code Ekolojik Ansiklopedi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Claude Code 生态系统完整指南：MCP Servers、Skills、插件市场"
+      content="Claude Code Ekosistemlere İlişkin Tam Bir Kılavuz:MCP Servers, Skills, eklenti pazarı"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "AI 工具",
-            "item": "https://tools.realtime-ai.chat/tools/ai/"
+            "name": "AI Araçlar",
+            "item": "https://tools.veridostu.com/tools/ai/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Claude Code 生态大全",
-            "item": "https://tools.realtime-ai.chat/tools/ai/claude-code-ecosystem"
+            "name": "Claude Code Ekolojik Ansiklopedi",
+            "item": "https://tools.veridostu.com/tools/ai/claude-code-ecosystem"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Claude Code 生态大全 - WebUtils",
+        "name": "Claude Code Ekolojik Ansiklopedi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -107,71 +104,76 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
     />
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
           <div class="logo">🧩</div>
-          <h1>
-            Claude Code 生态大全
-            <span class="badge">2024.12</span>
-          </h1>
-          <p>插件、Skills、MCP Servers、周边工具一网打尽</p>
+          <h1>Claude Code Ekolojik Ansiklopedi</h1>
+          <p>eklenti, Skills, MCP Servers, Çevresel araçların kapsamlı koleksiyonu</p>
         </header>
 
         <div class="card">
-          <h3>🔍 快速查找</h3>
+          <h3>🔍 Hızlı arama</h3>
           <div class="search-box">
             <input
               type="search"
               id="searchInput"
-              placeholder="搜索插件、Skills、工具..."
+              placeholder="Eklentiyi ara, Skills, Araçlar..."
               oninput="filterItems()"
             />
           </div>
           <div class="section-tabs">
-            <button class="section-tab active" onclick="filterByCategory('all')">全部</button>
+            <button class="section-tab active" onclick="filterByCategory('all')">Tümü</button>
             <button class="section-tab" onclick="filterByCategory('mcp')">MCP Servers</button>
             <button class="section-tab" onclick="filterByCategory('skill')">Skills</button>
-            <button class="section-tab" onclick="filterByCategory('plugin')">插件</button>
-            <button class="section-tab" onclick="filterByCategory('tool')">周边工具</button>
+            <button class="section-tab" onclick="filterByCategory('plugin')">eklenti</button>
+            <button class="section-tab" onclick="filterByCategory('tool')">Çevresel araçlar</button>
           </div>
         </div>
 
         <div class="card" id="mcp-section">
-          <h3>🔌 热门 MCP Servers</h3>
-          <p>MCP (Model Context Protocol) 让 Claude 能够连接外部工具和数据源</p>
+          <h3>🔌 Popüler MCP Servers</h3>
+          <p>
+            MCP (Model Context Protocol) izin ver Claude Harici araçlara ve veri kaynaklarına
+            bağlanabilme yeteneği
+          </p>
 
           <div class="ecosystem-grid">
             <div class="eco-card" data-category="mcp" data-keywords="filesystem 文件 读写">
               <h4>📁 Filesystem</h4>
-              <p>读写本地文件系统，支持目录浏览、文件编辑</p>
+              <p>
+                Yerel dosya sistemlerini okuyun ve yazın, dizin taramayı ve dosya düzenlemeyi
+                destekleyin
+              </p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
-                  <span class="tag hot">热门</span>
+                  <span class="tag official">resmi</span>
+                  <span class="tag hot">Popüler</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="mcp" data-keywords="github git 代码 仓库">
               <h4>🐙 GitHub</h4>
-              <p>操作 GitHub 仓库、PR、Issues、代码搜索</p>
+              <p>Operasyon GitHub depo, PR, Issues, kod arama</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
-                  <span class="tag hot">热门</span>
+                  <span class="tag official">resmi</span>
+                  <span class="tag hot">Popüler</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="mcp" data-keywords="puppeteer 浏览器 网页 爬虫">
               <h4>🌐 Puppeteer</h4>
-              <p>浏览器自动化，网页截图、数据抓取</p>
+              <p>Tarayıcı otomasyonu, web sayfası ekran görüntüleri, veri yakalama</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
+                  <span class="tag official">resmi</span>
                 </div>
               </div>
             </div>
@@ -182,91 +184,91 @@
               data-keywords="postgres postgresql 数据库 sql"
             >
               <h4>🐘 PostgreSQL</h4>
-              <p>连接 PostgreSQL 数据库，执行 SQL 查询</p>
+              <p>bağlanmak PostgreSQL veritabanı, yürütme SQL Sorgu</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
+                  <span class="tag official">resmi</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="mcp" data-keywords="sqlite 数据库 sql 本地">
               <h4>💾 SQLite</h4>
-              <p>操作本地 SQLite 数据库</p>
+              <p>Yerel operasyon SQLite veritabanı</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
+                  <span class="tag official">resmi</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="mcp" data-keywords="slack 消息 通知 协作">
               <h4>💬 Slack</h4>
-              <p>发送 Slack 消息、管理频道</p>
+              <p>gönder Slack Mesaj, yönetim kanalı</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
+                  <span class="tag official">resmi</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="mcp" data-keywords="memory 记忆 知识图谱 存储">
               <h4>🧠 Memory</h4>
-              <p>持久化记忆存储，构建知识图谱</p>
+              <p>Kalıcı hafıza depolama ve bilgi grafiğinin oluşturulması</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
-                  <span class="tag hot">热门</span>
+                  <span class="tag official">resmi</span>
+                  <span class="tag hot">Popüler</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="mcp" data-keywords="fetch http api 请求 网络">
               <h4>🌍 Fetch</h4>
-              <p>发送 HTTP 请求，调用外部 API</p>
+              <p>gönder HTTP Talep edin, dışarıdan arayın API</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
+                  <span class="tag official">resmi</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="mcp" data-keywords="brave search 搜索 网络">
               <h4>🔍 Brave Search</h4>
-              <p>Brave 搜索引擎集成</p>
+              <p>Brave Arama motoru entegrasyonu</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
+                  <span class="tag official">resmi</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="mcp" data-keywords="google drive 云盘 文档">
               <h4>📄 Google Drive</h4>
-              <p>访问 Google Drive 文件和文档</p>
+              <p>ziyaret Google Drive Dosyalar ve belgeler</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
+                  <span class="tag official">resmi</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="mcp" data-keywords="everart 图片 生成 ai绘画">
               <h4>🎨 EverArt</h4>
-              <p>AI 图片生成集成</p>
+              <p>AI Görüntü oluşturma entegrasyonu</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
+                  <span class="tag official">resmi</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="mcp" data-keywords="sequential thinking 思考 推理">
               <h4>💭 Sequential Thinking</h4>
-              <p>增强的顺序思考和推理能力</p>
+              <p>Arttırılmış sıralı düşünme ve akıl yürütme becerileri</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag official">官方</span>
+                  <span class="tag official">resmi</span>
                 </div>
               </div>
             </div>
@@ -276,16 +278,18 @@
         <div class="card" id="skills-section">
           <h3>⚡ Claude Code Skills</h3>
           <p>
-            Skills 是预定义的提示词模板，可通过
+            Skills iletilebilen, önceden tanımlanmış bir bilgi istemi kelime şablonudur.
             <code>/skill-name</code>
-            快速调用
+            Hızlı arama
           </p>
 
           <div class="skill-item" data-category="skill" data-keywords="code review 代码审查 review">
             <div class="skill-icon">🔍</div>
             <div class="skill-content">
               <h4>code-review</h4>
-              <p>专业的代码审查，检查 bug、安全问题、最佳实践</p>
+              <p>
+                Profesyonel kod incelemesi, inceleme bug, Güvenlik sorunları, en iyi uygulamalar
+              </p>
               <code>/code-review</code>
             </div>
           </div>
@@ -294,7 +298,7 @@
             <div class="skill-icon">📝</div>
             <div class="skill-content">
               <h4>commit</h4>
-              <p>生成规范的 Git commit 消息</p>
+              <p>Kurallı oluştur Git commit haberler</p>
               <code>/commit</code>
             </div>
           </div>
@@ -303,7 +307,7 @@
             <div class="skill-icon">📖</div>
             <div class="skill-content">
               <h4>explain-code</h4>
-              <p>详细解释代码功能和逻辑</p>
+              <p>Kod fonksiyonlarının ve mantığının ayrıntılı açıklaması</p>
               <code>/explain-code [file-path]</code>
             </div>
           </div>
@@ -312,7 +316,7 @@
             <div class="skill-icon">🏗️</div>
             <div class="skill-content">
               <h4>create-architecture-documentation</h4>
-              <p>生成架构文档，支持 C4 模型、ADR、PlantUML</p>
+              <p>Mimari dokümantasyon oluşturun, destek verin C4 modeli, ADR, PlantUML</p>
               <code>/create-architecture-documentation</code>
             </div>
           </div>
@@ -321,23 +325,23 @@
             <div class="skill-icon">🧠</div>
             <div class="skill-content">
               <h4>ultra-think</h4>
-              <p>深度分析和问题解决，多维度思考</p>
+              <p>Derinlemesine analiz ve problem çözme, çok boyutlu düşünme</p>
               <code>/ultra-think [question]</code>
             </div>
           </div>
 
           <div class="tip-box">
-            自定义 Skills：在项目根目录创建
+            Özelleştir Skills:Proje kök dizininde oluşturun
             <code>.claude/commands/</code>
-            文件夹，添加
+            klasör, ekle
             <code>.md</code>
-            文件即可创建自定义 Skill。
+            Özelleştirmek için dosyalar oluşturulabilir Skill.
           </div>
         </div>
 
         <div class="card" id="plugins-section">
-          <h3>🧩 Claude Code 插件</h3>
-          <p>扩展 Claude Code 功能的第三方插件</p>
+          <h3>🧩 Claude Code eklenti</h3>
+          <p>Genişlet Claude Code İşlevsel üçüncü taraf eklentiler</p>
 
           <div class="ecosystem-grid">
             <div
@@ -346,10 +350,10 @@
               data-keywords="agent sdk python typescript 智能体"
             >
               <h4>🤖 Agent SDK Dev</h4>
-              <p>快速创建和验证 Claude Agent SDK 应用</p>
+              <p>Hızla oluşturun ve doğrulayın Claude Agent SDK Başvuru</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag community">社区</span>
+                  <span class="tag community">topluluk</span>
                   <span class="tag">Python</span>
                   <span class="tag">TypeScript</span>
                 </div>
@@ -358,21 +362,21 @@
 
             <div class="eco-card" data-category="plugin" data-keywords="code review 代码审查 pr">
               <h4>🔍 Code Review</h4>
-              <p>自动化 PR 代码审查，检查 bug 和规范</p>
+              <p>Otomasyon PR kod incelemesi, inceleme bug ve normlar</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag community">社区</span>
-                  <span class="tag hot">热门</span>
+                  <span class="tag community">topluluk</span>
+                  <span class="tag hot">Popüler</span>
                 </div>
               </div>
             </div>
 
             <div class="eco-card" data-category="plugin" data-keywords="backend 后端 架构 api">
               <h4>🏛️ Backend Architect</h4>
-              <p>后端架构设计和 API 设计专家</p>
+              <p>Arka uç mimari tasarımı ve API tasarım uzmanı</p>
               <div class="meta">
                 <div class="tags">
-                  <span class="tag community">社区</span>
+                  <span class="tag community">topluluk</span>
                 </div>
               </div>
             </div>
@@ -380,7 +384,7 @@
         </div>
 
         <div class="card" id="tools-section">
-          <h3>🛠️ 周边工具</h3>
+          <h3>🛠️ Çevresel araçlar</h3>
 
           <div class="resource-list">
             <a
@@ -393,7 +397,7 @@
               <div class="icon">📚</div>
               <div class="info">
                 <div class="name">Anthropic Cookbook</div>
-                <div class="desc">官方代码示例和教程集合</div>
+                <div class="desc">Resmi kod örnekleri ve eğitimlerin toplanması</div>
               </div>
             </a>
 
@@ -407,7 +411,7 @@
               <div class="icon">🔌</div>
               <div class="info">
                 <div class="name">MCP Servers</div>
-                <div class="desc">官方 MCP Server 集合</div>
+                <div class="desc">resmi MCP Server koleksiyon</div>
               </div>
             </a>
 
@@ -421,7 +425,7 @@
               <div class="icon">🏪</div>
               <div class="info">
                 <div class="name">MCP Hub (Glama)</div>
-                <div class="desc">第三方 MCP Server 市场</div>
+                <div class="desc">üçüncü taraf MCP Server pazar</div>
               </div>
             </a>
 
@@ -435,7 +439,7 @@
               <div class="icon">⚒️</div>
               <div class="info">
                 <div class="name">Smithery</div>
-                <div class="desc">MCP 一键安装平台</div>
+                <div class="desc">MCP Tek tıkla kurulum platformu</div>
               </div>
             </a>
 
@@ -448,8 +452,8 @@
             >
               <div class="icon">📖</div>
               <div class="info">
-                <div class="name">Claude Code 官方文档</div>
-                <div class="desc">完整的官方使用指南</div>
+                <div class="name">Claude Code Resmi belgeler</div>
+                <div class="desc">Resmi kullanıcı kılavuzunu tamamlayın</div>
               </div>
             </a>
 
@@ -463,15 +467,15 @@
               <div class="icon">🎛️</div>
               <div class="info">
                 <div class="name">Anthropic Console</div>
-                <div class="desc">API Key 管理和用量监控</div>
+                <div class="desc">API Key Yönetim ve kullanım izleme</div>
               </div>
             </a>
           </div>
         </div>
 
         <div class="card">
-          <h3>⚙️ MCP 配置示例</h3>
-          <p>Claude Desktop 配置文件路径：</p>
+          <h3>⚙️ MCP Yapılandırma örneği</h3>
+          <p>Claude Desktop Yapılandırma dosyası yolu:</p>
           <ul>
             <li>
               <strong>macOS</strong>
@@ -537,18 +541,19 @@
           </div>
 
           <div class="warning-box">
-            配置修改后需要重启 Claude Desktop 才能生效。确保已安装 Node.js 18+。
+            Yapılandırma değişikliğinden sonra yeniden başlatmanız gerekiyor Claude Desktop
+            yürürlüğe girmesi. Kurulu olduğundan emin olun Node.js 18+.
           </div>
         </div>
 
         <div class="card">
-          <h3>🔗 更多资源</h3>
+          <h3>🔗 Daha fazla kaynak</h3>
           <div class="resource-list">
             <a href="https://modelcontextprotocol.io/" target="_blank" class="resource-item">
               <div class="icon">📋</div>
               <div class="info">
-                <div class="name">MCP 官方文档</div>
-                <div class="desc">Model Context Protocol 完整规范</div>
+                <div class="name">MCP Resmi belgeler</div>
+                <div class="desc">Model Context Protocol tam spesifikasyon</div>
               </div>
             </a>
             <a
@@ -559,20 +564,20 @@
               <div class="icon">💻</div>
               <div class="info">
                 <div class="name">Claude Code GitHub</div>
-                <div class="desc">反馈问题和功能建议</div>
+                <div class="desc">Geri bildirim sorunları ve özellik önerileri</div>
               </div>
             </a>
             <a href="https://www.anthropic.com/claude/skills" target="_blank" class="resource-item">
               <div class="icon">⚡</div>
               <div class="info">
-                <div class="name">官方 Skills 列表</div>
-                <div class="desc">Anthropic 官方 Skills 集合</div>
+                <div class="name">resmi Skills liste</div>
+                <div class="desc">Anthropic resmi Skills koleksiyon</div>
               </div>
             </a>
           </div>
         </div>
 
-        <div class="update-date">最后更新：2025年12月 | 持续收录中...</div>
+        <div class="update-date">son güncelleme:2025yıl12ay | Dahil edilmeye devam ediliyor...</div>
       </main>
     </div>
 

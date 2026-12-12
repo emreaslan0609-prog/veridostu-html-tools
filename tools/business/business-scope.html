@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>经营范围生成器 - WebUtils</title>
+    <title>iş kapsamı oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成企业经营范围描述" />
-    <meta name="keywords" content="经营范围 营业执照 工商注册" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="İş kapsamı açıklaması oluşturun" />
+    <meta name="keywords" content="İşletme kapsamı İşletme ruhsatı Sınai ve ticari tescil" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/business/business-scope" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/business/business-scope" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="经营范围生成器 - WebUtils" />
-    <meta property="og:description" content="生成企业经营范围描述" />
+    <meta property="og:title" content="iş kapsamı oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="İş kapsamı açıklaması oluşturun" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/business/business-scope"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/business/business-scope" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="经营范围生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成企业经营范围描述" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="iş kapsamı oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="İş kapsamı açıklaması oluşturun" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "商业工具",
-            "item": "https://tools.realtime-ai.chat/tools/business/"
+            "name": "İş araçları",
+            "item": "https://tools.veridostu.com/tools/business/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "经营范围生成器",
-            "item": "https://tools.realtime-ai.chat/tools/business/business-scope"
+            "name": "iş kapsamı oluşturucu",
+            "item": "https://tools.veridostu.com/tools/business/business-scope"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "经营范围生成器 - WebUtils",
+        "name": "iş kapsamı oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -469,48 +466,57 @@
         z-index: 100;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌓"
+        >
           🌓
         </button>
-        <h1>📝 经营范围生成器</h1>
-        <p class="subtitle">根据行业快速生成规范的经营范围描述</p>
+        <h1>iş kapsamı oluşturucu</h1>
+        <p class="subtitle">
+          Sektöre dayalı olarak standartlaştırılmış iş kapsamı tanımlarını hızla oluşturun
+        </p>
 
         <div class="card">
-          <div class="card-title">🏢 选择行业</div>
+          <div class="card-title">🏢 Sektör seçin</div>
           <div class="form-group">
             <select id="industry" onchange="updateOptions()">
-              <option value="">请选择主营行业</option>
-              <option value="tech">科技/互联网</option>
-              <option value="trade">贸易/批发零售</option>
-              <option value="service">商务服务</option>
-              <option value="consulting">咨询服务</option>
-              <option value="media">文化传媒</option>
-              <option value="education">教育培训</option>
-              <option value="food">餐饮食品</option>
-              <option value="manufacturing">生产制造</option>
+              <option value="">Lütfen ana sektörünüzü seçiniz</option>
+              <option value="tech">Teknoloji/internet</option>
+              <option value="trade">ticaret/Toptan ve perakende</option>
+              <option value="service">iş hizmetleri</option>
+              <option value="consulting">Danışmanlık hizmetleri</option>
+              <option value="media">Kültür medyası</option>
+              <option value="education">Eğitim ve öğretim</option>
+              <option value="food">Yemek</option>
+              <option value="manufacturing">İmalat</option>
             </select>
           </div>
         </div>
 
         <div class="card" id="optionsCard" style="display: none">
-          <div class="card-title">📋 选择具体业务</div>
+          <div class="card-title">📋 Belirli bir işletmeyi seçin</div>
           <div class="checkbox-group" id="businessOptions"></div>
           <button class="btn btn-primary" style="margin-top: 16px" onclick="generate()">
-            生成经营范围
+            İş kapsamı oluştur
           </button>
         </div>
 
         <div class="card" id="resultCard" style="display: none">
-          <div class="card-title">📄 经营范围</div>
+          <div class="card-title">📄 İş kapsamı</div>
           <div class="result-box" id="resultText"></div>
           <div class="copy-btn">
-            <button class="btn btn-secondary" onclick="copyText()" aria-label="复制文本">
-              复制文本
+            <button class="btn btn-secondary" onclick="copyText()" aria-label="metni kopyala">
+              metni kopyala
             </button>
           </div>
         </div>

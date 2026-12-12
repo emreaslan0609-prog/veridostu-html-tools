@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Sora 视频生成指南 - WebUtils</title>
+    <title>Sora Video oluşturma kılavuzu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="OpenAI Sora 视频生成入门指南，包含定价、使用教程、Prompt 技巧"
+      content="OpenAI Sora Fiyatlandırma ve kullanım eğitimlerini de içeren yeni başlayanlar için video oluşturma kılavuzu, Prompt Beceriler"
     />
-    <meta name="keywords" content="sora openai 视频生成 ai视频 text-to-video" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="sora openai video oluşturma aivideo text-to-video" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/ai/sora-guide" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/ai/sora-guide" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Sora 视频生成指南 - WebUtils" />
+    <meta property="og:title" content="Sora Video oluşturma kılavuzu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="OpenAI Sora 视频生成入门指南，包含定价、使用教程、Prompt 技巧"
+      content="OpenAI Sora Fiyatlandırma ve kullanım eğitimlerini de içeren yeni başlayanlar için video oluşturma kılavuzu, Prompt Beceriler"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/ai/sora-guide" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/ai/sora-guide" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Sora 视频生成指南 - WebUtils" />
+    <meta name="twitter:title" content="Sora Video oluşturma kılavuzu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="OpenAI Sora 视频生成入门指南，包含定价、使用教程、Prompt 技巧"
+      content="OpenAI Sora Fiyatlandırma ve kullanım eğitimlerini de içeren yeni başlayanlar için video oluşturma kılavuzu, Prompt Beceriler"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "AI 工具",
-            "item": "https://tools.realtime-ai.chat/tools/ai/"
+            "name": "AI Araçlar",
+            "item": "https://tools.veridostu.com/tools/ai/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Sora 视频生成指南",
-            "item": "https://tools.realtime-ai.chat/tools/ai/sora-guide"
+            "name": "Sora Video oluşturma kılavuzu",
+            "item": "https://tools.veridostu.com/tools/ai/sora-guide"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Sora 视频生成指南 - WebUtils",
+        "name": "Sora Video oluşturma kılavuzu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -104,232 +104,261 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
     />
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
           <div class="logo">🎬</div>
-          <h1>
-            Sora 视频生成指南
-            <span class="badge">2024.12</span>
-          </h1>
-          <p>OpenAI 革命性的文本到视频AI模型</p>
+          <h1>Sora Video oluşturma kılavuzu</h1>
+          <p>OpenAI Videoya devrim niteliğinde metinAImodeli</p>
         </header>
 
         <div class="card">
-          <h3>🚀 Sora 是什么？</h3>
+          <h3>🚀 Sora nedir?</h3>
           <p>
-            Sora 是 OpenAI 于
-            <strong>2025年12月10日</strong>
-            正式发布的 AI 视频生成模型。它能够根据文本描述生成高达
-            <span class="highlight">1080p 分辨率、最长 20 秒</span>
-            的视频，是目前最强大的文生视频模型之一。
+            Sora Evet OpenAI en
+            <strong>2025yıl12ay10gün</strong>
+            resmen serbest bırakıldı AI Video oluşturma modeli. Metin açıklamalarına göre %100'e
+            kadar üretebilir
+            <span class="highlight">1080p çözünürlük, en uzun 20 saniye</span>
+            Video şu anda en güçlü Vincent video modellerinden biridir.
           </p>
 
           <div class="features-grid">
             <div class="feature-item">
-              <h4>📝 文生视频</h4>
-              <p>输入文字描述，自动生成高质量视频</p>
+              <h4>📝 Vincent'ın Videosu</h4>
+              <p>
+                Bir metin açıklaması girin ve otomatik olarak yüksek kaliteli bir video oluşturun
+              </p>
             </div>
             <div class="feature-item">
-              <h4>🖼️ 图生视频</h4>
-              <p>上传图片作为首帧，引导视频生成</p>
+              <h4>🖼️ Tusheng videosu</h4>
+              <p>Video oluşturmaya rehberlik edecek ilk kare olarak bir resim yükleyin</p>
             </div>
             <div class="feature-item">
-              <h4>✂️ 视频编辑</h4>
-              <p>对已有视频进行扩展、混编和融合</p>
+              <h4>✂️ video düzenleme</h4>
+              <p>Mevcut videoları genişletin, yeniden karıştırın ve birleştirin</p>
             </div>
             <div class="feature-item">
-              <h4>🎭 风格预设</h4>
-              <p>多种艺术风格可选，快速实现特定效果</p>
+              <h4>🎭 stil ön ayarları</h4>
+              <p>
+                Belirli efektleri hızlı bir şekilde elde etmek için çeşitli sanatsal stiller
+                mevcuttur
+              </p>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3>💰 订阅方案对比</h3>
+          <h3>💰 Abonelik planı karşılaştırması</h3>
           <table class="pricing-table">
             <thead>
               <tr>
-                <th>功能</th>
-                <th>Plus ($20/月)</th>
-                <th>Pro ($200/月)</th>
+                <th>İşlev</th>
+                <th>Plus ($20/ay)</th>
+                <th>Pro ($200/ay)</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>每月视频数量</td>
-                <td>50 个</td>
-                <td>500 个 (快速) / 无限 (慢速)</td>
+                <td>Aylık video sayısı</td>
+                <td>50 bir</td>
+                <td>500 bir (hızlı) / sınırsız (yavaş)</td>
               </tr>
               <tr>
-                <td>最高分辨率</td>
+                <td>en yüksek çözünürlük</td>
                 <td>720p</td>
                 <td>1080p</td>
               </tr>
               <tr>
-                <td>最长时长</td>
-                <td>5 秒</td>
-                <td>20 秒</td>
+                <td>maksimum süre</td>
+                <td>5 saniye</td>
+                <td>20 saniye</td>
               </tr>
               <tr>
-                <td>并发生成</td>
-                <td>1 个</td>
-                <td>5 个</td>
+                <td>eşzamanlı nesil</td>
+                <td>1 bir</td>
+                <td>5 bir</td>
               </tr>
               <tr>
-                <td>水印</td>
-                <td>有水印</td>
-                <td>无水印下载</td>
+                <td>filigran</td>
+                <td>Filigran var</td>
+                <td>Filigran olmadan indir</td>
               </tr>
             </tbody>
           </table>
 
           <div class="tip-box">
-            如果你已经是 ChatGPT Plus 或 Pro 会员，无需额外付费即可使用 Sora！
+            eğer zaten öyleysen ChatGPT Plus veya Pro Üyeler hiçbir ek ücret ödemeden
+            kullanabilirler Sora!
           </div>
         </div>
 
         <div class="card">
-          <h3>📖 使用教程</h3>
+          <h3>📖 öğretici</h3>
           <div class="steps">
             <div class="step">
-              <h4>访问 Sora</h4>
+              <h4>ziyaret Sora</h4>
               <p>
-                打开
+                açık
                 <code>sora.com</code>
-                或在 ChatGPT 中选择 Sora 功能，使用你的 OpenAI 账号登录。
+                veya içinde ChatGPT Seç Sora işlevinizi kullanın OpenAI Hesap girişi.
               </p>
             </div>
             <div class="step">
-              <h4>编写提示词</h4>
+              <h4>Hızlı sözcükler yazın</h4>
               <p>
-                在文本框中输入你想要生成的视频内容描述。越详细越好，包括场景、动作、风格、镜头等。
+                Metin kutusuna oluşturmak istediğiniz video içeriğinin açıklamasını girin. Sahneler,
+                eylemler, stiller, çekimler vb. dahil olmak üzere ne kadar ayrıntılı olursa o kadar
+                iyidir..
               </p>
             </div>
             <div class="step">
-              <h4>调整参数</h4>
-              <p>选择视频比例（横屏/竖屏/方形）、分辨率和时长。可以选择风格预设或自定义。</p>
+              <h4>Parametreleri ayarlayın</h4>
+              <p>
+                Video en boy oranını seçin (manzara/Dikey ekran/kare), çözünürlük ve süre. Bir stil
+                ön ayarı seçebilir veya özelleştirebilirsiniz.
+              </p>
             </div>
             <div class="step">
-              <h4>生成与编辑</h4>
+              <h4>Oluşturun ve düzenleyin</h4>
               <p>
-                点击生成，等待视频完成。可以使用 Remix、Re-cut、Blend、Loop 等功能进行后期编辑。
+                Oluştur'a tıklayın ve videonun tamamlanmasını bekleyin. Kullanılabilir Remix,
+                Re-cut, Blend, Loop ve sonradan düzenleme için diğer işlevler.
               </p>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3>✨ 核心功能详解</h3>
+          <h3>✨ Temel işlevlerin ayrıntılı açıklaması</h3>
           <div class="func-list">
             <div class="func-item">
               🎨
               <strong>Remix</strong>
-              - 局部修改画面元素
+              - Ekran öğelerini yerel olarak değiştirin
             </div>
             <div class="func-item">
               ✂️
               <strong>Re-cut</strong>
-              - 剪辑和延展视频
+              - Videoları kırpın ve genişletin
             </div>
             <div class="func-item">
               🔀
               <strong>Blend</strong>
-              - 创建视频转场
+              - Video geçişleri oluşturma
             </div>
             <div class="func-item">
               🔁
               <strong>Loop</strong>
-              - 制作循环视频
+              - Döngüsel bir video yapın
             </div>
             <div class="func-item">
               📋
               <strong>Storyboard</strong>
-              - 故事板分镜控制
+              - Storyboard storyboard kontrolü
             </div>
             <div class="func-item">
               🎭
               <strong>Style Presets</strong>
-              - 风格预设模板
+              - stil ön ayar şablonu
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3>💡 提示词技巧</h3>
+          <h3>💡 Hızlı kelime tekniği</h3>
 
-          <h4>1. 描述要具体详细</h4>
+          <h4>1. Açıklamanızda spesifik ve ayrıntılı olun</h4>
           <div class="prompt-example">
-            一只金色拉布拉多犬在秋天的枫叶林中奔跑，阳光透过树叶洒下斑驳的光影，慢动作镜头，电影级画质，浅景深，温暖的色调
+            Sonbaharda akçaağaç ormanında altın renkli bir Labrador köpeği koşuyor, güneş
+            yaprakların arasından benekli ışık ve gölge düşürüyor, ağır çekimde çekim, film
+            düzeyinde görüntü kalitesi, sığ alan derinliği, sıcak tonlar
           </div>
 
-          <h4>2. 指定镜头语言</h4>
+          <h4>2. Mercek dilini belirtin</h4>
           <div class="prompt-example">
-            航拍镜头：从高空俯瞰，一辆红色敞篷跑车行驶在蜿蜒的海岸公路上，蔚蓝的大海在一侧，悬崖峭壁在另一侧，黄金时刻的光线
+            Havadan çekim: Bir tarafında masmavi deniz, diğer tarafında uçurumlar, yukarıdan altın
+            saat ışığı olan, dolambaçlı bir sahil yolunda ilerleyen, üstü açık kırmızı bir spor
+            araba.
           </div>
 
-          <h4>3. 描述动作和变化</h4>
+          <h4>3. Eylemleri ve değişiklikleri açıklayın</h4>
           <div class="prompt-example">
-            特写镜头：一朵白色玫瑰花缓缓绽放的延时摄影效果，花瓣逐渐展开，露珠在花瓣上滚动，黑色背景，柔和的侧光
+            Yakın çekim: Yavaşça açan beyaz bir gülün hızlandırılmış fotoğrafı, yaprakları yavaş
+            yavaş açılıyor, yaprakların üzerinde yuvarlanan çiy damlaları, siyah arka plan, yumuşak
+            yan ışık
           </div>
 
-          <h4>4. 风格参考</h4>
+          <h4>4. stil referansı</h4>
           <div class="prompt-example">
-            赛博朋克风格的东京街头夜景，霓虹灯闪烁，雨水打湿的地面反射着五彩光芒，一个穿着黑色风衣的人影走过，电影《银翼杀手》的视觉风格
+            Yanıp sönen neon ışıklar, renkli ışıkları yansıtan yağmurdan ıslanmış zemin ve yanından
+            geçen siyah rüzgarlık takan bir figür ile siberpunk tarzı Tokyo sokak gece sahnesi,
+            &quot;Blade Runner&quot; filminin görsel stili
           </div>
 
           <div class="warning-box">
-            避免生成涉及真实人物、暴力、成人内容的视频。Sora 有内容审核机制，违规提示词会被拒绝。
+            Gerçek kişilerin, şiddetin ve yetişkinlere uygun içeriğin yer aldığı videolar
+            oluşturmaktan kaçının.Sora İçerik inceleme mekanizması var ve yasa dışı yönlendirme
+            sözcükleri reddedilecek.
           </div>
         </div>
 
         <div class="card">
-          <h3>🎯 最佳实践</h3>
+          <h3>🎯 en iyi uygulamalar</h3>
           <ul>
             <li>
-              <strong>从简单开始</strong>
-              ：先用短视频（5秒）测试提示词效果，满意后再生成长视频
+              <strong>Basit başlayın</strong>
+              :Önce kısa videolar kullanın(5saniye) istem sözcüğünün etkisini test etmek ve tatmin
+              olduktan sonra videoyu tekrar büyütmek için
             </li>
             <li>
-              <strong>善用风格预设</strong>
-              ：Sora 提供多种预设风格，可以快速找到想要的视觉效果
+              <strong>Stil ön ayarlarından iyi şekilde yararlanın</strong>
+              :Sora İstediğiniz görsel efektleri hızlı bir şekilde bulmanız için çeşitli önceden
+              ayarlanmış stiller sağlar
             </li>
             <li>
-              <strong>分镜头控制</strong>
-              ：使用 Storyboard 功能可以更精确地控制视频内容
+              <strong>Atış kontrolü</strong>
+              :Kullanım Storyboard Özellikler video içeriğinin daha hassas şekilde kontrol
+              edilmesini sağlar
             </li>
             <li>
-              <strong>图片引导</strong>
-              ：上传参考图片作为首帧，可以更好地控制视频风格
+              <strong>Resim kılavuzu</strong>
+              :Video stilini daha iyi kontrol etmek için ilk kare olarak bir referans görseli
+              yükleyin
             </li>
             <li>
-              <strong>迭代优化</strong>
-              ：不满意的结果可以使用 Remix 功能局部修改，而不是重新生成
+              <strong>yinelemeli optimizasyon</strong>
+              :Tatmin edici olmayan sonuçlar kullanılabilir Remix İşlevsellik yeniden oluşturulmak
+              yerine yerel olarak değiştirilir
             </li>
           </ul>
         </div>
 
         <div class="card">
-          <h3>🔗 相关资源</h3>
+          <h3>🔗 İlgili kaynaklar</h3>
           <ul>
             <li>
               🌐
-              <a href="https://sora.com" target="_blank">Sora 官网</a>
+              <a href="https://sora.com" target="_blank">Sora Resmi web sitesi</a>
             </li>
             <li>
               📚
-              <a href="https://openai.com/sora" target="_blank">OpenAI Sora 介绍</a>
+              <a href="https://openai.com/sora" target="_blank">OpenAI Sora Giriş</a>
             </li>
             <li>
               🎬
-              <a href="https://openai.com/index/sora-system-card/" target="_blank">Sora 技术报告</a>
+              <a href="https://openai.com/index/sora-system-card/" target="_blank">
+                Sora teknik rapor
+              </a>
             </li>
           </ul>
         </div>
 
-        <div class="update-date">最后更新：2025年12月 | 数据来源：OpenAI 官方</div>
+        <div class="update-date">son güncelleme:2025yıl12ay | Veri kaynağı:OpenAI resmi</div>
       </main>
     </div>
 

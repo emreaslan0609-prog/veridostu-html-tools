@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文本排序 - WebUtils</title>
+    <title>Metin sıralama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="按字母、数字、长度等方式排序文本行" />
-    <meta name="keywords" content="排序 sort 字母 数字 长度 随机" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Metin satırlarını harflere, sayılara, uzunluğa vb. göre sıralayın."
+    />
+    <meta name="keywords" content="sıralama sort Harf Numarası Uzunluğu Rastgele" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/text-sort" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/text-sort" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文本排序 - WebUtils" />
-    <meta property="og:description" content="按字母、数字、长度等方式排序文本行" />
+    <meta property="og:title" content="Metin sıralama - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Metin satırlarını harflere, sayılara, uzunluğa vb. göre sıralayın."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/text-sort" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/text-sort" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文本排序 - WebUtils" />
-    <meta name="twitter:description" content="按字母、数字、长度等方式排序文本行" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Metin sıralama - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Metin satırlarını harflere, sayılara, uzunluğa vb. göre sıralayın."
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本排序",
-            "item": "https://tools.realtime-ai.chat/tools/text/text-sort"
+            "name": "Metin sıralama",
+            "item": "https://tools.veridostu.com/tools/text/text-sort"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文本排序 - WebUtils",
+        "name": "Metin sıralama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -621,80 +630,88 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
 
-        <h1>文本排序</h1>
-        <p class="desc">按行排序文本，支持多种排序方式</p>
+        <h1>Metin sıralama</h1>
+        <p class="desc">Birden fazla sıralama yöntemini destekleyen metni satıra göre sıralayın</p>
 
         <div class="card">
           <div class="options">
             <div class="option-group">
-              <label>排序方式</label>
+              <label>Sırala</label>
               <select id="sortType">
-                <option value="alpha">字母顺序</option>
-                <option value="alpha-desc">字母倒序</option>
-                <option value="numeric">数字顺序</option>
-                <option value="numeric-desc">数字倒序</option>
-                <option value="length">长度升序</option>
-                <option value="length-desc">长度降序</option>
-                <option value="random">随机排序</option>
-                <option value="reverse">反转顺序</option>
+                <option value="alpha">alfabetik sıra</option>
+                <option value="alpha-desc">Ters alfabetik sıra</option>
+                <option value="numeric">Sayısal sıra</option>
+                <option value="numeric-desc">Sayılar ters sırada</option>
+                <option value="length">Uzunluk artan sıralama</option>
+                <option value="length-desc">Uzunluk azalan düzende</option>
+                <option value="random">rastgele sıra</option>
+                <option value="reverse">ters sıra</option>
               </select>
             </div>
             <div class="option-group">
               <input type="checkbox" id="ignoreCase" />
-              <label for="ignoreCase">忽略大小写</label>
+              <label for="ignoreCase">Büyük/küçük harf durumunu yoksay</label>
             </div>
             <div class="option-group">
               <input type="checkbox" id="trimLines" checked="" />
-              <label for="trimLines">去除首尾空白</label>
+              <label for="trimLines">Baştaki ve sondaki boşlukları kaldırın</label>
             </div>
             <div class="option-group">
               <input type="checkbox" id="ignoreEmpty" checked="" />
-              <label for="ignoreEmpty">忽略空行</label>
+              <label for="ignoreEmpty">boş satırları görmezden gel</label>
             </div>
           </div>
 
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <label>输入文本</label>
+                <label>Metni girin</label>
                 <span class="count" id="inputCount">0 行</span>
               </div>
               <textarea
                 id="input"
-                placeholder="输入要排序的文本，每行一个..."
+                placeholder="Her satıra bir tane gelecek şekilde sıralanacak metni girin..."
                 spellcheck="false"
               ></textarea>
             </div>
 
             <div class="panel">
               <div class="panel-header">
-                <label>排序结果</label>
+                <label>Sonuçları sırala</label>
                 <span class="count" id="outputCount">0 行</span>
               </div>
-              <textarea id="output" readonly="" placeholder="排序结果将显示在这里..."></textarea>
+              <textarea
+                id="output"
+                readonly=""
+                placeholder="Sıralanmış sonuçlar burada görüntülenecek..."
+              ></textarea>
             </div>
           </div>
 
           <div class="actions">
-            <button class="primary" id="btnSort">排序</button>
-            <button id="btnCopy">复制结果</button>
-            <button id="btnSwap">↔ 交换</button>
-            <button id="btnClear">清空</button>
+            <button class="primary" id="btnSort">sıralama</button>
+            <button id="btnCopy">Sonuçları kopyala</button>
+            <button id="btnSwap">↔ Değişim</button>
+            <button id="btnClear">Temizle</button>
           </div>
 
           <div id="status" class="status"></div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

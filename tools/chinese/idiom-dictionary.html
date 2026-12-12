@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>成语词典 - WebUtils</title>
+    <title>Deyim Sözlüğü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="查询成语释义和用法" />
-    <meta name="keywords" content="成语 词典 释义 出处" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Deyim tanımlarına ve kullanımına bakın" />
+    <meta name="keywords" content="Deyim Sözlüğü Tanımı Kökeni" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/chinese/idiom-dictionary" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/chinese/idiom-dictionary" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="成语词典 - WebUtils" />
-    <meta property="og:description" content="查询成语释义和用法" />
+    <meta property="og:title" content="Deyim Sözlüğü - Veridostu Araçlar" />
+    <meta property="og:description" content="Deyim tanımlarına ve kullanımına bakın" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/chinese/idiom-dictionary"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/chinese/idiom-dictionary" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="成语词典 - WebUtils" />
-    <meta name="twitter:description" content="查询成语释义和用法" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Deyim Sözlüğü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Deyim tanımlarına ve kullanımına bakın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "中文工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/"
+            "name": "Çince araçları",
+            "item": "https://tools.veridostu.com/tools/chinese/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "成语词典",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/idiom-dictionary"
+            "name": "Deyim Sözlüğü",
+            "item": "https://tools.veridostu.com/tools/chinese/idiom-dictionary"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "成语词典 - WebUtils",
+        "name": "Deyim Sözlüğü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -565,42 +562,48 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>成语词典</h1>
-        <p class="subtitle">查询成语释义、出处、用法及例句</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Deyim Sözlüğü</h1>
+        <p class="subtitle">Deyimin tanımını, kökenini, kullanımını ve örneklerini sorgulayın</p>
 
         <div class="card">
-          <div class="card-title">搜索成语</div>
+          <div class="card-title">Deyimleri ara</div>
           <div class="search-box">
             <input
               type="text"
               id="searchInput"
-              placeholder="输入成语或关键字"
+              placeholder="Bir deyim veya anahtar kelime girin"
               onkeypress="handleKeyPress(event)"
             />
-            <button class="btn btn-primary" onclick="search()">搜索</button>
+            <button class="btn btn-primary" onclick="search()">Ara</button>
           </div>
           <div class="search-modes">
-            <span class="mode-btn active" data-mode="exact" onclick="setMode(this)">精确搜索</span>
-            <span class="mode-btn" data-mode="start" onclick="setMode(this)">开头匹配</span>
-            <span class="mode-btn" data-mode="contain" onclick="setMode(this)">包含搜索</span>
-            <span class="mode-btn" data-mode="pinyin" onclick="setMode(this)">拼音搜索</span>
+            <span class="mode-btn active" data-mode="exact" onclick="setMode(this)">Tam arama</span>
+            <span class="mode-btn" data-mode="start" onclick="setMode(this)">Maçın başında</span>
+            <span class="mode-btn" data-mode="contain" onclick="setMode(this)">Arama içerir</span>
+            <span class="mode-btn" data-mode="pinyin" onclick="setMode(this)">Pinyin arama</span>
           </div>
 
           <div class="hot-idioms">
             <span style="color: var(--text-secondary); font-size: 0.9rem; line-height: 32px">
-              热门：
+              Popüler:
             </span>
-            <span class="hot-item" onclick="quickSearch('一举两得')">一举两得</span>
-            <span class="hot-item" onclick="quickSearch('画龙点睛')">画龙点睛</span>
-            <span class="hot-item" onclick="quickSearch('守株待兔')">守株待兔</span>
-            <span class="hot-item" onclick="quickSearch('亡羊补牢')">亡羊补牢</span>
-            <span class="hot-item" onclick="quickSearch('胸有成竹')">胸有成竹</span>
-            <span class="hot-item" onclick="quickSearch('水滴石穿')">水滴石穿</span>
+            <span class="hot-item" onclick="quickSearch('一举两得')">Bir taşla iki kuş vurun</span>
+            <span class="hot-item" onclick="quickSearch('画龙点睛')">Son dokunuş</span>
+            <span class="hot-item" onclick="quickSearch('守株待兔')">bekle ve gör</span>
+            <span class="hot-item" onclick="quickSearch('亡羊补牢')">
+              çok geç olmadan durumu düzeltmek
+            </span>
+            <span class="hot-item" onclick="quickSearch('胸有成竹')">Kendine güven</span>
+            <span class="hot-item" onclick="quickSearch('水滴石穿')">
+              Su damlaları taşa nüfuz eder
+            </span>
           </div>
         </div>
 

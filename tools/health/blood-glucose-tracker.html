@@ -1,49 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>血糖记录追踪器 - WebUtils</title>
+    <title>kan şekeri rekoru izleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="按餐前/餐后记录血糖值，绘制折线趋势图，标注正常/偏高/偏低区间，支持导出 CSV。"
+      content="Yemekten önce basın/Yemeklerden sonra kan şekeri düzeylerini kaydedin, bir çizgi eğilim tablosu çizin ve normal olarak işaretleyin/Yüksek tarafta/Daha düşük aralık, dışa aktarma desteklenir CSV."
     />
-    <meta name="keywords" content="血糖 记录 追踪 glucose blood sugar 糖尿病 餐前 餐后 监测 log" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="kan şekeri kayıt takibi glucose blood sugar Diyabetin yemek öncesi ve yemek sonrası takibi log"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/health/blood-glucose-tracker"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/blood-glucose-tracker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="血糖记录追踪器 - WebUtils" />
+    <meta property="og:title" content="kan şekeri rekoru izleyici - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="按餐前/餐后记录血糖值，绘制折线趋势图，标注正常/偏高/偏低区间，支持导出 CSV。"
+      content="Yemekten önce basın/Yemeklerden sonra kan şekeri düzeylerini kaydedin, bir çizgi eğilim tablosu çizin ve normal olarak işaretleyin/Yüksek tarafta/Daha düşük aralık, dışa aktarma desteklenir CSV."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/health/blood-glucose-tracker"
+      content="https://tools.veridostu.com/tools/health/blood-glucose-tracker"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="血糖记录追踪器 - WebUtils" />
+    <meta name="twitter:title" content="kan şekeri rekoru izleyici - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="按餐前/餐后记录血糖值，绘制折线趋势图，标注正常/偏高/偏低区间，支持导出 CSV。"
+      content="Yemekten önce basın/Yemeklerden sonra kan şekeri düzeylerini kaydedin, bir çizgi eğilim tablosu çizin ve normal olarak işaretleyin/Yüksek tarafta/Daha düşük aralık, dışa aktarma desteklenir CSV."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "血糖记录追踪器",
-            "item": "https://tools.realtime-ai.chat/tools/health/blood-glucose-tracker"
+            "name": "kan şekeri rekoru izleyici",
+            "item": "https://tools.veridostu.com/tools/health/blood-glucose-tracker"
           }
         ]
       }
@@ -84,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "血糖记录追踪器 - WebUtils",
+        "name": "kan şekeri rekoru izleyici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1140,6 +1140,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1148,8 +1150,12 @@
           <div class="tool-header">
             <div class="tool-icon">🩸</div>
             <div class="tool-info">
-              <h1>血糖记录追踪器</h1>
-              <p class="desc">按餐前/餐后记录血糖值，趋势图标注正常/偏高/偏低区间，支持导出 CSV</p>
+              <h1>kan şekeri rekoru izleyici</h1>
+              <p class="desc">
+                Yemekten önce basın/Yemekten sonra kan şekeri değerini kaydedin; trend tablosu
+                normal olduğunu gösterir/Yüksek tarafta/Daha düşük aralık, dışa aktarma desteklenir
+                CSV
+              </p>
             </div>
           </div>
 
@@ -1157,36 +1163,41 @@
           <div class="input-section">
             <div class="input-row">
               <div class="input-field">
-                <label for="inputDatetime">时间</label>
+                <label for="inputDatetime">zaman</label>
                 <input type="datetime-local" id="inputDatetime" />
               </div>
               <div class="input-field">
-                <label for="inputGlucose">血糖值 (mmol/L)</label>
+                <label for="inputGlucose">kan şekeri seviyesi (mmol/L)</label>
                 <input
                   type="number"
                   id="inputGlucose"
                   min="1"
                   max="40"
                   step="0.1"
-                  placeholder="如 5.6"
+                  placeholder="Mesela 5.6"
                 />
               </div>
               <div class="input-field">
-                <label for="inputMealType">餐次</label>
+                <label for="inputMealType">Yemekler</label>
                 <select id="inputMealType">
-                  <option value="fasting">空腹 / 餐前</option>
-                  <option value="postmeal">餐后 2h</option>
-                  <option value="bedtime">睡前</option>
-                  <option value="random">随机</option>
+                  <option value="fasting">oruç / yemekten önce</option>
+                  <option value="postmeal">Yemekten sonra 2h</option>
+                  <option value="bedtime">yatmadan önce</option>
+                  <option value="random">rastgele</option>
                 </select>
               </div>
               <div class="input-field">
-                <label for="inputNote">备注（可选）</label>
-                <input type="text" id="inputNote" class="note-input" placeholder="如 运动后" />
+                <label for="inputNote">Açıklamalar (isteğe bağlı)</label>
+                <input
+                  type="text"
+                  id="inputNote"
+                  class="note-input"
+                  placeholder="Mesela egzersiz sonrası"
+                />
               </div>
               <div class="input-field">
                 <label>&nbsp;</label>
-                <button id="btnAdd" class="btn btn-primary">添加记录</button>
+                <button id="btnAdd" class="btn btn-primary">Kayıt ekle</button>
               </div>
             </div>
           </div>
@@ -1195,23 +1206,23 @@
           <div class="summary-cards" id="summaryCards" style="display: none">
             <div class="summary-card">
               <div class="s-value" id="sumCount">-</div>
-              <div class="s-label">记录数</div>
+              <div class="s-label">Kayıt sayısı</div>
             </div>
             <div class="summary-card">
               <div class="s-value" id="sumAvg">-</div>
-              <div class="s-label">平均值</div>
+              <div class="s-label">ortalama</div>
             </div>
             <div class="summary-card">
               <div class="s-value" id="sumMin">-</div>
-              <div class="s-label">最低值</div>
+              <div class="s-label">en düşük değer</div>
             </div>
             <div class="summary-card">
               <div class="s-value" id="sumMax">-</div>
-              <div class="s-label">最高值</div>
+              <div class="s-label">en yüksek değer</div>
             </div>
             <div class="summary-card">
               <div class="s-value" id="sumInRange">-</div>
-              <div class="s-label">达标率</div>
+              <div class="s-label">Uyumluluk oranı</div>
             </div>
           </div>
 
@@ -1223,23 +1234,23 @@
             <div class="chart-legend">
               <div class="legend-item">
                 <div class="legend-dot" style="background: #00f5d4"></div>
-                <span>空腹/餐前</span>
+                <span>oruç/yemekten önce</span>
               </div>
               <div class="legend-item">
                 <div class="legend-dot" style="background: #f72585"></div>
-                <span>餐后2h</span>
+                <span>Yemekten sonra2h</span>
               </div>
               <div class="legend-item">
                 <div class="legend-dot" style="background: #fbbf24"></div>
-                <span>睡前/随机</span>
+                <span>yatmadan önce/rastgele</span>
               </div>
               <div class="legend-item">
                 <div class="legend-line" style="background: #10b981"></div>
-                <span>7.8 mmol/L（餐后上限）</span>
+                <span>7.8 mmol/L(Yemek sonrası üst limit)</span>
               </div>
               <div class="legend-item">
                 <div class="legend-line" style="background: rgba(251, 191, 36, 0.7)"></div>
-                <span>3.9 mmol/L（偏低下限）</span>
+                <span>3.9 mmol/L(alt sınır)</span>
               </div>
             </div>
           </div>
@@ -1247,12 +1258,12 @@
           <!-- Toolbar -->
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnExportCsv" class="btn">导出 CSV</button>
-              <button id="btnClearAll" class="btn">清空全部</button>
+              <button id="btnExportCsv" class="btn">İhracat CSV</button>
+              <button id="btnClearAll" class="btn">Tümünü temizle</button>
             </div>
             <div class="options-bar" style="margin-bottom: 0">
               <div class="option-item">
-                <span>显示单位:</span>
+                <span>Ekran ünitesi:</span>
                 <select id="unitSelect">
                   <option value="mmol">mmol/L</option>
                   <option value="mgdl">mg/dL</option>
@@ -1264,22 +1275,22 @@
           <!-- Records Table -->
           <div class="records-section">
             <div class="records-header">
-              <span class="panel-label">历史记录</span>
+              <span class="panel-label">Tarih</span>
               <span id="recordCount" class="status"></span>
             </div>
             <div class="records-table-wrap" id="tableWrap">
               <div class="empty-state" id="emptyState">
                 <div class="empty-icon">📊</div>
-                <div>暂无记录，请在上方添加血糖数据</div>
+                <div>Henüz kayıt yok, lütfen yukarıya kan şekeri verilerini ekleyin</div>
               </div>
               <table class="records-table" id="recordsTable" style="display: none">
                 <thead>
                   <tr>
-                    <th>时间</th>
-                    <th>血糖值</th>
-                    <th>餐次</th>
-                    <th>状态</th>
-                    <th>备注</th>
+                    <th>zaman</th>
+                    <th>kan şekeri seviyesi</th>
+                    <th>Yemekler</th>
+                    <th>Durum</th>
+                    <th>Açıklamalar</th>
                     <th></th>
                   </tr>
                 </thead>
@@ -1293,7 +1304,8 @@
             <div class="stats show">
               <div class="stat-item">
                 <span class="ref-hint">
-                  空腹正常: 3.9–6.1 mmol/L &nbsp;·&nbsp; 餐后2h正常: &lt;7.8 mmol/L
+                  Oruç tutmak normaldir: 3.9–6.1 mmol/L &nbsp;·&nbsp; Yemekten sonra2hnormal:
+                  &lt;7.8 mmol/L
                 </span>
               </div>
             </div>
@@ -1301,13 +1313,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1321,20 +1337,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/#health"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/#health"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "血糖记录追踪器",
-            "item": "https://tools.realtime-ai.chat/tools/health/blood-glucose-tracker"
+            "name": "kan şekeri rekoru izleyici",
+            "item": "https://tools.veridostu.com/tools/health/blood-glucose-tracker"
           }
         ]
       }

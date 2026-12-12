@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>摄像头拍照 - WebUtils</title>
+    <title>Fotoğraf çeken kamera | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="调用摄像头拍照并保存到本地" />
-    <meta name="keywords" content="摄像头 拍照 相机 camera photo" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Fotoğraf çekmek ve bunları yerel olarak kaydetmek için kamerayı arayın"
+    />
+    <meta name="keywords" content="kamera fotoğraf makinesi camera photo" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/camera-demo" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/camera-demo" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="摄像头拍照 - WebUtils" />
-    <meta property="og:description" content="调用摄像头拍照并保存到本地" />
+    <meta property="og:title" content="Fotoğraf çeken kamera - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Fotoğraf çekmek ve bunları yerel olarak kaydetmek için kamerayı arayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/camera-demo" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/camera-demo" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="摄像头拍照 - WebUtils" />
-    <meta name="twitter:description" content="调用摄像头拍照并保存到本地" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Fotoğraf çeken kamera - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Fotoğraf çekmek ve bunları yerel olarak kaydetmek için kamerayı arayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "摄像头拍照",
-            "item": "https://tools.realtime-ai.chat/tools/media/camera-demo"
+            "name": "Fotoğraf çeken kamera",
+            "item": "https://tools.veridostu.com/tools/media/camera-demo"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "摄像头拍照 - WebUtils",
+        "name": "Fotoğraf çeken kamera - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -534,42 +543,47 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
-        <h1>摄像头拍照</h1>
-        <p class="desc">调用摄像头拍照，照片保存到本地，不上传任何服务器</p>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
+        <h1>Fotoğraf çeken kamera</h1>
+        <p class="desc">
+          Fotoğraf çekmek ve fotoğrafları herhangi bir sunucuya yüklemeden yerel olarak kaydetmek
+          için kamerayı arayın.
+        </p>
 
         <div class="card video-container">
           <video id="video" autoplay="" playsinline=""></video>
           <canvas id="canvas"></canvas>
           <div class="btn-row">
-            <button id="startBtn" class="primary">启动摄像头</button>
-            <button id="captureBtn" disabled="">拍照</button>
-            <button id="clearBtn">清空相册</button>
+            <button id="startBtn" class="primary">Kamerayı başlat</button>
+            <button id="captureBtn" disabled="">fotoğraf çekmek</button>
+            <button id="clearBtn">Albümü temizle</button>
           </div>
           <div id="status" class="status"></div>
         </div>
 
         <div class="card">
-          <h3 class="gallery-title">照片相册</h3>
+          <h3 class="gallery-title">fotoğraf albümü</h3>
           <div id="photoGallery">
-            <span id="emptyHint" class="gallery-empty">还没有拍摄照片</span>
+            <span id="emptyHint" class="gallery-empty">Henüz fotoğraf çekilmedi</span>
           </div>
         </div>
 
         <footer>
           <a
-            href="https://github.com/chicogong/html-tools/blob/main/tools/camera-demo.html"
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools/blob/main/tools/camera-demo.html"
             target="_blank"
             rel="noreferrer"
           >
             View source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

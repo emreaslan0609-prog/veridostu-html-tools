@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON 压缩 - WebUtils</title>
+    <title>JSON sıkıştırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="压缩 JSON 去除空格和换行" />
-    <meta name="keywords" content="json minify compress 压缩 最小化" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Sıkıştırma JSON Boşlukları ve yeni satırları kaldırın" />
+    <meta name="keywords" content="json minify compress Sıkıştırmayı En Aza İndirme" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-minify" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-minify" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON 压缩 - WebUtils" />
-    <meta property="og:description" content="压缩 JSON 去除空格和换行" />
+    <meta property="og:title" content="JSON Sıkıştırma - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Sıkıştırma JSON Boşlukları ve yeni satırları kaldırın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-minify" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-minify" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON 压缩 - WebUtils" />
-    <meta name="twitter:description" content="压缩 JSON 去除空格和换行" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JSON Sıkıştırma - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Sıkıştırma JSON Boşlukları ve yeni satırları kaldırın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON 压缩",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-minify"
+            "name": "JSON Sıkıştırma",
+            "item": "https://tools.veridostu.com/tools/dev/json-minify"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON 压缩 - WebUtils",
+        "name": "JSON Sıkıştırma - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -556,13 +562,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>📦 JSON 压缩工具</h1>
-          <p>移除空白字符，最小化 JSON 体积</p>
+          <h1>JSON sıkıştırıcı</h1>
+          <p>Boşluk karakterlerini kaldırın, küçültün JSON Hacim</p>
           <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
         </div>
 
@@ -570,10 +578,10 @@
           <div class="text-panels">
             <div class="panel">
               <div class="panel-header">
-                <label>输入 JSON</label>
+                <label>Girdi JSON</label>
                 <span class="size" id="inputSize">0 B</span>
               </div>
-              <textarea id="input" oninput="minify()" placeholder="粘贴 JSON 数据...">
+              <textarea id="input" oninput="minify()" placeholder="Yapıştır JSON veri...">
 {
   "name": "HTML Tools",
   "version": "1.0.0",
@@ -592,37 +600,37 @@
             </div>
             <div class="panel">
               <div class="panel-header">
-                <label>压缩结果</label>
+                <label>Sonuçları sıkıştır</label>
                 <span class="size" id="outputSize">0 B</span>
               </div>
-              <textarea id="output" readonly="" placeholder="压缩后的 JSON..."></textarea>
+              <textarea id="output" readonly="" placeholder="sıkıştırılmış JSON..."></textarea>
             </div>
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="minify()">📦 压缩</button>
-            <button class="btn btn-secondary" onclick="beautify()">✨ 美化</button>
-            <button class="btn btn-secondary" onclick="copyOutput()">📋 复制</button>
-            <button class="btn btn-secondary" onclick="swapTexts()">↔️ 交换</button>
-            <button class="btn btn-secondary" onclick="clearAll()">🗑️ 清空</button>
+            <button class="btn btn-primary" onclick="minify()">📦 Sıkıştırma</button>
+            <button class="btn btn-secondary" onclick="beautify()">✨ güzelleştirmek</button>
+            <button class="btn btn-secondary" onclick="copyOutput()">📋 Kopyala</button>
+            <button class="btn btn-secondary" onclick="swapTexts()">↔️ Değişim</button>
+            <button class="btn btn-secondary" onclick="clearAll()">🗑️ Temizle</button>
           </div>
 
           <div class="stats">
             <div class="stat">
               <div class="stat-value" id="originalSize">0 B</div>
-              <div class="stat-label">原始大小</div>
+              <div class="stat-label">orijinal boyut</div>
             </div>
             <div class="stat">
               <div class="stat-value" id="compressedSize">0 B</div>
-              <div class="stat-label">压缩后大小</div>
+              <div class="stat-label">Sıkıştırılmış boyut</div>
             </div>
             <div class="stat">
               <div class="stat-value success" id="savedSize">0 B</div>
-              <div class="stat-label">节省空间</div>
+              <div class="stat-label">yerden tasarruf edin</div>
             </div>
             <div class="stat">
               <div class="stat-value success" id="savedPercent">0%</div>
-              <div class="stat-label">压缩率</div>
+              <div class="stat-label">Sıkıştırma oranı</div>
             </div>
           </div>
         </div>

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Json Path Tester - WebUtils</title>
+    <title>Json Yol Test Cihazı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Json Path Tester，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Json Path Tester, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="json path tester" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-path-tester" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-path-tester" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Json Path Tester - WebUtils" />
+    <meta property="og:title" content="Json Path Tester - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Json Path Tester，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Json Path Tester, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-path-tester" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-path-tester" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Json Path Tester - WebUtils" />
+    <meta name="twitter:title" content="Json Path Tester - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Json Path Tester，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Json Path Tester, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Json Path Tester",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-path-tester"
+            "item": "https://tools.veridostu.com/tools/dev/json-path-tester"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Json Path Tester - WebUtils",
+        "name": "Json Path Tester - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -493,30 +493,32 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()">☀️</button>
-        <h1>JSON Path 测试器</h1>
-        <p class="desc">测试和调试 JSONPath 表达式</p>
+        <h1>Json Yol Test Cihazı</h1>
+        <p class="desc">Test Etme ve Hata Ayıklama JSONPath ifade</p>
 
         <div class="card">
           <div class="path-input">
             <input
               type="text"
               id="pathInput"
-              placeholder="输入 JSONPath (如: $.store.book[*].author)"
+              placeholder="Girdi JSONPath (Mesela: $.store.book[*].author)"
               value="$.store.book[*].author"
             />
-            <button class="btn primary" onclick="queryPath()">查询</button>
+            <button class="btn primary" onclick="queryPath()">Sorgu</button>
           </div>
 
           <div class="examples">
-            <h4>常用表达式</h4>
+            <h4>Ortak ifadeler</h4>
             <div class="example-list">
-              <button class="example-btn" onclick="setPath('$')">$ (根)</button>
+              <button class="example-btn" onclick="setPath('$')">$ (kök)</button>
               <button class="example-btn" onclick="setPath('$.store.book[*]')">
                 $.store.book[*]
               </button>
@@ -532,14 +534,16 @@
               <button class="example-btn" onclick="setPath('$.store.book[0:2]')">
                 $.store.book[0:2]
               </button>
-              <button class="example-btn" onclick="setPath('$..author')">$..author (递归)</button>
+              <button class="example-btn" onclick="setPath('$..author')">
+                $..author (yineleme)
+              </button>
               <button class="example-btn" onclick="setPath('$.store.*')">$.store.*</button>
             </div>
           </div>
 
           <div class="editor-grid">
             <div class="editor-section">
-              <h4>JSON 数据</h4>
+              <h4>JSON veri</h4>
               <textarea id="jsonInput" oninput="queryPath()">
 {
   "store": {
@@ -555,7 +559,7 @@
               <div class="error" id="jsonError"></div>
             </div>
             <div class="editor-section">
-              <h4>查询结果</h4>
+              <h4>Sorgu sonuçları</h4>
               <textarea id="resultOutput" readonly=""></textarea>
               <div class="match-count" id="matchCount"></div>
             </div>
@@ -563,8 +567,8 @@
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

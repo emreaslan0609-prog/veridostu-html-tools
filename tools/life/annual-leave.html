@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>年假计算器 - WebUtils</title>
+    <title>Yıllık izin hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="根据工龄计算年假天数，支持新入职/离职折算" />
-    <meta name="keywords" content="年假 带薪休假 工龄 年休假 劳动法 HR 假期" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Yeni işe alınanları desteklemek için hizmet süresine göre yıllık izin günlerini hesaplayın/İstifa hesaplaması"
+    />
+    <meta name="keywords" content="Yıllık izin Ücretli izin Kıdem Yıllık izin İş hukuku HR tatil" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/annual-leave" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/annual-leave" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="年假计算器 - WebUtils" />
-    <meta property="og:description" content="根据工龄计算年假天数，支持新入职/离职折算" />
+    <meta property="og:title" content="Yıllık izin hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Yeni işe alınanları desteklemek için hizmet süresine göre yıllık izin günlerini hesaplayın/İstifa hesaplaması"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/annual-leave" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/annual-leave" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="年假计算器 - WebUtils" />
-    <meta name="twitter:description" content="根据工龄计算年假天数，支持新入职/离职折算" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Yıllık izin hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Yeni işe alınanları desteklemek için hizmet süresine göre yıllık izin günlerini hesaplayın/İstifa hesaplaması"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "年假计算器",
-            "item": "https://tools.realtime-ai.chat/tools/life/annual-leave"
+            "name": "Yıllık izin hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/life/annual-leave"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "年假计算器 - WebUtils",
+        "name": "Yıllık izin hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -702,31 +711,36 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🏖️ 年假计算器</h1>
-        <p class="subtitle">依据《职工带薪年休假条例》计算带薪年休假天数</p>
+        <h1>Yıllık izin hesaplayıcı</h1>
+        <p class="subtitle">
+          Yıllık ücretli izin gün sayısını &quot;Çalışanlara Yıllık Ücretli İzin Verilmesine İlişkin
+          Yönetmelik&quot; uyarınca hesaplayın
+        </p>
 
         <!-- 计算模式 -->
         <div class="card">
           <div class="card-title">
             <span>📋</span>
-            选择计算场景
+            Bir bilgi işlem senaryosu seçin
           </div>
           <div class="mode-tabs">
             <button class="mode-tab active" data-mode="standard" onclick="switchMode('standard')">
-              📅 标准年假计算
+              📅 Standart yıllık izin hesaplaması
             </button>
             <button class="mode-tab" data-mode="newEntry" onclick="switchMode('newEntry')">
-              🆕 新入职折算
+              🆕 Yeni çalışan indirimi
             </button>
             <button class="mode-tab" data-mode="resign" onclick="switchMode('resign')">
-              👋 离职折算
+              👋 İstifa hesaplaması
             </button>
             <button class="mode-tab" data-mode="compensation" onclick="switchMode('compensation')">
-              💰 未休年假补偿
+              💰 Kullanılmayan yıllık izin ücreti
             </button>
           </div>
         </div>
@@ -735,22 +749,22 @@
         <div class="card">
           <div class="card-title">
             <span>✏️</span>
-            输入信息
+            Bilgileri girin
           </div>
 
           <!-- 工龄输入方式选择 -->
           <div class="form-group" style="margin-bottom: 16px">
-            <label>累计工龄输入方式</label>
+            <label>Birikmiş kıdem giriş yöntemi</label>
             <div class="input-method">
               <button
                 class="method-btn active"
                 data-method="years"
                 onclick="switchInputMethod('years')"
               >
-                直接输入年数
+                Yıl sayısını doğrudan girin
               </button>
               <button class="method-btn" data-method="date" onclick="switchInputMethod('date')">
-                按工作日期计算
+                Çalışma tarihine göre hesaplanır
               </button>
             </div>
           </div>
@@ -759,16 +773,16 @@
           <div class="input-section show" id="yearsInput">
             <div class="form-row">
               <div class="form-group">
-                <label>累计工龄（年）</label>
+                <label>Kümülatif hizmet süresi (yıl))</label>
                 <input
                   type="number"
                   id="workYears"
-                  placeholder="输入累计工作年数"
+                  placeholder="Kümülatif hizmet yılı sayısını girin"
                   min="0"
                   max="50"
                   step="1"
                 />
-                <span class="help-text">包括所有单位的累计工作年限</span>
+                <span class="help-text">Tüm birimlerdeki kümülatif hizmet yıllarını içerir</span>
               </div>
             </div>
           </div>
@@ -777,14 +791,14 @@
           <div class="input-section" id="dateInput">
             <div class="form-row">
               <div class="form-group">
-                <label>首次参加工作日期</label>
+                <label>İlk işe giriş tarihi</label>
                 <input type="date" id="firstWorkDate" />
-                <span class="help-text">第一份工作的入职日期</span>
+                <span class="help-text">İlk işe giriş tarihi</span>
               </div>
               <div class="form-group">
-                <label>计算截止日期</label>
+                <label>Son tarihi hesapla</label>
                 <input type="date" id="calcDate" />
-                <span class="help-text">通常为当年12月31日</span>
+                <span class="help-text">Genellikle cari yıl12ay31gün</span>
               </div>
             </div>
           </div>
@@ -793,13 +807,13 @@
           <div class="input-section" id="newEntrySection">
             <div class="form-row">
               <div class="form-group">
-                <label>新单位入职日期</label>
+                <label>Yeni birime katılma tarihi</label>
                 <input type="date" id="entryDate" />
               </div>
               <div class="form-group">
-                <label>当年剩余天数计算截止日</label>
+                <label>Cari yılda kalan günlerin hesaplanmasında son tarih</label>
                 <input type="date" id="yearEndDate" />
-                <span class="help-text">通常为12月31日</span>
+                <span class="help-text">Genellikle12ay31gün</span>
               </div>
             </div>
           </div>
@@ -808,12 +822,14 @@
           <div class="input-section" id="resignSection">
             <div class="form-row">
               <div class="form-group">
-                <label>当年入职日期</label>
+                <label>Cari yıla giriş tarihi</label>
                 <input type="date" id="yearStartDate" />
-                <span class="help-text">当年1月1日或入职日期（取较晚者）</span>
+                <span class="help-text">
+                  O zamanlar1ay1tarih veya katılma tarihi (hangisi daha sonraysa))
+                </span>
               </div>
               <div class="form-group">
-                <label>离职日期</label>
+                <label>İstifa tarihi</label>
                 <input type="date" id="resignDate" />
               </div>
             </div>
@@ -823,25 +839,39 @@
           <div class="input-section" id="compensationSection">
             <div class="form-row">
               <div class="form-group">
-                <label>应休年假天数</label>
-                <input type="number" id="totalLeaveDays" placeholder="应休天数" min="0" max="20" />
+                <label>Kullanılacak yıllık izin gün sayısı</label>
+                <input
+                  type="number"
+                  id="totalLeaveDays"
+                  placeholder="İzin günlerinin sayısı"
+                  min="0"
+                  max="20"
+                />
               </div>
               <div class="form-group">
-                <label>已休年假天数</label>
-                <input type="number" id="usedLeaveDays" placeholder="已休天数" min="0" max="20" />
+                <label>Yıllık izinli olunan gün sayısı</label>
+                <input
+                  type="number"
+                  id="usedLeaveDays"
+                  placeholder="İzin gün sayısı"
+                  min="0"
+                  max="20"
+                />
               </div>
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label>月工资（元）</label>
-                <input type="number" id="monthlySalary" placeholder="税前月工资" />
-                <span class="help-text">用于计算日工资（月工资÷21.75）</span>
+                <label>Aylık maaş (yuan)</label>
+                <input type="number" id="monthlySalary" placeholder="Vergi öncesi aylık maaş" />
+                <span class="help-text">
+                  Günlük ücretleri hesaplamak için kullanılır (aylık ücretler)÷21.75)
+                </span>
               </div>
             </div>
           </div>
 
           <button class="btn btn-primary" onclick="calculate()" style="margin-top: 16px">
-            🧮 计算年假
+            🧮 Yıllık izin hesapla
           </button>
         </div>
 
@@ -850,8 +880,8 @@
           <div class="card">
             <div class="result-main" id="resultMain">
               <div class="result-value" id="resultValue">0</div>
-              <div class="result-unit">天</div>
-              <div class="result-label" id="resultLabel">应休年假天数</div>
+              <div class="result-unit">gün</div>
+              <div class="result-label" id="resultLabel">Kullanılacak yıllık izin gün sayısı</div>
             </div>
 
             <div class="result-details" id="resultDetails">
@@ -861,12 +891,14 @@
             <!-- 补偿计算结果 -->
             <div class="compensation-result" id="compensationResult" style="display: none">
               <div style="margin-bottom: 8px; color: var(--color-text-secondary)">
-                未休年假工资补偿
+                Kullanılmayan yıllık izinlere ilişkin ücret tazminatı
               </div>
               <div class="value" id="compensationValue">¥0</div>
               <div class="info-note">
-                💡
-                根据规定，用人单位经职工同意不安排年休假或安排的年休假少于应休天数的，应按日工资的300%支付报酬（其中包含正常工作期间的工资收入）。
+                💡 Yönetmeliklere göre işveren, çalışanın rızasıyla yıllık izin düzenlemediği veya
+                kullanılması gereken gün sayısından daha az yıllık izin düzenlemesi durumunda,
+                işveren yevmiye ücretini ödeyecektir.300%Ücretin ödenmesi (normal çalışma süresi
+                boyunca maaş geliri dahil)).
               </div>
             </div>
           </div>
@@ -877,46 +909,55 @@
           <div class="policy-box">
             <div class="policy-title">
               <span>📜</span>
-              年假政策标准
+              Yıllık izin politikası standartları
             </div>
             <table class="policy-table">
               <thead>
                 <tr>
-                  <th>累计工龄</th>
-                  <th>年假天数</th>
-                  <th>说明</th>
+                  <th>Birikmiş hizmet süresi</th>
+                  <th>yıllık izin günleri</th>
+                  <th>Açıklama</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>不满1年</td>
-                  <td>0天</td>
-                  <td>暂无年假资格</td>
+                  <td>memnun değil1yıl</td>
+                  <td>0gün</td>
+                  <td>Yıllık izin şartı yok</td>
                 </tr>
                 <tr>
-                  <td>1年 ≤ 工龄 &lt; 10年</td>
-                  <td>5天</td>
-                  <td>基础年假</td>
+                  <td>1yıl ≤ hizmet süresi &lt; 10yıl</td>
+                  <td>5gün</td>
+                  <td>Temel yıllık izin</td>
                 </tr>
                 <tr>
-                  <td>10年 ≤ 工龄 &lt; 20年</td>
-                  <td>10天</td>
-                  <td>中级年假</td>
+                  <td>10yıl ≤ hizmet süresi &lt; 20yıl</td>
+                  <td>10gün</td>
+                  <td>Yıllık ara izin</td>
                 </tr>
                 <tr>
-                  <td>工龄 ≥ 20年</td>
-                  <td>15天</td>
-                  <td>高级年假</td>
+                  <td>hizmet süresi ≥ 20yıl</td>
+                  <td>15gün</td>
+                  <td>Kıdemli yıllık izin</td>
                 </tr>
               </tbody>
             </table>
             <div class="info-note" style="margin-top: 12px">
-              <strong>注意：</strong>
+              <strong>Not:</strong>
               <ul style="margin: 8px 0 0 16px; line-height: 1.8">
-                <li>累计工龄指在所有用人单位的工作年限之和</li>
-                <li>国家法定休假日、休息日不计入年休假</li>
-                <li>新入职员工按当年剩余日历天数折算年假（不足1整天不享受）</li>
-                <li>离职时按当年已过日历天数折算年假</li>
+                <li>
+                  Kümülatif hizmet süresi, tüm işverenlerdeki çalışma yıllarının toplamını ifade
+                  eder
+                </li>
+                <li>Ulusal yasal tatiller ve dinlenme günleri yıllık izne dahil değildir.</li>
+                <li>
+                  Yeni işe alınan çalışanlar, cari yılda kalan takvim günlerine (herhangi bir
+                  eksiklik) göre yıllık izin alma hakkına sahiptir.1bütün gün keyif almıyorum)
+                </li>
+                <li>
+                  İstifa halinde yıllık izin, içinde bulunulan yılda geçen takvim günü sayısına göre
+                  hesaplanacaktır.
+                </li>
               </ul>
             </div>
           </div>

@@ -1,49 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>分压电路计算器 - WebUtils</title>
+    <title>Gerilim bölücü devre hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="输入电源电压与两个分压电阻值，实时输出中间节点电压及电流，支持反向求解 R 值。"
+      content="Güç kaynağı voltajını ve iki voltaj bölücü direnç değerini girin, ara düğüm voltajını ve akımını gerçek zamanlı olarak çıkarın ve ters çözümü destekleyin R değer."
     />
-    <meta name="keywords" content="分压器 voltage divider R1 R2 电路 电阻 输出电压 电子" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="gerilim bölücü voltage divider R1 R2 devre direnci çıkış voltajı elektronik"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/voltage-divider-calculator"
+      href="https://tools.veridostu.com/tools/calculator/voltage-divider-calculator"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="分压电路计算器 - WebUtils" />
+    <meta property="og:title" content="Gerilim bölücü devre hesaplayıcısı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="输入电源电压与两个分压电阻值，实时输出中间节点电压及电流，支持反向求解 R 值。"
+      content="Güç kaynağı voltajını ve iki voltaj bölücü direnç değerini girin, ara düğüm voltajını ve akımını gerçek zamanlı olarak çıkarın ve ters çözümü destekleyin R değer."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/voltage-divider-calculator"
+      content="https://tools.veridostu.com/tools/calculator/voltage-divider-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="分压电路计算器 - WebUtils" />
+    <meta name="twitter:title" content="Gerilim bölücü devre hesaplayıcısı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="输入电源电压与两个分压电阻值，实时输出中间节点电压及电流，支持反向求解 R 值。"
+      content="Güç kaynağı voltajını ve iki voltaj bölücü direnç değerini girin, ara düğüm voltajını ve akımını gerçek zamanlı olarak çıkarın ve ters çözümü destekleyin R değer."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "分压电路计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/voltage-divider-calculator"
+            "name": "Gerilim bölücü devre hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/calculator/voltage-divider-calculator"
           }
         ]
       }
@@ -84,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "分压电路计算器 - WebUtils",
+        "name": "Gerilim bölücü devre hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1062,6 +1065,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1070,30 +1075,33 @@
           <div class="tool-header">
             <div class="tool-icon">⚡</div>
             <div class="tool-info">
-              <h1>分压电路计算器</h1>
-              <p class="desc">输入电源电压与分压电阻，实时输出节点电压及电流；支持反向求解 R 值</p>
+              <h1>Gerilim bölücü devre hesaplayıcısı</h1>
+              <p class="desc">
+                Giriş güç kaynağı voltajı ve voltaj bölme direnci, çıkış düğümü voltajı ve akımı
+                gerçek zamanlı olarak; ters çözümü destekle R değer
+              </p>
             </div>
           </div>
 
           <!-- 模式切换 -->
           <div class="mode-tabs">
             <button id="tabForward" class="mode-tab active">
-              正向求解（Vin / R1 / R2 → Vout）
+              ileri çözüm(Vin / R1 / R2 → Vout)
             </button>
-            <button id="tabReverse" class="mode-tab">反向求解（Vin / Vout / R1 → R2）</button>
+            <button id="tabReverse" class="mode-tab">Geriye doğru çöz(Vin / Vout / R1 → R2)</button>
           </div>
 
           <div class="vd-layout">
             <!-- 左侧：正向输入表单 -->
             <div class="vd-form" id="forwardForm">
               <div class="field-group">
-                <div class="field-label">输入电压 Vin</div>
+                <div class="field-label">giriş voltajı Vin</div>
                 <div class="field-row">
                   <input
                     type="number"
                     id="fVin"
                     class="field-input"
-                    placeholder="如 5"
+                    placeholder="Mesela 5"
                     min="0"
                     step="any"
                   />
@@ -1102,15 +1110,15 @@
               </div>
               <div class="field-group">
                 <div class="field-label">
-                  上分压电阻 R1
-                  <span class="badge">靠近 Vin</span>
+                  üst gerilim bölücü direnci R1
+                  <span class="badge">kapat Vin</span>
                 </div>
                 <div class="field-row">
                   <input
                     type="number"
                     id="fR1"
                     class="field-input"
-                    placeholder="如 10"
+                    placeholder="Mesela 10"
                     min="0"
                     step="any"
                   />
@@ -1123,15 +1131,15 @@
               </div>
               <div class="field-group">
                 <div class="field-label">
-                  下分压电阻 R2
-                  <span class="badge">靠近 GND</span>
+                  Düşük voltaj bölücü direnci R2
+                  <span class="badge">kapat GND</span>
                 </div>
                 <div class="field-row">
                   <input
                     type="number"
                     id="fR2"
                     class="field-input"
-                    placeholder="如 10"
+                    placeholder="Mesela 10"
                     min="0"
                     step="any"
                   />
@@ -1145,8 +1153,8 @@
               </div>
               <div class="toolbar">
                 <div class="btn-group">
-                  <button id="btnCalcForward" class="btn btn-primary">计算</button>
-                  <button id="btnResetForward" class="btn">重置</button>
+                  <button id="btnCalcForward" class="btn btn-primary">Hesapla</button>
+                  <button id="btnResetForward" class="btn">Sıfırla</button>
                 </div>
               </div>
             </div>
@@ -1154,13 +1162,13 @@
             <!-- 左侧：反向输入表单（默认隐藏） -->
             <div class="vd-form" id="reverseForm" style="display: none">
               <div class="field-group">
-                <div class="field-label">输入电压 Vin</div>
+                <div class="field-label">giriş voltajı Vin</div>
                 <div class="field-row">
                   <input
                     type="number"
                     id="rVin"
                     class="field-input"
-                    placeholder="如 5"
+                    placeholder="Mesela 5"
                     min="0"
                     step="any"
                   />
@@ -1168,13 +1176,13 @@
                 </div>
               </div>
               <div class="field-group">
-                <div class="field-label">目标输出电压 Vout</div>
+                <div class="field-label">hedef çıkış voltajı Vout</div>
                 <div class="field-row">
                   <input
                     type="number"
                     id="rVout"
                     class="field-input"
-                    placeholder="如 3.3"
+                    placeholder="Mesela 3.3"
                     min="0"
                     step="any"
                   />
@@ -1183,15 +1191,15 @@
               </div>
               <div class="field-group">
                 <div class="field-label">
-                  已知 R1
-                  <span class="badge">靠近 Vin</span>
+                  bilinen R1
+                  <span class="badge">kapat Vin</span>
                 </div>
                 <div class="field-row">
                   <input
                     type="number"
                     id="rR1"
                     class="field-input"
-                    placeholder="如 10"
+                    placeholder="Mesela 10"
                     min="0"
                     step="any"
                   />
@@ -1205,8 +1213,8 @@
               </div>
               <div class="toolbar">
                 <div class="btn-group">
-                  <button id="btnCalcReverse" class="btn btn-primary">计算</button>
-                  <button id="btnResetReverse" class="btn">重置</button>
+                  <button id="btnCalcReverse" class="btn btn-primary">Hesapla</button>
+                  <button id="btnResetReverse" class="btn">Sıfırla</button>
                 </div>
               </div>
             </div>
@@ -1350,17 +1358,17 @@
               </div>
 
               <div class="result-card highlight">
-                <div class="result-title">输出电压 Vout</div>
+                <div class="result-title">Çıkış voltajı Vout</div>
                 <div class="result-value" id="resVout">—</div>
                 <div class="result-sub" id="resVoutSub"></div>
               </div>
               <div class="result-card">
-                <div class="result-title">电路电流 I</div>
+                <div class="result-title">devre akımı I</div>
                 <div class="result-value" id="resCurrent">—</div>
                 <div class="result-sub" id="resCurrentSub"></div>
               </div>
               <div class="result-card" id="rcR2Solved" style="display: none">
-                <div class="result-title">求解 R2</div>
+                <div class="result-title">Çöz R2</div>
                 <div class="result-value" id="resR2Solved">—</div>
                 <div class="result-sub" id="resR2SolvedSub"></div>
               </div>
@@ -1398,13 +1406,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>縥前端 · 无服务器</span>
+            <span>Ön uç · Sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1418,20 +1430,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/#calculator"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/#calculator"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "分压电路计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/voltage-divider-calculator"
+            "name": "Gerilim bölücü devre hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/calculator/voltage-divider-calculator"
           }
         ]
       }

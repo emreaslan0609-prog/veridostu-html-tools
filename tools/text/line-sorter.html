@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>行排序工具 - WebUtils</title>
+    <title>satır sıralama aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="按字母、数字或自定义规则排序文本行" />
-    <meta name="keywords" content="行 排序 sort 升序 降序 去重" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Metin satırlarını alfabetik, sayısal veya özel kurallara göre sıralayın"
+    />
+    <meta name="keywords" content="satır sıralama sort Artan sırada Azalan sırada Tekilleştirme" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/line-sorter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/line-sorter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="行排序工具 - WebUtils" />
-    <meta property="og:description" content="按字母、数字或自定义规则排序文本行" />
+    <meta property="og:title" content="satır sıralama aracı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Metin satırlarını alfabetik, sayısal veya özel kurallara göre sıralayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/line-sorter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/line-sorter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="行排序工具 - WebUtils" />
-    <meta name="twitter:description" content="按字母、数字或自定义规则排序文本行" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="satır sıralama aracı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Metin satırlarını alfabetik, sayısal veya özel kurallara göre sıralayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "行排序工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/line-sorter"
+            "name": "satır sıralama aracı",
+            "item": "https://tools.veridostu.com/tools/text/line-sorter"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "行排序工具 - WebUtils",
+        "name": "satır sıralama aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -735,49 +744,51 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">行排序工具</h1>
+    <h1 class="tool-page-heading">satır sıralama aracı</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- Input Card -->
           <div class="card">
-            <h2 class="card-title">📝 输入文本</h2>
+            <h2 class="card-title">📝 Metni girin</h2>
             <textarea
               id="input"
-              placeholder="在此输入或粘贴多行文本，每行将作为一个排序单元...
-例如：
-香蕉
-苹果
-橙子
-葡萄"
+              placeholder="Buraya birden fazla satırlık metin girin veya yapıştırın; her satır bir sıralama birimi olarak kullanılacaktır...
+örneğin:
+muz
+elma
+turuncu
+üzüm"
               oninput="sortLines()"
             ></textarea>
 
             <div class="button-group">
-              <button onclick="pasteFromClipboard()">📋 粘贴</button>
-              <button onclick="loadSample()">📝 示例</button>
-              <button onclick="clearInput()">🗑️ 清空</button>
+              <button onclick="pasteFromClipboard()">📋 Yapıştır</button>
+              <button onclick="loadSample()">📝 Örnek</button>
+              <button onclick="clearInput()">🗑️ Temizle</button>
             </div>
           </div>
 
           <!-- Options Card -->
           <div class="card">
-            <h2 class="card-title">⚙️ 排序选项</h2>
+            <h2 class="card-title">⚙️ Sıralama seçenekleri</h2>
 
             <div class="options-grid">
               <div class="option-group">
-                <label for="sortMethod">排序方式</label>
+                <label for="sortMethod">Sırala</label>
                 <select id="sortMethod" onchange="sortLines()">
-                  <option value="alphabetical">字母顺序 (A-Z)</option>
-                  <option value="alphabetical-desc">字母逆序 (Z-A)</option>
-                  <option value="numeric">数字顺序 (小到大)</option>
-                  <option value="numeric-desc">数字逆序 (大到小)</option>
-                  <option value="length">按长度 (短到长)</option>
-                  <option value="length-desc">按长度 (长到短)</option>
-                  <option value="reverse">反转行顺序</option>
-                  <option value="shuffle">随机打乱</option>
+                  <option value="alphabetical">alfabetik sıra (A-Z)</option>
+                  <option value="alphabetical-desc">alfabetik sıra (Z-A)</option>
+                  <option value="numeric">Sayısal sıra (küçükten büyüğe)</option>
+                  <option value="numeric-desc">Sayılar ters sırada (büyükten küçüğe)</option>
+                  <option value="length">uzunluğa göre (kısadan uzuna)</option>
+                  <option value="length-desc">uzunluğa göre (uzundan kısaya)</option>
+                  <option value="reverse">Satır sırasını ters çevir</option>
+                  <option value="shuffle">rastgele karıştır</option>
                 </select>
               </div>
             </div>
@@ -785,38 +796,38 @@
             <div class="checkbox-group">
               <label class="checkbox-item">
                 <input type="checkbox" id="caseSensitive" onchange="sortLines()" />
-                <span>区分大小写</span>
+                <span>büyük/küçük harfe duyarlı</span>
               </label>
               <label class="checkbox-item">
                 <input type="checkbox" id="removeDuplicates" onchange="sortLines()" />
-                <span>去除重复行</span>
+                <span>Yinelenen satırları kaldır</span>
               </label>
               <label class="checkbox-item">
                 <input type="checkbox" id="trimLines" checked="" onchange="sortLines()" />
-                <span>去除行首尾空格</span>
+                <span>Satırların başındaki ve sonundaki boşlukları kaldırın</span>
               </label>
               <label class="checkbox-item">
                 <input type="checkbox" id="removeEmpty" onchange="sortLines()" />
-                <span>去除空行</span>
+                <span>Boş satırları kaldır</span>
               </label>
             </div>
           </div>
 
           <!-- Output Card -->
           <div class="card">
-            <h2 class="card-title">📤 排序结果</h2>
+            <h2 class="card-title">📤 Sonuçları sırala</h2>
 
             <div class="stats-bar">
               <span class="stat-item">
-                输入行数:
+                Satır sayısını girin:
                 <span class="stat-value" id="inputLines">0</span>
               </span>
               <span class="stat-item">
-                输出行数:
+                Çıkış hattı sayısı:
                 <span class="stat-value" id="outputLines">0</span>
               </span>
               <span class="stat-item" id="duplicatesStat" style="display: none">
-                去除重复:
+                Yinelenenleri kaldır:
                 <span class="stat-value" id="duplicatesRemoved">0</span>
               </span>
             </div>
@@ -824,9 +835,9 @@
             <div class="result-output" id="output"></div>
 
             <div class="button-group">
-              <button onclick="copyOutput()" class="primary">📋 复制结果</button>
-              <button onclick="reshuffleLines()">🔀 重新打乱</button>
-              <button onclick="applyToInput()">↩️ 应用为输入</button>
+              <button onclick="copyOutput()" class="primary">📋 Sonuçları kopyala</button>
+              <button onclick="reshuffleLines()">🔀 yeniden bozmak</button>
+              <button onclick="applyToInput()">↩️ Giriş olarak uygula</button>
             </div>
           </div>
         </div>

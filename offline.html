@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>离线 - WebUtils</title>
+    <title>Çevrimdışı - Veridostu Araçlar</title>
     <style>
       * {
         margin: 0;
@@ -126,16 +126,18 @@
         background: rgba(136, 136, 160, 0.2);
       }
     </style>
+    <script src="i18n/tr-phrases.js" defer></script>
+    <script src="assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="container">
       <div class="icon">📡</div>
-      <h1>您当前处于离线状态</h1>
-      <p>无法连接到网络。请检查您的网络连接后重试。</p>
-      <button class="retry-btn" onclick="location.reload()">重试连接</button>
+      <h1>Şu anda çevrimdışısınız</h1>
+      <p>Ağa bağlanılamıyor. Lütfen ağ bağlantınızı kontrol edip tekrar deneyin.</p>
+      <button class="retry-btn" onclick="location.reload()">Bağlantıyı yeniden dene</button>
 
       <div class="cached-tools" id="cached-tools" style="display: none">
-        <h2>已缓存的工具</h2>
+        <h2>Önbelleğe alınmış araçlar</h2>
         <div class="cached-list" id="cached-list"></div>
       </div>
     </div>
@@ -143,11 +145,11 @@
     <script>
       // Show cached tools if available
       if ("caches" in window) {
-        caches.open("webutils-v1").then((cache) => {
+        caches.open("veridostu-tr-v1").then((cache) => {
           cache.keys().then((requests) => {
             const tools = requests
               .map((req) => new URL(req.url))
-              .filter((url) => url.pathname.startsWith("/tools/") && url.pathname.endsWith(".html"))
+              .filter((url) => url.pathname.startsWith("/tools/") && !url.pathname.endsWith("/"))
               .slice(0, 10);
 
             if (tools.length > 0) {

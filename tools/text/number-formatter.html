@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>数字格式化工具 - WebUtils</title>
+    <title>Sayı biçimlendirme araçları | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="数字格式化工具，在线使用，文本工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="数字格式化工具" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Dijital biçimlendirme aracı, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="Sayı biçimlendirme araçları" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/number-formatter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/number-formatter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="数字格式化工具 - WebUtils" />
+    <meta property="og:title" content="Sayı biçimlendirme araçları - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="数字格式化工具，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Dijital biçimlendirme aracı, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/number-formatter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/number-formatter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="数字格式化工具 - WebUtils" />
+    <meta name="twitter:title" content="Sayı biçimlendirme araçları - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="数字格式化工具，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Dijital biçimlendirme aracı, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数字格式化工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/number-formatter"
+            "name": "Sayı biçimlendirme araçları",
+            "item": "https://tools.veridostu.com/tools/text/number-formatter"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "数字格式化工具 - WebUtils",
+        "name": "Sayı biçimlendirme araçları - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -676,26 +679,30 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>数字格式化工具</h1>
-          <p class="subtitle">多种数字格式转换，支持千分位、货币、百分比等</p>
+          <h1>Sayı biçimlendirme araçları</h1>
+          <p class="subtitle">
+            Bininci, para birimini, yüzdeyi vb. destekleyen birden fazla dijital formatı dönüştürün.
+          </p>
         </header>
 
         <div class="panel">
-          <h2 class="panel-title">输入数字</h2>
+          <h2 class="panel-title">Numarayı girin</h2>
           <div class="input-section">
             <input
               type="text"
               class="number-input"
               id="numberInput"
-              placeholder="输入数字"
+              placeholder="Numarayı girin"
               value="1234567.89"
               oninput="formatAll()"
-              aria-label="文本输入框"
+              aria-label="Metin giriş kutusu"
             />
           </div>
 
@@ -719,36 +726,36 @@
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">格式化选项</h2>
+          <h2 class="panel-title">Biçim seçenekleri</h2>
           <div class="options-grid">
             <div class="option-group">
-              <label>语言/地区</label>
+              <label>dil/alan</label>
               <select id="locale" onchange="formatAll()">
-                <option value="zh-CN">中文 (中国)</option>
-                <option value="zh-TW">中文 (台湾)</option>
+                <option value="zh-CN">Çince (Çin)</option>
+                <option value="zh-TW">Çince (Tayvan)</option>
                 <option value="en-US">English (US)</option>
                 <option value="en-GB">English (UK)</option>
-                <option value="ja-JP">日本語</option>
+                <option value="ja-JP">Japonca</option>
                 <option value="ko-KR">한국어</option>
                 <option value="de-DE">Deutsch</option>
                 <option value="fr-FR">Français</option>
               </select>
             </div>
             <div class="option-group">
-              <label>货币</label>
+              <label>Para birimi</label>
               <select id="currency" onchange="formatAll()">
-                <option value="CNY">人民币 (CNY)</option>
-                <option value="USD">美元 (USD)</option>
-                <option value="EUR">欧元 (EUR)</option>
-                <option value="GBP">英镑 (GBP)</option>
-                <option value="JPY">日元 (JPY)</option>
-                <option value="KRW">韩元 (KRW)</option>
-                <option value="HKD">港币 (HKD)</option>
-                <option value="TWD">新台币 (TWD)</option>
+                <option value="CNY">RMB (CNY)</option>
+                <option value="USD">ABD doları (USD)</option>
+                <option value="EUR">Avro (EUR)</option>
+                <option value="GBP">pound (GBP)</option>
+                <option value="JPY">yen (JPY)</option>
+                <option value="KRW">Kore kazandı (KRW)</option>
+                <option value="HKD">Hong Kong doları (HKD)</option>
+                <option value="TWD">Yeni Tayvan Doları (TWD)</option>
               </select>
             </div>
             <div class="option-group">
-              <label for="input-----">小数位数</label>
+              <label for="input-----">Ondalık basamaklar</label>
               <input
                 type="number"
                 id="decimals"
@@ -756,19 +763,19 @@
                 min="0"
                 max="20"
                 onchange="formatAll()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">格式化结果</h2>
+          <h2 class="panel-title">Sonuçları biçimlendir</h2>
           <div class="format-cards" id="formatCards"></div>
 
           <div class="conversion-panel">
-            <h3 style="font-size: 1rem; margin-bottom: 15px">进制转换</h3>
+            <h3 style="font-size: 1rem; margin-bottom: 15px">Temel dönüşüm</h3>
             <div class="conversion-grid" id="conversionGrid"></div>
           </div>
         </div>

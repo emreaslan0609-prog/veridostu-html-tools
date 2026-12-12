@@ -131,9 +131,9 @@ jobs:
           TOOL_COUNT: ${{ steps.tools.outputs.COUNT }}
         with:
           tag_name: ${{ steps.version.outputs.tag }}
-          name: WebUtils ${{ steps.version.outputs.version }}
+          name: Veridostu Araçlar ${{ steps.version.outputs.version }}
           body: |
-            ## WebUtils ${{ steps.version.outputs.version }}
+            ## Veridostu Araçlar ${{ steps.version.outputs.version }}
 
             **${{ steps.tools.outputs.COUNT }}+ 本地优先的浏览器工具集**
 
@@ -160,7 +160,7 @@ jobs:
 
             ---
 
-            [在线文档](https://github.com/chicogong/html-tools#readme) | [在线体验](https://tools.realtime-ai.chat)
+            [在线文档](https://github.com/emreaslan0609-prog/veridostu-html-tools#readme) | [在线体验](https://tools.veridostu.com)
           files: |
             webutils-${{ steps.version.outputs.version }}.zip
             webutils-${{ steps.version.outputs.version }}.tar.gz

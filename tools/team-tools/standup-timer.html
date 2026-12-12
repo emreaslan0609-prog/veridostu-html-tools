@@ -1,37 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>站会计时器 - WebUtils</title>
+    <title>İstasyon hesaplama zamanlayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="站会发言计时和记录" />
-    <meta name="keywords" content="站会 每日例会 计时器 敏捷 scrum" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Stand-up konuşmalarının zamanlaması ve kaydedilmesi" />
+    <meta
+      name="keywords"
+      content="Stand-up toplantısı, günlük toplantı, zamanlayıcı, çevik scrum"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/team-tools/standup-timer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/team-tools/standup-timer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="站会计时器 - WebUtils" />
-    <meta property="og:description" content="站会发言计时和记录" />
+    <meta property="og:title" content="İstasyon hesaplama zamanlayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Stand-up konuşmalarının zamanlaması ve kaydedilmesi" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/team-tools/standup-timer"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/team-tools/standup-timer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="站会计时器 - WebUtils" />
-    <meta name="twitter:description" content="站会发言计时和记录" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="İstasyon hesaplama zamanlayıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Stand-up konuşmalarının zamanlaması ve kaydedilmesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "团队协作",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/"
+            "name": "Ekip çalışması",
+            "item": "https://tools.veridostu.com/tools/team-tools/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "站会计时器",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/standup-timer"
+            "name": "İstasyon hesaplama zamanlayıcısı",
+            "item": "https://tools.veridostu.com/tools/team-tools/standup-timer"
           }
         ]
       }
@@ -72,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "站会计时器 - WebUtils",
+        "name": "İstasyon hesaplama zamanlayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -697,22 +700,26 @@
         font-size: 16px !important;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-          <h1>站会计时器</h1>
-          <p>每日站会时间管理</p>
-          <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓 切换主题">
-            🌓 切换主题
+          <a href="../.." data-file-href="../../index.html" class="back-link">
+            ← Araç listesine dön
+          </a>
+          <h1>İstasyon hesaplama zamanlayıcısı</h1>
+          <p>Günlük ayakta durma süresi yönetimi</p>
+          <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓 temayı değiştir">
+            🌓 temayı değiştir
           </button>
         </div>
 
         <div class="panel">
           <div class="timer-display" id="timerDisplay">
-            <div class="current-speaker" id="currentSpeaker">准备开始</div>
+            <div class="current-speaker" id="currentSpeaker">başlamaya hazır</div>
             <div class="timer-circle">
               <svg width="250" height="250">
                 <circle class="timer-circle-bg" cx="125" cy="125" r="110"></circle>
@@ -728,14 +735,14 @@
               </svg>
               <div class="timer-text">
                 <div class="timer-time" id="timerTime">02:00</div>
-                <div class="timer-status" id="timerStatus">点击开始</div>
+                <div class="timer-status" id="timerStatus">Başlamak için tıklayın</div>
               </div>
             </div>
             <div class="controls">
               <button
                 class="control-btn secondary"
                 onclick="prevPerson()"
-                title="上一位"
+                title="Önceki"
                 aria-label="⏮"
               >
                 ⏮
@@ -751,7 +758,7 @@
               <button
                 class="control-btn secondary"
                 onclick="nextPerson()"
-                title="下一位"
+                title="sonraki kişi"
                 aria-label="⏭"
               >
                 ⏭
@@ -759,7 +766,7 @@
               <button
                 class="control-btn secondary"
                 onclick="resetTimer()"
-                title="重置"
+                title="Sıfırla"
                 aria-label="🔄"
               >
                 🔄
@@ -769,76 +776,76 @@
         </div>
 
         <div class="panel">
-          <div class="panel-title">⚙️ 设置</div>
+          <div class="panel-title">⚙️ ayarlar</div>
           <div class="settings-row">
-            <label for="input-----">每人时长</label>
+            <label for="input-----">Kişi başı süre</label>
             <input
               type="number"
               id="timePerPerson"
               value="120"
               min="30"
               max="600"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
-            秒
+            saniye
           </div>
           <div class="settings-row">
-            <label for="input-----">预警时间</label>
+            <label for="input-----">Uyarı zamanı</label>
             <input
               type="number"
               id="warningTime"
               value="30"
               min="5"
               max="120"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
-            秒 (剩余时变黄)
+            saniye (Kaldığında sarıya döner)
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">👥 参会人员</div>
+          <div class="panel-title">👥 Katılımcılar</div>
           <div class="member-list" id="memberList"></div>
           <div class="btn-group">
-            <button class="btn btn-secondary" onclick="addMember()" aria-label="+ 添加成员">
-              + 添加成员
+            <button class="btn btn-secondary" onclick="addMember()" aria-label="+ Üye ekle">
+              + Üye ekle
             </button>
             <button class="btn btn-secondary shuffle-btn" onclick="shuffleMembers()">
-              🔀 随机排序
+              🔀 rastgele sıra
             </button>
-            <button class="btn btn-secondary" onclick="resetAll()" aria-label="🗑️ 重置全部">
-              🗑️ 重置全部
+            <button class="btn btn-secondary" onclick="resetAll()" aria-label="🗑️ hepsini sıfırla">
+              🗑️ hepsini sıfırla
             </button>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📊 统计</div>
+          <div class="panel-title">📊 İstatistikler</div>
           <div class="progress-bar">
             <div class="progress-fill" id="overallProgress" style="width: 0%"></div>
           </div>
           <p style="text-align: center; margin-top: 10px; font-size: 13px">
-            进度:
+            İlerleme:
             <span id="progressText">0 / 0</span>
           </p>
           <div class="stats-grid">
             <div class="stat-card">
               <div class="stat-value" id="totalMembers">0</div>
-              <div class="stat-label">总人数</div>
+              <div class="stat-label">toplam kişi sayısı</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="completedCount">0</div>
-              <div class="stat-label">已完成</div>
+              <div class="stat-label">Tamamlandı</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="totalTime">0:00</div>
-              <div class="stat-label">总耗时</div>
+              <div class="stat-label">Harcanan toplam süre</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="avgTime">0:00</div>
-              <div class="stat-label">平均时长</div>
+              <div class="stat-label">ortalama süre</div>
             </div>
           </div>
         </div>

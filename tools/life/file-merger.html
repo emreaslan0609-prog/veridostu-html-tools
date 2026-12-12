@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文件合并器 - WebUtils</title>
+    <title>dosya birleştirici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="文件合并器，在线使用，生活工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="文件合并器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Dosya birleştirici, çevrimiçi kullanım, yaşam aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="dosya birleştirici" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/file-merger" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/file-merger" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文件合并器 - WebUtils" />
+    <meta property="og:title" content="dosya birleştirici - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="文件合并器，在线使用，生活工具，浏览器本地运行无需上传"
+      content="Dosya birleştirici, çevrimiçi kullanım, yaşam aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/file-merger" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/file-merger" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文件合并器 - WebUtils" />
+    <meta name="twitter:title" content="dosya birleştirici - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="文件合并器，在线使用，生活工具，浏览器本地运行无需上传"
+      content="Dosya birleştirici, çevrimiçi kullanım, yaşam aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文件合并器",
-            "item": "https://tools.realtime-ai.chat/tools/life/file-merger"
+            "name": "dosya birleştirici",
+            "item": "https://tools.veridostu.com/tools/life/file-merger"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文件合并器 - WebUtils",
+        "name": "dosya birleştirici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -467,57 +470,63 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>📎 文件合并器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()">🌓 切换主题</button>
+          <h1>dosya birleştirici</h1>
+          <button class="theme-toggle" onclick="toggleTheme()">🌓 temayı değiştir</button>
         </header>
         <div class="panel">
-          <h3>📁 添加文件</h3>
+          <h3>📁 Dosya ekle</h3>
           <div class="drop-zone" id="dropZone">
             <input type="file" id="fileInput" multiple="" />
             <div style="font-size: 2rem; margin-bottom: 0.5rem">📄</div>
             <p>
-              拖放文件到这里
+              Dosyaları buraya sürükleyip bırakın
               <br />
-              <small>或点击选择文件</small>
+              <small>Veya bir dosya seçmek için tıklayın</small>
             </p>
           </div>
           <div class="file-list" id="fileList"></div>
-          <button class="outline" style="width: 100%" onclick="clearAll()">🗑️ 清空全部</button>
+          <button class="outline" style="width: 100%" onclick="clearAll()">
+            🗑️ Tümünü temizle
+          </button>
         </div>
         <div class="panel">
-          <h3>⚙️ 合并选项</h3>
+          <h3>⚙️ Birleştirme seçenekleri</h3>
           <div class="options">
             <label>
-              分隔符
+              sınırlayıcı
               <select id="separator">
-                <option value="\n">换行符</option>
-                <option value="\n\n">双换行</option>
-                <option value="\n---\n">分隔线</option>
-                <option value="">无分隔</option>
+                <option value="\n">yeni satır karakteri</option>
+                <option value="\n\n">çift yeni satır</option>
+                <option value="\n---\n">bölücü</option>
+                <option value="">Ayrılık yok</option>
               </select>
             </label>
             <label>
               <input type="checkbox" id="addFilename" checked="" />
-              添加文件名注释
+              Dosya adı yorumu ekle
             </label>
             <label>
               <input type="checkbox" id="trimContent" />
-              去除首尾空白
+              Baştaki ve sondaki boşlukları kaldırın
             </label>
           </div>
         </div>
         <div class="panel">
-          <h3>👁️ 预览</h3>
-          <div class="preview" id="preview">合并后的内容将显示在这里...</div>
+          <h3>👁️ Önizleme</h3>
+          <div class="preview" id="preview">Birleştirilen içerik burada görünecek...</div>
           <div style="display: flex; gap: 0.5rem; margin-top: 1rem">
-            <button class="btn-primary" onclick="mergeFiles()" style="flex: 1">🔄 合并预览</button>
-            <button class="btn-success" onclick="downloadMerged()" style="flex: 1">💾 下载</button>
-            <button onclick="copyMerged()" style="flex: 1">📋 复制</button>
+            <button class="btn-primary" onclick="mergeFiles()" style="flex: 1">
+              🔄 Önizlemeyi birleştir
+            </button>
+            <button class="btn-success" onclick="downloadMerged()" style="flex: 1">💾 İndir</button>
+            <button onclick="copyMerged()" style="flex: 1">📋 Kopyala</button>
           </div>
         </div>
       </div>

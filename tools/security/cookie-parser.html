@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Cookie 解析器 - WebUtils</title>
+    <title>Cookie ayrıştırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Cookie 解析器，在线分析，安全工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="cookie parser cookie 解析器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Cookie Ayrıştırıcılar, çevrimiçi analizler, güvenlik araçları, yükleme yapmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="cookie parser cookie ayrıştırıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/security/cookie-parser" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/security/cookie-parser" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Cookie 解析器 - WebUtils" />
+    <meta property="og:title" content="Cookie ayrıştırıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Cookie 解析器，在线分析，安全工具，浏览器本地运行无需上传"
+      content="Cookie Ayrıştırıcılar, çevrimiçi analizler, güvenlik araçları, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/security/cookie-parser" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/security/cookie-parser" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Cookie 解析器 - WebUtils" />
+    <meta name="twitter:title" content="Cookie ayrıştırıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Cookie 解析器，在线分析，安全工具，浏览器本地运行无需上传"
+      content="Cookie Ayrıştırıcılar, çevrimiçi analizler, güvenlik araçları, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "安全工具",
-            "item": "https://tools.realtime-ai.chat/tools/security/"
+            "name": "Güvenlik araçları",
+            "item": "https://tools.veridostu.com/tools/security/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Cookie 解析器",
-            "item": "https://tools.realtime-ai.chat/tools/security/cookie-parser"
+            "name": "Cookie ayrıştırıcı",
+            "item": "https://tools.veridostu.com/tools/security/cookie-parser"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Cookie 解析器 - WebUtils",
+        "name": "Cookie ayrıştırıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -627,32 +630,34 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>🍪 Cookie 解析器</h1>
-          <p>解析和分析 HTTP Cookie，检查安全属性设置</p>
+          <h1>Cookie ayrıştırıcı</h1>
+          <p>ayrıştır ve analiz et HTTP Cookie, Güvenlik özelliği ayarlarını kontrol edin</p>
         </header>
 
         <section class="input-section">
-          <h3>📝 输入 Cookie</h3>
+          <h3>📝 Girdi Cookie</h3>
 
           <div class="input-tabs">
             <button class="input-tab active" onclick="switchInputTab('setcookie')">
-              Set-Cookie 头
+              Set-Cookie kafa
             </button>
             <button class="input-tab" onclick="switchInputTab('cookieheader')">
-              Cookie 请求头
+              Cookie İstek başlığı
             </button>
-            <button class="input-tab" onclick="switchInputTab('browser')">浏览器 Cookie</button>
+            <button class="input-tab" onclick="switchInputTab('browser')">Tarayıcı Cookie</button>
           </div>
 
           <div class="input-panel active" id="setcookiePanel">
             <textarea
               id="setCookieInput"
-              placeholder="粘贴 Set-Cookie 响应头，每行一个：
+              placeholder="Yapıştır Set-Cookie Yanıt başlıkları, her satıra bir tane:
 Set-Cookie: session=abc123; Path=/; Secure; HttpOnly; SameSite=Strict
 Set-Cookie: user=john; Max-Age=86400; Domain=.example.com"
             ></textarea>
@@ -661,25 +666,28 @@ Set-Cookie: user=john; Max-Age=86400; Domain=.example.com"
           <div class="input-panel" id="cookieheaderPanel">
             <textarea
               id="cookieHeaderInput"
-              placeholder="粘贴 Cookie 请求头：
+              placeholder="Yapıştır Cookie İstek başlığı:
 Cookie: session=abc123; user=john; theme=dark"
             ></textarea>
           </div>
 
           <div class="input-panel" id="browserPanel">
-            <p>点击下方按钮读取当前页面的 Cookie（仅能读取非 HttpOnly 的 Cookie）</p>
-            <button onclick="readBrowserCookies()">🔍 读取浏览器 Cookie</button>
+            <p>
+              Güncel sayfayı okumak için aşağıdaki butona tıklayın Cookie(Yalnızca olmayanları
+              okuyabilir HttpOnly arasında Cookie)
+            </p>
+            <button onclick="readBrowserCookies()">🔍 tarayıcıyı oku Cookie</button>
             <textarea
               id="browserCookieInput"
               readonly=""
-              placeholder="浏览器 Cookie 将显示在这里..."
+              placeholder="Tarayıcı Cookie burada gösterilecek..."
             ></textarea>
           </div>
 
           <div class="btn-group">
-            <button onclick="parseCookies()">🔍 解析 Cookie</button>
-            <button class="secondary" onclick="loadSample()">📄 加载示例</button>
-            <button class="secondary" onclick="clearAll()">🗑️ 清空</button>
+            <button onclick="parseCookies()">🔍 ayrıştırmak Cookie</button>
+            <button class="secondary" onclick="loadSample()">📄 Örnekler yükleniyor</button>
+            <button class="secondary" onclick="clearAll()">🗑️ Temizle</button>
           </div>
         </section>
 
@@ -689,45 +697,46 @@ Cookie: session=abc123; user=john; theme=dark"
         </section>
 
         <div class="info-box">
-          <h4>💡 Cookie 安全属性说明</h4>
+          <h4>💡 Cookie Güvenlik özelliği açıklaması</h4>
           <ul>
             <li>
               <strong>Secure</strong>
-              - 仅通过 HTTPS 传输，防止中间人窃取
+              - sadece aracılığıyla HTTPS Aracıların hırsızlığını önlemek için iletim
             </li>
             <li>
               <strong>HttpOnly</strong>
-              - 禁止 JavaScript 访问，防止 XSS 窃取
+              - yasak JavaScript erişim, engellemek XSS çalmak
             </li>
             <li>
               <strong>SameSite</strong>
-              - 控制跨站请求时是否发送 Cookie
+              - Siteler arası istek gönderildiğinde gönderilip gönderilmeyeceğini kontrol edin
+              Cookie
               <ul>
                 <li>
                   <code>Strict</code>
-                  - 完全禁止跨站发送
+                  - Siteler arası gönderimi tamamen devre dışı bırakın
                 </li>
                 <li>
                   <code>Lax</code>
-                  - 允许安全的顶级导航
+                  - Güvenli üst düzey gezinmeye izin ver
                 </li>
                 <li>
                   <code>None</code>
-                  - 允许跨站发送（需配合 Secure）
+                  - Siteler arası gönderime izin ver (işbirliği gerektirir) Secure)
                 </li>
               </ul>
             </li>
             <li>
               <strong>Domain</strong>
-              - Cookie 有效的域名范围
+              - Cookie Geçerli alan adı aralığı
             </li>
             <li>
               <strong>Path</strong>
-              - Cookie 有效的路径范围
+              - Cookie Geçerli yol aralığı
             </li>
             <li>
               <strong>Max-Age / Expires</strong>
-              - Cookie 过期时间
+              - Cookie son kullanma süresi
             </li>
           </ul>
         </div>

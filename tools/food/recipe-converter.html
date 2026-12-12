@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>食谱份量转换器 - WebUtils</title>
+    <title>Tarif boyutu dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="调整食谱食材份量" />
-    <meta name="keywords" content="食谱 份量 recipe converter cooking" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Tarif içerik miktarlarını ayarlayın" />
+    <meta name="keywords" content="Tarif Porsiyon Boyutu recipe converter cooking" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/food/recipe-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/food/recipe-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="食谱份量转换器 - WebUtils" />
-    <meta property="og:description" content="调整食谱食材份量" />
+    <meta property="og:title" content="Tarif boyutu dönüştürücü - Veridostu Araçlar" />
+    <meta property="og:description" content="Tarif içerik miktarlarını ayarlayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/food/recipe-converter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/food/recipe-converter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="食谱份量转换器 - WebUtils" />
-    <meta name="twitter:description" content="调整食谱食材份量" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Tarif boyutu dönüştürücü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Tarif içerik miktarlarını ayarlayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "餐饮食品",
-            "item": "https://tools.realtime-ai.chat/tools/food/"
+            "name": "Yemek",
+            "item": "https://tools.veridostu.com/tools/food/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "食谱份量转换器",
-            "item": "https://tools.realtime-ai.chat/tools/food/recipe-converter"
+            "name": "Tarif boyutu dönüştürücü",
+            "item": "https://tools.veridostu.com/tools/food/recipe-converter"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "食谱份量转换器 - WebUtils",
+        "name": "Tarif boyutu dönüştürücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -599,60 +599,69 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">食谱份量转换</span>
+          <span class="breadcrumb-current">Tarif boyutu dönüşümü</span>
         </nav>
 
-        <h1>👨‍🍳 食谱份量转换器</h1>
-        <p class="subtitle">智能调整食材份量，轻松烹饪任意人数</p>
+        <h1>Tarif boyutu dönüştürücü</h1>
+        <p class="subtitle">
+          İstediğiniz sayıda kişiye kolayca yemek pişirmek için malzemelerin porsiyonlarını akıllıca
+          ayarlayın
+        </p>
 
         <div class="servings-control">
           <button class="servings-btn" onclick="changeServings(-1)">−</button>
           <div class="servings-display">
-            <div class="servings-label">原始份量</div>
+            <div class="servings-label">Orijinal porsiyon boyutu</div>
             <div class="servings-value" id="originalServings">4</div>
-            <div class="servings-text">人份</div>
+            <div class="servings-text">kişi payı</div>
           </div>
           <span style="font-size: 1.5rem; color: var(--text-muted)">→</span>
           <div class="servings-display">
-            <div class="servings-label">目标份量</div>
+            <div class="servings-label">hedef porsiyon boyutu</div>
             <div class="servings-value" id="targetServings">4</div>
-            <div class="servings-text">人份</div>
+            <div class="servings-text">kişi payı</div>
           </div>
           <button class="servings-btn" onclick="changeServings(1)">+</button>
         </div>
 
         <div class="quick-btns">
-          <button class="quick-btn" onclick="setServings(1)">1人份</button>
-          <button class="quick-btn" onclick="setServings(2)">2人份</button>
-          <button class="quick-btn" onclick="setServings(4)">4人份</button>
-          <button class="quick-btn" onclick="setServings(6)">6人份</button>
-          <button class="quick-btn" onclick="setServings(8)">8人份</button>
-          <button class="quick-btn" onclick="setServings(10)">10人份</button>
+          <button class="quick-btn" onclick="setServings(1)">1kişi payı</button>
+          <button class="quick-btn" onclick="setServings(2)">2kişi payı</button>
+          <button class="quick-btn" onclick="setServings(4)">4kişi payı</button>
+          <button class="quick-btn" onclick="setServings(6)">6kişi payı</button>
+          <button class="quick-btn" onclick="setServings(8)">8kişi payı</button>
+          <button class="quick-btn" onclick="setServings(10)">10kişi payı</button>
         </div>
 
         <div class="scale-info" id="scaleInfo">
-          缩放比例:
+          Yakınlaştırma oranı:
           <span class="scale-factor">1.00x</span>
         </div>
 
         <div class="card">
-          <div class="card-title">📝 食材列表</div>
+          <div class="card-title">📝 Malzemeler listesi</div>
           <div class="ingredients-list" id="ingredientsList">
             <!-- Ingredients will be rendered here -->
           </div>
           <div class="add-ingredient">
-            <input type="text" id="ingredientName" placeholder="食材名称 (如: 鸡蛋)" />
-            <input type="text" id="ingredientAmount" placeholder="数量 (如: 200g 或 2个)" />
-            <button onclick="addIngredient()">添加</button>
+            <input type="text" id="ingredientName" placeholder="İçerik adı (Mesela: yumurtalar)" />
+            <input
+              type="text"
+              id="ingredientAmount"
+              placeholder="miktar (Mesela: 200g veya 2bir)"
+            />
+            <button onclick="addIngredient()">Ekle</button>
           </div>
         </div>
 

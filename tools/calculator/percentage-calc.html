@@ -1,43 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Percentage Calc - WebUtils</title>
+    <title>Yüzde Hesaplama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Percentage Calc，在线使用，计算器，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Percentage Calc, Çevrimiçi kullanım, hesap makinesi, tarayıcı yüklemeye gerek kalmadan yerel olarak çalışır"
+    />
     <meta name="keywords" content="percentage calc" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/percentage-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/percentage-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Percentage Calc - WebUtils" />
+    <meta property="og:title" content="Percentage Calc - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Percentage Calc，在线使用，计算器，浏览器本地运行无需上传"
+      content="Percentage Calc, Çevrimiçi kullanım, hesap makinesi, tarayıcı yüklemeye gerek kalmadan yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/percentage-calc"
+      content="https://tools.veridostu.com/tools/calculator/percentage-calc"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Percentage Calc - WebUtils" />
+    <meta name="twitter:title" content="Percentage Calc - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Percentage Calc，在线使用，计算器，浏览器本地运行无需上传"
+      content="Percentage Calc, Çevrimiçi kullanım, hesap makinesi, tarayıcı yüklemeye gerek kalmadan yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Percentage Calc",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/percentage-calc"
+            "item": "https://tools.veridostu.com/tools/calculator/percentage-calc"
           }
         ]
       }
@@ -78,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Percentage Calc - WebUtils",
+        "name": "Percentage Calc - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -477,38 +480,40 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📊 百分比计算器</h1>
+        <h1>Yüzde Hesaplama</h1>
 
         <div class="card">
-          <h3>X 是 Y 的百分之几？</h3>
+          <h3>X Evet Y yüzdesi?</h3>
           <div class="calc-row">
             <input type="number" id="calc1-x" placeholder="X" oninput="calc1()" />
-            <span>是</span>
+            <span>Evet</span>
             <input type="number" id="calc1-y" placeholder="Y" oninput="calc1()" />
-            <span>的</span>
+            <span>arasında</span>
             <div class="result" id="calc1-result">?%</div>
           </div>
           <div class="examples">
-            <h4>常用场景：完成率、占比</h4>
+            <h4>Yaygın senaryolar: tamamlanma oranı, oran</h4>
             <div class="example-list">
-              <div class="example" onclick="setCalc1(75, 100)">75是100的?%</div>
-              <div class="example" onclick="setCalc1(30, 150)">30是150的?%</div>
-              <div class="example" onclick="setCalc1(1, 3)">1是3的?%</div>
+              <div class="example" onclick="setCalc1(75, 100)">75Evet100arasında?%</div>
+              <div class="example" onclick="setCalc1(30, 150)">30Evet150arasında?%</div>
+              <div class="example" onclick="setCalc1(1, 3)">1Evet3arasında?%</div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3>Y 的 X% 是多少？</h3>
+          <h3>Y arasında X% ne kadar?</h3>
           <div class="calc-row">
             <input type="number" id="calc2-y" placeholder="Y" oninput="calc2()" />
-            <span>的</span>
+            <span>arasında</span>
             <input type="number" id="calc2-x" placeholder="X%" oninput="calc2()" />
-            <span>% 是</span>
+            <span>% Evet</span>
             <div class="result" id="calc2-result">?</div>
           </div>
           <div class="quick-percentages">
@@ -521,44 +526,44 @@
             <button class="quick-btn" onclick="setQuickPercent(75)">75%</button>
           </div>
           <div class="examples">
-            <h4>常用场景：折扣、税费、小费</h4>
+            <h4>Yaygın senaryolar: indirimler, vergiler, ipuçları</h4>
             <div class="example-list">
-              <div class="example" onclick="setCalc2(100, 20)">100的20%</div>
-              <div class="example" onclick="setCalc2(299, 15)">299的15%（小费）</div>
-              <div class="example" onclick="setCalc2(1000, 6)">1000的6%（税）</div>
+              <div class="example" onclick="setCalc2(100, 20)">100arasında20%</div>
+              <div class="example" onclick="setCalc2(299, 15)">299arasında15%(bahşiş)</div>
+              <div class="example" onclick="setCalc2(1000, 6)">1000arasında6%(vergi)</div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3>X% 是 Z，那么 100% 是多少？</h3>
+          <h3>X% Evet Z, sonra 100% ne kadar?</h3>
           <div class="calc-row">
             <input type="number" id="calc3-x" placeholder="X%" oninput="calc3()" />
-            <span>% 是</span>
+            <span>% Evet</span>
             <input type="number" id="calc3-z" placeholder="Z" oninput="calc3()" />
-            <span>，100% 是</span>
+            <span>, 100% Evet</span>
             <div class="result" id="calc3-result">?</div>
           </div>
           <div class="examples">
-            <h4>常用场景：反推原价</h4>
+            <h4>Yaygın senaryo: Orijinal fiyatın tersine çevrilmesi</h4>
             <div class="example-list">
-              <div class="example" onclick="setCalc3(80, 160)">80%是160（原价?）</div>
-              <div class="example" onclick="setCalc3(70, 210)">70%是210（原价?）</div>
+              <div class="example" onclick="setCalc3(80, 160)">80%Evet160(orijinal fiyat?)</div>
+              <div class="example" onclick="setCalc3(70, 210)">70%Evet210(orijinal fiyat?)</div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3>从 X 变到 Y，变化了百分之几？</h3>
+          <h3>itibaren X olarak değiştir Y, Yüzde kaç değişti??</h3>
           <div class="calc-row">
-            <input type="number" id="calc4-x" placeholder="原值X" oninput="calc4()" />
+            <input type="number" id="calc4-x" placeholder="orijinal değerX" oninput="calc4()" />
             <span>→</span>
-            <input type="number" id="calc4-y" placeholder="新值Y" oninput="calc4()" />
+            <input type="number" id="calc4-y" placeholder="yeni değerY" oninput="calc4()" />
             <span>=</span>
             <div class="result" id="calc4-result">?%</div>
           </div>
           <div class="examples">
-            <h4>常用场景：涨跌幅、增长率</h4>
+            <h4>Yaygın senaryolar: yükseliş ve düşüş, büyüme oranı</h4>
             <div class="example-list">
               <div class="example" onclick="setCalc4(100, 120)">100→120</div>
               <div class="example" onclick="setCalc4(200, 150)">200→150</div>
@@ -568,26 +573,26 @@
         </div>
 
         <div class="card">
-          <h3>X 增加/减少 Y% 后是多少？</h3>
+          <h3>X artış/azaltmak Y% Ne kadar sonra?</h3>
           <div class="calc-row">
-            <input type="number" id="calc5-x" placeholder="原值X" oninput="calc5()" />
+            <input type="number" id="calc5-x" placeholder="orijinal değerX" oninput="calc5()" />
             <select
               id="calc5-op"
               onchange="calc5()"
               style="padding: 12px; border-radius: 8px; border: 2px solid #e0e0e0"
             >
-              <option value="add">增加</option>
-              <option value="sub">减少</option>
+              <option value="add">artış</option>
+              <option value="sub">azaltmak</option>
             </select>
             <input type="number" id="calc5-y" placeholder="Y%" oninput="calc5()" />
             <span>% =</span>
             <div class="result" id="calc5-result">?</div>
           </div>
           <div class="examples">
-            <h4>常用场景：加价、打折</h4>
+            <h4>Yaygın senaryolar: fiyat artışı, indirim</h4>
             <div class="example-list">
-              <div class="example" onclick="setCalc5(100, 'add', 20)">100增加20%</div>
-              <div class="example" onclick="setCalc5(200, 'sub', 30)">200减少30%</div>
+              <div class="example" onclick="setCalc5(100, 'add', 20)">100artış20%</div>
+              <div class="example" onclick="setCalc5(200, 'sub', 30)">200azaltmak30%</div>
             </div>
           </div>
         </div>

@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>持仓盈亏计算器 - WebUtils</title>
+    <title>Pozisyon kar ve zarar hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算加密货币持仓盈亏" />
-    <meta name="keywords" content="持仓 盈亏 加密货币 收益" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kripto para pozisyonlarındaki kar ve zararı hesaplayın" />
+    <meta name="keywords" content="Pozisyon Karı ve Zararı Kripto Para Karı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/crypto/profit-loss" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/crypto/profit-loss" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="持仓盈亏计算器 - WebUtils" />
-    <meta property="og:description" content="计算加密货币持仓盈亏" />
+    <meta property="og:title" content="Pozisyon kar ve zarar hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Kripto para pozisyonlarındaki kar ve zararı hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/crypto/profit-loss" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/crypto/profit-loss" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="持仓盈亏计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算加密货币持仓盈亏" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Pozisyon kar ve zarar hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Kripto para pozisyonlarındaki kar ve zararı hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "加密货币",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/"
+            "name": "Kripto para",
+            "item": "https://tools.veridostu.com/tools/crypto/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "持仓盈亏计算器",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/profit-loss"
+            "name": "Pozisyon kar ve zarar hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/crypto/profit-loss"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "持仓盈亏计算器 - WebUtils",
+        "name": "Pozisyon kar ve zarar hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -514,121 +520,127 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📊 持仓盈亏计算器</h1>
-        <p class="subtitle">计算加密货币买卖的盈亏和收益率</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Pozisyon kar ve zarar hesaplayıcısı</h1>
+        <p class="subtitle">Kripto Para Alım ve Satımında Kâr/Zarar ve Getiriyi Hesaplayın</p>
 
         <div class="card">
-          <div class="card-title">💰 买入信息</div>
+          <div class="card-title">💰 Bilgi satın al</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-------usdt-">买入价格 (USDT)</label>
+              <label for="input-------usdt-">alış fiyatı (USDT)</label>
               <input
                 type="number"
                 id="buyPrice"
                 value="30000"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----">买入数量</label>
+              <label for="input-----">Miktarı satın al</label>
               <input
                 type="number"
                 id="buyAmount"
                 value="0.1"
                 min="0"
                 step="0.0001"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">买入手续费率 (%)</label>
+              <label for="input-----------">Satın alma ücreti (%)</label>
               <input
                 type="number"
                 id="buyFeeRate"
                 value="0.1"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📈 卖出/当前信息</div>
+          <div class="card-title">📈 satmak/Güncel bilgiler</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----------usdt-">卖出/当前价格 (USDT)</label>
+              <label for="input----------usdt-">satmak/güncel fiyat (USDT)</label>
               <input
                 type="number"
                 id="sellPrice"
                 value="35000"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">卖出手续费率 (%)</label>
+              <label for="input-----------">Satış ücreti (%)</label>
               <input
                 type="number"
                 id="sellFeeRate"
                 value="0.1"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算盈亏">
-            计算盈亏
+          <button
+            class="btn btn-primary"
+            onclick="calculate()"
+            aria-label="Kar ve zararı hesaplayın"
+          >
+            Kar ve zararı hesaplayın
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight" id="plHighlight">
-            <div class="highlight-label">盈亏金额</div>
+            <div class="highlight-label">Kâr ve zarar tutarı</div>
             <div class="highlight-value" id="profitLoss"></div>
             <div class="highlight-pct" id="profitPct"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📋 详细信息</div>
+            <div class="card-title">📋 Ayrıntılar</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">买入成本</div>
+                <div class="result-label">Satın alma maliyeti</div>
                 <div class="result-value" id="buyCost"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">买入手续费</div>
+                <div class="result-label">Satın alma ücreti</div>
                 <div class="result-value" id="buyFee"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">卖出收入</div>
+                <div class="result-label">satış hasılatı</div>
                 <div class="result-value" id="sellRevenue"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">卖出手续费</div>
+                <div class="result-label">Satış ücreti</div>
                 <div class="result-value" id="sellFee"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">总手续费</div>
+                <div class="result-label">toplam işlem ücreti</div>
                 <div class="result-value" id="totalFee"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">净收益率</div>
+                <div class="result-label">net kar marjı</div>
                 <div class="result-value" id="netReturn"></div>
               </div>
             </div>

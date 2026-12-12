@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>百分比计算器 - WebUtils</title>
+    <title>yüzde hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="多种百分比计算模式：求百分比、增减、占比等" />
-    <meta name="keywords" content="百分比 percent 计算 增长率 折扣" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Çeşitli yüzde hesaplama modları: yüzde bulma, artırma veya azaltma, orantı vb."
+    />
+    <meta name="keywords" content="Yüzde percent Büyüme oranı indirimini hesaplayın" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/percentage" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/percentage" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="百分比计算器 - WebUtils" />
-    <meta property="og:description" content="多种百分比计算模式：求百分比、增减、占比等" />
+    <meta property="og:title" content="yüzde hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Çeşitli yüzde hesaplama modları: yüzde bulma, artırma veya azaltma, orantı vb."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/calculator/percentage" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/calculator/percentage" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="百分比计算器 - WebUtils" />
-    <meta name="twitter:description" content="多种百分比计算模式：求百分比、增减、占比等" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="yüzde hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Çeşitli yüzde hesaplama modları: yüzde bulma, artırma veya azaltma, orantı vb."
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "百分比计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/percentage"
+            "name": "yüzde hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/percentage"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "百分比计算器 - WebUtils",
+        "name": "yüzde hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -483,39 +492,41 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
-        <h1>百分比计算器</h1>
-        <p class="subtitle">常用百分比计算</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
+        <h1>yüzde hesaplayıcı</h1>
+        <p class="subtitle">Yaygın olarak kullanılan yüzde hesaplamaları</p>
 
         <div class="card">
-          <div class="card-title">X 是 Y 的百分之几？</div>
+          <div class="card-title">X Evet Y yüzdesi?</div>
           <div class="calc-row">
             <input type="number" id="calc1-x" placeholder="X" />
-            <span>是</span>
+            <span>Evet</span>
             <input type="number" id="calc1-y" placeholder="Y" />
-            <span>的</span>
+            <span>arasında</span>
           </div>
           <div class="result" id="result1">?%</div>
         </div>
 
         <div class="card">
-          <div class="card-title">Y 的 X% 是多少？</div>
+          <div class="card-title">Y arasında X% ne kadar?</div>
           <div class="calc-row">
             <input type="number" id="calc2-y" placeholder="Y" />
-            <span>的</span>
+            <span>arasında</span>
             <input type="number" id="calc2-x" placeholder="X" />
-            <span>% 是</span>
+            <span>% Evet</span>
           </div>
           <div class="result" id="result2">?</div>
         </div>
 
         <div class="card">
-          <div class="card-title">X 增加/减少 Y% 后是多少？</div>
+          <div class="card-title">X artış/azaltmak Y% Ne kadar sonra?</div>
           <div class="calc-row">
             <input type="number" id="calc3-x" placeholder="X" />
             <select
@@ -528,8 +539,8 @@
                 color: var(--color-text-primary);
               "
             >
-              <option value="add">增加</option>
-              <option value="sub">减少</option>
+              <option value="add">artış</option>
+              <option value="sub">azaltmak</option>
             </select>
             <input type="number" id="calc3-y" placeholder="Y" />
             <span>%</span>
@@ -538,17 +549,19 @@
         </div>
 
         <div class="card">
-          <div class="card-title">从 X 到 Y 的变化百分比</div>
+          <div class="card-title">itibaren X varış Y yüzde değişimi</div>
           <div class="calc-row">
-            <input type="number" id="calc4-x" placeholder="原值 X" />
+            <input type="number" id="calc4-x" placeholder="orijinal değer X" />
             <span>→</span>
-            <input type="number" id="calc4-y" placeholder="新值 Y" />
+            <input type="number" id="calc4-y" placeholder="yeni değer Y" />
           </div>
           <div class="result" id="result4">?%</div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>

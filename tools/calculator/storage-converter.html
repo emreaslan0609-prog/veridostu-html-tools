@@ -1,40 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>存储单位换算 - WebUtils</title>
+    <title>Depolama birimi dönüşümü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="B/KB/MB/GB/TB/PB 存储单位互转" />
-    <meta name="keywords" content="存储 单位 字节 kb mb gb tb 换算" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="B/KB/MB/GB/TB/PB Depolama birimi aktarımı" />
+    <meta name="keywords" content="Depolama birimi baytı kb mb gb tb Dönüşüm" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/storage-converter"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/storage-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="存储单位换算 - WebUtils" />
-    <meta property="og:description" content="B/KB/MB/GB/TB/PB 存储单位互转" />
+    <meta property="og:title" content="Depolama birimi dönüşümü - Veridostu Araçlar" />
+    <meta property="og:description" content="B/KB/MB/GB/TB/PB Depolama birimi aktarımı" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/storage-converter"
+      content="https://tools.veridostu.com/tools/calculator/storage-converter"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="存储单位换算 - WebUtils" />
-    <meta name="twitter:description" content="B/KB/MB/GB/TB/PB 存储单位互转" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Depolama birimi dönüşümü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="B/KB/MB/GB/TB/PB Depolama birimi aktarımı" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "存储单位换算",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/storage-converter"
+            "name": "Depolama birimi dönüşümü",
+            "item": "https://tools.veridostu.com/tools/calculator/storage-converter"
           }
         ]
       }
@@ -75,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "存储单位换算 - WebUtils",
+        "name": "Depolama birimi dönüşümü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -506,21 +503,25 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+          <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+          <button
+            class="theme-toggle"
+            onclick="toggleTheme()"
+            title="temayı değiştir"
+            aria-label="🌙"
+          >
             🌙
           </button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">💾</span>
-              存储单位换算
-            </h1>
-            <p class="desc">B/KB/MB/GB/TB/PB 互转</p>
+            <h1>Depolama birimi dönüşümü</h1>
+            <p class="desc">B/KB/MB/GB/TB/PB aktarma</p>
           </div>
         </div>
         <div class="main-card">
@@ -530,8 +531,8 @@
               id="value"
               value="1"
               oninput="convert()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
             <select id="unit" onchange="convert()">
               <option value="0">B</option>
@@ -546,9 +547,11 @@
         </div>
         <footer>
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+            <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+              GitHub
+            </a>
             ·
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

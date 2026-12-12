@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>个人简介生成器 - WebUtils</title>
+    <title>Profil oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成个性化的社交媒体个人简介" />
-    <meta name="keywords" content="个人简介 bio 自我介绍 profile 社交媒体" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kişiselleştirilmiş sosyal medya profilleri oluşturun" />
+    <meta name="keywords" content="Profil bio kendini tanıt profile Sosyal medya" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/social-media/bio-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/social-media/bio-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="个人简介生成器 - WebUtils" />
-    <meta property="og:description" content="生成个性化的社交媒体个人简介" />
+    <meta property="og:title" content="Profil oluşturucu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Kişiselleştirilmiş sosyal medya profilleri oluşturun"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/social-media/bio-generator"
+      content="https://tools.veridostu.com/tools/social-media/bio-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="个人简介生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成个性化的社交媒体个人简介" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Profil oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Kişiselleştirilmiş sosyal medya profilleri oluşturun"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "社交媒体",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/"
+            "name": "Sosyal medya",
+            "item": "https://tools.veridostu.com/tools/social-media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "个人简介生成器",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/bio-generator"
+            "name": "Profil oluşturucu",
+            "item": "https://tools.veridostu.com/tools/social-media/bio-generator"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "个人简介生成器 - WebUtils",
+        "name": "Profil oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -646,91 +652,100 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">个人简介生成器</span>
+            <span class="breadcrumb-current">Profil oluşturucu</span>
           </nav>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">👤</span>
-              个人简介生成器
-            </h1>
-            <p class="desc">根据你的职业和风格，生成独特的社交媒体个人简介</p>
+            <h1>Profil oluşturucu</h1>
+            <p class="desc">
+              Kariyerinize ve tarzınıza göre benzersiz bir sosyal medya profili oluşturun
+            </p>
           </div>
         </div>
 
         <div class="main-card">
           <div class="form-row">
             <div class="form-group">
-              <label>你的名字/昵称</label>
-              <input type="text" id="name" placeholder="例如: 小明" />
+              <label>adınız/Takma ad</label>
+              <input type="text" id="name" placeholder="örneğin: Xiao Ming" />
             </div>
             <div class="form-group">
-              <label>职业/身份</label>
-              <input type="text" id="profession" placeholder="例如: 设计师、程序员、学生..." />
+              <label>Kariyer/kimlik</label>
+              <input
+                type="text"
+                id="profession"
+                placeholder="örneğin: Tasarımcılar, programcılar, öğrenciler..."
+              />
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label>所在城市</label>
-              <input type="text" id="location" placeholder="例如: 上海、北京..." />
+              <label>Şehir</label>
+              <input type="text" id="location" placeholder="örneğin: Şanghay, Pekin..." />
             </div>
             <div class="form-group">
-              <label>风格偏好</label>
+              <label>stil tercihi</label>
               <select id="style">
-                <option value="professional">专业正式</option>
-                <option value="casual">轻松随性</option>
-                <option value="creative">创意独特</option>
-                <option value="minimal">简约极简</option>
-                <option value="funny">幽默搞笑</option>
-                <option value="inspiring">励志正能量</option>
+                <option value="professional">Profesyonel ve resmi</option>
+                <option value="casual">Rahat ve gündelik</option>
+                <option value="creative">Yaratıcı ve benzersiz</option>
+                <option value="minimal">Basit ve minimalist</option>
+                <option value="funny">Esprili ve komik</option>
+                <option value="inspiring">İlham veren pozitif enerji</option>
               </select>
             </div>
           </div>
 
           <div class="form-group">
-            <label>兴趣爱好（按回车添加）</label>
+            <label>İlgi alanları ve hobiler (eklemek için Enter tuşuna basın))</label>
             <div class="interests-input" id="interestsInput">
-              <input type="text" id="interestField" placeholder="输入兴趣后按回车..." />
+              <input
+                type="text"
+                id="interestField"
+                placeholder="İlgi alanlarınızı girin ve Enter'a basın..."
+              />
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label>平台</label>
+              <label>platformu</label>
               <select id="platform">
                 <option value="instagram">Instagram</option>
                 <option value="twitter">Twitter/X</option>
                 <option value="linkedin">LinkedIn</option>
-                <option value="weibo">微博</option>
-                <option value="xiaohongshu">小红书</option>
+                <option value="weibo">Weibo</option>
+                <option value="xiaohongshu">küçük kırmızı kitap</option>
               </select>
             </div>
             <div class="form-group">
-              <label>语言</label>
+              <label>dil</label>
               <select id="language">
-                <option value="chinese">中文</option>
+                <option value="chinese">Çince</option>
                 <option value="english">English</option>
-                <option value="mixed">中英混合</option>
+                <option value="mixed">Karışık Çince ve İngilizce</option>
               </select>
             </div>
           </div>
 
           <div class="toolbar">
-            <button class="primary" id="btnGenerate">生成简介</button>
-            <button id="btnClear">清空</button>
+            <button class="primary" id="btnGenerate">Yapı tanıtımı</button>
+            <button id="btnClear">Temizle</button>
           </div>
 
           <div class="output-section">
-            <div class="output-label">生成的简介</div>
+            <div class="output-label">Oluşturulan profil</div>
             <div id="biosContainer"></div>
           </div>
 
@@ -743,9 +758,9 @@
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

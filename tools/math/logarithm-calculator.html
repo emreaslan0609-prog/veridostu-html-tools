@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Logarithm Calculator - WebUtils</title>
+    <title>Logaritma Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Logarithm Calculator，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Logarithm Calculator, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
     <meta name="keywords" content="logarithm calculator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/math/logarithm-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/math/logarithm-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Logarithm Calculator - WebUtils" />
+    <meta property="og:title" content="Logarithm Calculator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Logarithm Calculator，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Logarithm Calculator, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/math/logarithm-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/math/logarithm-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Logarithm Calculator - WebUtils" />
+    <meta name="twitter:title" content="Logarithm Calculator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Logarithm Calculator，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Logarithm Calculator, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数学工具",
-            "item": "https://tools.realtime-ai.chat/tools/math/"
+            "name": "Matematik",
+            "item": "https://tools.veridostu.com/tools/math/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Logarithm Calculator",
-            "item": "https://tools.realtime-ai.chat/tools/math/logarithm-calculator"
+            "item": "https://tools.veridostu.com/tools/math/logarithm-calculator"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Logarithm Calculator - WebUtils",
+        "name": "Logarithm Calculator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -500,28 +497,34 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>对数计算器</h1>
-        <p class="desc">计算各种底数的对数</p>
+        <h1>Logaritma Hesaplayıcı</h1>
+        <p class="desc">Çeşitli tabanların logaritmasını hesaplayın</p>
 
         <div class="card">
           <div class="tabs">
-            <button class="tab active" onclick="setMode('ln', this)" aria-label="自然对数 ln">
-              自然对数 ln
+            <button
+              class="tab active"
+              onclick="setMode('ln', this)"
+              aria-label="doğal logaritma ln"
+            >
+              doğal logaritma ln
             </button>
-            <button class="tab" onclick="setMode('log10', this)" aria-label="常用对数 lg">
-              常用对数 lg
+            <button class="tab" onclick="setMode('log10', this)" aria-label="ortak logaritma lg">
+              ortak logaritma lg
             </button>
-            <button class="tab" onclick="setMode('log2', this)" aria-label="二进制对数">
-              二进制对数
+            <button class="tab" onclick="setMode('log2', this)" aria-label="ikili logaritma">
+              ikili logaritma
             </button>
-            <button class="tab" onclick="setMode('custom', this)" aria-label="自定义底">
-              自定义底
+            <button class="tab" onclick="setMode('custom', this)" aria-label="Özel alt">
+              Özel alt
             </button>
           </div>
 
@@ -532,28 +535,28 @@
           </div>
 
           <div class="input-group">
-            <label for="input----x">真数 x</label>
+            <label for="input----x">gerçek sayılar x</label>
             <input
               type="number"
               id="x"
               value="10"
               step="any"
               oninput="calculate()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
 
           <div class="input-group" id="baseGroup" style="display: none">
-            <label for="input----b">底数 b</label>
+            <label for="input----b">taban b</label>
             <input
               type="number"
               id="base"
               value="2"
               step="any"
               oninput="calculate()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
 
@@ -563,30 +566,30 @@
           </div>
 
           <div class="conversions">
-            <h4>其他对数值</h4>
+            <h4>Diğer günlük değerleri</h4>
             <div class="conversion-item">
-              <span class="name">ln (自然对数)</span>
+              <span class="name">ln (doğal logaritma)</span>
               <span class="val" id="lnVal">-</span>
             </div>
             <div class="conversion-item">
-              <span class="name">lg (常用对数)</span>
+              <span class="name">lg (ortak logaritma)</span>
               <span class="val" id="lgVal">-</span>
             </div>
             <div class="conversion-item">
-              <span class="name">log₂ (二进制)</span>
+              <span class="name">log₂ (ikili)</span>
               <span class="val" id="log2Val">-</span>
             </div>
           </div>
 
           <div class="reference">
-            <h4>对数公式</h4>
+            <h4>Logaritmik formül</h4>
             <p>
               <code>
                 log
                 <sub>b</sub>
                 (x) = ln(x) / ln(b)
               </code>
-              — 换底公式
+              — Alt değiştirme formülü
             </p>
             <p>
               <code>
@@ -598,7 +601,7 @@
                 <sub>b</sub>
                 (y)
               </code>
-              — 乘法法则
+              — çarpma kuralı
             </p>
             <p>
               <code>
@@ -610,7 +613,7 @@
                 <sub>b</sub>
                 (y)
               </code>
-              — 除法法则
+              — bölme kuralı
             </p>
             <p>
               <code>
@@ -622,14 +625,14 @@
                 <sub>b</sub>
                 (x)
               </code>
-              — 幂法则
+              — güç kanunu
             </p>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

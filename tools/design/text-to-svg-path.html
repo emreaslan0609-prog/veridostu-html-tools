@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文字转 SVG 路径 - WebUtils</title>
+    <title>Metinden metne SVG yol | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="将文本渲染为矢量 SVG 路径（使用系统字体或上传 TTF），输出可直接用于 Illustrator / Cricut 的纯路径 SVG。"
+      content="Metni vektör olarak işle SVG Yol (sistem yazı tiplerini kullanın veya yükleyin TTF), Çıkış doğrudan kullanılabilir Illustrator / Cricut saf yol SVG."
     />
     <meta
       name="keywords"
-      content="text to svg path font to path svg outline text 文字转路径 矢量 cricut laser cut"
+      content="text to svg path font to path svg outline text yol vektörüne metin cricut laser cut"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/design/text-to-svg-path" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/text-to-svg-path" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文字转 SVG 路径 - WebUtils" />
+    <meta property="og:title" content="Metinden metne SVG yol - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="将文本渲染为矢量 SVG 路径（使用系统字体或上传 TTF），输出可直接用于 Illustrator / Cricut 的纯路径 SVG。"
+      content="Metni vektör olarak işle SVG Yol (sistem yazı tiplerini kullanın veya yükleyin TTF), Çıkış doğrudan kullanılabilir Illustrator / Cricut saf yol SVG."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/text-to-svg-path"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/design/text-to-svg-path" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文字转 SVG 路径 - WebUtils" />
+    <meta name="twitter:title" content="Metinden metne SVG yol - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="将文本渲染为矢量 SVG 路径（使用系统字体或上传 TTF），输出可直接用于 Illustrator / Cricut 的纯路径 SVG。"
+      content="Metni vektör olarak işle SVG Yol (sistem yazı tiplerini kullanın veya yükleyin TTF), Çıkış doğrudan kullanılabilir Illustrator / Cricut saf yol SVG."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文字转 SVG 路径",
-            "item": "https://tools.realtime-ai.chat/tools/design/text-to-svg-path"
+            "name": "Metinden metne SVG yol",
+            "item": "https://tools.veridostu.com/tools/design/text-to-svg-path"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文字转 SVG 路径 - WebUtils",
+        "name": "Metinden metne SVG yol - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -977,6 +974,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -985,9 +984,10 @@
           <div class="tool-header">
             <div class="tool-icon">✍️</div>
             <div class="tool-info">
-              <h1>文字转 SVG 路径</h1>
+              <h1>Metinden metne SVG yol</h1>
               <p class="desc">
-                将文本转换为纯矢量 SVG 路径，适用于 Illustrator / Cricut / 激光切割，纯本地处理
+                Metni saf vektöre dönüştür SVG için yol Illustrator / Cricut / Lazer kesim, tamamen
+                yerel işleme
               </p>
             </div>
           </div>
@@ -995,12 +995,12 @@
           <!-- 工具栏 -->
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnConvert" class="btn btn-primary">生成路径</button>
-              <button id="btnCopySvg" class="btn">复制 SVG</button>
-              <button id="btnDownload" class="btn">下载 .svg</button>
+              <button id="btnConvert" class="btn btn-primary">Yol oluştur</button>
+              <button id="btnCopySvg" class="btn">Kopyala SVG</button>
+              <button id="btnDownload" class="btn">İndir .svg</button>
             </div>
             <div class="btn-group">
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
             <label class="font-upload-area" id="fontUploadLabel">
               <svg
@@ -1017,7 +1017,7 @@
                 <polyline points="17 8 12 3 7 8"></polyline>
                 <line x1="12" y1="3" x2="12" y2="15"></line>
               </svg>
-              <span id="fontUploadText">上传 TTF/OTF 字体</span>
+              <span id="fontUploadText">yükle TTF/OTF yazı tipi</span>
               <input
                 type="file"
                 id="fontFileInput"
@@ -1030,38 +1030,38 @@
           <!-- 选项栏 -->
           <div class="options-bar">
             <div class="option-item">
-              <label for="fontSize">字号:</label>
+              <label for="fontSize">Yazı tipi boyutu:</label>
               <input type="number" id="fontSize" value="72" min="8" max="500" />
               <span>px</span>
             </div>
             <div class="option-item">
-              <label for="fillColor">填充:</label>
+              <label for="fillColor">dolgu:</label>
               <input type="color" id="fillColor" value="#000000" />
             </div>
             <div class="option-item">
-              <label for="strokeColor">描边:</label>
+              <label for="strokeColor">İnme:</label>
               <input type="color" id="strokeColor" value="#000000" />
             </div>
             <div class="option-item">
-              <label for="strokeWidth">描边宽:</label>
+              <label for="strokeWidth">kontur genişliği:</label>
               <input type="number" id="strokeWidth" value="0" min="0" max="20" />
             </div>
             <div class="option-item">
               <input type="checkbox" id="fillNone" />
-              <label for="fillNone">无填充（仅描边）</label>
+              <label for="fillNone">Doldurma yok (yalnızca kontur)</label>
             </div>
           </div>
 
           <!-- 输入区 -->
           <div style="margin-bottom: var(--space-5)">
             <div class="panel-header">
-              <span class="panel-label">输入文字</span>
+              <span class="panel-label">Metni girin</span>
               <span id="charCount" class="status"></span>
             </div>
             <textarea
               id="textInput"
               class="text-input-area"
-              placeholder="在此输入要转换的文字，例如：Hello World / 欢迎使用"
+              placeholder="Örneğin, dönüştürmek istediğiniz metni buraya girin:Hello World / Hoş geldiniz"
               spellcheck="false"
               rows="3"
             ></textarea>
@@ -1071,22 +1071,24 @@
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">SVG 预览</span>
+                <span class="panel-label">SVG Önizleme</span>
                 <span id="previewMode" class="status"></span>
               </div>
               <div class="svg-preview-box svg-preview-checker" id="svgPreview">
-                <div class="svg-preview-placeholder">输入文字后点击「生成路径」预览</div>
+                <div class="svg-preview-placeholder">
+                  Metni girdikten sonra tıklayın「Yol oluştur」Önizleme
+                </div>
               </div>
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">SVG 代码</span>
+                <span class="panel-label">SVG kod</span>
               </div>
               <textarea
                 id="svgOutput"
                 class="output-svg-code"
                 readonly=""
-                placeholder="生成的 SVG 路径代码..."
+                placeholder="oluşturulan SVG yol kodu..."
                 spellcheck="false"
               ></textarea>
             </div>
@@ -1098,28 +1100,32 @@
             <div id="stats" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="statChars">0</span>
-                <span class="stat-label">字符</span>
+                <span class="stat-label">karakter</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statPaths">0</span>
-                <span class="stat-label">路径段</span>
+                <span class="stat-label">yol bölümü</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statSize">0</span>
-                <span class="stat-label">文件大小</span>
+                <span class="stat-label">dosya boyutu</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1134,20 +1140,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/#design"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/#design"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文字转 SVG 路径",
-            "item": "https://tools.realtime-ai.chat/tools/design/text-to-svg-path"
+            "name": "Metinden metne SVG yol",
+            "item": "https://tools.veridostu.com/tools/design/text-to-svg-path"
           }
         ]
       }

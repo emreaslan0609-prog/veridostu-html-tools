@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>月经周期追踪器 - WebUtils</title>
+    <title>adet döngüsü takibi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="追踪月经周期，预测排卵期" />
-    <meta name="keywords" content="月经 周期 排卵期 安全期 经期" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Adet döngüsünü takip edin ve yumurtlamayı tahmin edin" />
+    <meta name="keywords" content="adet döngüsü yumurtlama dönemi güvenli dönem adet dönemi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/menstrual-cycle" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/menstrual-cycle" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="月经周期追踪器 - WebUtils" />
-    <meta property="og:description" content="追踪月经周期，预测排卵期" />
+    <meta property="og:title" content="adet döngüsü takibi - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Adet döngüsünü takip edin ve yumurtlamayı tahmin edin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/health/menstrual-cycle" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/menstrual-cycle" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="月经周期追踪器 - WebUtils" />
-    <meta name="twitter:description" content="追踪月经周期，预测排卵期" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="adet döngüsü takibi - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Adet döngüsünü takip edin ve yumurtlamayı tahmin edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "月经周期追踪器",
-            "item": "https://tools.realtime-ai.chat/tools/health/menstrual-cycle"
+            "name": "adet döngüsü takibi",
+            "item": "https://tools.veridostu.com/tools/health/menstrual-cycle"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "月经周期追踪器 - WebUtils",
+        "name": "adet döngüsü takibi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -652,77 +658,82 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>月经周期追踪器</h1>
-        <p class="subtitle">追踪月经周期，预测下次经期和排卵日</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>adet döngüsü takibi</h1>
+        <p class="subtitle">
+          Adet döngünüzü takip edin ve bir sonraki adet döneminizi ve yumurtlama gününüzü tahmin
+          edin
+        </p>
 
         <div class="grid">
           <div>
             <div class="card">
-              <div class="card-title">记录月经</div>
+              <div class="card-title">regl dönemini kaydetmek</div>
               <div class="form-group">
-                <label for="input-------">月经开始日期</label>
-                <input type="date" id="periodDate" aria-label="日期选择器" />
+                <label for="input-------">adetin başlama tarihi</label>
+                <input type="date" id="periodDate" aria-label="tarih seçici" />
               </div>
               <div class="form-group">
-                <label for="input-----">经期天数</label>
+                <label for="input-----">adet dönemi günleri</label>
                 <input
                   type="number"
                   id="periodLength"
                   value="5"
                   min="2"
                   max="10"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div style="display: flex; gap: 8px">
-                <button onclick="addPeriod()" aria-label="记录">记录</button>
-                <button class="secondary" onclick="clearData()" aria-label="清除数据">
-                  清除数据
+                <button onclick="addPeriod()" aria-label="kayıt">kayıt</button>
+                <button class="secondary" onclick="clearData()" aria-label="verileri temizle">
+                  verileri temizle
                 </button>
               </div>
             </div>
 
             <div class="card">
               <div class="card-title">
-                <span>月历</span>
+                <span>Aylık takvim</span>
               </div>
               <div class="month-nav">
-                <button class="secondary" onclick="changeMonth(-1)" aria-label="< 上月">
-                  &lt; 上月
+                <button class="secondary" onclick="changeMonth(-1)" aria-label="< geçen ay">
+                  &lt; geçen ay
                 </button>
                 <span id="currentMonth"></span>
-                <button class="secondary" onclick="changeMonth(1)" aria-label="下月 >">
-                  下月 &gt;
+                <button class="secondary" onclick="changeMonth(1)" aria-label="gelecek ay >">
+                  gelecek ay &gt;
                 </button>
               </div>
               <div class="calendar">
-                <div class="calendar-header">日</div>
-                <div class="calendar-header">一</div>
-                <div class="calendar-header">二</div>
-                <div class="calendar-header">三</div>
-                <div class="calendar-header">四</div>
-                <div class="calendar-header">五</div>
-                <div class="calendar-header">六</div>
+                <div class="calendar-header">gün</div>
+                <div class="calendar-header">bir</div>
+                <div class="calendar-header">iki</div>
+                <div class="calendar-header">üç</div>
+                <div class="calendar-header">Dört</div>
+                <div class="calendar-header">beş</div>
+                <div class="calendar-header">altı</div>
               </div>
               <div class="calendar" id="calendarDays"></div>
               <div class="legend">
                 <div class="legend-item">
                   <div class="legend-dot" style="background: #ef4444"></div>
-                  经期
+                  adet dönemi
                 </div>
                 <div class="legend-item">
                   <div class="legend-dot" style="background: #10b981"></div>
-                  排卵日
+                  Yumurtlama günü
                 </div>
                 <div class="legend-item">
                   <div class="legend-dot" style="background: #a78bfa"></div>
-                  易孕期
+                  bereketli dönem
                 </div>
               </div>
             </div>
@@ -730,35 +741,37 @@
 
           <div>
             <div class="result-hero">
-              <div class="label">下次月经预计</div>
+              <div class="label">Beklenen bir sonraki adet dönemi</div>
               <div class="big" id="nextPeriod">-</div>
-              <div class="sub" id="countdown">请记录月经开始日期</div>
+              <div class="sub" id="countdown">Lütfen adetinizin başlangıç tarihini kaydedin</div>
               <div class="stats">
                 <div class="stat">
                   <div class="value" id="avgCycle">-</div>
-                  <div class="label">平均周期</div>
+                  <div class="label">ortalama dönem</div>
                 </div>
                 <div class="stat">
                   <div class="value" id="avgLength">-</div>
-                  <div class="label">平均经期</div>
+                  <div class="label">ortalama adet dönemi</div>
                 </div>
               </div>
             </div>
 
             <div class="card">
-              <div class="card-title">周期阶段</div>
+              <div class="card-title">döngü aşaması</div>
               <div id="phases"></div>
             </div>
 
             <div class="card">
-              <div class="card-title">历史记录</div>
+              <div class="card-title">Tarih</div>
               <div id="history"></div>
             </div>
           </div>
         </div>
 
         <div class="note">
-          本工具基于平均周期计算，仅供参考。每个人的周期可能有所不同，且会受到压力、健康状况等因素影响。如有异常，请咨询医生。
+          Bu araç ortalama döneme göre hesaplanır ve yalnızca referans amaçlıdır. Her kişinin
+          döngüsü farklı olabilir ve stresten, sağlıktan ve diğer faktörlerden etkilenebilir.
+          Herhangi bir anormallik varsa lütfen doktorunuza danışınız.
         </div>
       </div>
     </div>

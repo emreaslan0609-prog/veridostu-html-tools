@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>搜索结果预览 - WebUtils</title>
+    <title>Arama sonuçları önizlemesi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="搜索结果预览，即时预览，SEO 工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="meta preview 搜索结果预览" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Arama sonuçları önizlemesi, anında önizleme, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="meta preview Arama sonuçları önizlemesi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/seo/meta-preview" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/seo/meta-preview" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="搜索结果预览 - WebUtils" />
+    <meta property="og:title" content="Arama sonuçları önizlemesi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="搜索结果预览，即时预览，SEO 工具，浏览器本地运行无需上传"
+      content="Arama sonuçları önizlemesi, anında önizleme, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/seo/meta-preview" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/seo/meta-preview" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="搜索结果预览 - WebUtils" />
+    <meta name="twitter:title" content="Arama sonuçları önizlemesi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="搜索结果预览，即时预览，SEO 工具，浏览器本地运行无需上传"
+      content="Arama sonuçları önizlemesi, anında önizleme, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "SEO 工具",
-            "item": "https://tools.realtime-ai.chat/tools/seo/"
+            "name": "SEO Araçlar",
+            "item": "https://tools.veridostu.com/tools/seo/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "搜索结果预览",
-            "item": "https://tools.realtime-ai.chat/tools/seo/meta-preview"
+            "name": "Arama sonuçları önizlemesi",
+            "item": "https://tools.veridostu.com/tools/seo/meta-preview"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "搜索结果预览 - WebUtils",
+        "name": "Arama sonuçları önizlemesi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -398,41 +401,43 @@
         color: #bdc1c6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>🔎 搜索结果预览</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">
+          <h1>Arama sonuçları önizlemesi</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">
             <span id="theme-icon">🌙</span>
           </button>
         </header>
 
         <article>
-          <h3>输入Meta信息</h3>
+          <h3>GirdiMetabilgi</h3>
 
           <div class="form-group">
             <label>
-              <span>页面标题 (Title)</span>
+              <span>Sayfa başlığı (Title)</span>
               <span class="char-count" id="titleCount">0 / 60</span>
             </label>
             <input
               type="text"
               id="metaTitle"
-              placeholder="输入页面标题"
+              placeholder="Sayfa başlığını girin"
               oninput="updatePreview()"
             />
           </div>
 
           <div class="form-group">
             <label>
-              <span>页面描述 (Meta Description)</span>
+              <span>Sayfa açıklaması (Meta Description)</span>
               <span class="char-count" id="descCount">0 / 160</span>
             </label>
             <textarea
               id="metaDesc"
-              placeholder="输入页面描述"
+              placeholder="Sayfa açıklamasını girin"
               rows="3"
               oninput="updatePreview()"
             ></textarea>
@@ -440,7 +445,7 @@
 
           <div class="form-group">
             <label>
-              <span>页面URL</span>
+              <span>SayfaURL</span>
             </label>
             <input
               type="text"
@@ -452,18 +457,18 @@
 
           <div class="form-group">
             <label>
-              <span>网站名称</span>
+              <span>Web sitesi adı</span>
             </label>
-            <input type="text" id="siteName" placeholder="我的网站" oninput="updatePreview()" />
+            <input type="text" id="siteName" placeholder="web sitem" oninput="updatePreview()" />
           </div>
         </article>
 
         <div class="preview-section">
-          <h3>📱 预览效果</h3>
+          <h3>📱 Önizleme efekti</h3>
 
           <div class="preview-tabs">
             <button class="active" onclick="switchPreview('google')">Google</button>
-            <button onclick="switchPreview('baidu')">百度</button>
+            <button onclick="switchPreview('baidu')">Baidu</button>
             <button onclick="switchPreview('bing')">Bing</button>
           </div>
 
@@ -473,61 +478,65 @@
               <div class="breadcrumb">
                 <div class="favicon">🌐</div>
                 <div class="site-info">
-                  <span class="site-name" id="g-sitename">我的网站</span>
+                  <span class="site-name" id="g-sitename">web sitem</span>
                   <span class="url" id="g-url">https://example.com › page</span>
                 </div>
               </div>
-              <a class="title" id="g-title">页面标题将显示在这里</a>
+              <a class="title" id="g-title">Sayfa başlığı burada görünecek</a>
               <div class="description" id="g-desc">
-                页面描述将显示在这里。一个好的描述应该简洁明了地概括页面内容，吸引用户点击。
+                Sayfa açıklaması burada görünecektir. İyi bir açıklama, sayfa içeriğini kısa ve net
+                bir şekilde özetlemeli ve kullanıcıların tıklamasını sağlamalıdır..
               </div>
             </div>
 
             <!-- 百度预览 -->
             <div id="baidu-preview" class="baidu-preview" style="display: none">
-              <a class="title" id="b-title">页面标题将显示在这里</a>
+              <a class="title" id="b-title">Sayfa başlığı burada görünecek</a>
               <div class="description" id="b-desc">
-                页面描述将显示在这里。一个好的描述应该简洁明了地概括页面内容，吸引用户点击。
+                Sayfa açıklaması burada görünecektir. İyi bir açıklama, sayfa içeriğini kısa ve net
+                bir şekilde özetlemeli ve kullanıcıların tıklamasını sağlamalıdır..
               </div>
               <div class="source">
-                <div class="site-icon">网</div>
+                <div class="site-icon">ağ</div>
                 <span class="site-name" id="b-sitename">example.com</span>
               </div>
             </div>
 
             <!-- Bing 预览 -->
             <div id="bing-preview" class="bing-preview" style="display: none">
-              <a class="title" id="bing-title">页面标题将显示在这里</a>
+              <a class="title" id="bing-title">Sayfa başlığı burada görünecek</a>
               <div class="url" id="bing-url">https://example.com/page</div>
               <div class="description" id="bing-desc">
-                页面描述将显示在这里。一个好的描述应该简洁明了地概括页面内容，吸引用户点击。
+                Sayfa açıklaması burada görünecektir. İyi bir açıklama, sayfa içeriğini kısa ve net
+                bir şekilde özetlemeli ve kullanıcıların tıklamasını sağlamalıdır..
               </div>
             </div>
           </div>
         </div>
 
         <div class="tips">
-          <h4>💡 SEO建议</h4>
+          <h4>💡 SEOÖneriler</h4>
           <ul>
             <li>
-              <strong>标题长度：</strong>
-              建议30-60个字符，中文约15-30字
+              <strong>başlık uzunluğu:</strong>
+              Öneriler30-60karakterler, Çince yakl.15-30kelime
             </li>
             <li>
-              <strong>描述长度：</strong>
-              建议120-160个字符，中文约60-80字
+              <strong>Açıklama uzunluğu:</strong>
+              Öneriler120-160karakterler, Çince yakl.60-80kelime
             </li>
             <li>
-              <strong>标题技巧：</strong>
-              将核心关键词放在标题前面，品牌名放后面
+              <strong>Başlık İpuçları:</strong>
+              Temel anahtar kelimeleri başlığın önüne ve marka adını arkaya koyun
             </li>
             <li>
-              <strong>描述技巧：</strong>
-              包含行动号召词，如"了解更多"、"立即查看"等
+              <strong>Açıklama becerileri:</strong>
+              Aşağıdaki gibi bir harekete geçirici mesaj ekleyin:"Daha fazla bilgi edinin", "Şimdi
+              görüntüle"Bekle
             </li>
             <li>
-              <strong>避免重复：</strong>
-              每个页面都应该有独特的标题和描述
+              <strong>çoğaltmayı önlemek:</strong>
+              Her sayfanın benzersiz bir başlığı ve açıklaması olmalıdır
             </li>
           </ul>
         </div>

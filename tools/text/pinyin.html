@@ -1,40 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>汉字转拼音 - WebUtils</title>
+    <title>Çince karakterleri Pinyin'e dönüştürün | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="汉字转拼音，在线使用，文本工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="汉字转拼音" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Çince karakterleri Pinyin'e dönüştürün, çevrimiçi metin aracını kullanın, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
+    />
+    <meta name="keywords" content="Çince karakterleri Pinyin'e dönüştürün" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/pinyin" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/pinyin" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="汉字转拼音 - WebUtils" />
+    <meta
+      property="og:title"
+      content="Çince karakterleri Pinyin'e dönüştürün - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="汉字转拼音，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Çince karakterleri Pinyin'e dönüştürün, çevrimiçi metin aracını kullanın, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/pinyin" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/pinyin" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="汉字转拼音 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="Çince karakterleri Pinyin'e dönüştürün - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="汉字转拼音，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Çince karakterleri Pinyin'e dönüştürün, çevrimiçi metin aracını kullanın, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "汉字转拼音",
-            "item": "https://tools.realtime-ai.chat/tools/text/pinyin"
+            "name": "Çince karakterleri Pinyin'e dönüştürün",
+            "item": "https://tools.veridostu.com/tools/text/pinyin"
           }
         ]
       }
@@ -75,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "汉字转拼音 - WebUtils",
+        "name": "Çince karakterleri Pinyin'e dönüştürün - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -631,77 +640,82 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
-        <h1>🔤 汉字转拼音</h1>
-        <p class="subtitle">支持多音字智能识别、声调标注、首字母提取</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
+        <h1>Çince karakterleri Pinyin'e dönüştürün</h1>
+        <p class="subtitle">
+          Çoklu fonetik karakterlerin akıllı şekilde tanınmasını, ton açıklamasını ve ilk harf
+          çıkarımını destekler
+        </p>
 
         <!-- Input -->
         <div class="card">
-          <div class="card-title">📝 输入汉字</div>
+          <div class="card-title">📝 Çince karakterleri girin</div>
           <textarea
             id="input"
-            placeholder="请输入要转换的汉字，如：我爱北京天安门"
+            placeholder="Lütfen dönüştürmek istediğiniz Çince karakterleri girin, örneğin: Pekin Tiananmen'i seviyorum"
             oninput="convert()"
           ></textarea>
           <div class="examples">
             <span style="font-size: 0.85rem; color: var(--text-muted); margin-right: 0.5rem">
-              示例：
+              Örnek:
             </span>
             <button class="example-btn" onclick="setExample('我爱北京天安门')">
-              我爱北京天安门
+              Pekin Tiananmen'i seviyorum
             </button>
             <button class="example-btn" onclick="setExample('长城是中华民族的象征')">
-              长城是中华民族的象征
+              Çin Seddi Çin ulusunun sembolüdür
             </button>
             <button class="example-btn" onclick="setExample('重庆朝天门码头')">
-              重庆朝天门码头
+              Chongqing Chaotianmen İskelesi
             </button>
             <button class="example-btn" onclick="setExample('大夫说明天会好')">
-              大夫说明天会好
+              Doktor yarın iyi olacağını söyledi
             </button>
           </div>
         </div>
 
         <!-- Options -->
         <div class="card">
-          <div class="card-title">⚙️ 转换设置</div>
+          <div class="card-title">⚙️ Dönüşüm ayarları</div>
           <div class="options-grid">
             <div class="option-group">
-              <span class="option-label">声调格式</span>
+              <span class="option-label">ton deseni</span>
               <select class="option-select" id="toneType" onchange="convert()">
-                <option value="symbol">音调符号 (pīn yīn)</option>
-                <option value="num">数字声调 (pin1 yin1)</option>
-                <option value="none">无声调 (pin yin)</option>
+                <option value="symbol">aksan işaretleri (pīn yīn)</option>
+                <option value="num">dijital ton (pin1 yin1)</option>
+                <option value="none">ton yok (pin yin)</option>
               </select>
             </div>
             <div class="option-group">
-              <span class="option-label">输出类型</span>
+              <span class="option-label">Çıkış türü</span>
               <select class="option-select" id="outputType" onchange="convert()">
-                <option value="pinyin">完整拼音</option>
-                <option value="initial">声母</option>
-                <option value="final">韵母</option>
-                <option value="first">首字母</option>
+                <option value="pinyin">Pinyin'i tamamla</option>
+                <option value="initial">ilk ünsüz</option>
+                <option value="final">sesli harf</option>
+                <option value="first">baş harfler</option>
               </select>
             </div>
             <div class="option-group">
-              <span class="option-label">分隔符</span>
+              <span class="option-label">sınırlayıcı</span>
               <select class="option-select" id="separator" onchange="convert()">
-                <option value=" ">空格</option>
-                <option value="">无分隔</option>
-                <option value="-">连字符 -</option>
-                <option value="'">单引号 '</option>
+                <option value=" ">uzay</option>
+                <option value="">Ayrılık yok</option>
+                <option value="-">kısa çizgi -</option>
+                <option value="'">tek alıntı '</option>
               </select>
             </div>
             <div class="option-group">
-              <span class="option-label">拼音模式</span>
+              <span class="option-label">Pinyin modu</span>
               <select class="option-select" id="multiple" onchange="convert()">
-                <option value="false">智能多音字</option>
-                <option value="true">显示所有读音</option>
+                <option value="false">Akıllı polifonik karakterler</option>
+                <option value="true">Tüm telaffuzları göster</option>
               </select>
             </div>
           </div>
@@ -709,30 +723,30 @@
 
         <!-- Output -->
         <div class="card">
-          <div class="card-title">📤 转换结果</div>
+          <div class="card-title">📤 Dönüşüm sonucu</div>
           <div class="output-tabs">
-            <button class="output-tab active" data-mode="plain">纯拼音</button>
-            <button class="output-tab" data-mode="ruby">注音模式</button>
-            <button class="output-tab" data-mode="mixed">拼音+汉字</button>
+            <button class="output-tab active" data-mode="plain">Saf pinyin</button>
+            <button class="output-tab" data-mode="ruby">Fonetik mod</button>
+            <button class="output-tab" data-mode="mixed">Pinyin+Çince karakterler</button>
           </div>
           <div class="output-area" id="output"></div>
           <div class="stats">
             <div class="stat-item">
-              汉字：
+              Çince karakterler:
               <span class="stat-value" id="hanziCount">0</span>
             </div>
             <div class="stat-item">
-              拼音：
+              Pinyin:
               <span class="stat-value" id="pinyinCount">0</span>
             </div>
             <div class="stat-item">
-              总字符：
+              toplam karakter:
               <span class="stat-value" id="totalCount">0</span>
             </div>
           </div>
           <div class="actions">
-            <button class="btn btn-primary" onclick="copyResult()">📋 复制结果</button>
-            <button class="btn" onclick="clearAll()">🗑️ 清空</button>
+            <button class="btn btn-primary" onclick="copyResult()">📋 Sonuçları kopyala</button>
+            <button class="btn" onclick="clearAll()">🗑️ Temizle</button>
           </div>
         </div>
       </div>

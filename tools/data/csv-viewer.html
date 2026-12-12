@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Csv Viewer - WebUtils</title>
+    <title>Csv Görüntüleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Csv Viewer，在线使用，数据工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Csv Viewer, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
     <meta name="keywords" content="csv viewer" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/csv-viewer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/csv-viewer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Csv Viewer - WebUtils" />
+    <meta property="og:title" content="Csv Viewer - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Csv Viewer，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Csv Viewer, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/csv-viewer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/csv-viewer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Csv Viewer - WebUtils" />
+    <meta name="twitter:title" content="Csv Viewer - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Csv Viewer，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Csv Viewer, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Csv Viewer",
-            "item": "https://tools.realtime-ai.chat/tools/data/csv-viewer"
+            "item": "https://tools.veridostu.com/tools/data/csv-viewer"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Csv Viewer - WebUtils",
+        "name": "Csv Viewer - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -568,54 +571,53 @@
         opacity: 1;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">CSV 查看器</span>
+            <span class="breadcrumb-current">CSV Görüntüleyici</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">📊</span>
-              CSV 查看器
-            </h1>
-            <p>在线 CSV 文件查看和编辑工具</p>
+            <h1>Csv Görüntüleyici</h1>
+            <p>çevrimiçi CSV Dosya görüntüleme ve düzenleme araçları</p>
           </div>
         </header>
 
         <main>
           <div class="panel">
-            <div class="panel-title">输入 CSV 数据</div>
+            <div class="panel-title">Girdi CSV veri</div>
             <textarea
               id="csvInput"
-              placeholder="粘贴 CSV 数据或手动输入，例如：
-姓名,年龄,城市
-张三,25,北京
-李四,30,上海"
+              placeholder="Yapıştır CSV Veri veya manuel giriş, ör.:
+isim,yaş,şehir
+Zhang San,25,Pekin
+John Doe,30,Şangay"
             ></textarea>
             <div class="btn-row" style="margin-top: 16px">
-              <button class="btn btn-primary" onclick="parseCSV()">📊 解析 CSV</button>
-              <button class="btn btn-secondary" onclick="clearAll()">🔄 清空</button>
-              <button class="btn btn-secondary" onclick="downloadCSV()">📥 下载 CSV</button>
+              <button class="btn btn-primary" onclick="parseCSV()">📊 ayrıştırmak CSV</button>
+              <button class="btn btn-secondary" onclick="clearAll()">🔄 Temizle</button>
+              <button class="btn btn-secondary" onclick="downloadCSV()">📥 İndir CSV</button>
             </div>
             <div class="stats" id="stats" style="display: none">
               <div class="stat-item">
-                <span class="stat-label">行数:</span>
+                <span class="stat-label">Satır sayısı:</span>
                 <span class="stat-value" id="rowCount">0</span>
               </div>
               <div class="stat-item">
-                <span class="stat-label">列数:</span>
+                <span class="stat-label">Sütun sayısı:</span>
                 <span class="stat-value" id="colCount">0</span>
               </div>
             </div>
           </div>
 
           <div class="panel">
-            <div class="panel-title">数据表格</div>
+            <div class="panel-title">veri tablosu</div>
             <div id="tableContainer" style="max-height: 500px; overflow: auto"></div>
           </div>
         </main>
@@ -630,20 +632,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/#data"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/#data"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSV 查看器",
-            "item": "https://tools.realtime-ai.chat/tools/data/csv-viewer"
+            "name": "CSV Görüntüleyici",
+            "item": "https://tools.veridostu.com/tools/data/csv-viewer"
           }
         ]
       }

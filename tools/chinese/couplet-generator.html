@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>对联生成器 - WebUtils</title>
+    <title>beyit oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成传统对联" />
-    <meta name="keywords" content="对联 春联 传统 文化" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Geleneksel beyitleri oluşturun" />
+    <meta name="keywords" content="beyit bahar beyiti gelenek kültür" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/chinese/couplet-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/chinese/couplet-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="对联生成器 - WebUtils" />
-    <meta property="og:description" content="生成传统对联" />
+    <meta property="og:title" content="beyit oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="Geleneksel beyitleri oluşturun" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/chinese/couplet-generator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/chinese/couplet-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="对联生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成传统对联" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="beyit oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Geleneksel beyitleri oluşturun" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "中文工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/"
+            "name": "Çince araçları",
+            "item": "https://tools.veridostu.com/tools/chinese/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "对联生成器",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/couplet-generator"
+            "name": "beyit oluşturucu",
+            "item": "https://tools.veridostu.com/tools/chinese/couplet-generator"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "对联生成器 - WebUtils",
+        "name": "beyit oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -592,69 +589,91 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>对联生成器</h1>
-        <p class="subtitle">生成各种主题的中国传统对联</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>beyit oluşturucu</h1>
+        <p class="subtitle">Çeşitli temalarda geleneksel Çin beyitleri oluşturun</p>
 
         <div class="card">
-          <div class="card-title">选择对联主题</div>
+          <div class="card-title">Bir beyit teması seçin</div>
           <div class="theme-tags">
             <span class="theme-tag active" data-theme="spring" onclick="setTheme('spring')">
-              春节
+              Bahar Şenliği
             </span>
-            <span class="theme-tag" data-theme="wedding" onclick="setTheme('wedding')">婚庆</span>
-            <span class="theme-tag" data-theme="birthday" onclick="setTheme('birthday')">寿庆</span>
-            <span class="theme-tag" data-theme="business" onclick="setTheme('business')">开业</span>
-            <span class="theme-tag" data-theme="study" onclick="setTheme('study')">励志</span>
-            <span class="theme-tag" data-theme="home" onclick="setTheme('home')">乔迁</span>
-            <span class="theme-tag" data-theme="classic" onclick="setTheme('classic')">经典</span>
-            <span class="theme-tag" data-theme="nature" onclick="setTheme('nature')">自然</span>
+            <span class="theme-tag" data-theme="wedding" onclick="setTheme('wedding')">düğün</span>
+            <span class="theme-tag" data-theme="birthday" onclick="setTheme('birthday')">
+              uzun ömürlülük
+            </span>
+            <span class="theme-tag" data-theme="business" onclick="setTheme('business')">
+              İşletmeye açık
+            </span>
+            <span class="theme-tag" data-theme="study" onclick="setTheme('study')">
+              ilham verici
+            </span>
+            <span class="theme-tag" data-theme="home" onclick="setTheme('home')">
+              Yeni eve taşınmak
+            </span>
+            <span class="theme-tag" data-theme="classic" onclick="setTheme('classic')">klasik</span>
+            <span class="theme-tag" data-theme="nature" onclick="setTheme('nature')">doğal</span>
           </div>
 
-          <button class="btn btn-primary" onclick="generate()">生成对联</button>
+          <button class="btn btn-primary" onclick="generate()">Beyitler oluştur</button>
 
           <div class="custom-input">
-            <label>或输入上联，自动匹配下联：</label>
-            <input type="text" id="upperInput" placeholder="请输入上联（5-11字）" maxlength="11" />
-            <button class="btn btn-primary" onclick="matchLower()">匹配下联</button>
+            <label>
+              Veya alt bağlantıyla otomatik olarak eşleştirmek için üst bağlantıyı girin:
+            </label>
+            <input
+              type="text"
+              id="upperInput"
+              placeholder="Lütfen bağlantıyı girin(5-11kelime)"
+              maxlength="11"
+            />
+            <button class="btn btn-primary" onclick="matchLower()">Alt çizgiyle eşleştir</button>
           </div>
         </div>
 
         <div class="card" id="resultCard">
           <div class="couplet-display">
             <div class="couplet-scroll">
-              <div class="scroll-text" id="upperText">天增岁月人增寿</div>
+              <div class="scroll-text" id="upperText">
+                Cennet yılları artırır ve insanlar yaşam beklentisini artırır
+              </div>
             </div>
             <div class="couplet-scroll horizontal">
-              <div class="scroll-text horizontal" id="horizontalText">福</div>
+              <div class="scroll-text horizontal" id="horizontalText">nimet</div>
             </div>
             <div class="couplet-scroll">
-              <div class="scroll-text" id="lowerText">春满乾坤福满门</div>
+              <div class="scroll-text" id="lowerText">
+                Bahar evreni doldurur ve mutluluk kapıyı doldurur
+              </div>
             </div>
           </div>
 
           <div class="couplet-info">
-            <div class="theme" id="coupletTheme">春节对联</div>
+            <div class="theme" id="coupletTheme">Bahar Şenliği beyitleri</div>
             <div class="meaning" id="coupletMeaning">
-              寓意：岁月增长，人也增添寿命；春天充满天地，福气充满家门。表达对新年的美好祝愿。
+              Anlamı: Zaman geçtikçe insanlar da daha uzun yaşıyor; bahar göğü ve yeri doldurur ve
+              bereket evleri doldurur. Yeni Yıl için en iyi dileklerinizi ifade edin.
             </div>
           </div>
 
           <div style="text-align: center">
-            <button class="copy-btn" onclick="copyCouplet()">复制对联</button>
+            <button class="copy-btn" onclick="copyCouplet()">Beyyiti kopyala</button>
           </div>
         </div>
 
         <div class="card">
           <div class="history-section">
-            <div class="history-title">最近生成</div>
+            <div class="history-title">Yakın zamanda oluşturulan</div>
             <div class="history-list" id="historyList">
               <div style="color: var(--text-secondary); text-align: center; padding: 20px">
-                暂无历史记录
+                Henüz geçmiş yok
               </div>
             </div>
           </div>
@@ -662,23 +681,26 @@
 
         <div class="card">
           <div class="tips">
-            <h4>对联小知识</h4>
+            <h4>Beyitler hakkında çok az bilgi</h4>
             <ul>
               <li>
-                <strong>上联</strong>
-                ：贴在门右边（面对门时的右手边），最后一个字为仄声（三声、四声）
+                <strong>İlk beyit</strong>
+                :Kapının sağ tarafına yapıştırın (kapıya bakarken sağ taraf), son karakter eğik bir
+                tondur (üç veya dört ton))
               </li>
               <li>
-                <strong>下联</strong>
-                ：贴在门左边（面对门时的左手边），最后一个字为平声（一声、二声）
+                <strong>İkinci satır</strong>
+                :Kapının sol tarafına yapıştırın (kapıya dönükken sol taraf), son kelime Ping
+                sesidir (tek ton, iki ton))
               </li>
               <li>
-                <strong>横批</strong>
-                ：贴在门楣上方，一般为四个字
+                <strong>Yatay toplu</strong>
+                :Lento üzerine yapıştırılır, genellikle dört karakter
               </li>
               <li>
-                <strong>对仗</strong>
-                ：上下联字数相等，词性相同，平仄相对
+                <strong>Yüzleşme</strong>
+                :Üst ve alt beyitlerdeki harf sayısı eşit, konuşma bölümleri aynı, eğik ve eğik
+                harfler birbirine göredir.
               </li>
             </ul>
           </div>

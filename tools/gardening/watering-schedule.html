@@ -1,37 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>浇水日程 - WebUtils</title>
+    <title>sulama programı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="植物浇水提醒，根据植物类型设置浇水频率" />
-    <meta name="keywords" content="浇水 植物 园艺 提醒 watering plants garden schedule" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Bitki sulama hatırlatıcısı, bitki türüne göre sulama sıklığını ayarlayın"
+    />
+    <meta
+      name="keywords"
+      content="bitkileri sulama bahçe hatırlatıcısı watering plants garden schedule"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/gardening/watering-schedule" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/gardening/watering-schedule" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="浇水日程 - WebUtils" />
-    <meta property="og:description" content="植物浇水提醒，根据植物类型设置浇水频率" />
+    <meta property="og:title" content="sulama programı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Bitki sulama hatırlatıcısı, bitki türüne göre sulama sıklığını ayarlayın"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/gardening/watering-schedule"
+      content="https://tools.veridostu.com/tools/gardening/watering-schedule"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="浇水日程 - WebUtils" />
-    <meta name="twitter:description" content="植物浇水提醒，根据植物类型设置浇水频率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="sulama programı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Bitki sulama hatırlatıcısı, bitki türüne göre sulama sıklığını ayarlayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "浇水日程",
-            "item": "https://tools.realtime-ai.chat/tools/gardening/watering-schedule"
+            "name": "sulama programı",
+            "item": "https://tools.veridostu.com/tools/gardening/watering-schedule"
           }
         ]
       }
@@ -72,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "浇水日程 - WebUtils",
+        "name": "sulama programı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -555,42 +567,44 @@
         color: var(--text-muted);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#gardening" data-file-href="../../index.html#gardening">园艺工具</a>
+          <a href="../..#gardening" data-file-href="../../index.html#gardening">bahçe aletleri</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">浇水日程</span>
+          <span class="breadcrumb-current">sulama programı</span>
         </nav>
 
-        <h1>🌱 浇水日程</h1>
-        <p class="subtitle">照顾好每一株植物</p>
+        <h1>sulama programı</h1>
+        <p class="subtitle">Her bitkiye iyi bakın</p>
 
         <div class="add-form">
           <div class="form-row">
             <div class="form-group">
-              <label>植物名称</label>
-              <input type="text" id="plantName" placeholder="例如：绿萝、仙人掌" />
+              <label>bitki adı</label>
+              <input type="text" id="plantName" placeholder="Örneğin: Pothos, kaktüs" />
             </div>
             <div class="form-group">
-              <label>浇水频率（天）</label>
+              <label>Sulama sıklığı (gün)</label>
               <input type="number" id="frequency" placeholder="7" min="1" value="7" />
             </div>
           </div>
-          <button class="add-btn" onclick="addPlant()">➕ 添加植物</button>
+          <button class="add-btn" onclick="addPlant()">➕ bitki ekle</button>
         </div>
 
         <div class="plants-list" id="plantsList">
           <div class="empty-state">
-            还没有添加植物
+            Henüz bitki eklenmedi
             <br />
-            点击上方添加您的第一株植物
+            İlk tesisinizi eklemek için yukarıya tıklayın
           </div>
         </div>
       </div>

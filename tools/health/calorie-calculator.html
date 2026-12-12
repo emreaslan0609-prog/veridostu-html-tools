@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>卡路里需求计算器 - WebUtils</title>
+    <title>Kalori İhtiyaç Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算每日热量需求和宏量营养素" />
-    <meta name="keywords" content="卡路里 热量 减肥 增肌 营养" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Günlük kalori ihtiyacını ve makro besin öğelerini hesaplayın"
+    />
+    <meta name="keywords" content="kalori kalori kilo kaybı kas geliştirme beslenme" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/calorie-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/calorie-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="卡路里需求计算器 - WebUtils" />
-    <meta property="og:description" content="计算每日热量需求和宏量营养素" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kalori İhtiyaç Hesaplayıcı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/health/calorie-calculator"
+      property="og:description"
+      content="Günlük kalori ihtiyacını ve makro besin öğelerini hesaplayın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/calorie-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="卡路里需求计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算每日热量需求和宏量营养素" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kalori İhtiyaç Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Günlük kalori ihtiyacını ve makro besin öğelerini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "卡路里需求计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/calorie-calculator"
+            "name": "Kalori İhtiyaç Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/health/calorie-calculator"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "卡路里需求计算器 - WebUtils",
+        "name": "Kalori İhtiyaç Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -997,41 +1003,43 @@
         outline-offset: 2px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">卡路里需求计算器</h1>
+    <h1 class="tool-page-heading">Kalori İhtiyaç Hesaplayıcı</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <div class="grid">
             <!-- Input Card -->
             <div class="card">
-              <h2 class="card-title">基本信息</h2>
+              <h2 class="card-title">Temel bilgiler</h2>
 
               <div class="input-group">
-                <label>性别</label>
+                <label>cinsiyet</label>
                 <div class="radio-group">
                   <button
                     class="radio-btn active"
                     data-value="male"
                     onclick="setGender('male')"
-                    aria-label="选择男性"
+                    aria-label="Erkek seç"
                   >
-                    男性
+                    erkek
                   </button>
                   <button
                     class="radio-btn"
                     data-value="female"
                     onclick="setGender('female')"
-                    aria-label="选择女性"
+                    aria-label="kadınları seç"
                   >
-                    女性
+                    kadınlar
                   </button>
                 </div>
               </div>
 
               <div class="input-group">
-                <label>年龄 (岁)</label>
+                <label>yaş (yaşında)</label>
                 <input
                   type="number"
                   id="age"
@@ -1039,12 +1047,12 @@
                   min="10"
                   max="100"
                   oninput="calculate()"
-                  aria-label="输入年龄"
+                  aria-label="Yaşı girin"
                 />
               </div>
 
               <div class="input-group">
-                <label>身高 (cm)</label>
+                <label>yükseklik (cm)</label>
                 <input
                   type="number"
                   id="height"
@@ -1052,12 +1060,12 @@
                   min="100"
                   max="250"
                   oninput="calculate()"
-                  aria-label="输入身高"
+                  aria-label="Yüksekliği girin"
                 />
               </div>
 
               <div class="input-group">
-                <label>体重 (kg)</label>
+                <label>ağırlık (kg)</label>
                 <input
                   type="number"
                   id="weight"
@@ -1065,31 +1073,31 @@
                   min="30"
                   max="200"
                   oninput="calculate()"
-                  aria-label="输入体重"
+                  aria-label="Ağırlığı girin"
                 />
               </div>
 
               <div class="input-group">
-                <label>活动水平</label>
-                <select id="activity" onchange="calculate()" aria-label="选择活动水平">
-                  <option value="1.2">久坐（几乎不运动）</option>
-                  <option value="1.375">轻度活动（每周1-3天）</option>
-                  <option value="1.55" selected="">中度活动（每周3-5天）</option>
-                  <option value="1.725">高度活动（每周6-7天）</option>
-                  <option value="1.9">专业运动员</option>
+                <label>aktivite seviyesi</label>
+                <select id="activity" onchange="calculate()" aria-label="Etkinlik düzeyini seçin">
+                  <option value="1.2">Hareketsiz (az egzersiz))</option>
+                  <option value="1.375">Hafif aktivite (haftalık1-3gün)</option>
+                  <option value="1.55" selected="">Orta düzeyde aktivite (haftalık3-5gün)</option>
+                  <option value="1.725">Yüksek aktivite (haftalık6-7gün)</option>
+                  <option value="1.9">profesyonel atlet</option>
                 </select>
               </div>
 
               <div class="input-group">
-                <label>体脂率 (%, 可选 - 更精确计算)</label>
+                <label>Vücut yağ yüzdesi (%, İsteğe bağlı - daha doğru hesaplama)</label>
                 <input
                   type="number"
                   id="bodyFat"
-                  placeholder="留空使用标准公式"
+                  placeholder="Standart formülü kullanmak için boş bırakın"
                   min="3"
                   max="50"
                   oninput="calculate()"
-                  aria-label="输入体脂率"
+                  aria-label="Vücut yağ yüzdesini girin"
                 />
               </div>
             </div>
@@ -1098,12 +1106,12 @@
             <div>
               <!-- TDEE Display -->
               <div class="result-hero">
-                <div class="label">每日总能量消耗</div>
+                <div class="label">toplam günlük enerji harcaması</div>
                 <div>
                   <span class="big" id="tdee">0</span>
-                  <span class="unit">千卡</span>
+                  <span class="unit">kilokalori</span>
                 </div>
-                <div class="sub" id="bmrNote">基础代谢率: 0 千卡</div>
+                <div class="sub" id="bmrNote">bazal metabolizma hızı: 0 kilokalori</div>
               </div>
 
               <!-- Goals -->
@@ -1111,59 +1119,59 @@
                 <button
                   class="goal"
                   onclick="setGoal('lose')"
-                  aria-label="选择减脂目标"
+                  aria-label="Bir yağ kaybı hedefi seçin"
                   aria-pressed="false"
                 >
-                  <div class="name">减脂</div>
+                  <div class="name">yağ kaybı</div>
                   <div class="calories" id="loseCalories">0</div>
-                  <div class="desc">每周减0.5kg</div>
+                  <div class="desc">Her hafta daha az0.5kg</div>
                 </button>
                 <button
                   class="goal active"
                   onclick="setGoal('maintain')"
-                  aria-label="选择维持目标"
+                  aria-label="Bakım hedeflerini seçin"
                   aria-pressed="true"
                 >
-                  <div class="name">维持</div>
+                  <div class="name">sürdürmek</div>
                   <div class="calories" id="maintainCalories">0</div>
-                  <div class="desc">保持体重</div>
+                  <div class="desc">kiloyu korumak</div>
                 </button>
                 <button
                   class="goal"
                   onclick="setGoal('gain')"
-                  aria-label="选择增肌目标"
+                  aria-label="Kas geliştirme hedefi seçin"
                   aria-pressed="false"
                 >
-                  <div class="name">增肌</div>
+                  <div class="name">Kas inşa et</div>
                   <div class="calories" id="gainCalories">0</div>
-                  <div class="desc">每周增0.25kg</div>
+                  <div class="desc">Her hafta eklendi0.25kg</div>
                 </button>
               </div>
 
               <!-- Macro Chart -->
               <div class="card">
-                <h3 class="card-title">宏量营养素配比</h3>
+                <h3 class="card-title">Makrobesin oranı</h3>
                 <div class="macro-chart" id="macroChart"></div>
                 <div class="macro-legend" id="macroLegend"></div>
               </div>
 
               <!-- Macro Recommendations -->
               <div class="card">
-                <h3 class="card-title">每日摄入建议</h3>
+                <h3 class="card-title">Günlük alım önerileri</h3>
                 <div class="result-row">
-                  <span class="label">目标热量</span>
-                  <span class="value" id="targetCalories">0 千卡</span>
+                  <span class="label">Kalorileri hedefleyin</span>
+                  <span class="value" id="targetCalories">0 kilokalori</span>
                 </div>
                 <div class="result-row">
-                  <span class="label">蛋白质</span>
+                  <span class="label">protein</span>
                   <span class="value" id="proteinGrams">0g</span>
                 </div>
                 <div class="result-row">
-                  <span class="label">碳水化合物</span>
+                  <span class="label">karbonhidratlar</span>
                   <span class="value" id="carbGrams">0g</span>
                 </div>
                 <div class="result-row">
-                  <span class="label">脂肪</span>
+                  <span class="label">şişman</span>
                   <span class="value" id="fatGrams">0g</span>
                 </div>
               </div>
@@ -1172,14 +1180,16 @@
 
           <!-- Meal Plan -->
           <div class="card">
-            <h2 class="card-title">建议餐食分配</h2>
+            <h2 class="card-title">Önerilen yemek dağıtımı</h2>
             <div class="meal-plan" id="mealPlan"></div>
           </div>
 
           <!-- Note -->
           <div class="note">
-            以上计算基于 Mifflin-St Jeor
-            公式，仅供参考。实际需求可能因个体差异而不同。减脂时每周减重不宜超过体重的1%，增肌时需配合力量训练。
+            Yukarıdaki hesaplamaya dayanmaktadır Mifflin-St Jeor Formül yalnızca referans amaçlıdır.
+            Gerçek ihtiyaçlar bireysel farklılıklara göre değişebilir. Yağ kaybederken haftada vücut
+            ağırlığınızdan fazlasını kaybetmemelisiniz.1%, Kas geliştirirken kuvvet antrenmanı
+            gereklidir.
           </div>
         </div>
       </main>
@@ -1193,20 +1203,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "健康工具",
-            "item": "https://tools.realtime-ai.chat/#health"
+            "name": "sağlık araçları",
+            "item": "https://tools.veridostu.com/#health"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "卡路里计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/calorie-calculator"
+            "name": "kalori hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/health/calorie-calculator"
           }
         ]
       }

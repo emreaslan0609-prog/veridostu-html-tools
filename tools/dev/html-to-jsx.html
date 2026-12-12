@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>HTML 转 JSX/React 转换器 - WebUtils</title>
+    <title>HTML JSX dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="HTML 转 JSX/React 转换器，多格式互转，开发工具，浏览器本地运行无需上传"
+      content="HTML dönüş JSX/React Dönüştürücü, çoklu format dönüştürme, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="html to jsx html 转 jsx/react 转换器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="html to jsx html dönüş jsx/react Dönüştürücüler" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/html-to-jsx" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/html-to-jsx" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="HTML 转 JSX/React 转换器 - WebUtils" />
+    <meta property="og:title" content="HTML dönüş JSX/React Dönüştürücüler - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="HTML 转 JSX/React 转换器，多格式互转，开发工具，浏览器本地运行无需上传"
+      content="HTML dönüş JSX/React Dönüştürücü, çoklu format dönüştürme, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/html-to-jsx" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/html-to-jsx" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="HTML 转 JSX/React 转换器 - WebUtils" />
+    <meta name="twitter:title" content="HTML dönüş JSX/React Dönüştürücüler - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="HTML 转 JSX/React 转换器，多格式互转，开发工具，浏览器本地运行无需上传"
+      content="HTML dönüş JSX/React Dönüştürücü, çoklu format dönüştürme, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "HTML 转 JSX/React 转换器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/html-to-jsx"
+            "name": "HTML dönüş JSX/React Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/dev/html-to-jsx"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "HTML 转 JSX/React 转换器 - WebUtils",
+        "name": "HTML dönüş JSX/React Dönüştürücüler - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -434,34 +434,36 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>HTML 转 JSX/React 转换器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <h1>HTML JSX dönüştürücü</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
         </header>
 
         <div class="options-panel">
           <label>
             <input type="checkbox" id="opt-component" checked="" />
-            生成完整组件
+            Eksiksiz bileşenler oluşturun
           </label>
           <label>
             <input type="checkbox" id="opt-typescript" />
-            使用 TypeScript
+            Kullanım TypeScript
           </label>
           <label>
             <input type="checkbox" id="opt-arrow" />
-            使用箭头函数
+            Ok işlevlerini kullanma
           </label>
           <label>
             <input type="checkbox" id="opt-memo" />
-            使用 React.memo
+            Kullanım React.memo
           </label>
           <label>
-            组件名称:
+            Bileşen adı:
             <input
               type="text"
               id="component-name"
@@ -473,8 +475,8 @@
 
         <div class="editor-container">
           <div class="editor-panel">
-            <label for="html-input">HTML 输入</label>
-            <textarea id="html-input" placeholder="在此输入 HTML 代码...">
+            <label for="html-input">HTML Girdi</label>
+            <textarea id="html-input" placeholder="Buraya girin HTML kod...">
 &lt;div class="container"&gt;
     &lt;header class="header"&gt;
         &lt;nav class="nav"&gt;
@@ -494,79 +496,79 @@
         &lt;div data-id="123" aria-label="标签"&gt;&lt;/div&gt;
     &lt;/main&gt;
 &lt;/div&gt;</textarea>
-            <div class="stats" id="input-stats">字符: 0 | 行数: 0</div>
+            <div class="stats" id="input-stats">karakter: 0 | Satır sayısı: 0</div>
           </div>
 
           <div class="editor-panel">
-            <label for="jsx-output">JSX/React 输出</label>
+            <label for="jsx-output">JSX/React Çıktı</label>
             <textarea
               id="jsx-output"
               readonly=""
-              placeholder="转换后的 JSX 将显示在这里..."
+              placeholder="dönüştürülmüş JSX burada gösterilecek..."
             ></textarea>
-            <div class="stats" id="output-stats">字符: 0 | 行数: 0</div>
+            <div class="stats" id="output-stats">karakter: 0 | Satır sayısı: 0</div>
           </div>
         </div>
 
         <div class="button-group">
-          <button onclick="convertToJSX()">转换</button>
-          <button class="secondary" onclick="copyJSX()">复制 JSX</button>
-          <button class="secondary" onclick="downloadJSX()">下载文件</button>
-          <button class="secondary" onclick="clearAll()">清空</button>
-          <button class="secondary" onclick="loadSample()">加载示例</button>
+          <button onclick="convertToJSX()">Dönüştür</button>
+          <button class="secondary" onclick="copyJSX()">Kopyala JSX</button>
+          <button class="secondary" onclick="downloadJSX()">Dosyayı indir</button>
+          <button class="secondary" onclick="clearAll()">Temizle</button>
+          <button class="secondary" onclick="loadSample()">Örnekler yükleniyor</button>
         </div>
 
         <details>
-          <summary>转换规则说明</summary>
+          <summary>Dönüşüm kurallarının açıklaması</summary>
           <div class="conversion-rules">
             <table>
               <thead>
                 <tr>
-                  <th>HTML 属性</th>
-                  <th>JSX 属性</th>
-                  <th>说明</th>
+                  <th>HTML Özellikler</th>
+                  <th>JSX Özellikler</th>
+                  <th>Açıklama</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td><code>class</code></td>
                   <td><code>className</code></td>
-                  <td>CSS 类名</td>
+                  <td>CSS Sınıf adı</td>
                 </tr>
                 <tr>
                   <td><code>for</code></td>
                   <td><code>htmlFor</code></td>
-                  <td>label 关联</td>
+                  <td>label dernek</td>
                 </tr>
                 <tr>
                   <td><code>onclick</code></td>
                   <td><code>onClick</code></td>
-                  <td>事件处理器 (驼峰命名)</td>
+                  <td>olay işleyicisi (Deve vakasının adlandırılması)</td>
                 </tr>
                 <tr>
                   <td><code>tabindex</code></td>
                   <td><code>tabIndex</code></td>
-                  <td>Tab 索引</td>
+                  <td>Tab Dizin</td>
                 </tr>
                 <tr>
                   <td><code>maxlength</code></td>
                   <td><code>maxLength</code></td>
-                  <td>最大长度</td>
+                  <td>maksimum uzunluk</td>
                 </tr>
                 <tr>
                   <td><code>readonly</code></td>
                   <td><code>readOnly</code></td>
-                  <td>只读属性</td>
+                  <td>salt okunur özellik</td>
                 </tr>
                 <tr>
                   <td><code>style="..."</code></td>
                   <td><code>style={{...}}</code></td>
-                  <td>内联样式转对象</td>
+                  <td>Nesneye satır içi stil</td>
                 </tr>
                 <tr>
                   <td><code>&lt;!-- --&gt;</code></td>
                   <td><code>{/* */}</code></td>
-                  <td>注释语法</td>
+                  <td>Yorum sözdizimi</td>
                 </tr>
               </tbody>
             </table>

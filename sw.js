@@ -1,5 +1,5 @@
-// Service Worker for WebUtils PWA
-const CACHE_NAME = 'webutils-v4';
+// Service Worker for Veridostu Araçlar PWA
+const CACHE_NAME = 'veridostu-tr-v1';
 const OFFLINE_URL = './offline.html';
 
 // Assets to cache immediately on install
@@ -14,6 +14,8 @@ const PRECACHE_ASSETS = [
   './manifest.json',
   './assets/css/main.css',
   './assets/js/main.js',
+  './assets/js/locale-tr.js',
+  './i18n/tr-phrases.js',
   './assets/css/tool-base.css',
   './assets/js/tool-chrome.js',
   './assets/js/recent-tools.js'

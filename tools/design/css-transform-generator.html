@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Css Transform Generator - WebUtils</title>
+    <title>Css Dönüşüm Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Css Transform Generator，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Css Transform Generator, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta name="keywords" content="css transform generator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/design/css-transform-generator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/css-transform-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Css Transform Generator - WebUtils" />
+    <meta property="og:title" content="Css Transform Generator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Css Transform Generator，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Css Transform Generator, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/css-transform-generator"
+      content="https://tools.veridostu.com/tools/design/css-transform-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Css Transform Generator - WebUtils" />
+    <meta name="twitter:title" content="Css Transform Generator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Css Transform Generator，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Css Transform Generator, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Css Transform Generator",
-            "item": "https://tools.realtime-ai.chat/tools/design/css-transform-generator"
+            "item": "https://tools.veridostu.com/tools/design/css-transform-generator"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Css Transform Generator - WebUtils",
+        "name": "Css Transform Generator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -472,14 +469,16 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>CSS Transform 生成器</h1>
-        <p class="desc">可视化生成 CSS transform 变换效果</p>
+        <h1>Css Dönüşüm Oluşturucu</h1>
+        <p class="desc">Görsel nesil CSS transform dönüşüm etkisi</p>
 
         <div class="card">
           <div class="preview-area">
@@ -489,7 +488,7 @@
           <div class="controls">
             <div class="control-group">
               <label>
-                旋转 (rotate):
+                döndürmek (rotate):
                 <span class="value" id="rotateVal">0deg</span>
               </label>
               <input
@@ -503,7 +502,7 @@
             </div>
             <div class="control-group">
               <label>
-                X轴旋转 (rotateX):
+                Xeksen dönüşü (rotateX):
                 <span class="value" id="rotateXVal">0deg</span>
               </label>
               <input
@@ -517,7 +516,7 @@
             </div>
             <div class="control-group">
               <label>
-                Y轴旋转 (rotateY):
+                Yeksen dönüşü (rotateY):
                 <span class="value" id="rotateYVal">0deg</span>
               </label>
               <input
@@ -531,7 +530,7 @@
             </div>
             <div class="control-group">
               <label>
-                缩放 (scale):
+                Yakınlaştır (scale):
                 <span class="value" id="scaleVal">1</span>
               </label>
               <input
@@ -546,7 +545,7 @@
             </div>
             <div class="control-group">
               <label>
-                X轴倾斜 (skewX):
+                Xeksen eğimi (skewX):
                 <span class="value" id="skewXVal">0deg</span>
               </label>
               <input
@@ -560,7 +559,7 @@
             </div>
             <div class="control-group">
               <label>
-                Y轴倾斜 (skewY):
+                Yeksen eğimi (skewY):
                 <span class="value" id="skewYVal">0deg</span>
               </label>
               <input
@@ -574,7 +573,7 @@
             </div>
             <div class="control-group">
               <label>
-                X轴平移 (translateX):
+                Xeksen çevirisi (translateX):
                 <span class="value" id="translateXVal">0px</span>
               </label>
               <input
@@ -588,7 +587,7 @@
             </div>
             <div class="control-group">
               <label>
-                Y轴平移 (translateY):
+                Yeksen çevirisi (translateY):
                 <span class="value" id="translateYVal">0px</span>
               </label>
               <input
@@ -605,15 +604,15 @@
           <div class="output">
             <textarea id="output" readonly=""></textarea>
             <div class="btn-row">
-              <button class="btn" onclick="copyCSS()" aria-label="复制 CSS">复制 CSS</button>
-              <button class="btn" onclick="resetTransform()" aria-label="重置">重置</button>
+              <button class="btn" onclick="copyCSS()" aria-label="Kopyala CSS">Kopyala CSS</button>
+              <button class="btn" onclick="resetTransform()" aria-label="Sıfırla">Sıfırla</button>
             </div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

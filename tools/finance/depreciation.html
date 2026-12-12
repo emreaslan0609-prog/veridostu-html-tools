@@ -1,34 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>资产折旧计算器 - WebUtils</title>
+    <title>Varlık Amortisman Hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算固定资产折旧" />
-    <meta name="keywords" content="折旧 资产 直线法 余额递减 年数总和" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Sabit varlık amortismanını hesaplayın" />
+    <meta
+      name="keywords"
+      content="Amortisman Varlıkları Düz Çizgi Azalan Bakiye Yılların Rakamları Toplamı"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/finance/depreciation" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/finance/depreciation" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="资产折旧计算器 - WebUtils" />
-    <meta property="og:description" content="计算固定资产折旧" />
+    <meta property="og:title" content="Varlık Amortisman Hesaplayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Sabit varlık amortismanını hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/finance/depreciation" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/finance/depreciation" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="资产折旧计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算固定资产折旧" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Varlık Amortisman Hesaplayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Sabit varlık amortismanını hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/tools/finance/"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/tools/finance/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "资产折旧计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/depreciation"
+            "name": "Varlık Amortisman Hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/finance/depreciation"
           }
         ]
       }
@@ -69,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "资产折旧计算器 - WebUtils",
+        "name": "Varlık Amortisman Hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -506,78 +509,83 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📉 资产折旧计算器</h1>
-        <p class="subtitle">计算固定资产折旧（直线法、双倍余额递减法、年数总和法）</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Varlık Amortisman Hesaplayıcısı</h1>
+        <p class="subtitle">
+          Sabit varlık amortismanını hesaplama (doğrusal yöntem, çift azalan bakiye yöntemi,
+          yılların toplamı rakamı yöntemi))
+        </p>
 
         <div class="grid">
           <div class="card">
-            <div class="card-title">资产信息</div>
+            <div class="card-title">Varlık bilgileri</div>
             <div class="form-group">
-              <label for="input---------">资产原值 (元)</label>
+              <label for="input---------">Varlıkların orijinal değeri (yuan)</label>
               <input
                 type="number"
                 id="assetCost"
                 value="100000"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------">残值 (元)</label>
+              <label for="input-------">artık değer (yuan)</label>
               <input
                 type="number"
                 id="salvageValue"
                 value="5000"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">使用年限 (年)</label>
+              <label for="input---------">Servis ömrü (yıl)</label>
               <input
                 type="number"
                 id="usefulLife"
                 value="5"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>折旧方法</label>
+              <label>Amortisman yöntemi</label>
               <select id="method" onchange="calculate()">
-                <option value="straight">直线法 (平均年限法)</option>
-                <option value="double">双倍余额递减法</option>
-                <option value="sum">年数总和法</option>
+                <option value="straight">düz çizgi yöntemi (ortalama yaş yöntemi)</option>
+                <option value="double">çift azalan bakiye yöntemi</option>
+                <option value="sum">yılların toplamı rakam yöntemi</option>
               </select>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">计算结果</div>
+            <div class="card-title">Hesaplama sonucu</div>
             <div class="result-grid">
               <div class="result-item">
                 <div class="value" id="annualDepreciation">¥0</div>
-                <div class="label">年折旧额</div>
+                <div class="label">yıllık amortisman</div>
               </div>
               <div class="result-item">
                 <div class="value" id="monthlyDepreciation">¥0</div>
-                <div class="label">月折旧额</div>
+                <div class="label">aylık amortisman tutarı</div>
               </div>
               <div class="result-item">
                 <div class="value" id="depreciationRate">0%</div>
-                <div class="label">折旧率</div>
+                <div class="label">amortisman oranı</div>
               </div>
               <div class="result-item">
                 <div class="value" id="totalDepreciation">¥0</div>
-                <div class="label">累计折旧</div>
+                <div class="label">Birikmiş amortisman</div>
               </div>
             </div>
 
@@ -586,16 +594,16 @@
         </div>
 
         <div class="card">
-          <div class="card-title">折旧明细表</div>
+          <div class="card-title">Amortisman planı</div>
           <div class="table-container">
             <table>
               <thead>
                 <tr>
-                  <th>年份</th>
-                  <th>年初账面价值</th>
-                  <th>年折旧额</th>
-                  <th>累计折旧</th>
-                  <th>年末账面价值</th>
+                  <th>Yıl</th>
+                  <th>Sene başındaki defter değeri</th>
+                  <th>yıllık amortisman</th>
+                  <th>Birikmiş amortisman</th>
+                  <th>Yıl sonu defter değeri</th>
                 </tr>
               </thead>
               <tbody id="depreciationTable"></tbody>

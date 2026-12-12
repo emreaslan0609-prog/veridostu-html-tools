@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>色温转换器 - WebUtils</title>
+    <title>renk sıcaklığı dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="开尔文色温与 RGB 颜色互转，预览暖光冷光的真实色彩" />
-    <meta name="keywords" content="色温 开尔文 kelvin color temperature rgb 白平衡 暖光 冷光" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Kelvin renk sıcaklığı ve RGB Renk dönüşümü, sıcak ışık ve soğuk ışığın gerçek rengini önizleyin"
+    />
+    <meta
+      name="keywords"
+      content="Renk sıcaklığı Kelvin kelvin color temperature rgb Beyaz dengesi sıcak ışık soğuk ışık"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/design/color-temperature" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/color-temperature" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="色温转换器 - WebUtils" />
-    <meta property="og:description" content="开尔文色温与 RGB 颜色互转，预览暖光冷光的真实色彩" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="renk sıcaklığı dönüştürücü - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/color-temperature"
+      property="og:description"
+      content="Kelvin renk sıcaklığı ve RGB Renk dönüşümü, sıcak ışık ve soğuk ışığın gerçek rengini önizleyin"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/design/color-temperature" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="色温转换器 - WebUtils" />
-    <meta name="twitter:description" content="开尔文色温与 RGB 颜色互转，预览暖光冷光的真实色彩" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="renk sıcaklığı dönüştürücü - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Kelvin renk sıcaklığı ve RGB Renk dönüşümü, sıcak ışık ve soğuk ışığın gerçek rengini önizleyin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "色温转换器",
-            "item": "https://tools.realtime-ai.chat/tools/design/color-temperature"
+            "name": "renk sıcaklığı dönüştürücü",
+            "item": "https://tools.veridostu.com/tools/design/color-temperature"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "色温转换器 - WebUtils",
+        "name": "renk sıcaklığı dönüştürücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1141,6 +1150,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1149,15 +1160,18 @@
           <div class="tool-header">
             <div class="tool-icon">🌡️</div>
             <div class="tool-info">
-              <h1>色温转换器</h1>
-              <p class="desc">开尔文色温 → RGB 颜色，预览暖光冷光，点击参考刻度快速跳转</p>
+              <h1>renk sıcaklığı dönüştürücü</h1>
+              <p class="desc">
+                Kelvin renk sıcaklığı → RGB Renklendirin, sıcak ışığı ve soğuk ışığı önizleyin,
+                hızlı bir şekilde atlamak için referans ölçeğine tıklayın
+              </p>
             </div>
           </div>
 
           <!-- 滑块 + 数值输入 -->
           <div class="ct-control-row">
             <div class="ct-slider-wrap">
-              <span class="ct-slider-label">色温 (Kelvin)</span>
+              <span class="ct-slider-label">renk sıcaklığı (Kelvin)</span>
               <input
                 id="ctSlider"
                 type="range"
@@ -1165,7 +1179,7 @@
                 max="12000"
                 step="50"
                 value="6500"
-                aria-label="色温滑块"
+                aria-label="Renk sıcaklığı kaydırıcısı"
               />
             </div>
             <div class="ct-number-wrap">
@@ -1176,7 +1190,7 @@
                 max="12000"
                 step="50"
                 value="6500"
-                aria-label="色温数值输入"
+                aria-label="Renk sıcaklığı değeri girişi"
               />
               <span class="ct-unit">K</span>
             </div>
@@ -1191,12 +1205,16 @@
               <div class="ct-value-row">
                 <span class="ct-value-badge">HEX</span>
                 <span class="ct-value-text" id="ctHex">#ffffff</span>
-                <button class="ct-copy-btn" id="btnCopyHex" aria-label="复制 HEX">复制</button>
+                <button class="ct-copy-btn" id="btnCopyHex" aria-label="Kopyala HEX">
+                  Kopyala
+                </button>
               </div>
               <div class="ct-value-row">
                 <span class="ct-value-badge">RGB</span>
                 <span class="ct-value-text" id="ctRgb">rgb(255, 255, 255)</span>
-                <button class="ct-copy-btn" id="btnCopyRgb" aria-label="复制 RGB">复制</button>
+                <button class="ct-copy-btn" id="btnCopyRgb" aria-label="Kopyala RGB">
+                  Kopyala
+                </button>
               </div>
               <div class="ct-rgb-bars">
                 <div class="ct-rgb-bar-row">
@@ -1226,8 +1244,12 @@
 
           <!-- 参考刻度条 -->
           <div class="ct-scale-section">
-            <div class="ct-scale-label">参考刻度 — 点击跳转</div>
-            <div class="ct-gradient-bar" id="ctGradientBar" aria-label="色温渐变参考条">
+            <div class="ct-scale-label">referans ölçeği — Atlamak için tıklayın</div>
+            <div
+              class="ct-gradient-bar"
+              id="ctGradientBar"
+              aria-label="Renk sıcaklığı gradyanı referans çubuğu"
+            >
               <div class="ct-indicator" id="ctIndicator"></div>
             </div>
             <div class="ct-refs" id="ctRefs"></div>
@@ -1240,13 +1262,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1260,20 +1286,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/#design"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/#design"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "色温转换器",
-            "item": "https://tools.realtime-ai.chat/tools/design/color-temperature"
+            "name": "renk sıcaklığı dönüştürücü",
+            "item": "https://tools.veridostu.com/tools/design/color-temperature"
           }
         ]
       }

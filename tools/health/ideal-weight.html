@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>理想体重计算器 - WebUtils</title>
+    <title>ideal kilo hesaplama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="多公式计算理想体重" />
-    <meta name="keywords" content="理想体重 BMI 健康体重" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="İdeal vücut ağırlığını hesaplamak için çoklu formüller" />
+    <meta name="keywords" content="ideal kilo BMI sağlıklı kilo" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/ideal-weight" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/ideal-weight" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="理想体重计算器 - WebUtils" />
-    <meta property="og:description" content="多公式计算理想体重" />
+    <meta property="og:title" content="ideal kilo hesaplama - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="İdeal vücut ağırlığını hesaplamak için çoklu formüller"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/health/ideal-weight" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/ideal-weight" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="理想体重计算器 - WebUtils" />
-    <meta name="twitter:description" content="多公式计算理想体重" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="ideal kilo hesaplama - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="İdeal vücut ağırlığını hesaplamak için çoklu formüller"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "理想体重计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/ideal-weight"
+            "name": "ideal kilo hesaplama",
+            "item": "https://tools.veridostu.com/tools/health/ideal-weight"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "理想体重计算器 - WebUtils",
+        "name": "ideal kilo hesaplama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -616,28 +622,32 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>理想体重计算器</h1>
-        <p class="subtitle">多种公式计算您的理想体重范围</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>ideal kilo hesaplama</h1>
+        <p class="subtitle">İdeal kilo aralığınızı hesaplamak için birden fazla formül</p>
 
         <div class="grid">
           <div class="card">
-            <div class="card-title">基本信息</div>
+            <div class="card-title">Temel bilgiler</div>
             <div class="form-group">
-              <label>性别</label>
+              <label>cinsiyet</label>
               <div class="radio-group">
                 <div class="radio-btn active" data-value="male" onclick="setGender('male')">
-                  男性
+                  erkek
                 </div>
-                <div class="radio-btn" data-value="female" onclick="setGender('female')">女性</div>
+                <div class="radio-btn" data-value="female" onclick="setGender('female')">
+                  kadınlar
+                </div>
               </div>
             </div>
             <div class="form-group">
-              <label for="input-----cm-">身高 (cm)</label>
+              <label for="input-----cm-">yükseklik (cm)</label>
               <input
                 type="number"
                 id="height"
@@ -645,12 +655,12 @@
                 min="100"
                 max="250"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------kg-">当前体重 (kg)</label>
+              <label for="input-------kg-">mevcut ağırlık (kg)</label>
               <input
                 type="number"
                 id="currentWeight"
@@ -658,12 +668,12 @@
                 min="30"
                 max="200"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------">年龄 (岁)</label>
+              <label for="input-------">yaş (yaşında)</label>
               <input
                 type="number"
                 id="age"
@@ -671,44 +681,44 @@
                 min="10"
                 max="100"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>体型骨架</label>
+              <label>gövde çerçevesi</label>
               <select id="frame" onchange="calculate()">
-                <option value="small">小骨架</option>
-                <option value="medium" selected="">中等骨架</option>
-                <option value="large">大骨架</option>
+                <option value="small">küçük iskelet</option>
+                <option value="medium" selected="">orta çerçeve</option>
+                <option value="large">büyük çerçeve</option>
               </select>
             </div>
           </div>
 
           <div>
             <div class="result-hero">
-              <div class="label">理想体重范围</div>
+              <div class="label">ideal ağırlık aralığı</div>
               <div class="big">
                 <span id="idealWeight">0</span>
                 <span class="unit">kg</span>
               </div>
-              <div class="range" id="weightRange">范围: 0 - 0 kg</div>
+              <div class="range" id="weightRange">aralık: 0 - 0 kg</div>
             </div>
 
             <div class="card">
-              <div class="card-title">体重状态</div>
+              <div class="card-title">ağırlık durumu</div>
               <div class="weight-range" id="weightRangeBar"></div>
               <div class="weight-labels" id="weightLabels"></div>
               <div class="result-row" style="margin-top: 16px">
-                <span class="label">当前BMI</span>
+                <span class="label">akımBMI</span>
                 <span class="value" id="currentBMI">0</span>
               </div>
               <div class="result-row">
-                <span class="label">与理想体重差距</span>
+                <span class="label">İdeal kilodan fark</span>
                 <span class="value" id="weightDiff">0 kg</span>
               </div>
               <div class="result-row">
-                <span class="label">健康体重范围</span>
+                <span class="label">sağlıklı kilo aralığı</span>
                 <span class="value" id="healthyRange">0 - 0 kg</span>
               </div>
             </div>
@@ -716,24 +726,27 @@
         </div>
 
         <div class="card">
-          <div class="card-title">各公式计算结果</div>
+          <div class="card-title">Her formülün hesaplama sonuçları</div>
           <div class="grid" id="formulas"></div>
         </div>
 
         <div class="grid">
           <div class="card">
-            <div class="card-title">体重对比</div>
+            <div class="card-title">Ağırlık karşılaştırması</div>
             <div class="comparison" id="comparison"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">健康建议</div>
+            <div class="card-title">sağlık tavsiyesi</div>
             <div class="tips" id="tips"></div>
           </div>
         </div>
 
         <div class="note">
-          理想体重因人而异，受肌肉量、骨骼密度、年龄等多种因素影响。本计算器提供多种公式的参考值，实际健康状况应结合体脂率、腰围等指标综合评估。
+          İdeal kilo kişiden kişiye değişir ve kas kütlesi, kemik yoğunluğu, yaş gibi faktörlerden
+          etkilenir. Bu hesap makinesi çeşitli formüller için referans değerleri sağlar. Gerçek
+          sağlık durumu, vücut yağ yüzdesi, bel çevresi ve diğer göstergelerle birlikte kapsamlı bir
+          şekilde değerlendirilmelidir..
         </div>
       </div>
     </div>

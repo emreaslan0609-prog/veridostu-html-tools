@@ -1,40 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>热门话题标签生成器 - WebUtils</title>
+    <title>Trend Olan Hashtag Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="根据关键词生成社交媒体热门话题标签" />
-    <meta name="keywords" content="hashtag 话题标签 热门标签 社交媒体 抖音 微博 小红书" />
-    <meta name="author" content="WebUtils" />
-    <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/social-media/hashtag-generator"
+    <meta
+      name="description"
+      content="Anahtar kelimelere dayalı popüler sosyal medya hashtag'leri oluşturun"
     />
+    <meta
+      name="keywords"
+      content="hashtag Hashtag'ler Popüler Etiketler Sosyal Medya Douyin Weibo Xiaohongshu"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/social-media/hashtag-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="热门话题标签生成器 - WebUtils" />
-    <meta property="og:description" content="根据关键词生成社交媒体热门话题标签" />
+    <meta property="og:title" content="Trend Olan Hashtag Oluşturucu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Anahtar kelimelere dayalı popüler sosyal medya hashtag'leri oluşturun"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/social-media/hashtag-generator"
+      content="https://tools.veridostu.com/tools/social-media/hashtag-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="热门话题标签生成器 - WebUtils" />
-    <meta name="twitter:description" content="根据关键词生成社交媒体热门话题标签" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Trend Olan Hashtag Oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Anahtar kelimelere dayalı popüler sosyal medya hashtag'leri oluşturun"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "社交媒体",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/"
+            "name": "Sosyal medya",
+            "item": "https://tools.veridostu.com/tools/social-media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "热门话题标签生成器",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/hashtag-generator"
+            "name": "Trend Olan Hashtag Oluşturucu",
+            "item": "https://tools.veridostu.com/tools/social-media/hashtag-generator"
           }
         ]
       }
@@ -75,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "热门话题标签生成器 - WebUtils",
+        "name": "Trend Olan Hashtag Oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -655,81 +664,85 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">话题标签生成器</span>
+            <span class="breadcrumb-current">Hashtag Oluşturucu</span>
           </nav>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">#</span>
-              热门话题标签生成器
-            </h1>
-            <p class="desc">根据关键词智能生成社交媒体热门话题标签</p>
+            <h1>Trend Olan Hashtag Oluşturucu</h1>
+            <p class="desc">
+              Anahtar kelimelere dayalı olarak popüler sosyal medya hashtag'lerini akıllıca
+              oluşturun
+            </p>
           </div>
         </div>
 
         <div class="main-card">
           <div class="input-section">
-            <label>输入关键词（用逗号或空格分隔）</label>
+            <label>Anahtar kelimeleri girin (virgül veya boşlukla ayırarak))</label>
             <div class="input-row">
-              <input type="text" id="keywords" placeholder="例如: 旅行, 美食, photography" />
-              <button class="primary" id="btnGenerate">生成标签</button>
+              <input type="text" id="keywords" placeholder="örneğin: seyahat, Gıda, photography" />
+              <button class="primary" id="btnGenerate">Etiketler oluştur</button>
             </div>
           </div>
 
           <div class="options">
             <label>
-              平台:
+              platformu:
               <select id="platform">
                 <option value="instagram">Instagram</option>
                 <option value="twitter">Twitter/X</option>
                 <option value="tiktok">TikTok</option>
-                <option value="weibo">微博</option>
-                <option value="xiaohongshu">小红书</option>
+                <option value="weibo">Weibo</option>
+                <option value="xiaohongshu">küçük kırmızı kitap</option>
               </select>
             </label>
             <label>
-              数量:
+              miktar:
               <select id="count">
-                <option value="10">10 个</option>
-                <option value="20">20 个</option>
-                <option value="30" selected="">30 个</option>
+                <option value="10">10 bir</option>
+                <option value="20">20 bir</option>
+                <option value="30" selected="">30 bir</option>
               </select>
             </label>
             <label>
-              语言:
+              dil:
               <select id="language">
-                <option value="mixed">中英混合</option>
-                <option value="chinese">仅中文</option>
-                <option value="english">仅英文</option>
+                <option value="mixed">Karışık Çince ve İngilizce</option>
+                <option value="chinese">Yalnızca Çince</option>
+                <option value="english">Yalnızca İngilizce</option>
               </select>
             </label>
           </div>
 
           <div class="toolbar">
-            <button id="btnCopy">复制全部</button>
-            <button id="btnShare">分享</button>
-            <button id="btnClear">清空</button>
+            <button id="btnCopy">tümünü kopyala</button>
+            <button id="btnShare">Paylaş</button>
+            <button id="btnClear">Temizle</button>
           </div>
 
           <div class="output-section">
-            <div class="output-label">生成的标签（点击标签复制单个）</div>
+            <div class="output-label">
+              Oluşturulan etiketler (tek bir etiketi kopyalamak için bir etiketi tıklayın))
+            </div>
             <div class="hashtags-container" id="hashtagsContainer"></div>
           </div>
 
           <div class="copy-all-section">
-            <div class="output-label">全部标签文本</div>
+            <div class="output-label">Tüm etiket metni</div>
             <textarea
               id="allHashtags"
               readonly=""
-              placeholder="生成的标签将显示在这里..."
+              placeholder="Oluşturulan etiketler burada görünecek..."
             ></textarea>
           </div>
 
@@ -742,9 +755,9 @@
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

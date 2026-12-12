@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>统一社会信用代码验证器 - WebUtils</title>
+    <title>Birleşik sosyal kredi kodu doğrulayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="验证企业统一社会信用代码" />
-    <meta name="keywords" content="社会信用代码 企业 营业执照" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kurumsal birleşik sosyal kredi kodunu doğrulayın" />
+    <meta name="keywords" content="Sosyal Kredi Kodu Kurumsal İşletme Lisansı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/chinese/uscc-validator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/chinese/uscc-validator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="统一社会信用代码验证器 - WebUtils" />
-    <meta property="og:description" content="验证企业统一社会信用代码" />
+    <meta
+      property="og:title"
+      content="Birleşik sosyal kredi kodu doğrulayıcı - Veridostu Araçlar"
+    />
+    <meta property="og:description" content="Kurumsal birleşik sosyal kredi kodunu doğrulayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/chinese/uscc-validator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/chinese/uscc-validator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="统一社会信用代码验证器 - WebUtils" />
-    <meta name="twitter:description" content="验证企业统一社会信用代码" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="Birleşik sosyal kredi kodu doğrulayıcı - Veridostu Araçlar"
+    />
+    <meta name="twitter:description" content="Kurumsal birleşik sosyal kredi kodunu doğrulayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "中文工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/"
+            "name": "Çince araçları",
+            "item": "https://tools.veridostu.com/tools/chinese/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "统一社会信用代码验证器",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/uscc-validator"
+            "name": "Birleşik sosyal kredi kodu doğrulayıcı",
+            "item": "https://tools.veridostu.com/tools/chinese/uscc-validator"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "统一社会信用代码验证器 - WebUtils",
+        "name": "Birleşik sosyal kredi kodu doğrulayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -597,26 +603,28 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>统一社会信用代码验证器</h1>
-        <p class="subtitle">验证企业统一社会信用代码的有效性</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Birleşik sosyal kredi kodu doğrulayıcı</h1>
+        <p class="subtitle">İşletmenin birleşik sosyal kredi kodunun geçerliliğini doğrulayın</p>
 
         <div class="card">
-          <div class="card-title">输入统一社会信用代码</div>
+          <div class="card-title">Birleşik sosyal kredi kodunu girin</div>
           <div class="input-group">
             <input
               type="text"
               id="codeInput"
-              placeholder="请输入18位统一社会信用代码"
+              placeholder="Lütfen girin18Birleşik sosyal kredi kodu"
               maxlength="18"
               oninput="formatInput()"
             />
-            <button class="btn btn-secondary" onclick="pasteFromClipboard()">粘贴</button>
-            <button class="btn btn-primary" onclick="validate()">验证</button>
+            <button class="btn btn-secondary" onclick="pasteFromClipboard()">Yapıştır</button>
+            <button class="btn btn-primary" onclick="validate()">Doğrula</button>
           </div>
         </div>
 
@@ -627,49 +635,49 @@
           </div>
 
           <div class="card" id="infoCard">
-            <div class="card-title">代码解析</div>
+            <div class="card-title">Kod analizi</div>
             <div class="info-grid">
               <div class="info-item">
-                <div class="label">登记管理部门</div>
+                <div class="label">Kayıt yönetimi departmanı</div>
                 <div class="value" id="regDept">-</div>
               </div>
               <div class="info-item">
-                <div class="label">机构类别</div>
+                <div class="label">Kurumsal Kategori</div>
                 <div class="value" id="orgType">-</div>
               </div>
               <div class="info-item">
-                <div class="label">登记管理机关行政区划</div>
+                <div class="label">Kayıt yönetim kurumlarının idari bölümleri</div>
                 <div class="value" id="areaCode">-</div>
               </div>
               <div class="info-item">
-                <div class="label">校验码</div>
+                <div class="label">Kodu kontrol et</div>
                 <div class="value highlight" id="checkCode">-</div>
               </div>
             </div>
 
             <div class="code-breakdown">
-              <div class="title">代码结构解析</div>
+              <div class="title">Kod yapısı analizi</div>
               <div class="code-parts" id="codeParts"></div>
               <div class="legend">
                 <div class="legend-item">
                   <div class="legend-dot" style="background: rgba(99, 102, 241, 0.5)"></div>
-                  登记管理部门
+                  Kayıt yönetimi departmanı
                 </div>
                 <div class="legend-item">
                   <div class="legend-dot" style="background: rgba(16, 185, 129, 0.5)"></div>
-                  机构类别
+                  Kurumsal Kategori
                 </div>
                 <div class="legend-item">
                   <div class="legend-dot" style="background: rgba(245, 158, 11, 0.5)"></div>
-                  行政区划
+                  İdari bölüm
                 </div>
                 <div class="legend-item">
                   <div class="legend-dot" style="background: rgba(236, 72, 153, 0.5)"></div>
-                  组织机构代码
+                  Organizasyon kodu
                 </div>
                 <div class="legend-item">
                   <div class="legend-dot" style="background: rgba(139, 92, 246, 0.5)"></div>
-                  校验码
+                  Kodu kontrol et
                 </div>
               </div>
             </div>
@@ -678,12 +686,17 @@
 
         <div class="card">
           <div class="info-section">
-            <h3>什么是统一社会信用代码？</h3>
+            <h3>Birleşik Sosyal Kredi Kodu Nedir??</h3>
             <p>
-              统一社会信用代码是一组长度为18位的用于法人和其他组织身份识别的代码，由登记管理部门代码（1位）、机构类别代码（1位）、登记管理机关行政区划码（6位）、主体标识码（组织机构代码）（9位）和校验码（1位）组成。
+              Birleşik sosyal kredi kodu bir dizi uzunluktur18Tüzel kişilerin ve diğer kuruluşların
+              tanımlanmasında kullanılan kod. Kod, kayıt yönetimi departmanı tarafından
+              belirlenir.(1bit), kurum kategori kodu(1konum), kayıt yönetim ajansı idari bölüm
+              kodu(6bit), konu kimlik kodu (organizasyon kodu))(9bitler) ve kodu kontrol edin(1bit).
             </p>
             <p>
-              该代码于2015年开始实施，是"三证合一"改革的重要成果，整合了工商营业执照、组织机构代码证和税务登记证。
+              Bu kod2015Yılında hayata geçecek"Üç sertifika bir arada"Reformun önemli bir kazanımı,
+              sınai ve ticari işletme ruhsatı, kuruluş kodu belgesi ve vergi sicil belgesinin
+              entegrasyonudur..
             </p>
           </div>
         </div>

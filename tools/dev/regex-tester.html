@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>正则测试器 - WebUtils</title>
+    <title>Düzenli ifade test aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="正则表达式测试，匹配高亮，捕获组展示" />
-    <meta name="keywords" content="正则 regex 测试 匹配 捕获组 regexp" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Normal ifade testi, eşleşme vurgulama, grup görüntülemeyi yakalama"
+    />
+    <meta name="keywords" content="düzenli regex test eşleştirme yakalama grubu regexp" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/regex-tester" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/regex-tester" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="正则测试器 - WebUtils" />
-    <meta property="og:description" content="正则表达式测试，匹配高亮，捕获组展示" />
+    <meta property="og:title" content="Düzenli test kullanıcısı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Normal ifade testi, eşleşme vurgulama, grup görüntülemeyi yakalama"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/regex-tester" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/regex-tester" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="正则测试器 - WebUtils" />
-    <meta name="twitter:description" content="正则表达式测试，匹配高亮，捕获组展示" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Düzenli test kullanıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Normal ifade testi, eşleşme vurgulama, grup görüntülemeyi yakalama"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "正则测试器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/regex-tester"
+            "name": "Düzenli test kullanıcısı",
+            "item": "https://tools.veridostu.com/tools/dev/regex-tester"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "正则测试器 - WebUtils",
+        "name": "Düzenli test kullanıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -764,6 +773,8 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -772,12 +783,14 @@
           <div class="tool-header">
             <div class="tool-icon">🔍</div>
             <div class="tool-info">
-              <h1>正则测试器</h1>
-              <p class="desc">实时测试正则表达式，高亮显示匹配结果</p>
+              <h1>Düzenli ifade test aracı</h1>
+              <p class="desc">
+                Normal ifadeleri gerçek zamanlı olarak test edin ve eşleşen sonuçları vurgulayın
+              </p>
             </div>
           </div>
           <div class="form-group">
-            <label class="form-label" for="regex">正则表达式</label>
+            <label class="form-label" for="regex">düzenli ifade</label>
             <input
               type="text"
               id="regex"
@@ -789,77 +802,90 @@
           <div class="flags">
             <div class="flag-item">
               <input type="checkbox" id="flagG" checked="" onchange="testRegex()" />
-              <label for="flagG">g (全局)</label>
+              <label for="flagG">g (genel durum)</label>
             </div>
             <div class="flag-item">
               <input type="checkbox" id="flagI" onchange="testRegex()" />
-              <label for="flagI">i (忽略大小写)</label>
+              <label for="flagI">i (Büyük/küçük harf durumunu yoksay)</label>
             </div>
             <div class="flag-item">
               <input type="checkbox" id="flagM" onchange="testRegex()" />
-              <label for="flagM">m (多行)</label>
+              <label for="flagM">m (birden fazla satır)</label>
             </div>
           </div>
           <div class="form-group">
-            <label class="form-label" for="text">测试文本</label>
+            <label class="form-label" for="text">test metni</label>
             <textarea
               id="text"
               class="form-textarea"
-              placeholder="输入要测试的文本..."
+              placeholder="Test edilecek metni girin..."
               oninput="testRegex()"
             ></textarea>
           </div>
           <div class="result-section">
-            <div class="result-title">结果</div>
+            <div class="result-title">Sonuç</div>
             <div class="result-content" id="result">-</div>
             <div class="result-info" id="info"></div>
           </div>
         </div>
         <section class="faq-section">
-          <h2>常见问题</h2>
+          <h2>SSS</h2>
           <details class="faq-item">
-            <summary>正则测试器安全吗？输入的文本会上传服务器吗？</summary>
+            <summary>Regex test cihazı güvenli mi? Girilen metin sunucuya yüklenecek mi??</summary>
             <p>
-              完全安全。正则表达式和测试文本的所有匹配运算都在浏览器本地完成，数据不会上传到任何服务器，也不会被记录。
+              Tamamen güvenli. Düzenli ifadeler ile test metninin tüm eşleştirme işlemleri
+              tarayıcıda yerel olarak gerçekleştirilir ve veriler herhangi bir sunucuya yüklenmez
+              veya kaydedilmez..
             </p>
           </details>
           <details class="faq-item">
-            <summary>g、i、m 三个标志分别是什么意思？</summary>
+            <summary>g, i, m Üç işaret ne anlama geliyor??</summary>
             <p>
-              g（global）表示全局匹配，会找出所有匹配项而非仅第一个；i（ignoreCase）表示忽略大小写；m（multiline）表示多行模式，让
-              ^ 和 $ 匹配每行的开头和结尾，而不是整个字符串的首尾。
+              g(global)Yalnızca ilk eşleşme yerine tüm eşleşmeleri bulacak küresel bir eşleşmeyi
+              temsil eder;i(ignoreCase)Büyük/küçük harfin dikkate alınmadığını
+              gösterir;m(multiline)Çok hatlı modu temsil etmek için ^ ve $ Tüm dizenin başlangıcı ve
+              bitişiyle değil, her satırın başlangıcı ve bitişiyle eşleşir.
             </p>
           </details>
           <details class="faq-item">
-            <summary>如何匹配中文字符？</summary>
+            <summary>Çince karakterler nasıl eşleştirilir?</summary>
             <p>
-              使用 Unicode 范围 [一-龥] 可以匹配常用汉字。如果需要匹配更广泛的 Unicode
-              字母，可以结合 \p{L} 并开启 u 标志（浏览器原生正则支持）。
+              Kullanım Unicode aralık [bir-饥] Yaygın olarak kullanılan Çince karakterlerle
+              eşleşebilir. Daha geniş bir eşleşme gerekiyorsa Unicode harfler birleştirilebilir
+              \p{L} ve aç u Bayrak (tarayıcı yerel düzenli desteği).
             </p>
           </details>
           <details class="faq-item">
-            <summary>正则测试器可以离线使用吗？</summary>
+            <summary>Normal test cihazı çevrimdışı olarak kullanılabilir mi??</summary>
             <p>
-              可以。本工具是单文件 HTML，将页面保存到本地后，即使断网也能正常运行，无需安装或注册。
+              Evet. Bu araç tek bir dosyadır HTML, Sayfayı yerel olarak kaydettikten sonra İnternet
+              bağlantısı kesilse bile normal şekilde çalışabilir. Kurulum veya kayıt gerekli
+              değildir..
             </p>
           </details>
           <details class="faq-item">
-            <summary>为什么我的正则表达式在这里能匹配，但在代码里不行？</summary>
+            <summary>Normal ifadem neden burada eşleşiyor da kodda eşleşmiyor??</summary>
             <p>
-              常见原因是字符串转义问题：在 JavaScript 字符串里写正则时，反斜杠需要双重转义（如 \\d
-              表示 \d），而在正则字面量 /\d/ 中则无需额外转义。检查所用语言的转义规则即可。
+              Yaygın bir neden, dizeden kaçma sorunlarıdır: JavaScript Dizelerde normal ifadeler
+              yazarken, ters eğik çizgilerin çift kaçışlı olması gerekir (örneğin, \\d ekspres \d),
+              Ve normal değişmez harflerle /\d/ İlave kaçmaya gerek yoktur. Dilinize ilişkin kaçış
+              kurallarını kontrol etmeniz yeterli.
             </p>
           </details>
         </section>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -873,20 +899,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "正则测试器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/regex-tester"
+            "name": "Düzenli test kullanıcısı",
+            "item": "https://tools.veridostu.com/tools/dev/regex-tester"
           }
         ]
       }
@@ -898,42 +924,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "正则测试器安全吗？输入的文本会上传服务器吗？",
+            "name": "Regex test cihazı güvenli mi? Girilen metin sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。正则表达式和测试文本的所有匹配运算都在浏览器本地完成，数据不会上传到任何服务器，也不会被记录。"
+              "text": "Tamamen güvenli. Düzenli ifadeler ile test metninin tüm eşleştirme işlemleri tarayıcıda yerel olarak gerçekleştirilir ve veriler herhangi bir sunucuya yüklenmez veya kaydedilmez.。"
             }
           },
           {
             "@type": "Question",
-            "name": "g、i、m 三个标志分别是什么意思？",
+            "name": "g、i、m Üç işaret ne anlama geliyor?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "g（global）表示全局匹配，会找出所有匹配项而非仅第一个；i（ignoreCase）表示忽略大小写；m（multiline）表示多行模式，让 ^ 和 $ 匹配每行的开头和结尾，而不是整个字符串的首尾。"
+              "text": "g（global）Yalnızca ilk eşleşme yerine tüm eşleşmeleri bulacak küresel bir eşleşmeyi temsil eder；i（ignoreCase）Büyük/küçük harfin dikkate alınmadığını gösterir；m（multiline）Çok hatlı modu temsil etmek için ^ ve $ Tüm dizenin başlangıcı ve bitişiyle değil, her satırın başlangıcı ve bitişiyle eşleşir。"
             }
           },
           {
             "@type": "Question",
-            "name": "如何匹配中文字符？",
+            "name": "Çince karakterler nasıl eşleştirilir？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "使用 Unicode 范围 [一-龥] 可以匹配常用汉字。如果需要匹配更广泛的 Unicode 字母，可以结合 \\p{L} 并开启 u 标志（浏览器原生正则支持）。"
+              "text": "Kullanım Unicode aralık [bir-饥] Yaygın olarak kullanılan Çince karakterlerle eşleşebilir. Daha geniş bir eşleşme gerekiyorsa Unicode harfler birleştirilebilir \\p{L} ve aç u Bayrak (tarayıcı yerel düzenli desteği）。"
             }
           },
           {
             "@type": "Question",
-            "name": "正则测试器可以离线使用吗？",
+            "name": "Normal test cihazı çevrimdışı olarak kullanılabilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。本工具是单文件 HTML，将页面保存到本地后，即使断网也能正常运行，无需安装或注册。"
+              "text": "Evet. Bu araç tek bir dosyadır HTML，Sayfayı yerel olarak kaydettikten sonra İnternet bağlantısı kesilse bile normal şekilde çalışabilir. Kurulum veya kayıt gerekli değildir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "为什么我的正则表达式在这里能匹配，但在代码里不行？",
+            "name": "Normal ifadem neden burada eşleşiyor da kodda eşleşmiyor?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "常见原因是字符串转义问题：在 JavaScript 字符串里写正则时，反斜杠需要双重转义（如 \\\\d 表示 \\d），而在正则字面量 /\\d/ 中则无需额外转义。检查所用语言的转义规则即可。"
+              "text": "Yaygın bir neden, dizeden kaçma sorunlarıdır: JavaScript Dizelerde normal ifadeler yazarken, ters eğik çizgilerin çift kaçışlı olması gerekir (örneğin, \\\\d ekspres \\d），Ve normal değişmez harflerle /\\d/ İlave kaçmaya gerek yoktur. Dilinize ilişkin kaçış kurallarını kontrol etmeniz yeterli。"
             }
           }
         ]

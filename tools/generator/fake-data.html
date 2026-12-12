@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>假数据生成器 - WebUtils</title>
+    <title>sahte veri oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成测试用的假数据：姓名、邮箱、地址、电话等" />
-    <meta name="keywords" content="假数据 mock 测试 姓名 邮箱 地址" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Test için sahte veriler oluşturun: ad, e-posta, adres, telefon numarası vb."
+    />
+    <meta name="keywords" content="sahte veri mock Test Adı E-posta Adresi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/fake-data" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/fake-data" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="假数据生成器 - WebUtils" />
-    <meta property="og:description" content="生成测试用的假数据：姓名、邮箱、地址、电话等" />
+    <meta property="og:title" content="sahte veri oluşturucu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Test için sahte veriler oluşturun: ad, e-posta, adres, telefon numarası vb."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/fake-data" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/fake-data" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="假数据生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成测试用的假数据：姓名、邮箱、地址、电话等" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="sahte veri oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Test için sahte veriler oluşturun: ad, e-posta, adres, telefon numarası vb."
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "假数据生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/fake-data"
+            "name": "sahte veri oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/fake-data"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "假数据生成器 - WebUtils",
+        "name": "sahte veri oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -617,64 +626,76 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
 
-        <h1>假数据生成器</h1>
-        <p class="desc">生成测试用的随机数据：姓名、邮箱、电话、地址等</p>
+        <h1>sahte veri oluşturucu</h1>
+        <p class="desc">
+          Test için rastgele veriler oluşturun: ad, e-posta, telefon numarası, adres vb.
+        </p>
 
         <div class="card">
           <div class="options">
             <div class="option-group">
-              <label>生成数量</label>
+              <label>Miktar oluştur</label>
               <input type="number" id="count" value="10" min="1" max="1000" />
             </div>
             <div class="option-group">
-              <label>输出格式</label>
+              <label>Çıkış formatı</label>
               <select id="format">
                 <option value="json">JSON</option>
                 <option value="csv">CSV</option>
-                <option value="text">纯文本</option>
+                <option value="text">düz metin</option>
               </select>
             </div>
           </div>
 
           <div class="type-grid">
-            <button class="type-btn active" data-type="person">完整人员信息</button>
-            <button class="type-btn" data-type="name">中文姓名</button>
-            <button class="type-btn" data-type="email">邮箱地址</button>
-            <button class="type-btn" data-type="phone">手机号码</button>
-            <button class="type-btn" data-type="idcard">身份证号</button>
-            <button class="type-btn" data-type="address">详细地址</button>
-            <button class="type-btn" data-type="company">公司名称</button>
-            <button class="type-btn" data-type="ip">IP 地址</button>
-            <button class="type-btn" data-type="url">网址 URL</button>
-            <button class="type-btn" data-type="date">随机日期</button>
+            <button class="type-btn active" data-type="person">
+              Personel bilgilerini tamamlayın
+            </button>
+            <button class="type-btn" data-type="name">Çince adı</button>
+            <button class="type-btn" data-type="email">E-posta adresi</button>
+            <button class="type-btn" data-type="phone">Cep telefonu numarası</button>
+            <button class="type-btn" data-type="idcard">kimlik numarası</button>
+            <button class="type-btn" data-type="address">Ayrıntılı adres</button>
+            <button class="type-btn" data-type="company">Şirket adı</button>
+            <button class="type-btn" data-type="ip">IP adres</button>
+            <button class="type-btn" data-type="url">URL'si URL</button>
+            <button class="type-btn" data-type="date">rastgele tarih</button>
             <button class="type-btn" data-type="uuid">UUID</button>
-            <button class="type-btn" data-type="color">颜色代码</button>
+            <button class="type-btn" data-type="color">renk kodu</button>
           </div>
 
           <div class="actions">
-            <button class="primary" id="btnGenerate">生成数据</button>
-            <button id="btnCopy">复制结果</button>
-            <button id="btnClear">清空</button>
+            <button class="primary" id="btnGenerate">Veri oluştur</button>
+            <button id="btnCopy">Sonuçları kopyala</button>
+            <button id="btnClear">Temizle</button>
           </div>
 
           <div class="output-section">
-            <label>生成结果</label>
-            <textarea id="output" readonly="" placeholder="点击生成按钮生成数据..."></textarea>
+            <label>Sonuç oluştur</label>
+            <textarea
+              id="output"
+              readonly=""
+              placeholder="Veri oluşturmak için Oluştur düğmesine tıklayın..."
+            ></textarea>
           </div>
 
           <div id="status" class="status"></div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

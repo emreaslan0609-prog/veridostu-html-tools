@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>GDPR合规检查清单 - WebUtils</title>
+    <title>GDPRUyumluluk Kontrol Listesi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="检查GDPR合规性的清单工具" />
-    <meta name="keywords" content="GDPR 合规 检查清单 数据保护 欧盟" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kontrol etGDPRUyumluluk Kontrol Listesi Aracı" />
+    <meta name="keywords" content="GDPR Uyumluluk Kontrol Listesi Veri Koruma AB" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/legal/gdpr-checklist" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/legal/gdpr-checklist" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="GDPR合规检查清单 - WebUtils" />
-    <meta property="og:description" content="检查GDPR合规性的清单工具" />
+    <meta property="og:title" content="GDPRUyumluluk Kontrol Listesi - Veridostu Araçlar" />
+    <meta property="og:description" content="Kontrol etGDPRUyumluluk Kontrol Listesi Aracı" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/legal/gdpr-checklist" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/legal/gdpr-checklist" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="GDPR合规检查清单 - WebUtils" />
-    <meta name="twitter:description" content="检查GDPR合规性的清单工具" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="GDPRUyumluluk Kontrol Listesi - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Kontrol etGDPRUyumluluk Kontrol Listesi Aracı" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "法律合规",
-            "item": "https://tools.realtime-ai.chat/tools/legal/"
+            "name": "Hukuk ve uyum",
+            "item": "https://tools.veridostu.com/tools/legal/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "GDPR合规检查清单",
-            "item": "https://tools.realtime-ai.chat/tools/legal/gdpr-checklist"
+            "name": "GDPRUyumluluk Kontrol Listesi",
+            "item": "https://tools.veridostu.com/tools/legal/gdpr-checklist"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "GDPR合规检查清单 - WebUtils",
+        "name": "GDPRUyumluluk Kontrol Listesi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -629,26 +629,30 @@
         text-decoration: underline;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
-        <h1>GDPR 合规检查清单</h1>
-        <p class="desc">全面评估您的组织是否符合《通用数据保护条例》(GDPR) 要求</p>
+        <h1>GDPRUyumluluk Kontrol Listesi</h1>
+        <p class="desc">
+          Kuruluşunuzun GDPR uyumluluğuna ilişkin kapsamlı değerlendirme》(GDPR) istek
+        </p>
 
         <div class="card">
           <div class="score-display">
             <div id="scoreValue" class="score-value">0%</div>
-            <div class="score-label">合规评分</div>
+            <div class="score-label">Uyumluluk puanı</div>
           </div>
 
           <div class="progress-section">
             <div class="progress-header">
-              <span class="progress-title">整体进度</span>
-              <span id="progressStats" class="progress-stats">0 / 0 已完成</span>
+              <span class="progress-title">genel ilerleme</span>
+              <span id="progressStats" class="progress-stats">0 / 0 Tamamlandı</span>
             </div>
             <div class="progress-bar">
               <div id="progressFill" class="progress-fill" style="width: 0%"></div>
@@ -658,21 +662,21 @@
           <div id="checklistContainer"></div>
 
           <div id="recommendations" class="recommendations" style="display: none">
-            <div class="recommendations-title">需要关注的事项</div>
+            <div class="recommendations-title">Dikkat edilmesi gerekenler</div>
             <div id="recommendationsList"></div>
           </div>
 
           <div class="btn-row">
-            <button class="primary" onclick="exportReport()">导出报告</button>
-            <button onclick="resetChecklist()">重置</button>
+            <button class="primary" onclick="exportReport()">Raporu dışa aktar</button>
+            <button onclick="resetChecklist()">Sıfırla</button>
           </div>
 
           <div id="status" class="status"></div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

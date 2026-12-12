@@ -1,43 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片批量调整尺寸 - WebUtils</title>
+    <title>Resimleri toplu olarak yeniden boyutlandırma | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="图片批量调整尺寸，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Görüntüleri toplu olarak yeniden boyutlandırın, çevrimiçi medya araçlarını kullanın, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="keywords" content="batch resize 图片批量调整尺寸" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="batch resize Resimleri toplu olarak yeniden boyutlandırma" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/batch-resize" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/batch-resize" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片批量调整尺寸 - WebUtils" />
+    <meta
+      property="og:title"
+      content="Resimleri toplu olarak yeniden boyutlandırma - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="图片批量调整尺寸，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Görüntüleri toplu olarak yeniden boyutlandırın, çevrimiçi medya araçlarını kullanın, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/batch-resize" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/batch-resize" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片批量调整尺寸 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="Resimleri toplu olarak yeniden boyutlandırma - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="图片批量调整尺寸，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Görüntüleri toplu olarak yeniden boyutlandırın, çevrimiçi medya araçlarını kullanın, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片批量调整尺寸",
-            "item": "https://tools.realtime-ai.chat/tools/media/batch-resize"
+            "name": "Resimleri toplu olarak yeniden boyutlandırma",
+            "item": "https://tools.veridostu.com/tools/media/batch-resize"
           }
         ]
       }
@@ -78,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片批量调整尺寸 - WebUtils",
+        "name": "Resimleri toplu olarak yeniden boyutlandırma - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -537,41 +543,43 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>📐 图片批量调整尺寸</h1>
-          <button id="themeToggle" class="outline">🌙 暗色模式</button>
+          <h1>Resimleri toplu olarak yeniden boyutlandırma</h1>
+          <button id="themeToggle" class="outline">🌙 karanlık mod</button>
         </header>
 
         <div class="drop-zone" id="dropZone">
-          <p>拖拽图片到此处，或点击选择文件</p>
+          <p>Resmi buraya sürükleyin veya dosyayı seçmek için tıklayın</p>
           <p style="color: var(--muted-color); font-size: 0.9rem">
-            支持 JPG、PNG、WebP、GIF 格式，可多选
+            destek JPG, PNG, WebP, GIF Biçim, birden fazla seçenek mevcut
           </p>
           <input type="file" id="fileInput" accept="image/*" multiple="" style="display: none" />
-          <button onclick="document.getElementById('fileInput').click()">选择图片</button>
+          <button onclick="document.getElementById('fileInput').click()">Resim seç</button>
         </div>
 
         <div class="settings-panel">
-          <h3>⚙️ 调整设置</h3>
+          <h3>⚙️ Ayarları düzenleyin</h3>
           <div class="settings-grid">
             <div class="setting-group">
-              <label>调整模式</label>
+              <label>Ayar modu</label>
               <select id="resizeMode">
-                <option value="width">按宽度</option>
-                <option value="height">按高度</option>
-                <option value="both">固定尺寸</option>
-                <option value="percent">按比例</option>
-                <option value="longest">按最长边</option>
-                <option value="shortest">按最短边</option>
+                <option value="width">genişliğe göre</option>
+                <option value="height">yüksekliğe göre</option>
+                <option value="both">sabit boyut</option>
+                <option value="percent">Orantılı olarak</option>
+                <option value="longest">En uzun tarafa basın</option>
+                <option value="shortest">En kısa tarafa basın</option>
               </select>
             </div>
 
             <div class="setting-group">
-              <label>目标尺寸</label>
+              <label>hedef boyutu</label>
               <div class="size-inputs">
                 <input
                   type="number"
@@ -579,7 +587,7 @@
                   value="800"
                   min="1"
                   max="10000"
-                  placeholder="宽度"
+                  placeholder="Genişlik"
                 />
                 <span>×</span>
                 <input
@@ -588,7 +596,7 @@
                   value="600"
                   min="1"
                   max="10000"
-                  placeholder="高度"
+                  placeholder="yükseklik"
                 />
               </div>
               <div class="preset-sizes">
@@ -605,11 +613,11 @@
             </div>
 
             <div class="setting-group">
-              <label>输出格式</label>
+              <label>Çıkış formatı</label>
               <div class="format-select">
                 <label>
                   <input type="radio" name="format" value="original" checked="" />
-                  保持原格式
+                  Orijinal formatı koruyun
                 </label>
                 <label>
                   <input type="radio" name="format" value="jpeg" />
@@ -627,7 +635,7 @@
             </div>
 
             <div class="setting-group">
-              <label>质量 (JPEG/WebP)</label>
+              <label>kalite (JPEG/WebP)</label>
               <div class="quality-slider">
                 <input type="range" id="quality" min="1" max="100" value="85" />
                 <span id="qualityValue">85%</span>
@@ -638,11 +646,11 @@
           <div style="margin-top: 1rem">
             <label>
               <input type="checkbox" id="keepAspectRatio" checked="" />
-              保持宽高比
+              En boy oranını koru
             </label>
             <label style="margin-left: 1rem">
               <input type="checkbox" id="allowUpscale" />
-              允许放大（可能降低质量）
+              Yükseltmeye izin verir (kaliteyi düşürebilir))
             </label>
           </div>
         </div>
@@ -650,15 +658,15 @@
         <div class="stats" id="stats" style="display: none">
           <div class="stat-item">
             <div class="stat-value" id="totalCount">0</div>
-            <div class="stat-label">图片数量</div>
+            <div class="stat-label">Resim sayısı</div>
           </div>
           <div class="stat-item">
             <div class="stat-value" id="totalOriginalSize">0 MB</div>
-            <div class="stat-label">原始大小</div>
+            <div class="stat-label">orijinal boyut</div>
           </div>
           <div class="stat-item">
             <div class="stat-value" id="processedCount">0</div>
-            <div class="stat-label">已处理</div>
+            <div class="stat-label">İşlendi</div>
           </div>
         </div>
 
@@ -667,15 +675,17 @@
         </div>
 
         <div class="image-list" id="imageList">
-          <div class="empty-state">暂无图片，请上传图片开始处理</div>
+          <div class="empty-state">
+            Henüz resim yok, işleme başlamak için lütfen resimleri yükleyin.
+          </div>
         </div>
 
         <div class="action-buttons">
-          <button onclick="processAll()" id="processBtn" disabled="">🚀 批量处理</button>
+          <button onclick="processAll()" id="processBtn" disabled="">🚀 Toplu işleme</button>
           <button onclick="downloadAll()" id="downloadBtn" class="contrast" disabled="">
-            📦 打包下载
+            📦 Paket indirme
           </button>
-          <button onclick="clearAll()" class="secondary outline">🗑️ 清空列表</button>
+          <button onclick="clearAll()" class="secondary outline">🗑️ Listeyi temizle</button>
         </div>
       </main>
     </div>

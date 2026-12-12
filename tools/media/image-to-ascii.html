@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片转 ASCII 艺术 - WebUtils</title>
+    <title>Resim aktarımı ASCII sanat | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="图片转 ASCII 字符画" />
-    <meta name="keywords" content="图片转 ascii 艺术" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Resim aktarımı ASCII karakter boyama" />
+    <meta name="keywords" content="Resim aktarımı ascii sanat" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-to-ascii" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-to-ascii" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片转 ASCII 艺术 - WebUtils" />
-    <meta property="og:description" content="图片转 ASCII 字符画" />
+    <meta property="og:title" content="Resim aktarımı ASCII sanat - Veridostu Araçlar" />
+    <meta property="og:description" content="Resim aktarımı ASCII karakter boyama" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-to-ascii" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-to-ascii" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片转 ASCII 艺术 - WebUtils" />
-    <meta name="twitter:description" content="图片转 ASCII 字符画" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Resim aktarımı ASCII sanat - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Resim aktarımı ASCII karakter boyama" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片转 ASCII 艺术",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-to-ascii"
+            "name": "Resim aktarımı ASCII sanat",
+            "item": "https://tools.veridostu.com/tools/media/image-to-ascii"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片转 ASCII 艺术 - WebUtils",
+        "name": "Resim aktarımı ASCII sanat - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -502,12 +502,17 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>图片转 ASCII 艺术</h1>
-        <p class="desc">将图片转换为 ASCII 字符画，支持自定义字符集和输出宽度</p>
+        <h1>Resim aktarımı ASCII sanat</h1>
+        <p class="desc">
+          Resmi şuna dönüştür: ASCII Karakter boyama, özel karakter setini ve çıktı genişliğini
+          destekler
+        </p>
 
         <div class="card">
           <div class="dropzone" onclick="document.getElementById('fileInput').click()">
@@ -517,12 +522,12 @@
               accept="image/*"
               onchange="handleFile(this.files[0])"
             />
-            <p>点击或拖放图片到此处</p>
+            <p>Resmi buraya tıklayın veya sürükleyin</p>
           </div>
 
           <div class="row">
             <div class="form-group">
-              <label for="input-----">输出宽度</label>
+              <label for="input-----">çıktı genişliği</label>
               <input
                 type="number"
                 id="width"
@@ -530,54 +535,60 @@
                 min="20"
                 max="300"
                 onchange="convert()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>字符集</label>
+              <label>karakter seti</label>
               <select id="charset" onchange="convert()">
-                <option value="standard">标准 (@%#*+=-:. )</option>
-                <option value="simple">简单 (#=-. )</option>
-                <option value="blocks">方块 (█▓▒░ )</option>
+                <option value="standard">Standart (@%#*+=-:. )</option>
+                <option value="simple">basit (#=-. )</option>
+                <option value="blocks">blok (█▓▒░ )</option>
                 <option value="detailed">
-                  详细
+                  Detaylı
                   ($@B%8&amp;WM#*oahkbdpqwmZO0QLCJUYXzcvunxrjft/|()1{}[]?-_+~&lt;&gt;i!lI;:,"^`. )
                 </option>
               </select>
             </div>
             <div class="form-group">
-              <label>反色</label>
+              <label>ters renk</label>
               <select id="invert" onchange="convert()">
-                <option value="no">否</option>
-                <option value="yes">是</option>
+                <option value="no">Hayır</option>
+                <option value="yes">Evet</option>
               </select>
             </div>
           </div>
 
           <div class="preview" id="previewArea" style="display: none">
             <div>
-              <h3 style="margin-bottom: 0.5rem">原图</h3>
-              <img id="originalImg" alt="原图" />
+              <h3 style="margin-bottom: 0.5rem">Orijinal resim</h3>
+              <img id="originalImg" alt="Orijinal resim" />
             </div>
             <div>
-              <h3 style="margin-bottom: 0.5rem">ASCII 艺术</h3>
+              <h3 style="margin-bottom: 0.5rem">ASCII sanat</h3>
               <div class="ascii-output" id="asciiOutput"></div>
             </div>
           </div>
 
           <div class="actions">
-            <button class="btn btn-success" onclick="copyAscii()" aria-label="复制 ASCII">
-              复制 ASCII
+            <button class="btn btn-success" onclick="copyAscii()" aria-label="Kopyala ASCII">
+              Kopyala ASCII
             </button>
-            <button class="btn btn-primary" onclick="downloadAscii()" aria-label="下载为文本">
-              下载为文本
+            <button
+              class="btn btn-primary"
+              onclick="downloadAscii()"
+              aria-label="Metin olarak indir"
+            >
+              Metin olarak indir
             </button>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>

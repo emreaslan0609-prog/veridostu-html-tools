@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON Schema 验证器 - WebUtils</title>
+    <title>JSON Schema doğrulayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="JSON Schema 验证器，在线验证，开发工具，浏览器本地运行无需上传"
+      content="JSON Schema Doğrulayıcı, çevrimiçi doğrulama, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="json schema 验证器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="json schema doğrulayıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-schema-validator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-schema-validator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON Schema 验证器 - WebUtils" />
+    <meta property="og:title" content="JSON Schema doğrulayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="JSON Schema 验证器，在线验证，开发工具，浏览器本地运行无需上传"
+      content="JSON Schema Doğrulayıcı, çevrimiçi doğrulama, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/json-schema-validator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-schema-validator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON Schema 验证器 - WebUtils" />
+    <meta name="twitter:title" content="JSON Schema doğrulayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="JSON Schema 验证器，在线验证，开发工具，浏览器本地运行无需上传"
+      content="JSON Schema Doğrulayıcı, çevrimiçi doğrulama, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON Schema 验证器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-schema-validator"
+            "name": "JSON Schema doğrulayıcı",
+            "item": "https://tools.veridostu.com/tools/dev/json-schema-validator"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON Schema 验证器 - WebUtils",
+        "name": "JSON Schema doğrulayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -499,32 +496,34 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>📋 JSON Schema 验证器</h1>
+          <h1>JSON Schema doğrulayıcı</h1>
           <button id="themeToggle" class="outline" style="padding: 0.5rem">🌓</button>
         </header>
-        <div class="draft-info">支持 JSON Schema Draft-07 验证规范</div>
+        <div class="draft-info">destek JSON Schema Draft-07 Doğrulama spesifikasyonu</div>
         <div class="schema-templates">
-          <span style="line-height: 2">示例模板：</span>
-          <button class="outline" onclick="loadTemplate('user')">用户对象</button>
-          <button class="outline" onclick="loadTemplate('product')">商品信息</button>
-          <button class="outline" onclick="loadTemplate('api')">API 响应</button>
-          <button class="outline" onclick="loadTemplate('config')">配置文件</button>
+          <span style="line-height: 2">Örnek şablon:</span>
+          <button class="outline" onclick="loadTemplate('user')">kullanıcı nesnesi</button>
+          <button class="outline" onclick="loadTemplate('product')">Ürün bilgileri</button>
+          <button class="outline" onclick="loadTemplate('api')">API yanıt</button>
+          <button class="outline" onclick="loadTemplate('config')">Yapılandırma dosyası</button>
         </div>
         <div class="grid-2">
           <div class="editor-section">
             <div class="editor-header">
               <h3>JSON Schema</h3>
               <div class="btn-group">
-                <button class="outline" onclick="formatSchema()">格式化</button>
-                <button class="outline" onclick="clearSchema()">清空</button>
+                <button class="outline" onclick="formatSchema()">Biçimlendir</button>
+                <button class="outline" onclick="clearSchema()">Temizle</button>
               </div>
             </div>
-            <textarea id="schemaInput" placeholder="输入 JSON Schema...">
+            <textarea id="schemaInput" placeholder="Girdi JSON Schema...">
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "type": "object",
@@ -539,13 +538,13 @@
           </div>
           <div class="editor-section">
             <div class="editor-header">
-              <h3>JSON 数据</h3>
+              <h3>JSON veri</h3>
               <div class="btn-group">
-                <button class="outline" onclick="formatData()">格式化</button>
-                <button class="outline" onclick="clearData()">清空</button>
+                <button class="outline" onclick="formatData()">Biçimlendir</button>
+                <button class="outline" onclick="clearData()">Temizle</button>
               </div>
             </div>
-            <textarea id="dataInput" placeholder="输入要验证的 JSON 数据...">
+            <textarea id="dataInput" placeholder="Doğrulanmak için girin JSON veri...">
 {
   "name": "张三",
   "age": 25,
@@ -555,7 +554,7 @@
           </div>
         </div>
         <div style="margin-top: 1rem; text-align: center">
-          <button id="validateBtn" onclick="validate()">🔍 验证</button>
+          <button id="validateBtn" onclick="validate()">🔍 Doğrula</button>
         </div>
         <div id="result" class="result-panel" style="display: none"></div>
       </main>

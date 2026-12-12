@@ -1,3 +1,4 @@
+import { tr } from '../_locale.js';
 import { expect, test } from '@playwright/test';
 
 const countries = [
@@ -75,27 +76,27 @@ test('IBAN generator keeps valid checksums and fits narrow layouts', async ({ pa
     await page.goto('/tools/generator/iban-generator.html');
 
     await expect(page.locator('main#main-content')).toBeVisible();
-    await expect(page.getByRole('heading', { name: 'IBAN 生成器' })).toBeVisible();
-    await expect(page.locator('label[for="country"]')).toHaveText('国家/地区');
-    await expect(page.locator('label[for="count"]')).toHaveText('生成数量');
-    await expect(page.getByLabel('国家/地区')).toHaveAttribute('name', 'country');
-    await expect(page.getByLabel('生成数量')).toHaveAttribute('name', 'count');
+    await expect(page.getByRole('heading', { name: tr('IBAN 生成器') })).toBeVisible();
+    await expect(page.locator('label[for="country"]')).toHaveText(tr('国家/地区'));
+    await expect(page.locator('label[for="count"]')).toHaveText(tr('生成数量'));
+    await expect(page.getByLabel(tr('国家/地区'))).toHaveAttribute('name', 'country');
+    await expect(page.getByLabel(tr('生成数量'))).toHaveAttribute('name', 'count');
 
     await expectNoHorizontalOverflow(page);
 
-    await page.getByLabel('生成数量').fill('-4');
-    await page.getByRole('button', { name: '生成 IBAN' }).click();
-    await expect(page.getByLabel('生成数量')).toHaveValue('1');
-    await page.getByLabel('生成数量').fill('99');
-    await page.getByRole('button', { name: '生成 IBAN' }).click();
-    await expect(page.getByLabel('生成数量')).toHaveValue('10');
-    await page.getByLabel('生成数量').fill('1e2');
-    await page.getByRole('button', { name: '生成 IBAN' }).click();
-    await expect(page.getByLabel('生成数量')).toHaveValue('10');
+    await page.getByLabel(tr('生成数量')).fill('-4');
+    await page.getByRole('button', { name: tr('生成 IBAN') }).click();
+    await expect(page.getByLabel(tr('生成数量'))).toHaveValue('1');
+    await page.getByLabel(tr('生成数量')).fill('99');
+    await page.getByRole('button', { name: tr('生成 IBAN') }).click();
+    await expect(page.getByLabel(tr('生成数量'))).toHaveValue('10');
+    await page.getByLabel(tr('生成数量')).fill('1e2');
+    await page.getByRole('button', { name: tr('生成 IBAN') }).click();
+    await expect(page.getByLabel(tr('生成数量'))).toHaveValue('10');
 
     for (const [country, length] of countries) {
-      await page.getByLabel('国家/地区').selectOption(country);
-      await page.getByRole('button', { name: '生成 IBAN' }).click();
+      await page.getByLabel(tr('国家/地区')).selectOption(country);
+      await page.getByRole('button', { name: tr('生成 IBAN') }).click();
       const iban = await page.locator('#ibanResult').textContent();
       expect(iban).toMatch(new RegExp(`^${country}[A-Z0-9]+$`));
       expect(iban).toHaveLength(length);
@@ -121,7 +122,7 @@ test('IBAN generator provides keyboard history and clipboard feedback', async ({
   await page.goto('/tools/generator/iban-generator.html');
 
   const copyButton = page.locator('#copy-iban');
-  const countInput = page.getByLabel('生成数量');
+  const countInput = page.getByLabel(tr('生成数量'));
   const pageUrl = page.url();
   await countInput.fill('3');
   await countInput.press('Enter');
@@ -130,14 +131,14 @@ test('IBAN generator provides keyboard history and clipboard feedback', async ({
 
   const iban = await page.locator('#ibanResult').textContent();
   await copyButton.click();
-  await expect(copyButton).toHaveText('已复制');
-  await expect(page.getByRole('status')).toHaveText('IBAN已复制');
+  await expect(copyButton).toHaveText(tr('已复制'));
+  await expect(page.getByRole('status')).toHaveText(tr('IBAN已复制'));
   const copiedIban = await page.evaluate(() => globalThis.navigator.clipboard.readText());
   expect(copiedIban).toBe(iban);
 
   await copyButton.dblclick();
-  await expect(copyButton).toHaveText('已复制');
-  await expect(copyButton).toHaveText('复制');
+  await expect(copyButton).toHaveText(tr('已复制'));
+  await expect(copyButton).toHaveText(tr('复制'));
 
   const historyButton = page.locator('.history-item').first();
   const historyValue = await historyButton.getAttribute('data-iban');
@@ -145,7 +146,7 @@ test('IBAN generator provides keyboard history and clipboard feedback', async ({
   await historyButton.focus();
   await expect(historyButton).toBeFocused();
   await page.keyboard.press('Enter');
-  await expect(page.getByRole('status')).toHaveText('IBAN已复制');
+  await expect(page.getByRole('status')).toHaveText(tr('IBAN已复制'));
   const copiedHistoryIban = await page.evaluate(() => globalThis.navigator.clipboard.readText());
   expect(copiedHistoryIban).toBe(historyValue);
 
@@ -158,15 +159,15 @@ test('IBAN generator provides keyboard history and clipboard feedback', async ({
   });
   expect(originalWriteText).toBe(true);
   await copyButton.click();
-  await expect(copyButton).toHaveText('重试');
-  await expect(page.getByRole('status')).toHaveText('IBAN复制失败，请重试');
+  await expect(copyButton).toHaveText(tr('重试'));
+  await expect(page.getByRole('status')).toHaveText(tr('IBAN复制失败，请重试'));
   await expect(copyButton).toHaveClass(/copy-error/);
 
   await page.evaluate(() => {
     globalThis.navigator.clipboard.writeText = globalThis.__originalWriteText;
   });
   await copyButton.click();
-  await expect(copyButton).toHaveText('已复制');
+  await expect(copyButton).toHaveText(tr('已复制'));
   expect(errors).toEqual([]);
 });
 
@@ -178,7 +179,7 @@ test('IBAN generator moves skip-link focus into main and honors reduced motion',
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/tools/generator/iban-generator.html');
 
-  const skipLink = page.getByRole('link', { name: '跳到主要内容' });
+  const skipLink = page.getByRole('link', { name: tr('跳到主要内容') });
   await skipLink.focus();
   await expect(skipLink).toBeFocused();
   await page.keyboard.press('Enter');
@@ -192,7 +193,7 @@ test('IBAN generator moves skip-link focus into main and honors reduced motion',
   await expect(page.locator('html')).toHaveAttribute('data-theme', nextTheme);
   await expect(themeButton).toHaveAttribute(
     'aria-label',
-    nextTheme === 'light' ? '切换到暗色主题' : '切换到亮色主题'
+    tr(nextTheme === 'light' ? '切换到暗色主题' : '切换到亮色主题')
   );
   await expect(page.locator('meta[name="theme-color"]')).toHaveAttribute(
     'content',

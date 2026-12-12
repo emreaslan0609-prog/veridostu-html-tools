@@ -1,3 +1,4 @@
+import { tr } from '../_locale.js';
 import path from 'path';
 import { pathToFileURL } from 'url';
 import http from 'http';
@@ -6,11 +7,11 @@ import { expect, test } from '@playwright/test';
 test('homepage and category cards use clean URLs over HTTP', async ({ page }) => {
   await page.goto('/');
 
-  const homepageCard = page.getByRole('link', { name: /JSON 格式化/ }).first();
+  const homepageCard = page.getByRole('link', { name: tr('JSON 格式化') }).first();
   await expect(homepageCard).toHaveAttribute('href', 'tools/dev/json-formatter');
   await homepageCard.click();
   await expect(page).toHaveURL(/\/tools\/dev\/json-formatter$/);
-  await expect(page.getByRole('heading', { level: 1, name: 'JSON 格式化' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: tr('JSON 格式化') })).toBeVisible();
 
   await page.goto('/tools/dev/');
   const categoryCard = page.locator('.cat-card').first();
@@ -37,13 +38,13 @@ test('direct file mode keeps physical HTML navigation', async ({ page }) => {
   const homepageFile = pathToFileURL(path.resolve('index.html')).href;
   await page.goto(homepageFile);
 
-  const card = page.getByRole('link', { name: /JSON 格式化/ }).first();
+  const card = page.getByRole('link', { name: tr('JSON 格式化') }).first();
   await expect(card).toHaveAttribute('href', 'tools/dev/json-formatter.html');
   await card.click();
   await expect(page).toHaveURL(/\/tools\/dev\/json-formatter\.html$/);
-  await expect(page.getByRole('heading', { level: 1, name: 'JSON 格式化' })).toBeVisible();
+  await expect(page.getByRole('heading', { level: 1, name: tr('JSON 格式化') })).toBeVisible();
 
-  const home = page.getByRole('link', { name: '返回全部工具' });
+  const home = page.getByRole('link', { name: tr('返回全部工具') });
   await expect(home).toHaveAttribute('href', /index\.html$/);
 });
 
@@ -65,5 +66,5 @@ test('development server rejects malformed URL encoding without crashing', async
 
   expect(status).toBe(400);
   await page.goto('/');
-  await expect(page).toHaveTitle(/WebUtils/);
+  await expect(page).toHaveTitle(/Veridostu Araçlar/);
 });

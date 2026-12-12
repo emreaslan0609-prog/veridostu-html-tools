@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>多行文本合并器 - WebUtils</title>
+    <title>Çok satırlı metin birleştirici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="多行文本合并器，在线使用，文本工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="text merge 多行文本合并器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Çok satırlı metin birleştirici, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="text merge Çok satırlı metin birleştirici" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/text-merge" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/text-merge" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="多行文本合并器 - WebUtils" />
+    <meta property="og:title" content="Çok satırlı metin birleştirici - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="多行文本合并器，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Çok satırlı metin birleştirici, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/text-merge" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/text-merge" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="多行文本合并器 - WebUtils" />
+    <meta name="twitter:title" content="Çok satırlı metin birleştirici - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="多行文本合并器，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Çok satırlı metin birleştirici, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "多行文本合并器",
-            "item": "https://tools.realtime-ai.chat/tools/text/text-merge"
+            "name": "Çok satırlı metin birleştirici",
+            "item": "https://tools.veridostu.com/tools/text/text-merge"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "多行文本合并器 - WebUtils",
+        "name": "Çok satırlı metin birleştirici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -556,46 +559,53 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>📋 文本合并工具</h1>
-          <p class="subtitle">合并多个文本，支持去重、排序和自定义分隔符</p>
+          <h1>Çok satırlı metin birleştirici</h1>
+          <p class="subtitle">
+            Birden çok metni birleştirin, tekilleştirmeyi, sıralamayı ve özel ayırıcıları
+            destekleyin
+          </p>
         </header>
 
         <div class="card">
-          <div class="card-title">输入文本</div>
+          <div class="card-title">Metni girin</div>
           <div class="inputs-container" id="inputsContainer">
             <div class="input-group" data-index="0">
-              <textarea placeholder="输入第一段文本..." oninput="mergeTexts()">
+              <textarea placeholder="İlk metni girin..." oninput="mergeTexts()">
 苹果
 香蕉
 橙子</textarea>
               <div class="input-actions">
-                <button class="btn btn-secondary" onclick="clearInput(0)">清空</button>
+                <button class="btn btn-secondary" onclick="clearInput(0)">Temizle</button>
               </div>
             </div>
             <div class="input-group" data-index="1">
-              <textarea placeholder="输入第二段文本..." oninput="mergeTexts()">
+              <textarea placeholder="İkinci metni girin..." oninput="mergeTexts()">
 葡萄
 西瓜
 香蕉</textarea>
               <div class="input-actions">
                 <button class="btn btn-danger" onclick="removeInput(1)">×</button>
-                <button class="btn btn-secondary" onclick="clearInput(1)">清空</button>
+                <button class="btn btn-secondary" onclick="clearInput(1)">Temizle</button>
               </div>
             </div>
           </div>
-          <button class="add-input-btn" onclick="addInput()">+ 添加更多文本框</button>
+          <button class="add-input-btn" onclick="addInput()">
+            + Daha fazla metin kutusu ekleyin
+          </button>
         </div>
 
         <div class="card">
-          <div class="card-title">合并选项</div>
+          <div class="card-title">Birleştirme seçenekleri</div>
           <div class="options-grid">
             <div class="option-item">
-              <label>行分隔符</label>
+              <label>hat ayırıcı</label>
               <select
                 id="lineSeparator"
                 onchange="
@@ -603,105 +613,105 @@
                   mergeTexts();
                 "
               >
-                <option value="\n">换行符 (\n)</option>
-                <option value=", ">逗号+空格</option>
-                <option value=",">逗号</option>
-                <option value=" ">空格</option>
-                <option value="; ">分号+空格</option>
-                <option value=" | ">竖线</option>
+                <option value="\n">yeni satır karakteri (\n)</option>
+                <option value=", ">virgül+uzay</option>
+                <option value=",">virgül</option>
+                <option value=" ">uzay</option>
+                <option value="; ">noktalı virgül+uzay</option>
+                <option value=" | ">dikey çizgi</option>
                 <option value="\t">Tab</option>
-                <option value="custom">自定义...</option>
+                <option value="custom">Özelleştir...</option>
               </select>
             </div>
             <div class="option-item" id="customSepGroup" style="display: none">
-              <label>自定义分隔符</label>
+              <label>Özel ayırıcı</label>
               <input
                 type="text"
                 id="customSeparator"
-                placeholder="输入分隔符"
+                placeholder="giriş ayırıcı"
                 oninput="mergeTexts()"
               />
             </div>
             <div class="option-item">
-              <label>文本块分隔</label>
+              <label>metin bloğu ayırıcı</label>
               <select id="blockSeparator" onchange="mergeTexts()">
-                <option value="none">直接连接</option>
-                <option value="\n" selected="">换行</option>
-                <option value="\n\n">空行</option>
-                <option value="\n---\n">分隔线</option>
+                <option value="none">Doğrudan bağlantı</option>
+                <option value="\n" selected="">yeni satır</option>
+                <option value="\n\n">boş satır</option>
+                <option value="\n---\n">bölücü</option>
               </select>
             </div>
             <div class="option-item">
-              <label>排序方式</label>
+              <label>Sırala</label>
               <select id="sortMode" onchange="mergeTexts()">
-                <option value="none">不排序</option>
-                <option value="asc">升序 (A-Z)</option>
-                <option value="desc">降序 (Z-A)</option>
-                <option value="length-asc">按长度升序</option>
-                <option value="length-desc">按长度降序</option>
-                <option value="random">随机排序</option>
+                <option value="none">Sıralanmadı</option>
+                <option value="asc">Artan düzen (A-Z)</option>
+                <option value="desc">azalan düzen (Z-A)</option>
+                <option value="length-asc">uzunluğa göre artan sırada</option>
+                <option value="length-desc">Uzunluğa göre azalan sırada</option>
+                <option value="random">rastgele sıra</option>
               </select>
             </div>
           </div>
           <div class="checkbox-group" style="margin-top: 16px">
             <label class="checkbox-item">
               <input type="checkbox" id="removeDuplicates" onchange="mergeTexts()" />
-              去除重复行
+              Yinelenen satırları kaldır
             </label>
             <label class="checkbox-item">
               <input type="checkbox" id="removeEmpty" checked="" onchange="mergeTexts()" />
-              去除空行
+              Boş satırları kaldır
             </label>
             <label class="checkbox-item">
               <input type="checkbox" id="trimLines" checked="" onchange="mergeTexts()" />
-              去除首尾空格
+              Baştaki ve sondaki boşlukları kaldırın
             </label>
             <label class="checkbox-item">
               <input type="checkbox" id="addPrefix" onchange="mergeTexts()" />
-              添加前缀
+              önek ekle
             </label>
             <label class="checkbox-item">
               <input type="checkbox" id="addSuffix" onchange="mergeTexts()" />
-              添加后缀
+              sonek ekle
             </label>
             <label class="checkbox-item">
               <input type="checkbox" id="addLineNumbers" onchange="mergeTexts()" />
-              添加行号
+              Satır numarası ekle
             </label>
           </div>
           <div class="options-grid" style="margin-top: 12px">
             <div class="option-item" id="prefixGroup" style="display: none">
-              <label>前缀内容</label>
-              <input type="text" id="prefixText" placeholder="如: - " oninput="mergeTexts()" />
+              <label>Önek içeriği</label>
+              <input type="text" id="prefixText" placeholder="Mesela: - " oninput="mergeTexts()" />
             </div>
             <div class="option-item" id="suffixGroup" style="display: none">
-              <label>后缀内容</label>
-              <input type="text" id="suffixText" placeholder="如: ;" oninput="mergeTexts()" />
+              <label>Son ek içeriği</label>
+              <input type="text" id="suffixText" placeholder="Mesela: ;" oninput="mergeTexts()" />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">合并结果</div>
+          <div class="card-title">Sonuçları birleştir</div>
           <div class="output-area" id="outputArea"></div>
           <div class="stats">
             <div class="stat-item">
-              总行数:
+              Toplam satır sayısı:
               <span id="lineCount">0</span>
             </div>
             <div class="stat-item">
-              总字符:
+              toplam karakter:
               <span id="charCount">0</span>
             </div>
             <div class="stat-item">
-              去重数:
+              Yinelenenleri kaldır:
               <span id="dupCount">0</span>
             </div>
           </div>
           <div class="actions">
-            <button class="btn btn-primary" onclick="copyOutput()">📋 复制结果</button>
-            <button class="btn btn-secondary" onclick="downloadOutput()">💾 下载</button>
-            <button class="btn btn-secondary" onclick="clearAll()">🗑️ 清空全部</button>
+            <button class="btn btn-primary" onclick="copyOutput()">📋 Sonuçları kopyala</button>
+            <button class="btn btn-secondary" onclick="downloadOutput()">💾 İndir</button>
+            <button class="btn btn-secondary" onclick="clearAll()">🗑️ Tümünü temizle</button>
           </div>
         </div>
       </div>

@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Fake Data Generator - WebUtils</title>
+    <title>Sahte Veri Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Fake Data Generator，在线使用，生成器，浏览器本地运行无需上传"
+      content="Fake Data Generator, Çevrimiçi kullanın, oluşturucuyu kullanın, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
     <meta name="keywords" content="fake data generator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/generator/fake-data-generator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/fake-data-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Fake Data Generator - WebUtils" />
+    <meta property="og:title" content="Fake Data Generator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Fake Data Generator，在线使用，生成器，浏览器本地运行无需上传"
+      content="Fake Data Generator, Çevrimiçi kullanın, oluşturucuyu kullanın, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/fake-data-generator"
+      content="https://tools.veridostu.com/tools/generator/fake-data-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Fake Data Generator - WebUtils" />
+    <meta name="twitter:title" content="Fake Data Generator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Fake Data Generator，在线使用，生成器，浏览器本地运行无需上传"
+      content="Fake Data Generator, Çevrimiçi kullanın, oluşturucuyu kullanın, yüklemeden tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Fake Data Generator",
-            "item": "https://tools.realtime-ai.chat/tools/generator/fake-data-generator"
+            "item": "https://tools.veridostu.com/tools/generator/fake-data-generator"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Fake Data Generator - WebUtils",
+        "name": "Fake Data Generator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -488,46 +485,48 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>假数据生成器</h1>
-        <p class="desc">生成测试用的假数据</p>
+        <h1>Sahte Veri Oluşturucu</h1>
+        <p class="desc">Test için sahte veriler oluşturun</p>
 
         <div class="card">
           <div class="field-selector" id="fieldSelector">
-            <span class="field-tag active" data-field="name">姓名</span>
-            <span class="field-tag active" data-field="email">邮箱</span>
-            <span class="field-tag active" data-field="phone">手机</span>
-            <span class="field-tag" data-field="address">地址</span>
-            <span class="field-tag" data-field="company">公司</span>
-            <span class="field-tag" data-field="job">职位</span>
-            <span class="field-tag" data-field="birthday">生日</span>
-            <span class="field-tag" data-field="idcard">身份证</span>
-            <span class="field-tag" data-field="username">用户名</span>
-            <span class="field-tag" data-field="ip">IP地址</span>
+            <span class="field-tag active" data-field="name">isim</span>
+            <span class="field-tag active" data-field="email">E-posta</span>
+            <span class="field-tag active" data-field="phone">cep telefonu</span>
+            <span class="field-tag" data-field="address">adres</span>
+            <span class="field-tag" data-field="company">şirket</span>
+            <span class="field-tag" data-field="job">Pozisyon</span>
+            <span class="field-tag" data-field="birthday">doğum günü</span>
+            <span class="field-tag" data-field="idcard">Kimlik kartı</span>
+            <span class="field-tag" data-field="username">Kullanıcı adı</span>
+            <span class="field-tag" data-field="ip">IPadres</span>
           </div>
 
           <div class="options">
-            <label for="input----">数量:</label>
+            <label for="input----">miktar:</label>
             <input
               type="number"
               id="count"
               value="10"
               min="1"
               max="100"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
-            <label>语言:</label>
+            <label>dil:</label>
             <select id="locale">
-              <option value="zh">中文</option>
-              <option value="en">英文</option>
+              <option value="zh">Çince</option>
+              <option value="en">İngilizce</option>
             </select>
-            <button class="btn primary" onclick="generate()" aria-label="生成">生成</button>
+            <button class="btn primary" onclick="generate()" aria-label="Oluştur">Oluştur</button>
           </div>
 
           <div class="format-btns">
@@ -543,15 +542,15 @@
           <div class="output">
             <textarea id="output" readonly=""></textarea>
             <div class="btn-row">
-              <button class="btn" onclick="copyOutput()" aria-label="复制">复制</button>
-              <button class="btn" onclick="downloadOutput()" aria-label="下载">下载</button>
+              <button class="btn" onclick="copyOutput()" aria-label="Kopyala">Kopyala</button>
+              <button class="btn" onclick="downloadOutput()" aria-label="İndir">İndir</button>
             </div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

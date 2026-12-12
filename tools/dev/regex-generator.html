@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>正则表达式生成器 - WebUtils</title>
+    <title>Düzenli ifade oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="正则表达式生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Düzenli ifade oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışan"
     />
-    <meta name="keywords" content="正则表达式生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="Düzenli ifade oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/regex-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/regex-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="正则表达式生成器 - WebUtils" />
+    <meta property="og:title" content="Düzenli ifade oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="正则表达式生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Düzenli ifade oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/regex-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/regex-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="正则表达式生成器 - WebUtils" />
+    <meta name="twitter:title" content="Düzenli ifade oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="正则表达式生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Düzenli ifade oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "正则表达式生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/regex-generator"
+            "name": "Düzenli ifade oluşturucu",
+            "item": "https://tools.veridostu.com/tools/dev/regex-generator"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "正则表达式生成器 - WebUtils",
+        "name": "Düzenli ifade oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -599,66 +599,70 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>🔧 正则表达式生成器</h1>
-          <p>选择常用模式或自定义构建正则表达式</p>
+          <h1>Düzenli ifade oluşturucu</h1>
+          <p>Yaygın kalıpları seçin veya özel düzenli ifadeler oluşturun</p>
         </div>
 
         <div class="section">
-          <h2 class="section-title">📋 常用正则模板</h2>
+          <h2 class="section-title">📋 Yaygın olarak kullanılan normal şablonlar</h2>
           <div class="templates-grid" id="templatesGrid"></div>
         </div>
 
         <div class="section">
-          <h2 class="section-title">⚙️ 生成的正则表达式</h2>
+          <h2 class="section-title">⚙️ Oluşturulan normal ifade</h2>
           <div class="regex-output">
             <div class="regex-display" id="regexDisplay">/^$/</div>
             <div class="regex-actions">
-              <button class="btn btn-primary" onclick="copyRegex()">📋 复制</button>
-              <button class="btn" onclick="copyAsJs()">📝 复制为 JS</button>
-              <button class="btn" onclick="clearRegex()">🗑️ 清空</button>
+              <button class="btn btn-primary" onclick="copyRegex()">📋 Kopyala</button>
+              <button class="btn" onclick="copyAsJs()">📝 Farklı kopyala JS</button>
+              <button class="btn" onclick="clearRegex()">🗑️ Temizle</button>
             </div>
           </div>
           <div class="options-grid">
             <div class="option-item">
               <input type="checkbox" id="flagG" />
-              <label for="flagG">g (全局匹配)</label>
+              <label for="flagG">g (küresel maç)</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="flagI" />
-              <label for="flagI">i (忽略大小写)</label>
+              <label for="flagI">i (Büyük/küçük harf durumunu yoksay)</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="flagM" />
-              <label for="flagM">m (多行模式)</label>
+              <label for="flagM">m (çok hatlı mod)</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="flagS" />
-              <label for="flagS">s (dotAll 模式)</label>
+              <label for="flagS">s (dotAll mod)</label>
             </div>
           </div>
         </div>
 
         <div class="section">
-          <h2 class="section-title">🧩 构建块</h2>
+          <h2 class="section-title">🧩 yapı taşları</h2>
           <div class="custom-builder" id="builderBlocks"></div>
         </div>
 
         <div class="section">
-          <h2 class="section-title">🧪 测试正则</h2>
+          <h2 class="section-title">🧪 normal ifadeyi test et</h2>
           <div class="test-section">
             <div class="test-input">
-              <label>测试文本</label>
-              <textarea id="testInput" placeholder="输入要测试的文本..."></textarea>
+              <label>test metni</label>
+              <textarea id="testInput" placeholder="Test edilecek metni girin..."></textarea>
             </div>
             <div class="test-output">
-              <label>匹配结果</label>
+              <label>Maç sonuçları</label>
               <div class="matches-list" id="matchesList">
-                <span class="no-match">输入文本后自动显示匹配结果</span>
+                <span class="no-match">
+                  Metin girdikten sonra eşleşen sonuçları otomatik olarak görüntüle
+                </span>
               </div>
             </div>
           </div>

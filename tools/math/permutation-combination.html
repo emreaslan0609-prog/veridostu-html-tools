@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Permutation Combination - WebUtils</title>
+    <title>Permütasyon Kombinasyonu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Permutation Combination，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Permutation Combination, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
     <meta name="keywords" content="permutation combination" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/math/permutation-combination"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/math/permutation-combination" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Permutation Combination - WebUtils" />
+    <meta property="og:title" content="Permutation Combination - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Permutation Combination，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Permutation Combination, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/math/permutation-combination"
+      content="https://tools.veridostu.com/tools/math/permutation-combination"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Permutation Combination - WebUtils" />
+    <meta name="twitter:title" content="Permutation Combination - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Permutation Combination，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Permutation Combination, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数学工具",
-            "item": "https://tools.realtime-ai.chat/tools/math/"
+            "name": "Matematik",
+            "item": "https://tools.veridostu.com/tools/math/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Permutation Combination",
-            "item": "https://tools.realtime-ai.chat/tools/math/permutation-combination"
+            "item": "https://tools.veridostu.com/tools/math/permutation-combination"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Permutation Combination - WebUtils",
+        "name": "Permutation Combination - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -495,32 +492,38 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>排列组合计算器</h1>
-        <p class="desc">计算排列数 P(n,r) 和组合数 C(n,r)</p>
+        <h1>Permütasyon Kombinasyonu</h1>
+        <p class="desc">Permütasyon sayısını sayın P(n,r) ve kombinasyon sayısı C(n,r)</p>
 
         <div class="card">
           <div class="tabs">
             <button
               class="tab active"
               onclick="setMode('permutation', this)"
-              aria-label="排列 P(n,r)"
+              aria-label="düzenlemek P(n,r)"
             >
-              排列 P(n,r)
+              düzenlemek P(n,r)
             </button>
-            <button class="tab" onclick="setMode('combination', this)" aria-label="组合 C(n,r)">
-              组合 C(n,r)
+            <button
+              class="tab"
+              onclick="setMode('combination', this)"
+              aria-label="kombinasyon C(n,r)"
+            >
+              kombinasyon C(n,r)
             </button>
           </div>
 
           <div class="input-row">
             <div class="input-group">
-              <label for="input-n-----">n (总数)</label>
+              <label for="input-n-----">n (toplam)</label>
               <input
                 type="number"
                 id="n"
@@ -528,13 +531,13 @@
                 min="0"
                 max="170"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div style="font-size: 2rem; color: var(--text-muted)">,</div>
             <div class="input-group">
-              <label for="input-r-----">r (选取)</label>
+              <label for="input-r-----">r (Seç)</label>
               <input
                 type="number"
                 id="r"
@@ -542,8 +545,8 @@
                 min="0"
                 max="170"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
@@ -551,25 +554,31 @@
           <div class="formula" id="formula">P(10, 3) = 10! / (10-3)! = 10! / 7!</div>
 
           <div class="result">
-            <div class="label" id="resultLabel">排列数 P(10, 3)</div>
+            <div class="label" id="resultLabel">permütasyon sayısı P(10, 3)</div>
             <div class="value" id="resultValue">720</div>
             <div class="scientific" id="scientific"></div>
           </div>
 
           <div class="explanation" id="explanation">
-            <h4>排列 (Permutation)</h4>
-            <p>从 n 个不同元素中取出 r 个元素进行排列（考虑顺序）的方法数。</p>
+            <h4>düzenlemek (Permutation)</h4>
             <p>
-              公式:
+              itibaren n farklı elementlerden elde edilen r Öğeleri düzenlemenin yollarının sayısı
+              (sıra dikkate alınarak).
+            </p>
+            <p>
+              formül:
               <code>P(n,r) = n! / (n-r)!</code>
             </p>
-            <p>例如: 从10人中选3人站成一排，有 720 种排法。</p>
+            <p>
+              örneğin: itibaren10Seçilmiş olan3İnsanlar sıra halinde duruyorlar, 720 bir tür
+              düzenleme.
+            </p>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

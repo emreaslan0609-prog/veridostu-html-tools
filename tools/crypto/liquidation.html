@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>爆仓价格计算器 - WebUtils</title>
+    <title>Tasfiye fiyatı hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算合约爆仓价格" />
-    <meta name="keywords" content="爆仓 强平 清算价格 合约" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Sözleşme tasfiye fiyatını hesaplayın" />
+    <meta name="keywords" content="Tasfiye Tasfiye Bedeli Sözleşmesi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/crypto/liquidation" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/crypto/liquidation" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="爆仓价格计算器 - WebUtils" />
-    <meta property="og:description" content="计算合约爆仓价格" />
+    <meta property="og:title" content="Tasfiye fiyatı hesaplayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Sözleşme tasfiye fiyatını hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/crypto/liquidation" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/crypto/liquidation" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="爆仓价格计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算合约爆仓价格" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Tasfiye fiyatı hesaplayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Sözleşme tasfiye fiyatını hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "加密货币",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/"
+            "name": "Kripto para",
+            "item": "https://tools.veridostu.com/tools/crypto/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "爆仓价格计算器",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/liquidation"
+            "name": "Tasfiye fiyatı hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/crypto/liquidation"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "爆仓价格计算器 - WebUtils",
+        "name": "Tasfiye fiyatı hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -550,113 +550,119 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>💥 爆仓价格计算器</h1>
-        <p class="subtitle">计算合约交易的强制平仓价格</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Tasfiye fiyatı hesaplayıcısı</h1>
+        <p class="subtitle">Sözleşme işlemlerinin tasfiye fiyatını hesaplayın</p>
 
         <div class="card">
-          <div class="card-title">💰 仓位信息</div>
+          <div class="card-title">💰 Konum bilgisi</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input------usdt-">保证金 (USDT)</label>
+              <label for="input------usdt-">marj (USDT)</label>
               <input
                 type="number"
                 id="margin"
                 value="1000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------usdt-">开仓价格 (USDT)</label>
+              <label for="input-------usdt-">Açılış fiyatı (USDT)</label>
               <input
                 type="number"
                 id="entryPrice"
                 value="30000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----">杠杆倍数</label>
+              <label for="input-----">Birden fazla yararlanın</label>
               <input
                 type="number"
                 id="leverage"
                 value="10"
                 min="1"
                 max="125"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>方向</label>
+              <label>yön</label>
               <select id="direction">
-                <option value="long">做多 (Long)</option>
-                <option value="short">做空 (Short)</option>
+                <option value="long">Uzun git (Long)</option>
+                <option value="short">kısa (Short)</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="input-----------">维持保证金率 (%)</label>
+              <label for="input-----------">sürdürme marjı oranı (%)</label>
               <input
                 type="number"
                 id="maintenanceRate"
                 value="0.5"
                 min="0"
                 step="0.1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>模式</label>
+              <label>mod</label>
               <select id="mode">
-                <option value="isolated">逐仓</option>
-                <option value="cross">全仓</option>
+                <option value="isolated">İzole konum</option>
+                <option value="cross">Tam depo</option>
               </select>
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算爆仓价">
-            计算爆仓价
+          <button
+            class="btn btn-primary"
+            onclick="calculate()"
+            aria-label="Tasfiye fiyatını hesapla"
+          >
+            Tasfiye fiyatını hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">爆仓价格</div>
+            <div class="highlight-label">tasfiye fiyatı</div>
             <div class="highlight-value" id="liquidationPrice"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📊 风险分析</div>
+            <div class="card-title">📊 risk analizi</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">仓位价值</div>
+                <div class="result-label">Konum değeri</div>
                 <div class="result-value" id="positionValue"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">距离爆仓</div>
+                <div class="result-label">Tasfiyeye olan mesafe</div>
                 <div class="result-value" id="distanceToLiq"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">最大亏损</div>
+                <div class="result-label">maksimum kayıp</div>
                 <div class="result-value red" id="maxLoss"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">有效杠杆</div>
+                <div class="result-label">etkili kaldıraç</div>
                 <div class="result-value" id="effectiveLeverage"></div>
               </div>
             </div>
 
             <div class="price-bar">
               <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 8px">
-                价格区间示意
+                Fiyat aralığı göstergesi
               </p>
               <div class="price-bar-container" id="priceBarContainer">
                 <div class="price-safe" id="priceSafe"></div>
@@ -665,25 +671,25 @@
               </div>
               <div class="price-labels">
                 <span id="labelLiq"></span>
-                <span id="labelEntry">开仓价</span>
+                <span id="labelEntry">açılış fiyatı</span>
                 <span id="labelMax"></span>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">💡 建议止损价位</div>
+            <div class="card-title">💡 Önerilen zararı durdurma fiyatı</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">保守止损 (亏损10%)</div>
+                <div class="result-label">Muhafazakar stoploss (Kayıp10%)</div>
                 <div class="result-value" id="stopLoss10"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">标准止损 (亏损20%)</div>
+                <div class="result-label">Standart zararı durdurma (Kayıp20%)</div>
                 <div class="result-value" id="stopLoss20"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">激进止损 (亏损50%)</div>
+                <div class="result-label">Agresif durdurma kaybı (Kayıp50%)</div>
                 <div class="result-value" id="stopLoss50"></div>
               </div>
             </div>

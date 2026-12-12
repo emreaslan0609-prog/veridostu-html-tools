@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>网站图标提取器 - WebUtils</title>
+    <title>favicon çıkarıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="提取网站的 Favicon 图标，支持多种尺寸下载" />
-    <meta name="keywords" content="favicon 图标 提取 网站 ico 下载" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="web sitesini çıkar Favicon Simgeler, birden fazla boyutta indirmeyi destekler"
+    />
+    <meta name="keywords" content="favicon simge ayıklama web sitesi ico İndir" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/extractor/favicon-extractor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/extractor/favicon-extractor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="网站图标提取器 - WebUtils" />
-    <meta property="og:description" content="提取网站的 Favicon 图标，支持多种尺寸下载" />
+    <meta property="og:title" content="favicon çıkarıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="web sitesini çıkar Favicon Simgeler, birden fazla boyutta indirmeyi destekler"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/extractor/favicon-extractor"
+      content="https://tools.veridostu.com/tools/extractor/favicon-extractor"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="网站图标提取器 - WebUtils" />
-    <meta name="twitter:description" content="提取网站的 Favicon 图标，支持多种尺寸下载" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="favicon çıkarıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="web sitesini çıkar Favicon Simgeler, birden fazla boyutta indirmeyi destekler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "提取器",
-            "item": "https://tools.realtime-ai.chat/tools/extractor/"
+            "name": "Veri çıkarma",
+            "item": "https://tools.veridostu.com/tools/extractor/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "网站图标提取器",
-            "item": "https://tools.realtime-ai.chat/tools/extractor/favicon-extractor"
+            "name": "favicon çıkarıcı",
+            "item": "https://tools.veridostu.com/tools/extractor/favicon-extractor"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "网站图标提取器 - WebUtils",
+        "name": "favicon çıkarıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -615,25 +624,27 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🎯 网站图标提取器</h1>
+          <h1>favicon çıkarıcı</h1>
           <div class="header-actions">
             <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
           </div>
         </header>
 
         <div class="input-section">
-          <label for="urlInput">输入网站地址</label>
+          <label for="urlInput">Web sitesi adresini girin</label>
           <div class="input-wrapper">
             <input type="text" id="urlInput" placeholder="https://example.com" autofocus="" />
-            <button onclick="extractFavicons()">提取图标</button>
+            <button onclick="extractFavicons()">Simgeyi çıkar</button>
           </div>
           <div class="quick-sites">
-            <span style="color: var(--muted-color); font-size: 0.8rem">快速测试:</span>
+            <span style="color: var(--muted-color); font-size: 0.8rem">hızlı test:</span>
             <button onclick="quickTest('google.com')">Google</button>
             <button onclick="quickTest('github.com')">GitHub</button>
             <button onclick="quickTest('twitter.com')">Twitter</button>
@@ -647,7 +658,7 @@
 
         <div class="loading" id="loading">
           <div class="spinner"></div>
-          <p>正在提取图标...</p>
+          <p>Simge çıkarılıyor...</p>
         </div>
 
         <div class="result-section" id="result">
@@ -665,13 +676,16 @@
             </div>
           </div>
 
-          <h3>可用图标</h3>
+          <h3>Mevcut simgeler</h3>
           <div class="icons-grid" id="iconsGrid"></div>
         </div>
 
         <div class="api-note">
-          <h4>图标获取服务说明</h4>
-          <p>由于浏览器跨域限制，本工具使用公开的图标获取服务。以下是常用的 Favicon 获取 API：</p>
+          <h4>Simge Hizmet Al Açıklama</h4>
+          <p>
+            Tarayıcının etki alanları arası kısıtlamaları nedeniyle bu araç, hizmetleri almak için
+            genel simgeleri kullanır. Aşağıdakiler yaygın olarak kullanılır Favicon almak API:
+          </p>
           <div class="services-grid">
             <div class="service-card">
               <h5>Google Favicon Service</h5>
@@ -686,7 +700,7 @@
               <code>https://favicon.io/favicon/{domain}</code>
             </div>
             <div class="service-card">
-              <h5>直接访问</h5>
+              <h5>doğrudan erişim</h5>
               <code>https://{domain}/favicon.ico</code>
             </div>
           </div>

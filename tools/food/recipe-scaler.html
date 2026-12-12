@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>配方缩放工具 - WebUtils</title>
+    <title>Tarif ölçeklendirme aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="按份量调整食材用量" />
-    <meta name="keywords" content="配方 缩放 份量 调整" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Malzemeleri porsiyon büyüklüğüne göre ayarlayın" />
+    <meta name="keywords" content="Tarif Ölçeği Porsiyon Ayarı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/food/recipe-scaler" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/food/recipe-scaler" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="配方缩放工具 - WebUtils" />
-    <meta property="og:description" content="按份量调整食材用量" />
+    <meta property="og:title" content="Tarif ölçeklendirme aracı - Veridostu Araçlar" />
+    <meta property="og:description" content="Malzemeleri porsiyon büyüklüğüne göre ayarlayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/food/recipe-scaler" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/food/recipe-scaler" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="配方缩放工具 - WebUtils" />
-    <meta name="twitter:description" content="按份量调整食材用量" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Tarif ölçeklendirme aracı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Malzemeleri porsiyon büyüklüğüne göre ayarlayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "餐饮食品",
-            "item": "https://tools.realtime-ai.chat/tools/food/"
+            "name": "Yemek",
+            "item": "https://tools.veridostu.com/tools/food/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "配方缩放工具",
-            "item": "https://tools.realtime-ai.chat/tools/food/recipe-scaler"
+            "name": "Tarif ölçeklendirme aracı",
+            "item": "https://tools.veridostu.com/tools/food/recipe-scaler"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "配方缩放工具 - WebUtils",
+        "name": "Tarif ölçeklendirme aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -557,17 +557,19 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>配方缩放工具</h1>
-        <p class="subtitle">轻松调整食谱份量</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Tarif ölçeklendirme aracı</h1>
+        <p class="subtitle">Tarif porsiyon boyutlarını kolayca ayarlayın</p>
 
         <div class="card">
           <div class="form-group">
-            <label>原始份量</label>
+            <label>Orijinal porsiyon boyutu</label>
             <div style="display: flex; gap: 12px">
               <input
                 type="number"
@@ -576,12 +578,12 @@
                 min="1"
                 oninput="updateScale()"
               />
-              <span style="line-height: 46px; color: var(--text-secondary)">人份</span>
+              <span style="line-height: 46px; color: var(--text-secondary)">kişi payı</span>
             </div>
           </div>
 
           <div class="form-group">
-            <label>目标份量</label>
+            <label>hedef porsiyon boyutu</label>
             <div class="scale-controls">
               <button class="scale-btn" data-scale="0.5" onclick="setScale(0.5)">1/2x</button>
               <button class="scale-btn active" data-scale="1" onclick="setScale(1)">1x</button>
@@ -595,29 +597,29 @@
                   min="1"
                   oninput="updateFromTarget()"
                 />
-                <span style="color: var(--text-secondary)">人份</span>
+                <span style="color: var(--text-secondary)">kişi payı</span>
               </div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 16px">原始配料</h3>
+          <h3 style="margin-bottom: 16px">orijinal malzemeler</h3>
           <div class="ingredient-list" id="ingredientList"></div>
-          <button class="add-btn" onclick="addIngredient()">+ 添加配料</button>
+          <button class="add-btn" onclick="addIngredient()">+ Malzeme ekle</button>
         </div>
 
         <div class="card result-card">
           <div class="result-header">
-            <h3>缩放后配料</h3>
+            <h3>Ölçeklendirmeden sonra malzemeler</h3>
             <div class="scale-factor" id="scaleFactor">1x</div>
           </div>
           <div id="scaledList"></div>
         </div>
 
         <div class="action-btns">
-          <button class="action-btn" onclick="copyScaled()">复制结果</button>
-          <button class="action-btn" onclick="clearAll()">清空</button>
+          <button class="action-btn" onclick="copyScaled()">Sonuçları kopyala</button>
+          <button class="action-btn" onclick="clearAll()">Temizle</button>
         </div>
       </div>
     </div>

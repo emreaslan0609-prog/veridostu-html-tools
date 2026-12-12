@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>条形码生成器 - WebUtils</title>
+    <title>barkod üreteci | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成多种格式条形码：Code128、EAN、UPC 等" />
-    <meta name="keywords" content="条形码 barcode code128 ean upc 商品码" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Birden fazla formatta barkodlar oluşturun:Code128, EAN, UPC Bekle"
+    />
+    <meta name="keywords" content="barkod barcode code128 ean upc Ürün kodu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/barcode" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/barcode" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="条形码生成器 - WebUtils" />
-    <meta property="og:description" content="生成多种格式条形码：Code128、EAN、UPC 等" />
+    <meta property="og:title" content="barkod üreteci - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Birden fazla formatta barkodlar oluşturun:Code128, EAN, UPC Bekle"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/barcode" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/barcode" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="条形码生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成多种格式条形码：Code128、EAN、UPC 等" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="barkod üreteci - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Birden fazla formatta barkodlar oluşturun:Code128, EAN, UPC Bekle"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "条形码生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/barcode"
+            "name": "barkod üreteci",
+            "item": "https://tools.veridostu.com/tools/generator/barcode"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "条形码生成器 - WebUtils",
+        "name": "barkod üreteci - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -608,14 +617,18 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
 
-        <h1>条形码生成器</h1>
-        <p class="desc">生成多种格式的条形码，支持 Code128、EAN-13、Code39 等</p>
+        <h1>barkod üreteci</h1>
+        <p class="desc">
+          Birden fazla formatta barkodlar oluşturun, destek Code128, EAN-13, Code39 Bekle
+        </p>
 
         <div class="card">
           <div class="preview-container">
@@ -623,25 +636,25 @@
           </div>
 
           <div class="control-group">
-            <label for="input-----">输入内容</label>
+            <label for="input-----">İçeriği girin</label>
             <input
               type="text"
               id="content"
               value="123456789012"
-              placeholder="输入要编码的内容..."
-              aria-label="文本输入框"
+              placeholder="Kodlamak istediğiniz şeyi girin..."
+              aria-label="Metin giriş kutusu"
             />
           </div>
 
           <div class="options-row">
             <div class="control-group">
-              <label>条形码格式</label>
+              <label>barkod formatı</label>
               <select id="format">
-                <option value="CODE128">Code 128 (通用)</option>
+                <option value="CODE128">Code 128 (Evrensel)</option>
                 <option value="CODE128A">Code 128 A</option>
                 <option value="CODE128B">Code 128 B</option>
                 <option value="CODE128C">Code 128 C</option>
-                <option value="EAN13">EAN-13 (商品码)</option>
+                <option value="EAN13">EAN-13 (Ürün kodu)</option>
                 <option value="EAN8">EAN-8</option>
                 <option value="UPC">UPC</option>
                 <option value="CODE39">Code 39</option>
@@ -652,17 +665,17 @@
             </div>
 
             <div class="control-group">
-              <label>条形宽度</label>
+              <label>çubuk genişliği</label>
               <select id="width">
-                <option value="1">细 (1px)</option>
-                <option value="2" selected="">标准 (2px)</option>
-                <option value="3">粗 (3px)</option>
-                <option value="4">特粗 (4px)</option>
+                <option value="1">iyi (1px)</option>
+                <option value="2" selected="">Standart (2px)</option>
+                <option value="3">kalın (3px)</option>
+                <option value="4">Ekstra kalın (4px)</option>
               </select>
             </div>
 
             <div class="control-group">
-              <label>高度</label>
+              <label>yükseklik</label>
               <select id="height">
                 <option value="50">50px</option>
                 <option value="80">80px</option>
@@ -675,23 +688,23 @@
 
           <div class="options-row">
             <div class="control-group">
-              <label>显示文字</label>
+              <label>Metni göster</label>
               <select id="displayValue">
-                <option value="true" selected="">显示</option>
-                <option value="false">隐藏</option>
+                <option value="true" selected="">göstermek</option>
+                <option value="false">saklamak</option>
               </select>
             </div>
 
             <div class="control-group">
-              <label>文字位置</label>
+              <label>metin konumu</label>
               <select id="textPosition">
-                <option value="bottom" selected="">底部</option>
-                <option value="top">顶部</option>
+                <option value="bottom" selected="">alt</option>
+                <option value="top">üst</option>
               </select>
             </div>
 
             <div class="control-group">
-              <label>文字大小</label>
+              <label>metin boyutu</label>
               <select id="fontSize">
                 <option value="12">12px</option>
                 <option value="16">16px</option>
@@ -702,10 +715,10 @@
           </div>
 
           <div class="actions">
-            <button class="primary" id="btnGenerate">生成条形码</button>
-            <button id="btnDownloadSVG">下载 SVG</button>
-            <button id="btnDownloadPNG">下载 PNG</button>
-            <button id="btnCopy">复制 SVG</button>
+            <button class="primary" id="btnGenerate">Barkod oluştur</button>
+            <button id="btnDownloadSVG">İndir SVG</button>
+            <button id="btnDownloadPNG">İndir PNG</button>
+            <button id="btnCopy">Kopyala SVG</button>
           </div>
 
           <div id="status" class="status"></div>
@@ -713,15 +726,18 @@
           <div class="format-info" id="formatInfo">
             <h4>Code 128</h4>
             <p>
-              最通用的条形码格式，支持所有 ASCII 字符（0-127）。适用于产品标识、物流跟踪等场景。
+              Tümünü destekleyen, en çok yönlü barkod formatı ASCII karakter(0-127).Ürün tanımlama,
+              lojistik takibi ve diğer senaryolara uygundur.
             </p>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

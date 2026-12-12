@@ -1,37 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>社交媒体文案生成器 - WebUtils</title>
+    <title>Sosyal Medya Kopya Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成吸引人的社交媒体文案" />
-    <meta name="keywords" content="文案 文案生成 社交媒体 营销文案 copywriting" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="İlgi çekici sosyal medya metni oluşturun" />
+    <meta
+      name="keywords"
+      content="Metin Yazarlığı Kopya Oluşturma Sosyal Medya Pazarlama Metin Yazarlığı copywriting"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/social-media/caption-writer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/social-media/caption-writer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="社交媒体文案生成器 - WebUtils" />
-    <meta property="og:description" content="生成吸引人的社交媒体文案" />
+    <meta property="og:title" content="Sosyal Medya Kopya Oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="İlgi çekici sosyal medya metni oluşturun" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/social-media/caption-writer"
+      content="https://tools.veridostu.com/tools/social-media/caption-writer"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="社交媒体文案生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成吸引人的社交媒体文案" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Sosyal Medya Kopya Oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="İlgi çekici sosyal medya metni oluşturun" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "社交媒体",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/"
+            "name": "Sosyal medya",
+            "item": "https://tools.veridostu.com/tools/social-media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "社交媒体文案生成器",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/caption-writer"
+            "name": "Sosyal Medya Kopya Oluşturucu",
+            "item": "https://tools.veridostu.com/tools/social-media/caption-writer"
           }
         ]
       }
@@ -72,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "社交媒体文案生成器 - WebUtils",
+        "name": "Sosyal Medya Kopya Oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -645,82 +648,85 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">文案生成器</span>
+            <span class="breadcrumb-current">Kopya Oluşturucu</span>
           </nav>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">✍️</span>
-              社交媒体文案生成器
-            </h1>
-            <p class="desc">根据主题和风格生成吸引人的社交媒体文案</p>
+            <h1>Sosyal Medya Kopya Oluşturucu</h1>
+            <p class="desc">Temaya ve stile göre ilgi çekici sosyal medya metni oluşturun</p>
           </div>
         </div>
 
         <div class="main-card">
           <div class="form-group">
-            <label>主题/关键词</label>
-            <input type="text" id="topic" placeholder="例如: 周末旅行、新品上市、健身打卡..." />
+            <label>Konu/anahtar kelimeler</label>
+            <input
+              type="text"
+              id="topic"
+              placeholder="örneğin: Hafta sonu seyahati, yeni ürün lansmanı, fitness check-in'i..."
+            />
           </div>
 
           <div class="form-group">
-            <label>补充说明（可选）</label>
+            <label>Ek talimatlar (isteğe bağlı)</label>
             <textarea
               id="details"
-              placeholder="添加更多细节，如地点、感受、产品特点等..."
+              placeholder="Konum, his, ürün özellikleri vb. gibi daha fazla ayrıntı ekleyin...."
             ></textarea>
           </div>
 
           <div class="options-row">
             <div class="form-group">
-              <label>平台</label>
+              <label>platformu</label>
               <select id="platform">
                 <option value="instagram">Instagram</option>
                 <option value="twitter">Twitter/X</option>
-                <option value="weibo">微博</option>
-                <option value="xiaohongshu">小红书</option>
-                <option value="douyin">抖音</option>
+                <option value="weibo">Weibo</option>
+                <option value="xiaohongshu">küçük kırmızı kitap</option>
+                <option value="douyin">Douyin</option>
               </select>
             </div>
             <div class="form-group">
-              <label>语言</label>
+              <label>dil</label>
               <select id="language">
-                <option value="chinese">中文</option>
+                <option value="chinese">Çince</option>
                 <option value="english">English</option>
-                <option value="mixed">中英混合</option>
+                <option value="mixed">Karışık Çince ve İngilizce</option>
               </select>
             </div>
           </div>
 
           <div class="form-group">
-            <label>文案风格</label>
+            <label>metin yazarlığı stili</label>
             <div class="style-tags" id="styleTags">
-              <span class="style-tag active" data-style="casual">轻松日常</span>
-              <span class="style-tag" data-style="inspiring">励志正能量</span>
-              <span class="style-tag" data-style="funny">幽默搞笑</span>
-              <span class="style-tag" data-style="poetic">文艺诗意</span>
-              <span class="style-tag" data-style="professional">专业正式</span>
-              <span class="style-tag" data-style="cute">可爱软萌</span>
-              <span class="style-tag" data-style="mysterious">神秘高冷</span>
+              <span class="style-tag active" data-style="casual">Her gün kolay</span>
+              <span class="style-tag" data-style="inspiring">İlham veren pozitif enerji</span>
+              <span class="style-tag" data-style="funny">Esprili ve komik</span>
+              <span class="style-tag" data-style="poetic">Edebi ve şiirsel</span>
+              <span class="style-tag" data-style="professional">Profesyonel ve resmi</span>
+              <span class="style-tag" data-style="cute">Sevimli ve yumuşak</span>
+              <span class="style-tag" data-style="mysterious">Gizemli ve soğuk</span>
             </div>
           </div>
 
           <div class="toolbar">
-            <button class="primary" id="btnGenerate">生成文案</button>
-            <button id="btnClear">清空</button>
-            <button id="btnShare">分享</button>
+            <button class="primary" id="btnGenerate">Kopya oluştur</button>
+            <button id="btnClear">Temizle</button>
+            <button id="btnShare">Paylaş</button>
           </div>
 
           <div class="output-section">
-            <div class="output-label">生成的文案</div>
+            <div class="output-label">Oluşturulan kopya</div>
             <div id="captionsContainer"></div>
           </div>
 
@@ -733,9 +739,9 @@
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

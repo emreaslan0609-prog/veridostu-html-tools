@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>数独 - WebUtils</title>
+    <title>Sudoku | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="经典数独游戏，支持三种难度和笔记功能" />
-    <meta name="keywords" content="数独 sudoku 游戏 益智 数字 逻辑" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Klasik Sudoku oyunu, üç farklı zorluğu ve not alma işlevini destekler"
+    />
+    <meta name="keywords" content="Sudoku sudoku oyunlar bulmaca sayılar mantık" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/game/game-sudoku" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/game/game-sudoku" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="数独 - WebUtils" />
-    <meta property="og:description" content="经典数独游戏，支持三种难度和笔记功能" />
+    <meta property="og:title" content="Sudoku - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Klasik Sudoku oyunu, üç farklı zorluğu ve not alma işlevini destekler"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/game/game-sudoku" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/game/game-sudoku" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="数独 - WebUtils" />
-    <meta name="twitter:description" content="经典数独游戏，支持三种难度和笔记功能" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Sudoku - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Klasik Sudoku oyunu, üç farklı zorluğu ve not alma işlevini destekler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "小游戏",
-            "item": "https://tools.realtime-ai.chat/tools/game/"
+            "name": "Oyunlar",
+            "item": "https://tools.veridostu.com/tools/game/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数独",
-            "item": "https://tools.realtime-ai.chat/tools/game/game-sudoku"
+            "name": "Sudoku",
+            "item": "https://tools.veridostu.com/tools/game/game-sudoku"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "数独 - WebUtils",
+        "name": "Sudoku - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -650,20 +659,22 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">数独</h1>
+    <h1 class="tool-page-heading">Sudoku</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="top-bar">
           <div class="difficulty-select">
-            <button class="diff-btn active" data-diff="easy">简单</button>
-            <button class="diff-btn" data-diff="medium">中等</button>
-            <button class="diff-btn" data-diff="hard">困难</button>
+            <button class="diff-btn active" data-diff="easy">basit</button>
+            <button class="diff-btn" data-diff="medium">orta</button>
+            <button class="diff-btn" data-diff="hard">zor</button>
           </div>
           <div class="stats">
             <div class="stat-item">
-              <span class="label">时间</span>
+              <span class="label">zaman</span>
               <span class="value" id="timer">00:00</span>
             </div>
           </div>
@@ -676,8 +687,8 @@
         </div>
 
         <div class="notes-mode">
-          <span style="font-size: 13px; color: var(--color-text-secondary)">笔记模式</span>
-          <button class="notes-toggle" id="notesToggle" onclick="toggleNotes()">关闭</button>
+          <span style="font-size: 13px; color: var(--color-text-secondary)">not modu</span>
+          <button class="notes-toggle" id="notesToggle" onclick="toggleNotes()">kapat</button>
         </div>
 
         <div class="numpad">
@@ -690,14 +701,14 @@
           <button class="num-btn" onclick="inputNumber(7)">7</button>
           <button class="num-btn" onclick="inputNumber(8)">8</button>
           <button class="num-btn" onclick="inputNumber(9)">9</button>
-          <button class="num-btn erase" onclick="inputNumber(0)">擦除</button>
+          <button class="num-btn erase" onclick="inputNumber(0)">Sil</button>
         </div>
 
         <div class="actions">
-          <button class="action-btn" onclick="undoMove()">撤销</button>
-          <button class="action-btn" onclick="getHint()">提示</button>
-          <button class="action-btn" onclick="checkSolution()">检查</button>
-          <button class="action-btn primary" onclick="newGame()">新游戏</button>
+          <button class="action-btn" onclick="undoMove()">İptal</button>
+          <button class="action-btn" onclick="getHint()">İpuçları</button>
+          <button class="action-btn" onclick="checkSolution()">Kontrol et</button>
+          <button class="action-btn primary" onclick="newGame()">yeni oyunlar</button>
         </div>
       </div>
     </div>

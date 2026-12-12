@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>加密货币单位换算 - WebUtils</title>
+    <title>Kripto para birimi dönüşümü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="加密货币单位互相转换" />
-    <meta name="keywords" content="单位换算 Wei Gwei Satoshi" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kripto para birimlerini birbirine dönüştürün" />
+    <meta name="keywords" content="Birim dönüştürme Wei Gwei Satoshi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/crypto/unit-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/crypto/unit-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="加密货币单位换算 - WebUtils" />
-    <meta property="og:description" content="加密货币单位互相转换" />
+    <meta property="og:title" content="Kripto para birimi dönüşümü - Veridostu Araçlar" />
+    <meta property="og:description" content="Kripto para birimlerini birbirine dönüştürün" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/crypto/unit-converter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/crypto/unit-converter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="加密货币单位换算 - WebUtils" />
-    <meta name="twitter:description" content="加密货币单位互相转换" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kripto para birimi dönüşümü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Kripto para birimlerini birbirine dönüştürün" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "加密货币",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/"
+            "name": "Kripto para",
+            "item": "https://tools.veridostu.com/tools/crypto/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "加密货币单位换算",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/unit-converter"
+            "name": "Kripto para birimi dönüşümü",
+            "item": "https://tools.veridostu.com/tools/crypto/unit-converter"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "加密货币单位换算 - WebUtils",
+        "name": "Kripto para birimi dönüşümü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -479,16 +479,18 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>🔄 加密货币单位换算</h1>
-        <p class="subtitle">在不同单位之间快速转换</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Kripto para birimi dönüşümü</h1>
+        <p class="subtitle">Farklı birimler arasında hızla dönüşüm yapın</p>
 
         <div class="card">
-          <div class="card-title">选择币种</div>
+          <div class="card-title">Para birimini seçin</div>
           <div class="tabs">
             <div class="tab active" onclick="switchCoin('btc')">Bitcoin (BTC)</div>
             <div class="tab" onclick="switchCoin('eth')">Ethereum (ETH)</div>
@@ -496,9 +498,9 @@
         </div>
 
         <div class="card" id="btcCard">
-          <div class="card-title">₿ Bitcoin 单位换算</div>
+          <div class="card-title">₿ Bitcoin Birim dönüştürme</div>
           <div class="form-group">
-            <label for="input-------btc-">输入数量 (BTC)</label>
+            <label for="input-------btc-">Miktarı girin (BTC)</label>
             <input
               type="number"
               id="btcInput"
@@ -506,8 +508,8 @@
               min="0"
               step="any"
               oninput="convertBtc()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div id="btcResults">
@@ -531,9 +533,9 @@
         </div>
 
         <div class="card" id="ethCard" style="display: none">
-          <div class="card-title">◊ Ethereum 单位换算</div>
+          <div class="card-title">◊ Ethereum Birim dönüştürme</div>
           <div class="form-group">
-            <label for="input-------eth-">输入数量 (ETH)</label>
+            <label for="input-------eth-">Miktarı girin (ETH)</label>
             <input
               type="number"
               id="ethInput"
@@ -541,8 +543,8 @@
               min="0"
               step="any"
               oninput="convertEth()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div id="ethResults">

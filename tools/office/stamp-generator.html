@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Stamp Generator - WebUtils</title>
+    <title>Damga Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Stamp Generator，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Stamp Generator, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta name="keywords" content="stamp generator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/stamp-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/stamp-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Stamp Generator - WebUtils" />
+    <meta property="og:title" content="Stamp Generator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Stamp Generator，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Stamp Generator, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/stamp-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/stamp-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Stamp Generator - WebUtils" />
+    <meta name="twitter:title" content="Stamp Generator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Stamp Generator，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Stamp Generator, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Stamp Generator",
-            "item": "https://tools.realtime-ai.chat/tools/office/stamp-generator"
+            "item": "https://tools.veridostu.com/tools/office/stamp-generator"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Stamp Generator - WebUtils",
+        "name": "Stamp Generator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -663,56 +663,58 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Stamp Generator</h1>
+    <h1 class="tool-page-heading">Damga Oluşturucu</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <div class="card">
-            <h2 class="card-title">印章配置</h2>
+            <h2 class="card-title">Mühür konfigürasyonu</h2>
 
             <div class="form-group">
-              <label for="companyName">公司/组织名称</label>
+              <label for="companyName">şirket/Kuruluş adı</label>
               <input
                 type="text"
                 id="companyName"
-                placeholder="请输入公司或组织名称"
+                placeholder="Lütfen bir şirket veya kuruluş adı girin"
                 maxlength="30"
               />
             </div>
 
             <div class="form-group">
-              <label for="subtitle">副标题（可选）</label>
+              <label for="subtitle">Altyazı (isteğe bağlı))</label>
               <input
                 type="text"
                 id="subtitle"
-                placeholder="如：合同专用章、财务专用章"
+                placeholder="Örneğin: özel sözleşme mührü, özel mali mühür"
                 maxlength="20"
               />
             </div>
 
             <div class="form-row">
               <div class="form-group">
-                <label for="shape">形状</label>
+                <label for="shape">şekil</label>
                 <select id="shape">
-                  <option value="circle">圆形</option>
-                  <option value="oval">椭圆形</option>
-                  <option value="rectangle">矩形</option>
+                  <option value="circle">yuvarlak</option>
+                  <option value="oval">oval</option>
+                  <option value="rectangle">Dikdörtgen</option>
                 </select>
               </div>
 
               <div class="form-group">
-                <label for="borderColor">边框颜色</label>
+                <label for="borderColor">kenarlık rengi</label>
                 <input type="color" id="borderColor" value="#dc2626" />
               </div>
 
               <div class="form-group">
-                <label for="borderWidth">边框粗细</label>
+                <label for="borderWidth">Kenar kalınlığı</label>
                 <select id="borderWidth">
-                  <option value="3">细</option>
-                  <option value="5" selected="">中</option>
-                  <option value="8">粗</option>
+                  <option value="3">iyi</option>
+                  <option value="5" selected="">içinde</option>
+                  <option value="8">kalın</option>
                 </select>
               </div>
             </div>
@@ -720,18 +722,18 @@
             <div class="form-group">
               <div class="checkbox-group">
                 <input type="checkbox" id="showStar" checked="" />
-                <label for="showStar">显示中心五角星</label>
+                <label for="showStar">Merkezi beş köşeli yıldızı göster</label>
               </div>
             </div>
 
             <div class="btn-row">
-              <button id="btnPreview" class="primary">预览印章</button>
-              <button id="btnDownload">下载 PNG</button>
-              <button id="btnClear">清空</button>
+              <button id="btnPreview" class="primary">Önizleme damgası</button>
+              <button id="btnDownload">İndir PNG</button>
+              <button id="btnClear">Temizle</button>
             </div>
 
             <div class="preview-section">
-              <div class="preview-title">印章预览</div>
+              <div class="preview-title">Mühür önizlemesi</div>
               <canvas id="previewCanvas" width="300" height="300"></canvas>
             </div>
 
@@ -749,20 +751,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "印章生成器",
-            "item": "https://tools.realtime-ai.chat/tools/office/stamp-generator"
+            "name": "Mühür Jeneratörü",
+            "item": "https://tools.veridostu.com/tools/office/stamp-generator"
           }
         ]
       }

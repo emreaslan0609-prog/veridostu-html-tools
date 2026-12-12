@@ -1,3 +1,4 @@
+import { tr } from '../_locale.js';
 import { Buffer } from 'node:buffer';
 import { expect, test } from '@playwright/test';
 
@@ -11,11 +12,11 @@ test.beforeEach(async ({ context }) => {
 test('image compressor upload control is keyboard accessible', async ({ page }) => {
   await page.goto('/tools/media/image-compressor.html');
 
-  const uploadButton = page.getByRole('button', { name: /点击或拖拽图片到这里/ });
+  const uploadButton = page.getByRole('button', { name: /Resmi buraya tıklayın veya sürükleyin/ });
   await expect(uploadButton).toBeVisible();
   await expect(uploadButton).toHaveAttribute('type', 'button');
 
-  const fileInput = page.getByLabel('选择图片文件');
+  const fileInput = page.getByLabel(tr('选择图片文件'));
   await expect(fileInput).toHaveAttribute('name', 'image-file');
   await expect(fileInput).toHaveAttribute('accept', 'image/*');
 

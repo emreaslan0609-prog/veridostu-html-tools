@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>PDF拆分工具 - WebUtils</title>
+    <title>PDFbölünmüş araç | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="按页码范围或每N页拆分PDF，页面预览，本地处理" />
-    <meta name="keywords" content="pdf拆分 split pdf pdf工具 pdf分割 本地处理" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Sayfa aralığına göre veya başınaNSayfa bölmePDF, Sayfa önizlemesi, yerel işleme"
+    />
+    <meta name="keywords" content="pdfBölünmüş split pdf pdfAraçlar pdfYerel işlemeyi böl" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/pdf-split" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/pdf-split" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="PDF拆分工具 - WebUtils" />
-    <meta property="og:description" content="按页码范围或每N页拆分PDF，页面预览，本地处理" />
+    <meta property="og:title" content="PDFbölünmüş araç - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Sayfa aralığına göre veya başınaNSayfa bölmePDF, Sayfa önizlemesi, yerel işleme"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/pdf-split" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/pdf-split" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="PDF拆分工具 - WebUtils" />
-    <meta name="twitter:description" content="按页码范围或每N页拆分PDF，页面预览，本地处理" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="PDFbölünmüş araç - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Sayfa aralığına göre veya başınaNSayfa bölmePDF, Sayfa önizlemesi, yerel işleme"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "PDF拆分工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/pdf-split"
+            "name": "PDFbölünmüş araç",
+            "item": "https://tools.veridostu.com/tools/media/pdf-split"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "PDF拆分工具 - WebUtils",
+        "name": "PDFbölünmüş araç - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -969,17 +978,16 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <div class="title-section">
-            <h1>
-              <span class="icon">✂️</span>
-              PDF拆分工具
-            </h1>
-            <p>按页码范围或每N页拆分PDF，完全本地处理</p>
+            <h1>PDFbölünmüş araç</h1>
+            <p>Sayfa aralığına göre veya başınaNSayfa bölmePDF, Tamamen yerel işleme</p>
           </div>
         </header>
 
@@ -988,8 +996,8 @@
             <div class="panel">
               <div class="upload-zone" id="uploadZone">
                 <div class="icon">📁</div>
-                <h3>拖拽PDF文件到这里</h3>
-                <p>或点击选择文件</p>
+                <h3>sürüklePDFDosya buraya gelecek</h3>
+                <p>Veya bir dosya seçmek için tıklayın</p>
                 <input type="file" id="fileInput" accept=".pdf" />
               </div>
 
@@ -999,7 +1007,7 @@
                   <div class="file-name" id="fileName">-</div>
                   <div class="file-meta" id="fileMeta">-</div>
                 </div>
-                <button class="change-file-btn" onclick="splitter.reset()">更换文件</button>
+                <button class="change-file-btn" onclick="splitter.reset()">Dosyayı değiştir</button>
               </div>
 
               <div class="panel-title" style="margin-top: 16px">
@@ -1016,14 +1024,14 @@
                   <rect x="14" y="14" width="7" height="7"></rect>
                   <rect x="3" y="14" width="7" height="7"></rect>
                 </svg>
-                页面预览
+                Sayfa önizlemesi
                 <span id="pageCount"></span>
               </div>
 
               <div class="page-grid" id="pageGrid">
                 <div class="empty-state">
                   <div class="icon">📄</div>
-                  <p>请先上传PDF文件</p>
+                  <p>Lütfen önce yükleyinPDFDosya</p>
                 </div>
               </div>
             </div>
@@ -1045,36 +1053,46 @@
                     d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4"
                   ></path>
                 </svg>
-                拆分模式
+                bölünmüş mod
               </div>
 
               <div class="split-mode-tabs">
-                <button class="split-mode-tab active" data-mode="select">选择页面</button>
-                <button class="split-mode-tab" data-mode="range">页码范围</button>
-                <button class="split-mode-tab" data-mode="every">每N页</button>
+                <button class="split-mode-tab active" data-mode="select">Sayfa seç</button>
+                <button class="split-mode-tab" data-mode="range">Sayfa aralığı</button>
+                <button class="split-mode-tab" data-mode="every">herNsayfa</button>
               </div>
 
               <div id="modeSelect" class="mode-content">
                 <div class="option-group">
-                  <label class="option-label">点击左侧页面选择要提取的页码</label>
+                  <label class="option-label">
+                    Çıkarmak istediğiniz sayfa numarasını seçmek için soldaki sayfaya tıklayın
+                  </label>
                   <div class="quick-select">
-                    <button class="quick-select-btn" onclick="splitter.selectAll()">全选</button>
+                    <button class="quick-select-btn" onclick="splitter.selectAll()">
+                      Tümünü seç
+                    </button>
                     <button class="quick-select-btn" onclick="splitter.selectNone()">
-                      取消全选
+                      Tümünün seçimini kaldır
                     </button>
-                    <button class="quick-select-btn" onclick="splitter.selectOdd()">奇数页</button>
-                    <button class="quick-select-btn" onclick="splitter.selectEven()">偶数页</button>
+                    <button class="quick-select-btn" onclick="splitter.selectOdd()">
+                      Tek sayfalar
+                    </button>
+                    <button class="quick-select-btn" onclick="splitter.selectEven()">
+                      çift sayfalar
+                    </button>
                     <button class="quick-select-btn" onclick="splitter.selectFirst5()">
-                      前5页
+                      önce5sayfa
                     </button>
-                    <button class="quick-select-btn" onclick="splitter.selectLast5()">后5页</button>
+                    <button class="quick-select-btn" onclick="splitter.selectLast5()">
+                      sonra5sayfa
+                    </button>
                   </div>
                 </div>
               </div>
 
               <div id="modeRange" class="mode-content" style="display: none">
                 <div class="option-group">
-                  <label class="option-label">输入页码范围 (如: 1-5, 8, 10-15)</label>
+                  <label class="option-label">Sayfa aralığını girin (Mesela: 1-5, 8, 10-15)</label>
                   <input
                     type="text"
                     class="input-field"
@@ -1086,7 +1104,7 @@
 
               <div id="modeEvery" class="mode-content" style="display: none">
                 <div class="option-group">
-                  <label class="option-label">每隔N页拆分为一个文件</label>
+                  <label class="option-label">herNSayfayı bir dosyaya bölün</label>
                   <input
                     type="number"
                     class="input-field"
@@ -1113,19 +1131,19 @@
                   <polyline points="7 10 12 15 17 10"></polyline>
                   <line x1="12" y1="15" x2="12" y2="3"></line>
                 </svg>
-                输出信息
+                Çıkış bilgileri
               </div>
 
               <div class="stats-row">
-                <span class="stats-label">原始页数</span>
+                <span class="stats-label">Orijinal sayfa sayısı</span>
                 <span class="stats-value" id="statTotal">-</span>
               </div>
               <div class="stats-row">
-                <span class="stats-label">选中页数</span>
+                <span class="stats-label">Seçilen sayfalar</span>
                 <span class="stats-value" id="statSelected">-</span>
               </div>
               <div class="stats-row">
-                <span class="stats-label">输出文件</span>
+                <span class="stats-label">çıktı dosyası</span>
                 <span class="stats-value" id="statOutput">-</span>
               </div>
             </div>
@@ -1146,14 +1164,14 @@
                     <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
                     <line x1="6" y1="9" x2="6" y2="21"></line>
                   </svg>
-                  拆分并下载
+                  Böl ve indir
                 </button>
               </div>
 
               <div class="privacy-note">
                 <p>
                   <span class="icon">🔒</span>
-                  所有处理在本地完成，文件不会上传到服务器
+                  Tüm işlemler yerel olarak yapılır, dosyalar sunucuya yüklenmez
                 </p>
               </div>
             </div>

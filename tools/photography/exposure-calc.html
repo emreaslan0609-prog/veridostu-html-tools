@@ -1,37 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>曝光计算器 - WebUtils</title>
+    <title>pozlama hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算相机曝光参数组合" />
-    <meta name="keywords" content="曝光 摄影 exposure photography camera" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kamera pozlama parametre kombinasyonlarını hesaplayın" />
+    <meta name="keywords" content="Pozlama fotoğrafçılığı exposure photography camera" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/photography/exposure-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/photography/exposure-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="曝光计算器 - WebUtils" />
-    <meta property="og:description" content="计算相机曝光参数组合" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="pozlama hesaplayıcısı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/photography/exposure-calc"
+      property="og:description"
+      content="Kamera pozlama parametre kombinasyonlarını hesaplayın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/photography/exposure-calc" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="曝光计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算相机曝光参数组合" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="pozlama hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Kamera pozlama parametre kombinasyonlarını hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "曝光计算器",
-            "item": "https://tools.realtime-ai.chat/tools/photography/exposure-calc"
+            "name": "pozlama hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/photography/exposure-calc"
           }
         ]
       }
@@ -72,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "曝光计算器 - WebUtils",
+        "name": "pozlama hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -569,29 +572,38 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">曝光计算器</span>
+          <span class="breadcrumb-current">pozlama hesaplayıcısı</span>
         </nav>
 
-        <h1>曝光计算器</h1>
-        <p class="subtitle">计算等效曝光组合，掌握曝光三角</p>
+        <h1>pozlama hesaplayıcısı</h1>
+        <p class="subtitle">
+          Eşdeğer pozlama kombinasyonlarını hesaplayın ve pozlama üçgeninde uzmanlaşın
+        </p>
 
         <div class="card">
-          <div class="card-title">📷 当前曝光设置</div>
+          <div class="card-title">📷 Mevcut pozlama ayarı</div>
           <div class="exposure-triangle">
             <div class="exposure-item" id="apertureItem">
               <span class="exposure-icon">🔘</span>
-              <span class="exposure-label">光圈</span>
+              <span class="exposure-label">Diyafram</span>
               <span class="exposure-value" id="apertureValue">f/2.8</span>
               <select class="exposure-select" id="aperture" onchange="calculate()">
                 <option value="1">f/1</option>
@@ -605,14 +617,14 @@
                 <option value="16">f/16</option>
                 <option value="22">f/22</option>
               </select>
-              <button class="lock-btn" onclick="toggleLock('aperture')" aria-label="🔒 锁定">
-                🔒 锁定
+              <button class="lock-btn" onclick="toggleLock('aperture')" aria-label="🔒 Kilit">
+                🔒 Kilit
               </button>
             </div>
 
             <div class="exposure-item" id="shutterItem">
               <span class="exposure-icon">⏱️</span>
-              <span class="exposure-label">快门</span>
+              <span class="exposure-label">deklanşör</span>
               <span class="exposure-value" id="shutterValue">1/125</span>
               <select class="exposure-select" id="shutter" onchange="calculate()">
                 <option value="30">30s</option>
@@ -635,8 +647,8 @@
                 <option value="0.00025">1/4000</option>
                 <option value="0.000125">1/8000</option>
               </select>
-              <button class="lock-btn" onclick="toggleLock('shutter')" aria-label="🔒 锁定">
-                🔒 锁定
+              <button class="lock-btn" onclick="toggleLock('shutter')" aria-label="🔒 Kilit">
+                🔒 Kilit
               </button>
             </div>
 
@@ -656,49 +668,54 @@
                 <option value="12800">12800</option>
                 <option value="25600">25600</option>
               </select>
-              <button class="lock-btn" onclick="toggleLock('iso')" aria-label="🔒 锁定">
-                🔒 锁定
+              <button class="lock-btn" onclick="toggleLock('iso')" aria-label="🔒 Kilit">
+                🔒 Kilit
               </button>
             </div>
           </div>
 
           <div class="ev-display">
-            <div class="ev-label">曝光值 (EV)</div>
+            <div class="ev-label">maruz kalma değeri (EV)</div>
             <div class="ev-value" id="evValue">13.0</div>
-            <div class="ev-hint">EV值越大，场景越亮</div>
+            <div class="ev-hint">EVDeğer ne kadar büyük olursa sahne o kadar parlak olur</div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">🔄 等效曝光组合</div>
-          <div class="equivalent-title">保持相同曝光的其他设置组合</div>
+          <div class="card-title">🔄 Eşdeğer pozlama kombinasyonu</div>
+          <div class="equivalent-title">Aynı pozlamayı koruyan diğer ayar kombinasyonları</div>
           <div class="equivalent-list" id="equivalentList"></div>
         </div>
 
         <div class="info-box">
-          <div class="info-title">💡 曝光三角原理</div>
+          <div class="info-title">💡 Pozlama Üçgeni Prensibi</div>
           <div class="info-text">
             <p>
-              <strong>光圈 (Aperture):</strong>
-              控制进光量和景深。f值越小，进光越多，景深越浅。
+              <strong>Diyafram (Aperture):</strong>
+              Işık miktarını ve alan derinliğini kontrol edin.fDeğer ne kadar küçük olursa, o kadar
+              fazla ışık girer ve alan derinliği de o kadar sığ olur..
             </p>
             <p>
-              <strong>快门 (Shutter):</strong>
-              控制曝光时间。数值越大，曝光时间越长。
+              <strong>deklanşör (Shutter):</strong>
+              Maruz kalma süresini kontrol edin. Değer ne kadar büyük olursa maruz kalma süresi de o
+              kadar uzun olur.
             </p>
             <p>
               <strong>ISO:</strong>
-              控制感光度。ISO越高，画面越亮，但噪点也越多。
+              Kontrol hassasiyeti.ISODeğer ne kadar yüksek olursa resim o kadar parlak olur ancak
+              gürültü de o kadar fazla olur..
             </p>
             <p style="margin-top: 0.5rem">
-              <strong>互易律:</strong>
-              三者每变化1档，曝光量增减1EV。
+              <strong>karşılıklılık kanunu:</strong>
+              Üçünün her değişimi1dosya, pozlama artar veya azalır1EV.
             </p>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>

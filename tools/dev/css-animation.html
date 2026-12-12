@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Css Animation - WebUtils</title>
+    <title>Css Animasyonu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Css Animation，在线使用，开发工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Css Animation, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="css animation" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-animation" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-animation" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Css Animation - WebUtils" />
+    <meta property="og:title" content="Css Animation - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Css Animation，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Css Animation, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-animation" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-animation" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Css Animation - WebUtils" />
+    <meta name="twitter:title" content="Css Animation - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Css Animation，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Css Animation, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Css Animation",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-animation"
+            "item": "https://tools.veridostu.com/tools/dev/css-animation"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Css Animation - WebUtils",
+        "name": "Css Animation - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -517,93 +520,97 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>✨ CSS动画生成器</h1>
+        <h1>Css Animasyonu</h1>
         <div class="layout">
           <div class="card">
             <div class="presets">
-              <div class="preset" onclick="applyPreset('bounce')">弹跳</div>
-              <div class="preset" onclick="applyPreset('shake')">抖动</div>
-              <div class="preset" onclick="applyPreset('pulse')">脉冲</div>
-              <div class="preset" onclick="applyPreset('spin')">旋转</div>
-              <div class="preset" onclick="applyPreset('fade')">淡入淡出</div>
-              <div class="preset" onclick="applyPreset('slide')">滑动</div>
-              <div class="preset" onclick="applyPreset('flip')">翻转</div>
-              <div class="preset" onclick="applyPreset('swing')">摆动</div>
+              <div class="preset" onclick="applyPreset('bounce')">sıçrama</div>
+              <div class="preset" onclick="applyPreset('shake')">Titreşim</div>
+              <div class="preset" onclick="applyPreset('pulse')">nabız</div>
+              <div class="preset" onclick="applyPreset('spin')">döndürmek</div>
+              <div class="preset" onclick="applyPreset('fade')">İçeri ve dışarı solma</div>
+              <div class="preset" onclick="applyPreset('slide')">Slayt</div>
+              <div class="preset" onclick="applyPreset('flip')">çevir</div>
+              <div class="preset" onclick="applyPreset('swing')">Salıncak</div>
             </div>
             <div class="preview-area">
               <div class="preview-box" id="preview"></div>
             </div>
             <div class="output" id="output"></div>
-            <button class="btn" onclick="copyCSS()" aria-label="📋 复制CSS">📋 复制CSS</button>
-            <button class="btn" onclick="toggleAnimation()" aria-label="⏯️ 播放/暂停">
-              ⏯️ 播放/暂停
+            <button class="btn" onclick="copyCSS()" aria-label="📋 KopyalaCSS">
+              📋 KopyalaCSS
+            </button>
+            <button class="btn" onclick="toggleAnimation()" aria-label="⏯️ oynamak/duraklatma">
+              ⏯️ oynamak/duraklatma
             </button>
           </div>
           <div class="card">
             <div class="control-group">
-              <label for="input-----">动画名称</label>
+              <label for="input-----">Animasyon adı</label>
               <input
                 type="text"
                 id="animationName"
                 value="myAnimation"
                 oninput="update()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
             </div>
             <div class="row">
               <div class="control-group">
-                <label for="input-----">持续时间</label>
+                <label for="input-----">süre</label>
                 <input
                   type="text"
                   id="duration"
                   value="1s"
                   oninput="update()"
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
               </div>
               <div class="control-group">
-                <label for="input---">延迟</label>
+                <label for="input---">gecikme</label>
                 <input
                   type="text"
                   id="delay"
                   value="0s"
                   oninput="update()"
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
               </div>
             </div>
             <div class="row">
               <div class="control-group">
-                <label>时间函数</label>
+                <label>zaman fonksiyonu</label>
                 <select id="timing" onchange="update()">
                   <option value="ease">ease</option>
                   <option value="ease-in">ease-in</option>
                   <option value="ease-out">ease-out</option>
                   <option value="ease-in-out">ease-in-out</option>
                   <option value="linear">linear</option>
-                  <option value="cubic-bezier(0.68, -0.55, 0.265, 1.55)">弹性</option>
+                  <option value="cubic-bezier(0.68, -0.55, 0.265, 1.55)">Esneklik</option>
                 </select>
               </div>
               <div class="control-group">
-                <label>循环次数</label>
+                <label>Döngü sayısı</label>
                 <select id="iteration" onchange="update()">
                   <option value="1">1</option>
                   <option value="2">2</option>
                   <option value="3">3</option>
-                  <option value="infinite" selected="">无限</option>
+                  <option value="infinite" selected="">sınırsız</option>
                 </select>
               </div>
             </div>
             <div class="row">
               <div class="control-group">
-                <label>方向</label>
+                <label>yön</label>
                 <select id="direction" onchange="update()">
                   <option value="normal">normal</option>
                   <option value="reverse">reverse</option>
@@ -612,7 +619,7 @@
                 </select>
               </div>
               <div class="control-group">
-                <label>填充模式</label>
+                <label>Doldurma modu</label>
                 <select id="fillMode" onchange="update()">
                   <option value="none">none</option>
                   <option value="forwards">forwards</option>
@@ -630,9 +637,9 @@
                   margin-bottom: 12px;
                 "
               >
-                <h3 style="font-size: 14px; color: #ff6b6b">关键帧</h3>
-                <button class="btn btn-sm" onclick="addKeyframe()" aria-label="+ 添加">
-                  + 添加
+                <h3 style="font-size: 14px; color: #ff6b6b">ana kare</h3>
+                <button class="btn btn-sm" onclick="addKeyframe()" aria-label="+ Ekle">
+                  + Ekle
                 </button>
               </div>
               <div id="keyframesList"></div>

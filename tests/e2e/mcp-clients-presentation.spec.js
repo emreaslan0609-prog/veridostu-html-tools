@@ -1,3 +1,4 @@
+import { tr } from '../_locale.js';
 import { expect, test } from '@playwright/test';
 
 function collectPageErrors(page) {
@@ -32,7 +33,7 @@ test('MCP 客户端目录保持卡片、分类和推荐资源布局', async ({ p
     await page.goto('/tools/ai/mcp-clients.html');
 
     await expect(page.locator('main#main-content')).toBeVisible();
-    await expect(page.getByRole('heading', { name: 'MCP 客户端大全' })).toBeVisible();
+    await expect(page.getByRole('heading', { name: tr('MCP 客户端大全') })).toBeVisible();
     await expect(page.locator('.category')).toHaveCount(4);
     await expect(page.locator('.client-card').first()).toBeVisible();
     await expect(page.locator('.resources')).toBeVisible();
@@ -125,16 +126,16 @@ test('MCP 客户端复制控件写入剪贴板并支持失败重试与连续点�
   );
 
   await copyButton.click();
-  await expect(copyButton).toHaveText('已复制');
-  await expect(status).toHaveText('配置文件路径已复制');
+  await expect(copyButton).toHaveText(tr('已复制'));
+  await expect(status).toHaveText(tr('配置文件路径已复制'));
   expect(await page.evaluate(() => globalThis.navigator.clipboard.readText())).toBe(
     expectedText.trim()
   );
 
   await copyButton.dblclick();
-  await expect(copyButton).toHaveText('已复制');
+  await expect(copyButton).toHaveText(tr('已复制'));
   await expect(copyButton).toHaveAttribute('data-original-label', '复制');
-  await expect(copyButton).toHaveText('复制', { timeout: 3000 });
+  await expect(copyButton).toHaveText(tr('复制'), { timeout: 3000 });
 
   await page.evaluate(() => {
     globalThis.__originalClipboardWriteText = globalThis.navigator.clipboard.writeText.bind(
@@ -146,9 +147,9 @@ test('MCP 客户端复制控件写入剪贴板并支持失败重试与连续点�
     });
   });
   await copyButton.click();
-  await expect(copyButton).toHaveText('重试');
+  await expect(copyButton).toHaveText(tr('重试'));
   await expect(copyButton).toHaveClass(/copy-error/);
-  await expect(status).toContainText('复制失败');
+  await expect(status).toContainText(tr('复制失败'));
   await expect(copyButton).toBeVisible();
 
   await page.evaluate(() => {
@@ -159,8 +160,8 @@ test('MCP 客户端复制控件写入剪贴板并支持失败重试与连续点�
     delete globalThis.__originalClipboardWriteText;
   });
   await copyButton.click();
-  await expect(copyButton).toHaveText('已复制');
-  await expect(status).toHaveText('配置文件路径已复制');
+  await expect(copyButton).toHaveText(tr('已复制'));
+  await expect(status).toHaveText(tr('配置文件路径已复制'));
   expect(await page.evaluate(() => globalThis.navigator.clipboard.readText())).toBe(
     expectedText.trim()
   );
@@ -175,7 +176,7 @@ test('MCP 客户端目录支持 skip link、键盘焦点和 reduced motion', asy
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/tools/ai/mcp-clients.html');
 
-  const skipLink = page.getByRole('link', { name: '跳到主要内容' });
+  const skipLink = page.getByRole('link', { name: tr('跳到主要内容') });
   await skipLink.focus();
   await expect(skipLink).toBeFocused();
   await expect(skipLink).toHaveCSS('outline-style', 'solid');

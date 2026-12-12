@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>常用语手册 - WebUtils</title>
+    <title>Konuşma Sözlüğü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="旅行常用外语短语" />
-    <meta name="keywords" content="phrase language 短语" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Seyahat için yaygın yabancı dil ifadeleri" />
+    <meta name="keywords" content="phrase language ifade" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/phrase-book" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/phrase-book" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="常用语手册 - WebUtils" />
-    <meta property="og:description" content="旅行常用外语短语" />
+    <meta property="og:title" content="Konuşma Sözlüğü - Veridostu Araçlar" />
+    <meta property="og:description" content="Seyahat için yaygın yabancı dil ifadeleri" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/phrase-book" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/phrase-book" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="常用语手册 - WebUtils" />
-    <meta name="twitter:description" content="旅行常用外语短语" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Konuşma Sözlüğü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Seyahat için yaygın yabancı dil ifadeleri" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "常用语手册",
-            "item": "https://tools.realtime-ai.chat/tools/travel/phrase-book"
+            "name": "Konuşma Sözlüğü",
+            "item": "https://tools.veridostu.com/tools/travel/phrase-book"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "常用语手册 - WebUtils",
+        "name": "Konuşma Sözlüğü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -333,38 +333,37 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">旅行常用语</span>
+            <span class="breadcrumb-current">Seyahat ifadeleri</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">💬</span>
-              旅行常用语
-            </h1>
-            <p>多语言旅行常用短语速查</p>
+            <h1>Konuşma Sözlüğü</h1>
+            <p>Birden çok dilde yaygın seyahat ifadeleri için hızlı kılavuz</p>
           </div>
         </header>
 
         <main class="main-content">
           <div class="controls">
             <select class="language-select" id="languageSelect" onchange="renderPhrases()">
-              <option value="en">🇬🇧 English 英语</option>
-              <option value="ja">🇯🇵 日本語 日语</option>
-              <option value="ko">🇰🇷 한국어 韩语</option>
-              <option value="fr">🇫🇷 Français 法语</option>
-              <option value="de">🇩🇪 Deutsch 德语</option>
-              <option value="es">🇪🇸 Español 西班牙语</option>
-              <option value="it">🇮🇹 Italiano 意大利语</option>
-              <option value="pt">🇧🇷 Português 葡萄牙语</option>
-              <option value="th">🇹🇭 ภาษาไทย 泰语</option>
-              <option value="vi">🇻🇳 Tiếng Việt 越南语</option>
+              <option value="en">🇬🇧 English İngilizce</option>
+              <option value="ja">🇯🇵 japon japon</option>
+              <option value="ko">🇰🇷 한국어 Korece</option>
+              <option value="fr">🇫🇷 Français Fransızca</option>
+              <option value="de">🇩🇪 Deutsch Almanca</option>
+              <option value="es">🇪🇸 Español İspanyolca</option>
+              <option value="it">🇮🇹 Italiano İtalyan</option>
+              <option value="pt">🇧🇷 Português portekizce</option>
+              <option value="th">🇹🇭 ภาษาไทย Tay dili</option>
+              <option value="vi">🇻🇳 Tiếng Việt Vietnamca</option>
             </select>
           </div>
 

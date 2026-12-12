@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>周餐计划器 - WebUtils</title>
+    <title>Haftalık yemek planlayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="规划一周餐食" />
-    <meta name="keywords" content="餐计划 一周 菜单 营养" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Haftalık öğünler planlayın" />
+    <meta name="keywords" content="yemek planı hafta menüsü beslenme" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/food/meal-planner" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/food/meal-planner" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="周餐计划器 - WebUtils" />
-    <meta property="og:description" content="规划一周餐食" />
+    <meta property="og:title" content="Haftalık yemek planlayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Haftalık öğünler planlayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/food/meal-planner" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/food/meal-planner" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="周餐计划器 - WebUtils" />
-    <meta name="twitter:description" content="规划一周餐食" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Haftalık yemek planlayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Haftalık öğünler planlayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "餐饮食品",
-            "item": "https://tools.realtime-ai.chat/tools/food/"
+            "name": "Yemek",
+            "item": "https://tools.veridostu.com/tools/food/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "周餐计划器",
-            "item": "https://tools.realtime-ai.chat/tools/food/meal-planner"
+            "name": "Haftalık yemek planlayıcısı",
+            "item": "https://tools.veridostu.com/tools/food/meal-planner"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "周餐计划器 - WebUtils",
+        "name": "Haftalık yemek planlayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -624,19 +624,21 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>周餐计划器</h1>
-        <p class="subtitle">规划一周的健康饮食</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Haftalık yemek planlayıcısı</h1>
+        <p class="subtitle">Hafta için sağlıklı yemekler planlayın</p>
 
         <div class="card">
           <div class="week-nav">
-            <button onclick="changeWeek(-1)">上一周</button>
-            <h2 id="weekTitle">本周</h2>
-            <button onclick="changeWeek(1)">下一周</button>
+            <button onclick="changeWeek(-1)">geçen hafta</button>
+            <h2 id="weekTitle">bu hafta</h2>
+            <button onclick="changeWeek(1)">gelecek hafta</button>
           </div>
 
           <div class="planner-grid" id="plannerGrid"></div>
@@ -646,23 +648,23 @@
           <div class="summary-stats">
             <div>
               <div class="stat-value" id="plannedMeals">0</div>
-              <div class="stat-label">已规划餐食</div>
+              <div class="stat-label">Planlanan yemekler</div>
             </div>
             <div>
               <div class="stat-value" id="uniqueMeals">0</div>
-              <div class="stat-label">不同菜品</div>
+              <div class="stat-label">farklı yemekler</div>
             </div>
             <div>
               <div class="stat-value" id="completionRate">0%</div>
-              <div class="stat-label">完成率</div>
+              <div class="stat-label">tamamlanma oranı</div>
             </div>
           </div>
         </div>
 
         <div class="action-btns">
-          <button class="action-btn" onclick="exportPlan()">导出计划</button>
-          <button class="action-btn" onclick="generateShopping()">生成购物清单</button>
-          <button class="action-btn" onclick="clearWeek()">清空本周</button>
+          <button class="action-btn" onclick="exportPlan()">İhracat planı</button>
+          <button class="action-btn" onclick="generateShopping()">Alışveriş listesi oluştur</button>
+          <button class="action-btn" onclick="clearWeek()">Bu hafta temizle</button>
         </div>
       </div>
     </div>

@@ -1,43 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>OpenAI o3/o4-mini 指南 - WebUtils</title>
+    <title>OpenAI o3/o4-mini Rehber | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="首个图像思维链推理模型：o3旗舰推理、o4-mini高效推理、Codex CLI"
+      content="İlk imaj düşünme zinciri akıl yürütme modeli:o3amiral gemisi muhakemesi, o4-miniVerimli muhakeme, Codex CLI"
     />
-    <meta name="keywords" content="openai o3 o4-mini 图像思维链 推理模型 codex cli 视觉 2025" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="openai o3 o4-mini İmaj düşünme zinciri akıl yürütme modeli codex cli Vizyon 2025"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/ai/openai-o3-o4-guide" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/ai/openai-o3-o4-guide" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="OpenAI o3/o4-mini 指南 - WebUtils" />
+    <meta property="og:title" content="OpenAI o3/o4-mini Rehber - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="首个图像思维链推理模型：o3旗舰推理、o4-mini高效推理、Codex CLI"
+      content="İlk imaj düşünme zinciri akıl yürütme modeli:o3amiral gemisi muhakemesi, o4-miniVerimli muhakeme, Codex CLI"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/ai/openai-o3-o4-guide" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/ai/openai-o3-o4-guide" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="OpenAI o3/o4-mini 指南 - WebUtils" />
+    <meta name="twitter:title" content="OpenAI o3/o4-mini Rehber - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="首个图像思维链推理模型：o3旗舰推理、o4-mini高效推理、Codex CLI"
+      content="İlk imaj düşünme zinciri akıl yürütme modeli:o3amiral gemisi muhakemesi, o4-miniVerimli muhakeme, Codex CLI"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "AI 工具",
-            "item": "https://tools.realtime-ai.chat/tools/ai/"
+            "name": "AI Araçlar",
+            "item": "https://tools.veridostu.com/tools/ai/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "OpenAI o3/o4-mini 指南",
-            "item": "https://tools.realtime-ai.chat/tools/ai/openai-o3-o4-guide"
+            "name": "OpenAI o3/o4-mini Rehber",
+            "item": "https://tools.veridostu.com/tools/ai/openai-o3-o4-guide"
           }
         ]
       }
@@ -78,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "OpenAI o3/o4-mini 指南 - WebUtils",
+        "name": "OpenAI o3/o4-mini Rehber - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -103,109 +106,116 @@
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
     />
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
           <div class="logo">🧠</div>
-          <h1>
-            OpenAI o3/o4-mini
-            <span class="badge openai">OpenAI</span>
-            <span class="badge vision">图像思维链</span>
-            <span class="badge new">2025.4</span>
-          </h1>
-          <p>首个具备图像思维链推理能力的模型，视觉与编程的革命性突破</p>
+          <h1>OpenAI o3/o4-mini Rehber</h1>
+          <p>
+            İmaj düşünme zinciri muhakeme yeteneklerine sahip ilk model, vizyon ve programlamada
+            devrim niteliğinde bir atılım
+          </p>
         </header>
 
         <!-- 核心数据 -->
         <div class="stat-grid">
           <div class="stat-item">
-            <span class="number">图像思维链</span>
-            <span class="label">首创能力</span>
+            <span class="number">İmaj düşünme zinciri</span>
+            <span class="label">Girişim yeteneği</span>
           </div>
           <div class="stat-item">
             <span class="number">o3</span>
-            <span class="label">最强推理</span>
+            <span class="label">En güçlü muhakeme</span>
           </div>
           <div class="stat-item">
             <span class="number">o4-mini</span>
-            <span class="label">高效推理</span>
+            <span class="label">Verimli muhakeme</span>
           </div>
           <div class="stat-item">
             <span class="number">Codex CLI</span>
-            <span class="label">终端工具</span>
+            <span class="label">Terminal araçları</span>
           </div>
         </div>
 
         <!-- 什么是 o3/o4-mini -->
         <div class="card">
-          <h3>🧠 什么是 o3 和 o4-mini？</h3>
+          <h3>🧠 nedir o3 ve o4-mini?</h3>
 
           <p>
             <strong>o3</strong>
-            和
+            ve
             <strong>o4-mini</strong>
-            是 OpenAI 在 2025 年 4 月 17 日发布的最新推理模型。这是 o 系列中首个具备
-            <strong>图像思维链推理</strong>
-            能力的产品，标志着 AI 在视觉理解领域取得突破性进展。
+            Evet OpenAI içinde 2025 yıl 4 ay 17 Bugün yayımlanan en son çıkarım modeli. bu o Serinin
+            ilk özelliği
+            <strong>İmaj düşünme zinciri muhakemesi</strong>
+            yeteneklere göre işaretlenmiş ürünler AI Görsel anlamada çığır açan ilerleme.
           </p>
 
           <div class="highlight-box">
-            <strong>🎯 核心突破：</strong>
-            o3/o4-mini 首次实现了图像思维链推理——AI
-            不仅能"看"图像，还能"思考"图像内容。这使得它们在处理复杂视觉任务（如数学图表分析、代码截图理解、文档解析）时表现出色。
+            <strong>🎯 temel atılım:</strong>
+            o3/o4-mini İlk kez imaj düşünme zinciri muhakemesini gerçekleştirdik——AI Sadece
+            yapamaz"bak"görüntüler ama aynı zamanda"düşünmek"Resim içeriği. Bu onları karmaşık
+            görsel görevleri (matematiksel grafik analizi, kod ekran görüntüsünü anlama, belge
+            ayrıştırma gibi) işlemede mükemmel kılar..
           </div>
 
           <div class="features-grid">
             <div class="feature-item">
-              <h4>👁️ 图像思维链</h4>
-              <p>看图像并进行深度推理，首次实现视觉思维链</p>
+              <h4>👁️ İmaj düşünme zinciri</h4>
+              <p>
+                Görsellere bakın ve derinlemesine akıl yürütme gerçekleştirerek görsel düşünme
+                zincirini ilk kez fark edin
+              </p>
             </div>
             <div class="feature-item purple">
-              <h4>💻 代码能力</h4>
-              <p>数学、编程、科学探索全面超越 o1 前代</p>
+              <h4>💻 Kodlama yeteneği</h4>
+              <p>Matematik, programlama ve bilimsel keşifte kapsamlı üstünlük o1 önceki nesil</p>
             </div>
             <div class="feature-item orange">
-              <h4>🔧 工具使用</h4>
-              <p>原生支持工具调用，构建复杂 Agent 应用</p>
+              <h4>🔧 Araç kullanımı</h4>
+              <p>Araç çağrıları ve karmaşık yapılar için yerel destek Agent Başvuru</p>
             </div>
             <div class="feature-item">
               <h4>⚡ Codex CLI</h4>
-              <p>官方终端工具，发布不到 7 小时 Star 超 5500</p>
+              <p>Resmi terminal aracı yayınlanamıyor. 7 saat Star süper 5500</p>
             </div>
           </div>
         </div>
 
         <!-- 模型对比 -->
         <div class="card">
-          <h3>📊 模型系列对比</h3>
+          <h3>📊 Model serisi karşılaştırması</h3>
 
           <div class="model-card">
             <h4>
               o3
-              <span class="badge">旗舰推理</span>
+              <span class="badge">amiral gemisi muhakemesi</span>
             </h4>
             <p class="desc">
-              最强大的推理模型，在数学、编程、科学探索以及视觉识别等多个领域大幅超越前代
-              o1。支持完整的图像思维链推理。
+              Matematik, programlama, bilimsel keşif ve görsel tanıma gibi birçok alanda önceki
+              nesilleri önemli ölçüde geride bırakan en güçlü çıkarım modeli. o1.Tam imaj düşünme
+              zinciri akıl yürütmesini destekleyin.
             </p>
             <div class="specs">
               <div class="spec">
-                <div class="spec-value">最强</div>
-                <div class="spec-label">推理能力</div>
+                <div class="spec-value">en güçlü</div>
+                <div class="spec-label">muhakeme yeteneği</div>
               </div>
               <div class="spec">
-                <div class="spec-value">图像思维链</div>
-                <div class="spec-label">视觉推理</div>
+                <div class="spec-value">İmaj düşünme zinciri</div>
+                <div class="spec-label">görsel muhakeme</div>
               </div>
               <div class="spec">
-                <div class="spec-value">工具调用</div>
-                <div class="spec-label">Agent 能力</div>
+                <div class="spec-value">Araç çağrısı</div>
+                <div class="spec-label">Agent Yetenek</div>
               </div>
               <div class="spec">
-                <div class="spec-value">Pro 用户</div>
-                <div class="spec-label">访问权限</div>
+                <div class="spec-value">Pro Kullanıcı</div>
+                <div class="spec-label">Erişim hakları</div>
               </div>
             </div>
           </div>
@@ -213,27 +223,29 @@
           <div class="model-card">
             <h4>
               o4-mini
-              <span class="badge purple">高效推理</span>
+              <span class="badge purple">Verimli muhakeme</span>
             </h4>
             <p class="desc">
-              为快速高效推理优化的版本，保持强大能力的同时大幅降低延迟和成本。免费用户可提交查询尝试。
+              Hızlı ve verimli çıkarım için optimize edilmiş, güçlü yetenekleri korurken gecikmeyi
+              ve maliyeti önemli ölçüde azaltan bir sürüm. Ücretsiz kullanıcılar denemek için sorgu
+              gönderebilir.
             </p>
             <div class="specs">
               <div class="spec">
-                <div class="spec-value">快速</div>
-                <div class="spec-label">响应速度</div>
+                <div class="spec-value">hızlı</div>
+                <div class="spec-label">Tepki hızı</div>
               </div>
               <div class="spec">
-                <div class="spec-value">图像思维链</div>
-                <div class="spec-label">视觉推理</div>
+                <div class="spec-value">İmaj düşünme zinciri</div>
+                <div class="spec-label">görsel muhakeme</div>
               </div>
               <div class="spec">
-                <div class="spec-value">低成本</div>
-                <div class="spec-label">API 价格</div>
+                <div class="spec-value">düşük maliyetli</div>
+                <div class="spec-label">API Fiyat</div>
               </div>
               <div class="spec">
-                <div class="spec-value">免费体验</div>
-                <div class="spec-label">访问权限</div>
+                <div class="spec-value">Ücretsiz deneme</div>
+                <div class="spec-label">Erişim hakları</div>
               </div>
             </div>
           </div>
@@ -241,23 +253,24 @@
           <div class="model-card">
             <h4>
               o3-pro
-              <span class="badge orange">即将推出</span>
+              <span class="badge orange">Yakında</span>
             </h4>
             <p class="desc">
-              计划在未来几周内推出的增强版本，支持完整工具功能，为 Pro 用户提供更强大的能力。
+              Önümüzdeki haftalarda piyasaya sürülmesi planlanan gelişmiş bir sürüm, aracın tüm
+              işlevlerini destekleyecek ve Pro Kullanıcılara daha güçlü yetenekler sağlayın.
             </p>
             <div class="specs">
               <div class="spec">
-                <div class="spec-value">完整工具</div>
-                <div class="spec-label">功能支持</div>
+                <div class="spec-value">Komple araç</div>
+                <div class="spec-label">Fonksiyon desteği</div>
               </div>
               <div class="spec">
-                <div class="spec-value">增强推理</div>
-                <div class="spec-label">能力升级</div>
+                <div class="spec-value">Akıl yürütmeyi geliştirin</div>
+                <div class="spec-label">Yetenek yükseltme</div>
               </div>
               <div class="spec">
-                <div class="spec-value">Pro 专属</div>
-                <div class="spec-label">访问权限</div>
+                <div class="spec-value">Pro Özel</div>
+                <div class="spec-label">Erişim hakları</div>
               </div>
             </div>
           </div>
@@ -265,45 +278,53 @@
 
         <!-- 图像思维链 -->
         <div class="card">
-          <h3>👁️ 图像思维链推理</h3>
+          <h3>👁️ İmaj düşünme zinciri muhakemesi</h3>
 
           <p>
-            图像思维链是 o3/o4-mini 最重要的创新。传统视觉模型只能描述看到的内容，而图像思维链能够：
+            İmaj düşünme zinciri o3/o4-mini En önemli yenilik. Geleneksel görsel model yalnızca
+            görüleni tanımlayabilirken, görüntü düşünme zinciri:
           </p>
 
           <div class="features-grid">
             <div class="feature-item">
-              <h4>📐 数学图表</h4>
-              <p>分析几何图形、函数图像，进行数学推理</p>
+              <h4>📐 matematik grafiği</h4>
+              <p>
+                Geometrik şekilleri, fonksiyon görüntülerini analiz edin ve matematiksel akıl
+                yürütme gerçekleştirin
+              </p>
             </div>
             <div class="feature-item purple">
-              <h4>📝 手写识别</h4>
-              <p>快速识别手写文本，自动调整图片获取信息</p>
+              <h4>📝 el yazısı tanıma</h4>
+              <p>
+                El yazısı metni hızlı bir şekilde tanıyın ve bilgi almak için görüntüleri otomatik
+                olarak ayarlayın
+              </p>
             </div>
             <div class="feature-item orange">
-              <h4>💻 代码截图</h4>
-              <p>理解代码截图，分析 bug、提供修复建议</p>
+              <h4>💻 Kod ekran görüntüsü</h4>
+              <p>Kod ekran görüntülerini anlayın ve analiz edin bug, Onarım önerileri sağlayın</p>
             </div>
             <div class="feature-item">
-              <h4>📄 文档解析</h4>
-              <p>解析复杂文档、表格、流程图等</p>
+              <h4>📄 Belge ayrıştırma</h4>
+              <p>Karmaşık belgeleri, formları, akış şemalarını vb. ayrıştırın.</p>
             </div>
           </div>
 
           <div class="highlight-box">
-            <strong>💡 示例：</strong>
-            上传一张包含复杂数学公式的手写笔记图片，o3
-            不仅能识别公式，还能理解其含义、检查错误、并给出正确的推导过程。
+            <strong>💡 Örnek:</strong>
+            Karmaşık matematiksel formüller içeren el yazısı notun resmini yükleyin, o3 Yalnızca
+            formülleri tanımlamakla kalmaz, aynı zamanda anlamlarını da anlayabilir, hataları
+            kontrol edebilir ve doğru türetme işlemini gerçekleştirebilirsiniz..
           </div>
         </div>
 
         <!-- Codex CLI -->
         <div class="card">
-          <h3>💻 Codex CLI - 终端编程助手</h3>
+          <h3>💻 Codex CLI - Terminal Programlama Asistanı</h3>
 
           <p>
-            与 o3/o4-mini 同步发布的 Codex CLI 是 OpenAI 官方终端编程工具，发布不到 7 小时 GitHub
-            Star 数已超过 5500。
+            ile o3/o4-mini Eş zamanlı yayınlandı Codex CLI Evet OpenAI Resmi terminal programlama
+            aracı yayınlanamıyor. 7 saat GitHub Star Sayı aşıldı 5500.
           </p>
 
           <div class="code-block">
@@ -323,52 +344,63 @@ codex chat --model o3</pre>
 
           <div class="features-grid">
             <div class="feature-item">
-              <h4>🖥️ 终端原生</h4>
-              <p>直接在终端中与 o3/o4-mini 交互</p>
+              <h4>🖥️ Yerel terminal</h4>
+              <p>Doğrudan terminalde o3/o4-mini etkileşim</p>
             </div>
             <div class="feature-item purple">
-              <h4>🖼️ 图像支持</h4>
-              <p>支持上传代码截图进行分析</p>
+              <h4>🖼️ Görüntü desteği</h4>
+              <p>Analiz için kod ekran görüntülerinin yüklenmesini destekleyin</p>
             </div>
             <div class="feature-item orange">
-              <h4>📁 文件操作</h4>
-              <p>直接读写文件、执行命令</p>
+              <h4>📁 Dosya işlemleri</h4>
+              <p>Dosyaları doğrudan okuyup yazın ve komutları yürütün</p>
             </div>
           </div>
         </div>
 
         <!-- 使用场景 -->
         <div class="card">
-          <h3>🎯 典型应用场景</h3>
+          <h3>🎯 Tipik uygulama senaryoları</h3>
 
           <div class="features-grid">
             <div class="feature-item">
-              <h4>📊 数据可视化分析</h4>
-              <p>上传图表截图，AI 自动分析数据趋势和洞察</p>
+              <h4>📊 Veri görselleştirme analizi</h4>
+              <p>
+                Grafik ekran görüntüsünü yükle, AI Veri trendlerini ve öngörülerini otomatik olarak
+                analiz edin
+              </p>
             </div>
             <div class="feature-item purple">
-              <h4>🐛 Debug 助手</h4>
-              <p>上传错误截图，快速定位问题并给出修复方案</p>
+              <h4>🐛 Debug Asistan</h4>
+              <p>
+                Sorunu hızlı bir şekilde tespit etmek ve bir düzeltme planı sağlamak için hata ekran
+                görüntülerini yükleyin
+              </p>
             </div>
             <div class="feature-item orange">
-              <h4>📱 UI/UX 分析</h4>
-              <p>分析界面截图，提供设计改进建议</p>
+              <h4>📱 UI/UX analiz</h4>
+              <p>
+                Arayüz ekran görüntülerini analiz edin ve tasarım iyileştirme önerileri sağlayın
+              </p>
             </div>
             <div class="feature-item">
-              <h4>🔬 科学研究</h4>
-              <p>分析实验图表、论文图像，辅助研究工作</p>
+              <h4>🔬 bilimsel araştırma</h4>
+              <p>
+                Araştırma çalışmalarına yardımcı olmak için deneysel grafikleri ve kağıt
+                görsellerini analiz edin
+              </p>
             </div>
           </div>
         </div>
 
         <!-- 访问方式 -->
         <div class="card">
-          <h3>🔗 如何访问</h3>
+          <h3>🔗 Nasıl erişilir?</h3>
 
           <table class="comparison-table">
             <thead>
               <tr>
-                <th>用户类型</th>
+                <th>Kullanıcı türü</th>
                 <th>o3</th>
                 <th>o4-mini</th>
                 <th>o3-pro</th>
@@ -376,28 +408,28 @@ codex chat --model o3</pre>
             </thead>
             <tbody>
               <tr>
-                <td>免费用户</td>
+                <td>ücretsiz kullanıcı</td>
                 <td>❌</td>
-                <td>✅ 限量</td>
-                <td>❌</td>
-              </tr>
-              <tr>
-                <td>Plus 用户</td>
-                <td>✅</td>
-                <td>✅</td>
+                <td>✅ sınırlı sayıda</td>
                 <td>❌</td>
               </tr>
               <tr>
-                <td>Pro 用户</td>
+                <td>Plus Kullanıcı</td>
                 <td>✅</td>
                 <td>✅</td>
-                <td>✅ 即将</td>
+                <td>❌</td>
               </tr>
               <tr>
-                <td>API 开发者</td>
+                <td>Pro Kullanıcı</td>
                 <td>✅</td>
                 <td>✅</td>
-                <td>即将</td>
+                <td>✅ Yakında</td>
+              </tr>
+              <tr>
+                <td>API Geliştirici</td>
+                <td>✅</td>
+                <td>✅</td>
+                <td>Yakında</td>
               </tr>
             </tbody>
           </table>
@@ -405,7 +437,7 @@ codex chat --model o3</pre>
 
         <footer>
           <p>
-            最后更新：2025年12月 |
+            son güncelleme:2025yıl12ay |
             <a href="https://openai.com" target="_blank" style="color: var(--primary-color)">
               OpenAI
             </a>

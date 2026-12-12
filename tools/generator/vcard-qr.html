@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>二维码名片生成器 - WebUtils</title>
+    <title>QR kodu kartvizit oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="二维码名片生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="QR kod kartvizit oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcı yerel işlemi"
     />
-    <meta name="keywords" content="二维码名片生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="QR kodu kartvizit oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/vcard-qr" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/vcard-qr" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="二维码名片生成器 - WebUtils" />
+    <meta property="og:title" content="QR kodu kartvizit oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="二维码名片生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="QR kod kartvizit oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcı yerel işlemi"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/vcard-qr" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/vcard-qr" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="二维码名片生成器 - WebUtils" />
+    <meta name="twitter:title" content="QR kodu kartvizit oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="二维码名片生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="QR kod kartvizit oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcı yerel işlemi"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "二维码名片生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/vcard-qr"
+            "name": "QR kodu kartvizit oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/vcard-qr"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "二维码名片生成器 - WebUtils",
+        "name": "QR kodu kartvizit oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -633,100 +633,112 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>📱 二维码名片生成器</h1>
-          <p>创建包含个人信息的 vCard 二维码</p>
+          <h1>QR kodu kartvizit oluşturucu</h1>
+          <p>Kişisel bilgileri içeren bir profil oluşturun vCard QR kodu</p>
         </header>
 
         <div class="main-content">
           <div class="controls">
             <div class="tabs">
-              <button class="tab-btn active" data-tab="info">个人信息</button>
-              <button class="tab-btn" data-tab="style">样式设置</button>
+              <button class="tab-btn active" data-tab="info">kişisel bilgiler</button>
+              <button class="tab-btn" data-tab="style">Stil ayarları</button>
             </div>
 
             <div id="info-tab" class="tab-content active">
               <div class="control-group">
-                <label>👤 姓名</label>
+                <label>👤 isim</label>
                 <div class="control-row">
-                  <input type="text" id="firstName" placeholder="名" value="三" />
-                  <input type="text" id="lastName" placeholder="姓" value="张" />
+                  <input type="text" id="firstName" placeholder="isim" value="三" />
+                  <input type="text" id="lastName" placeholder="Soyadı" value="张" />
                 </div>
               </div>
 
               <div class="control-group">
-                <label>💼 职位 / 公司</label>
-                <input type="text" id="title" placeholder="职位" value="高级软件工程师" />
+                <label>💼 Pozisyon / şirket</label>
+                <input type="text" id="title" placeholder="Pozisyon" value="高级软件工程师" />
                 <input
                   type="text"
                   id="company"
-                  placeholder="公司"
+                  placeholder="şirket"
                   value="科技创新有限公司"
                   style="margin-top: 0.5rem"
                 />
               </div>
 
               <div class="control-group">
-                <label>📱 电话</label>
-                <input type="tel" id="phone" placeholder="手机号码" value="+86 138 0000 0000" />
+                <label>📱 telefon</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  placeholder="Cep telefonu numarası"
+                  value="+86 138 0000 0000"
+                />
                 <input
                   type="tel"
                   id="workPhone"
-                  placeholder="工作电话 (可选)"
+                  placeholder="iş telefonu (İsteğe bağlı)"
                   style="margin-top: 0.5rem"
                 />
               </div>
 
               <div class="control-group">
-                <label>📧 邮箱</label>
+                <label>📧 E-posta</label>
                 <input
                   type="email"
                   id="email"
-                  placeholder="邮箱地址"
+                  placeholder="E-posta adresi"
                   value="zhangsan@example.com"
                 />
               </div>
 
               <div class="control-group">
-                <label>🌐 网站</label>
-                <input type="url" id="website" placeholder="个人网站" value="https://example.com" />
+                <label>🌐 web sitesi</label>
+                <input
+                  type="url"
+                  id="website"
+                  placeholder="kişisel web sitesi"
+                  value="https://example.com"
+                />
               </div>
 
               <div class="control-group">
-                <label>📍 地址</label>
+                <label>📍 adres</label>
                 <input
                   type="text"
                   id="address"
-                  placeholder="详细地址"
+                  placeholder="Ayrıntılı adres"
                   value="北京市朝阳区科技园区"
                 />
               </div>
 
               <div class="control-group">
-                <label>📝 备注</label>
-                <textarea id="note" placeholder="其他信息" rows="2"></textarea>
+                <label>📝 Açıklamalar</label>
+                <textarea id="note" placeholder="Diğer bilgiler" rows="2"></textarea>
               </div>
             </div>
 
             <div id="style-tab" class="tab-content">
               <div class="control-group">
-                <label>🎨 二维码颜色</label>
+                <label>🎨 QR kodu rengi</label>
                 <div class="color-row">
-                  <span>前景</span>
+                  <span>umutlar</span>
                   <input type="color" id="qrFgColor" value="#2c3e50" />
                 </div>
                 <div class="color-row">
-                  <span>背景</span>
+                  <span>arka plan</span>
                   <input type="color" id="qrBgColor" value="#ffffff" />
                 </div>
               </div>
 
               <div class="control-group">
-                <label>📐 二维码大小</label>
+                <label>📐 QR kodu boyutu</label>
                 <div class="slider-group">
                   <input type="range" id="qrSize" min="150" max="400" value="250" />
                   <span class="slider-value" id="qrSizeValue">250px</span>
@@ -734,7 +746,7 @@
               </div>
 
               <div class="control-group">
-                <label>🔲 纠错等级</label>
+                <label>🔲 hata düzeltme seviyesi</label>
                 <div class="style-grid">
                   <button class="style-btn" data-level="L">L (7%)</button>
                   <button class="style-btn active" data-level="M">M (15%)</button>
@@ -744,31 +756,31 @@
               </div>
 
               <div class="control-group">
-                <label>🎨 名片主题色</label>
+                <label>🎨 Kartvizit tema rengi</label>
                 <div class="color-row">
                   <input type="color" id="cardColor" value="#2c3e50" />
-                  <span>选择名片头部颜色</span>
+                  <span>Kartvizit başlık rengini seçin</span>
                 </div>
               </div>
 
               <div class="control-group">
-                <label>📷 头像</label>
+                <label>📷 avatar</label>
                 <input type="file" id="avatarUpload" accept="image/*" />
               </div>
             </div>
 
             <div class="btn-group">
-              <button class="btn-primary" onclick="downloadQR()">📥 下载二维码</button>
-              <button onclick="downloadCard()">📥 下载名片</button>
+              <button class="btn-primary" onclick="downloadQR()">📥 QR kodunu indirin</button>
+              <button onclick="downloadCard()">📥 Kartviziti indir</button>
             </div>
 
             <div class="btn-group">
-              <button onclick="copyVCard()">📋 复制 vCard</button>
+              <button onclick="copyVCard()">📋 Kopyala vCard</button>
             </div>
           </div>
 
           <div class="preview-area">
-            <h3>预览</h3>
+            <h3>Önizleme</h3>
             <div class="preview-container">
               <div class="qr-preview">
                 <canvas id="qrCanvas"></canvas>
@@ -777,13 +789,13 @@
               <div class="card-preview" id="cardPreview">
                 <div class="card-header" id="cardHeader">
                   <div class="card-avatar" id="cardAvatar">👤</div>
-                  <div class="card-name" id="cardName">张三</div>
-                  <div class="card-title" id="cardTitle">高级软件工程师</div>
+                  <div class="card-name" id="cardName">Zhang San</div>
+                  <div class="card-title" id="cardTitle">Kıdemli yazılım mühendisi</div>
                 </div>
                 <div class="card-body">
                   <div class="card-info">
                     <div class="card-icon">🏢</div>
-                    <div id="cardCompany">科技创新有限公司</div>
+                    <div id="cardCompany">Teknoloji İnovasyon Co, Ltd</div>
                   </div>
                   <div class="card-info">
                     <div class="card-icon">📱</div>
@@ -799,12 +811,12 @@
                   </div>
                   <div class="card-info">
                     <div class="card-icon">📍</div>
-                    <div id="cardAddress">北京市朝阳区科技园区</div>
+                    <div id="cardAddress">Pekin Chaoyang Bölgesi Bilim ve Teknoloji Parkı</div>
                   </div>
                 </div>
                 <div class="card-qr">
                   <canvas id="cardQrCanvas" width="100" height="100"></canvas>
-                  <small>扫描二维码添加联系人</small>
+                  <small>Kişi eklemek için QR kodunu tarayın</small>
                 </div>
               </div>
             </div>

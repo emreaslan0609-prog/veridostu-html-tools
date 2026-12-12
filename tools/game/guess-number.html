@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Guess Number - WebUtils</title>
+    <title>Sayıyı Tahmin Et | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Guess Number，在线使用，小游戏，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Guess Number, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="guess number" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/game/guess-number" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/game/guess-number" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Guess Number - WebUtils" />
+    <meta property="og:title" content="Guess Number - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Guess Number，在线使用，小游戏，浏览器本地运行无需上传"
+      content="Guess Number, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/game/guess-number" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/game/guess-number" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Guess Number - WebUtils" />
+    <meta name="twitter:title" content="Guess Number - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Guess Number，在线使用，小游戏，浏览器本地运行无需上传"
+      content="Guess Number, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "小游戏",
-            "item": "https://tools.realtime-ai.chat/tools/game/"
+            "name": "Oyunlar",
+            "item": "https://tools.veridostu.com/tools/game/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Guess Number",
-            "item": "https://tools.realtime-ai.chat/tools/game/guess-number"
+            "item": "https://tools.veridostu.com/tools/game/guess-number"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Guess Number - WebUtils",
+        "name": "Guess Number - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -552,23 +555,25 @@
         margin-top: 20px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Guess Number</h1>
+    <h1 class="tool-page-heading">Sayıyı Tahmin Et</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="game-info">
           <div class="info-item">
             <div class="info-value" id="attempts">0</div>
-            <div class="info-label">尝试次数</div>
+            <div class="info-label">deneme sayısı</div>
           </div>
           <div class="info-item">
             <div class="info-value" id="maxAttempts">10</div>
-            <div class="info-label">剩余机会</div>
+            <div class="info-label">kalan fırsatlar</div>
           </div>
           <div class="info-item">
             <div class="info-value" id="bestScore">-</div>
-            <div class="info-label">最佳成绩</div>
+            <div class="info-label">En iyi skor</div>
           </div>
         </div>
 
@@ -580,11 +585,11 @@
 
         <div class="game-area">
           <div class="range-display">
-            猜一个
+            Bir tahmin et
             <span>1</span>
-            到
+            varış
             <span id="maxNumber">100</span>
-            之间的数字
+            arasındaki sayılar
           </div>
 
           <div class="input-area">
@@ -596,19 +601,19 @@
               max="100"
               placeholder="?"
             />
-            <button class="btn" onclick="makeGuess()">猜！</button>
+            <button class="btn" onclick="makeGuess()">Tahmin et!</button>
           </div>
 
-          <div class="hint empty" id="hint">输入你的猜测</div>
+          <div class="hint empty" id="hint">Tahmininizi girin</div>
         </div>
 
         <div class="history">
-          <h3>猜测历史</h3>
+          <h3>geçmişi tahmin et</h3>
           <div class="history-list" id="historyList"></div>
         </div>
 
         <div class="controls">
-          <button class="btn secondary" onclick="resetGame()">新游戏</button>
+          <button class="btn secondary" onclick="resetGame()">yeni oyunlar</button>
         </div>
       </div>
     </div>

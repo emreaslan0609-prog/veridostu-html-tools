@@ -1,34 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>旅行预算计算 - WebUtils</title>
+    <title>Seyahat bütçesi hesaplaması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="规划和追踪旅行预算支出" />
-    <meta name="keywords" content="旅行 预算 budget travel expense" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Seyahat bütçesi giderlerini planlayın ve takip edin" />
+    <meta name="keywords" content="seyahat bütçesi budget travel expense" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/travel-budget" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/travel-budget" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="旅行预算计算 - WebUtils" />
-    <meta property="og:description" content="规划和追踪旅行预算支出" />
+    <meta property="og:title" content="Seyahat bütçesi hesaplaması - Veridostu Araçlar" />
+    <meta property="og:description" content="Seyahat bütçesi giderlerini planlayın ve takip edin" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/travel-budget" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/travel-budget" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="旅行预算计算 - WebUtils" />
-    <meta name="twitter:description" content="规划和追踪旅行预算支出" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Seyahat bütçesi hesaplaması - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Seyahat bütçesi giderlerini planlayın ve takip edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "旅行预算计算",
-            "item": "https://tools.realtime-ai.chat/tools/travel/travel-budget"
+            "name": "Seyahat bütçesi hesaplaması",
+            "item": "https://tools.veridostu.com/tools/travel/travel-budget"
           }
         ]
       }
@@ -69,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "旅行预算计算 - WebUtils",
+        "name": "Seyahat bütçesi hesaplaması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -618,28 +621,37 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">旅行预算计算器</span>
+          <span class="breadcrumb-current">seyahat bütçesi hesaplayıcı</span>
         </nav>
 
-        <h1>旅行预算计算器</h1>
-        <p class="subtitle">智能规划旅行费用，掌控出行开支</p>
+        <h1>Seyahat bütçesi hesaplaması</h1>
+        <p class="subtitle">
+          Seyahat masraflarını akıllıca planlayın ve seyahat masraflarını kontrol edin
+        </p>
 
         <div class="card">
-          <div class="card-title">📅 行程信息</div>
+          <div class="card-title">📅 Seyahat planı bilgileri</div>
           <div class="form-row">
             <div class="form-group">
-              <label for="input-----">出行天数</label>
+              <label for="input-----">Seyahat günleri</label>
               <input
                 type="number"
                 id="days"
@@ -647,12 +659,12 @@
                 min="1"
                 max="365"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----">出行人数</label>
+              <label for="input-----">Yolcu sayısı</label>
               <input
                 type="number"
                 id="people"
@@ -660,51 +672,51 @@
                 min="1"
                 max="20"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>货币单位</label>
+              <label>para birimi</label>
               <select id="currency" onchange="calculate()">
-                <option value="¥">人民币 (¥)</option>
-                <option value="$">美元 ($)</option>
-                <option value="€">欧元 (€)</option>
-                <option value="£">英镑 (£)</option>
-                <option value="¥">日元 (¥)</option>
+                <option value="¥">RMB (¥)</option>
+                <option value="$">ABD doları ($)</option>
+                <option value="€">Avro (€)</option>
+                <option value="£">pound (£)</option>
+                <option value="¥">yen (¥)</option>
               </select>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">💰 费用明细</div>
+          <div class="card-title">💰 Maliyet ayrıntıları</div>
           <div class="budget-list" id="budgetList">
             <!-- Items will be rendered here -->
           </div>
           <button class="add-btn" onclick="addItem()">
             <span>+</span>
-            添加费用项
+            Gider kalemi ekle
           </button>
         </div>
 
         <div class="card summary-card">
-          <div class="card-title">📊 预算汇总</div>
+          <div class="card-title">📊 bütçe özeti</div>
           <div class="summary-grid">
             <div class="summary-item">
-              <div class="summary-label">总预算</div>
+              <div class="summary-label">toplam bütçe</div>
               <div class="summary-value total" id="totalBudget">¥0</div>
             </div>
             <div class="summary-item">
-              <div class="summary-label">人均费用</div>
+              <div class="summary-label">Kişi başı maliyet</div>
               <div class="summary-value" id="perPerson">¥0</div>
             </div>
             <div class="summary-item">
-              <div class="summary-label">日均费用</div>
+              <div class="summary-label">ortalama günlük maliyet</div>
               <div class="summary-value" id="perDay">¥0</div>
             </div>
             <div class="summary-item">
-              <div class="summary-label">人均日消费</div>
+              <div class="summary-label">Kişi başına günlük tüketim</div>
               <div class="summary-value" id="perPersonDay">¥0</div>
             </div>
           </div>
@@ -715,8 +727,10 @@
         </div>
 
         <div class="tips">
-          <div class="tips-title">💡 预算建议</div>
-          <div class="tips-content" id="tips">输入费用后将显示预算建议...</div>
+          <div class="tips-title">💡 bütçe tavsiyesi</div>
+          <div class="tips-content" id="tips">
+            Harcamalarınızı girdikten sonra bütçe önerileri görünecektir...
+          </div>
         </div>
 
         <footer>

@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片加边框 - WebUtils</title>
+    <title>Resimlere kenarlık ekleme | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="给图片添加各种边框" />
-    <meta name="keywords" content="边框 相框 border frame" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Resimlere çeşitli kenarlıklar ekleyin" />
+    <meta name="keywords" content="sınır fotoğraf çerçevesi border frame" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-border" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-border" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片加边框 - WebUtils" />
-    <meta property="og:description" content="给图片添加各种边框" />
+    <meta property="og:title" content="Resimlere kenarlık ekleme - Veridostu Araçlar" />
+    <meta property="og:description" content="Resimlere çeşitli kenarlıklar ekleyin" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-border" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-border" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片加边框 - WebUtils" />
-    <meta name="twitter:description" content="给图片添加各种边框" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Resimlere kenarlık ekleme - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Resimlere çeşitli kenarlıklar ekleyin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片加边框",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-border"
+            "name": "Resimlere kenarlık ekleme",
+            "item": "https://tools.veridostu.com/tools/media/image-border"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片加边框 - WebUtils",
+        "name": "Resimlere kenarlık ekleme - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -525,9 +525,11 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">图片加边框</h1>
+    <h1 class="tool-page-heading">Resimlere kenarlık ekleme</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
@@ -543,48 +545,48 @@
               onchange="handleFile(this.files[0])"
             />
             <div style="font-size: 3rem">🖼️</div>
-            <p>点击选择图片或拖放图片到此处</p>
+            <p>Bir görsel seçmek için tıklayın veya görseli buraya sürükleyip bırakın</p>
           </div>
         </div>
 
         <div class="card hidden" id="editSection">
-          <h3 style="margin-bottom: 1rem">边框样式</h3>
+          <h3 style="margin-bottom: 1rem">sınır stili</h3>
           <div class="style-options">
             <button class="style-btn active" data-style="solid" onclick="setStyle('solid')">
-              实线
+              düz çizgi
             </button>
             <button
               class="style-btn"
               data-style="double"
               onclick="setStyle('double')"
-              aria-label="双线"
+              aria-label="Çift hat"
             >
-              双线
+              Çift hat
             </button>
             <button
               class="style-btn"
               data-style="shadow"
               onclick="setStyle('shadow')"
-              aria-label="阴影"
+              aria-label="gölge"
             >
-              阴影
+              gölge
             </button>
             <button class="style-btn" data-style="polaroid" onclick="setStyle('polaroid')">
-              拍立得
+              Polaroid
             </button>
             <button
               class="style-btn"
               data-style="film"
               onclick="setStyle('film')"
-              aria-label="胶片"
+              aria-label="filmi"
             >
-              胶片
+              filmi
             </button>
           </div>
 
           <div class="controls">
             <div class="control-group">
-              <label>边框宽度</label>
+              <label>kenarlık genişliği</label>
               <div class="slider-row">
                 <input
                   type="range"
@@ -598,13 +600,13 @@
               </div>
             </div>
             <div class="control-group">
-              <label for="input-----">边框颜色</label>
+              <label for="input-----">kenarlık rengi</label>
               <input
                 type="color"
                 id="borderColor"
                 value="#ffffff"
                 onchange="updatePreview()"
-                aria-label="颜色选择器"
+                aria-label="renk seçici"
               />
               <div class="color-presets">
                 <div
@@ -640,7 +642,7 @@
               </div>
             </div>
             <div class="control-group">
-              <label>圆角</label>
+              <label>yuvarlatılmış köşeler</label>
               <div class="slider-row">
                 <input
                   type="range"
@@ -660,8 +662,8 @@
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-success" onclick="download()" aria-label="💾 下载图片">
-              💾 下载图片
+            <button class="btn btn-success" onclick="download()" aria-label="💾 Resimleri indir">
+              💾 Resimleri indir
             </button>
           </div>
         </div>

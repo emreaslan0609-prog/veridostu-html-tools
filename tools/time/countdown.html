@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>倒计时器 - WebUtils</title>
+    <title>Geri sayım sayacı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="设定倒计时或目标日期倒数，支持通知提醒" />
-    <meta name="keywords" content="倒计时 计时器 timer countdown 提醒" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Geri sayımı veya hedef tarih geri sayımını ayarlayın, bildirim hatırlatıcısını destekleyin"
+    />
+    <meta name="keywords" content="geri sayım sayacı timer countdown hatırlatma" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/time/countdown" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/time/countdown" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="倒计时器 - WebUtils" />
-    <meta property="og:description" content="设定倒计时或目标日期倒数，支持通知提醒" />
+    <meta property="og:title" content="Geri sayım sayacı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Geri sayımı veya hedef tarih geri sayımını ayarlayın, bildirim hatırlatıcısını destekleyin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/time/countdown" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/time/countdown" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="倒计时器 - WebUtils" />
-    <meta name="twitter:description" content="设定倒计时或目标日期倒数，支持通知提醒" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Geri sayım sayacı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Geri sayımı veya hedef tarih geri sayımını ayarlayın, bildirim hatırlatıcısını destekleyin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "时间工具",
-            "item": "https://tools.realtime-ai.chat/tools/time/"
+            "name": "Zaman araçları",
+            "item": "https://tools.veridostu.com/tools/time/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "倒计时器",
-            "item": "https://tools.realtime-ai.chat/tools/time/countdown"
+            "name": "Geri sayım sayacı",
+            "item": "https://tools.veridostu.com/tools/time/countdown"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "倒计时器 - WebUtils",
+        "name": "Geri sayım sayacı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -694,20 +703,25 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
 
-        <h1>倒计时器</h1>
-        <p class="desc">设置倒计时或目标日期，支持预设时间和自定义标题</p>
+        <h1>Geri sayım sayacı</h1>
+        <p class="desc">
+          Geri sayımı veya hedef tarihi ayarlayın, önceden ayarlanmış zamanı ve özel başlığı
+          destekleyin
+        </p>
 
         <div class="card">
           <div class="timer-display">
-            <div class="timer-title" id="timerTitle">倒计时</div>
+            <div class="timer-title" id="timerTitle">Geri sayım</div>
             <div class="timer-value" id="timerValue">00:00:00</div>
-            <div class="timer-label" id="timerLabel">时 : 分 : 秒</div>
+            <div class="timer-label" id="timerLabel">zaman : puan : saniye</div>
             <div class="progress-bar">
               <div class="progress-fill" id="progressFill" style="width: 0%"></div>
             </div>
@@ -716,22 +730,22 @@
 
         <div class="card">
           <div class="tabs">
-            <button class="tab active" data-tab="duration">时长倒计时</button>
-            <button class="tab" data-tab="target">目标日期</button>
+            <button class="tab active" data-tab="duration">Süre geri sayımı</button>
+            <button class="tab" data-tab="target">hedef tarih</button>
           </div>
 
           <div class="tab-content active" id="durationTab">
             <div class="presets">
-              <button class="preset-btn" data-seconds="60">1 分钟</button>
-              <button class="preset-btn" data-seconds="300">5 分钟</button>
-              <button class="preset-btn" data-seconds="600">10 分钟</button>
-              <button class="preset-btn" data-seconds="1500">25 分钟</button>
-              <button class="preset-btn" data-seconds="1800">30 分钟</button>
-              <button class="preset-btn" data-seconds="3600">1 小时</button>
+              <button class="preset-btn" data-seconds="60">1 dakika</button>
+              <button class="preset-btn" data-seconds="300">5 dakika</button>
+              <button class="preset-btn" data-seconds="600">10 dakika</button>
+              <button class="preset-btn" data-seconds="1500">25 dakika</button>
+              <button class="preset-btn" data-seconds="1800">30 dakika</button>
+              <button class="preset-btn" data-seconds="3600">1 saat</button>
             </div>
 
             <div class="input-section">
-              <label>自定义时长</label>
+              <label>Özel süre</label>
               <div class="time-inputs">
                 <div class="time-input-group">
                   <input
@@ -740,10 +754,10 @@
                     min="0"
                     max="99"
                     value="0"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span>时</span>
+                  <span>zaman</span>
                 </div>
                 <div class="time-input-group">
                   <input
@@ -752,10 +766,10 @@
                     min="0"
                     max="59"
                     value="5"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span>分</span>
+                  <span>puan</span>
                 </div>
                 <div class="time-input-group">
                   <input
@@ -764,10 +778,10 @@
                     min="0"
                     max="59"
                     value="0"
-                    aria-label="数字输入框"
-                    placeholder="请输入数字输入框"
+                    aria-label="Numara giriş kutusu"
+                    placeholder="Lütfen numara giriş kutusuna girin"
                   />
-                  <span>秒</span>
+                  <span>saniye</span>
                 </div>
               </div>
             </div>
@@ -775,32 +789,34 @@
 
           <div class="tab-content" id="targetTab">
             <div class="input-section">
-              <label for="input-------">目标日期时间</label>
+              <label for="input-------">hedef tarih saat</label>
               <input type="datetime-local" id="targetDate" />
             </div>
           </div>
 
           <div class="input-section">
-            <label for="input----------">倒计时标题（可选）</label>
+            <label for="input----------">Geri sayım başlığı (isteğe bağlı)</label>
             <input
               type="text"
               id="title"
-              placeholder="例如：休息时间、会议开始..."
-              aria-label="文本输入框"
+              placeholder="Örneğin: mola zamanı, toplantı başlangıcı..."
+              aria-label="Metin giriş kutusu"
             />
           </div>
 
           <div class="actions">
-            <button class="primary" id="btnStart">开始</button>
-            <button id="btnPause" disabled="">暂停</button>
-            <button class="danger" id="btnReset">重置</button>
+            <button class="primary" id="btnStart">başlangıç</button>
+            <button id="btnPause" disabled="">duraklatma</button>
+            <button class="danger" id="btnReset">Sıfırla</button>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>
@@ -968,7 +984,7 @@
         timerValueEl.textContent = "00:00:00";
         timerLabelEl.textContent = "时 : 分 : 秒";
         progressFillEl.style.width = "0%";
-        document.title = "倒计时器 - WebUtils";
+        document.title = "倒计时器 - Veridostu Araçlar";
         updateButtons();
       }
 

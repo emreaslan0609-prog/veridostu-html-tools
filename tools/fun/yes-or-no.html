@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>是或否决策器 - WebUtils</title>
+    <title>evet mi hayır mı karar verici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="神秘决策球，帮你做出是或否的选择" />
-    <meta name="keywords" content="是否 决策 yes no 选择 神秘球 magic 8 ball" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Gizemli karar topu evet veya hayır seçimleri yapmanıza yardımcı olur"
+    />
+    <meta name="keywords" content="Karar olup olmadığı yes no Gizemli Topu Seçin magic 8 ball" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fun/yes-or-no" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fun/yes-or-no" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="是或否决策器 - WebUtils" />
-    <meta property="og:description" content="神秘决策球，帮你做出是或否的选择" />
+    <meta property="og:title" content="evet mi hayır mı karar verici - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Gizemli karar topu evet veya hayır seçimleri yapmanıza yardımcı olur"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fun/yes-or-no" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fun/yes-or-no" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="是或否决策器 - WebUtils" />
-    <meta name="twitter:description" content="神秘决策球，帮你做出是或否的选择" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="evet mi hayır mı karar verici - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Gizemli karar topu evet veya hayır seçimleri yapmanıza yardımcı olur"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "趣味工具",
-            "item": "https://tools.realtime-ai.chat/tools/fun/"
+            "name": "Eğlence",
+            "item": "https://tools.veridostu.com/tools/fun/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "是或否决策器",
-            "item": "https://tools.realtime-ai.chat/tools/fun/yes-or-no"
+            "name": "evet mi hayır mı karar verici",
+            "item": "https://tools.veridostu.com/tools/fun/yes-or-no"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "是或否决策器 - WebUtils",
+        "name": "evet mi hayır mı karar verici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -715,9 +724,11 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">是或否决策器</h1>
+    <h1 class="tool-page-heading">evet mi hayır mı karar verici</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="main-area">
@@ -725,16 +736,16 @@
             type="text"
             class="question-input"
             id="questionInput"
-            placeholder="输入你的问题... (可选)"
+            placeholder="Sorunuzu girin... (İsteğe bağlı)"
             maxlength="100"
           />
 
           <div class="mode-selector">
             <button class="mode-btn active" data-mode="binary" onclick="setMode('binary')">
-              是/否
+              Evet/Hayır
             </button>
             <button class="mode-btn" data-mode="ternary" onclick="setMode('ternary')">
-              是/否/也许
+              Evet/Hayır/belki
             </button>
           </div>
 
@@ -746,40 +757,40 @@
             </div>
           </div>
 
-          <button class="ask-btn" id="askBtn" onclick="askOracle()">🔮 询问命运</button>
-          <div class="shake-hint">💡 点击水晶球或摇动手机</div>
+          <button class="ask-btn" id="askBtn" onclick="askOracle()">🔮 Kaderi sor</button>
+          <div class="shake-hint">💡 Kristal küreye tıklayın veya telefonunuzu sallayın</div>
         </div>
 
         <div class="stats-panel">
-          <div class="stats-title">📊 统计</div>
+          <div class="stats-title">📊 İstatistikler</div>
           <div class="stats-bars">
             <div class="stat-item">
               <div class="stat-circle yes" id="yesCount">0</div>
-              <div class="stat-label">是</div>
+              <div class="stat-label">Evet</div>
             </div>
             <div class="stat-item">
               <div class="stat-circle no" id="noCount">0</div>
-              <div class="stat-label">否</div>
+              <div class="stat-label">Hayır</div>
             </div>
             <div class="stat-item" id="maybeStatItem" style="display: none">
               <div class="stat-circle maybe" id="maybeCount">0</div>
-              <div class="stat-label">也许</div>
+              <div class="stat-label">belki</div>
             </div>
           </div>
           <div class="stat-total">
-            总计询问
+            Toplam sorgular
             <span id="totalCount">0</span>
-            次
+            kez
           </div>
         </div>
 
         <div class="history-panel">
           <div class="history-header">
-            <span class="stats-title" style="margin: 0">📜 历史记录</span>
-            <button class="history-clear" onclick="clearHistory()">清空</button>
+            <span class="stats-title" style="margin: 0">📜 Tarih</span>
+            <button class="history-clear" onclick="clearHistory()">Temizle</button>
           </div>
           <div class="history-list" id="historyList">
-            <div class="empty-state">暂无记录</div>
+            <div class="empty-state">Henüz kayıt yok</div>
           </div>
         </div>
       </div>

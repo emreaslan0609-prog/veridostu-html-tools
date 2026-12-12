@@ -1,34 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>库存周转计算器 - WebUtils</title>
+    <title>Envanter Dönüş Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算库存周转率和周转天数" />
-    <meta name="keywords" content="库存周转 库存管理 周转率" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Envanter devir hızını ve devir günlerini hesaplayın" />
+    <meta name="keywords" content="Envanter Dönüşü Envanter Yönetimi Devir Hızı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/business/inventory" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/business/inventory" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="库存周转计算器 - WebUtils" />
-    <meta property="og:description" content="计算库存周转率和周转天数" />
+    <meta property="og:title" content="Envanter Dönüş Hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Envanter devir hızını ve devir günlerini hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/business/inventory" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/business/inventory" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="库存周转计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算库存周转率和周转天数" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Envanter Dönüş Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Envanter devir hızını ve devir günlerini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "商业工具",
-            "item": "https://tools.realtime-ai.chat/tools/business/"
+            "name": "İş araçları",
+            "item": "https://tools.veridostu.com/tools/business/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "库存周转计算器",
-            "item": "https://tools.realtime-ai.chat/tools/business/inventory"
+            "name": "Envanter Dönüş Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/business/inventory"
           }
         ]
       }
@@ -69,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "库存周转计算器 - WebUtils",
+        "name": "Envanter Dönüş Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -499,93 +502,106 @@
         z-index: 100;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌓"
+        >
           🌓
         </button>
-        <h1>📦 库存周转计算器</h1>
-        <p class="subtitle">分析库存效率，优化资金占用</p>
+        <h1>Envanter Dönüş Hesaplayıcı</h1>
+        <p class="subtitle">
+          Envanter verimliliğini analiz edin ve sermaye kullanımını optimize edin
+        </p>
 
         <div class="card">
-          <div class="card-title">📊 库存数据</div>
+          <div class="card-title">📊 Envanter verileri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input--------------">销售成本/出库成本 (元)</label>
+              <label for="input--------------">satış maliyeti/Giden maliyet (yuan)</label>
               <input
                 type="number"
                 id="cogs"
                 value="1000000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">期初库存 (元)</label>
+              <label for="input---------">Envanter başlangıcı (yuan)</label>
               <input
                 type="number"
                 id="openingInventory"
                 value="200000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">期末库存 (元)</label>
+              <label for="input---------">Envanterin sona ermesi (yuan)</label>
               <input
                 type="number"
                 id="closingInventory"
                 value="300000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">分析周期 (天)</label>
+              <label for="input---------">Analiz döngüsü (gün)</label>
               <input
                 type="number"
                 id="period"
                 value="365"
                 min="1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算周转率">
-            计算周转率
+          <button
+            class="btn btn-primary"
+            onclick="calculate()"
+            aria-label="Ciro oranını hesaplayın"
+          >
+            Ciro oranını hesaplayın
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">库存周转率</div>
+            <div class="highlight-label">stok devri</div>
             <div class="highlight-value" id="turnoverRate"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📈 分析结果</div>
+            <div class="card-title">📈 Sonuçları analiz edin</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">平均库存</div>
+                <div class="result-label">ortalama envanter</div>
                 <div class="result-value" id="avgInventory"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">周转天数</div>
+                <div class="result-label">Ciro günleri</div>
                 <div class="result-value" id="turnoverDays"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">日均销售</div>
+                <div class="result-label">ortalama günlük satışlar</div>
                 <div class="result-value" id="dailySales"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">库存可供天数</div>
+                <div class="result-label">Envanterin mevcut olduğu günler</div>
                 <div class="result-value" id="daysOfSupply"></div>
               </div>
             </div>

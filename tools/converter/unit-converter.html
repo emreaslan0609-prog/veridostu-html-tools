@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>单位转换器 - WebUtils</title>
+    <title>Birim dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="长度、重量、温度、面积等多种单位换算" />
-    <meta name="keywords" content="单位 换算 长度 重量 温度 面积" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Uzunluk, ağırlık, sıcaklık, alan ve diğer birimlerin dönüştürülmesi"
+    />
+    <meta name="keywords" content="Birim Dönüşüm Uzunluk Ağırlık Sıcaklık Alan" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/unit-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/unit-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="单位转换器 - WebUtils" />
-    <meta property="og:description" content="长度、重量、温度、面积等多种单位换算" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="birim dönüştürücü - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/converter/unit-converter"
+      property="og:description"
+      content="Uzunluk, ağırlık, sıcaklık, alan ve diğer birimlerin dönüştürülmesi"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/converter/unit-converter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="单位转换器 - WebUtils" />
-    <meta name="twitter:description" content="长度、重量、温度、面积等多种单位换算" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="birim dönüştürücü - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Uzunluk, ağırlık, sıcaklık, alan ve diğer birimlerin dönüştürülmesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "单位转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/unit-converter"
+            "name": "birim dönüştürücü",
+            "item": "https://tools.veridostu.com/tools/converter/unit-converter"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "单位转换器 - WebUtils",
+        "name": "birim dönüştürücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -588,46 +594,55 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
-        <h1>单位转换器</h1>
-        <p class="desc">支持长度、重量、温度、速度、面积、体积等多种单位转换</p>
+        <h1>Birim dönüştürücü</h1>
+        <p class="desc">
+          Uzunluk, ağırlık, sıcaklık, hız, alan, hacim vb. gibi çoklu birim dönüşümlerini destekler.
+        </p>
 
         <div class="card">
           <div class="category-tabs">
-            <button class="category-tab active" data-category="length">长度</button>
-            <button class="category-tab" data-category="weight">重量</button>
-            <button class="category-tab" data-category="temperature">温度</button>
-            <button class="category-tab" data-category="speed">速度</button>
-            <button class="category-tab" data-category="area">面积</button>
-            <button class="category-tab" data-category="volume">体积</button>
+            <button class="category-tab active" data-category="length">uzunluk</button>
+            <button class="category-tab" data-category="weight">ağırlık</button>
+            <button class="category-tab" data-category="temperature">sıcaklık</button>
+            <button class="category-tab" data-category="speed">hız</button>
+            <button class="category-tab" data-category="area">alan</button>
+            <button class="category-tab" data-category="volume">Hacim</button>
           </div>
 
           <div class="conversion-form">
             <div class="form-group">
-              <label for="input----">输入值</label>
+              <label for="input----">Değeri girin</label>
               <input
                 type="number"
                 id="inputValue"
                 value="1"
                 step="any"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>从</label>
+              <label>itibaren</label>
               <select id="fromUnit"></select>
             </div>
             <div class="form-group">
-              <label>到</label>
+              <label>varış</label>
               <select id="toUnit"></select>
             </div>
           </div>
@@ -638,18 +653,20 @@
           </div>
 
           <div class="actions">
-            <button id="btnConvert" class="primary">转换</button>
-            <button id="btnSwap">交换单位</button>
-            <button id="btnClear">重置</button>
+            <button id="btnConvert" class="primary">Dönüştür</button>
+            <button id="btnSwap">Değişim birimleri</button>
+            <button id="btnClear">Sıfırla</button>
           </div>
 
           <div id="status" class="status"></div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

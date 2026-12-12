@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>发票税额计算器 - WebUtils</title>
+    <title>Fatura vergisi hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算增值税发票金额和税额" />
-    <meta name="keywords" content="发票 增值税 税额 invoice tax VAT" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="KDV fatura tutarını ve vergi tutarını hesaplayın" />
+    <meta name="keywords" content="Fatura katma değer vergisi vergisi tutarı invoice tax VAT" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/invoice-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/invoice-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="发票税额计算器 - WebUtils" />
-    <meta property="og:description" content="计算增值税发票金额和税额" />
+    <meta property="og:title" content="Fatura vergisi hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="KDV fatura tutarını ve vergi tutarını hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/office/invoice-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/invoice-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="发票税额计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算增值税发票金额和税额" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Fatura vergisi hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="KDV fatura tutarını ve vergi tutarını hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "发票税额计算器",
-            "item": "https://tools.realtime-ai.chat/tools/office/invoice-calculator"
+            "name": "Fatura vergisi hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/office/invoice-calculator"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "发票税额计算器 - WebUtils",
+        "name": "Fatura vergisi hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -575,37 +572,48 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">发票税额计算器</span>
+          <span class="breadcrumb-current">Fatura vergisi hesaplayıcı</span>
         </nav>
 
-        <h1>发票税额计算器</h1>
-        <p class="subtitle">快速计算增值税发票金额、税额</p>
+        <h1>Fatura vergisi hesaplayıcı</h1>
+        <p class="subtitle">KDV fatura tutarını ve vergi tutarını hızla hesaplayın</p>
 
         <div class="tabs">
-          <button class="tab active" onclick="setMode('withTax')" aria-label="含税金额算税额">
-            含税金额算税额
+          <button
+            class="tab active"
+            onclick="setMode('withTax')"
+            aria-label="Vergi dahil tutar, vergi tutarı olarak hesaplanır"
+          >
+            Vergi dahil tutar, vergi tutarı olarak hesaplanır
           </button>
-          <button class="tab" onclick="setMode('withoutTax')" aria-label="不含税算价税合计">
-            不含税算价税合计
+          <button class="tab" onclick="setMode('withoutTax')" aria-label="Vergi hariç toplam fiyat">
+            Vergi hariç toplam fiyat
           </button>
         </div>
 
         <div class="card">
-          <div class="card-title">📝 输入信息</div>
+          <div class="card-title">📝 Bilgileri girin</div>
 
           <div class="form-group">
-            <label id="inputLabel">含税金额 (元)</label>
+            <label id="inputLabel">Vergi dahil tutar (yuan)</label>
             <input
               type="number"
               id="amount"
@@ -613,13 +621,13 @@
               min="0"
               step="0.01"
               oninput="calculate()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
 
           <div class="form-group">
-            <label>增值税税率</label>
+            <label>KDV oranı</label>
             <div class="tax-rates">
               <button class="tax-btn active" onclick="setTaxRate(13)" aria-label="13%">13%</button>
               <button class="tax-btn" onclick="setTaxRate(9)" aria-label="9%">9%</button>
@@ -629,34 +637,35 @@
               <button class="tax-btn" onclick="setTaxRate(0)" aria-label="0%">0%</button>
             </div>
             <div style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.5rem">
-              13%: 一般货物 | 9%: 交通运输、建筑、农产品 | 6%: 服务业 | 3%/1%: 小规模纳税人
+              13%: genel kargo | 9%: Ulaştırma, inşaat, tarım ürünleri | 6%: Hizmet sektörü | 3%/1%:
+              küçük vergi mükellefi
             </div>
           </div>
         </div>
 
         <div class="card result-card">
-          <div class="card-title">📊 计算结果</div>
+          <div class="card-title">📊 Hesaplama sonucu</div>
           <div class="result-grid">
             <div class="result-item">
-              <span class="result-label">不含税金额</span>
+              <span class="result-label">Vergi hariç tutar</span>
               <span class="result-value" id="priceWithoutTax">¥0.00</span>
             </div>
             <div class="result-item">
-              <span class="result-label">税额</span>
+              <span class="result-label">Vergi miktarı</span>
               <span class="result-value" id="taxAmount" style="color: var(--accent-green)">
                 ¥0.00
               </span>
             </div>
             <div class="result-item highlight">
-              <span class="result-label">价税合计</span>
+              <span class="result-label">Toplam fiyat ve vergi</span>
               <span class="result-value" id="totalAmount">¥0.00</span>
             </div>
           </div>
 
-          <div class="formula" id="formula">计算公式显示区域...</div>
+          <div class="formula" id="formula">Hesaplama formülü görüntüleme alanı...</div>
 
-          <button class="copy-btn" onclick="copyResult()" aria-label="📋 复制结果">
-            📋 复制结果
+          <button class="copy-btn" onclick="copyResult()" aria-label="📋 Sonuçları kopyala">
+            📋 Sonuçları kopyala
           </button>
         </div>
 

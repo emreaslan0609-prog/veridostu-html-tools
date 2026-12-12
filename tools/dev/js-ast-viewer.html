@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JavaScript AST查看器 - WebUtils</title>
+    <title>JavaScript AST görüntüleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="解析JavaScript代码的抽象语法树" />
-    <meta name="keywords" content="javascript ast 语法树 解析 parser" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="ayrıştırmakJavaScriptsoyut sözdizimi kod ağacı" />
+    <meta name="keywords" content="javascript ast Sözdizimi ağacı ayrıştırma parser" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/js-ast-viewer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/js-ast-viewer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JavaScript AST查看器 - WebUtils" />
-    <meta property="og:description" content="解析JavaScript代码的抽象语法树" />
+    <meta property="og:title" content="JavaScript ASTGörüntüleyici - Veridostu Araçlar" />
+    <meta property="og:description" content="ayrıştırmakJavaScriptsoyut sözdizimi kod ağacı" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/js-ast-viewer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/js-ast-viewer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JavaScript AST查看器 - WebUtils" />
-    <meta name="twitter:description" content="解析JavaScript代码的抽象语法树" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JavaScript ASTGörüntüleyici - Veridostu Araçlar" />
+    <meta name="twitter:description" content="ayrıştırmakJavaScriptsoyut sözdizimi kod ağacı" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JavaScript AST查看器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/js-ast-viewer"
+            "name": "JavaScript ASTGörüntüleyici",
+            "item": "https://tools.veridostu.com/tools/dev/js-ast-viewer"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JavaScript AST查看器 - WebUtils",
+        "name": "JavaScript ASTGörüntüleyici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -612,29 +612,31 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">JavaScript AST查看器</h1>
+    <h1 class="tool-page-heading">JavaScript AST görüntüleyici</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="panel">
           <div class="panel-header">
-            <h3>📝 JavaScript代码</h3>
+            <h3>📝 JavaScriptkod</h3>
             <div class="panel-actions">
-              <button class="btn btn-secondary" onclick="clearCode()">清空</button>
-              <button class="btn" onclick="parseCode()">解析 AST</button>
+              <button class="btn btn-secondary" onclick="clearCode()">Temizle</button>
+              <button class="btn" onclick="parseCode()">ayrıştırmak AST</button>
             </div>
           </div>
           <div class="examples">
-            <button class="example-btn" onclick="loadExample('function')">函数</button>
-            <button class="example-btn" onclick="loadExample('class')">类</button>
-            <button class="example-btn" onclick="loadExample('arrow')">箭头函数</button>
+            <button class="example-btn" onclick="loadExample('function')">işlev</button>
+            <button class="example-btn" onclick="loadExample('class')">sınıf</button>
+            <button class="example-btn" onclick="loadExample('arrow')">ok işlevi</button>
             <button class="example-btn" onclick="loadExample('async')">Async/Await</button>
-            <button class="example-btn" onclick="loadExample('destructure')">解构</button>
-            <button class="example-btn" onclick="loadExample('spread')">展开运算符</button>
+            <button class="example-btn" onclick="loadExample('destructure')">yapıyı bozmak</button>
+            <button class="example-btn" onclick="loadExample('spread')">yayılma operatörü</button>
           </div>
           <div class="panel-content">
-            <textarea id="codeEditor" placeholder="输入JavaScript代码...">
+            <textarea id="codeEditor" placeholder="GirdiJavaScriptkod...">
 function greet(name) {
   const message = `Hello, ${name}!`;
   console.log(message);
@@ -647,25 +649,27 @@ greet('World');</textarea>
 
         <div class="panel">
           <div class="panel-header">
-            <h3>🌳 AST结构</h3>
+            <h3>🌳 ASTyapı</h3>
             <div class="panel-actions">
               <div class="view-toggle">
-                <button class="view-btn active" onclick="setView('tree')">树形</button>
+                <button class="view-btn active" onclick="setView('tree')">ağaç şekli</button>
                 <button class="view-btn" onclick="setView('json')">JSON</button>
               </div>
-              <button class="btn btn-secondary" onclick="expandAll()">展开全部</button>
-              <button class="btn btn-secondary" onclick="collapseAll()">折叠全部</button>
-              <button class="btn btn-secondary" onclick="copyAST()">复制</button>
+              <button class="btn btn-secondary" onclick="expandAll()">Tümünü genişlet</button>
+              <button class="btn btn-secondary" onclick="collapseAll()">Tümünü daralt</button>
+              <button class="btn btn-secondary" onclick="copyAST()">Kopyala</button>
             </div>
           </div>
           <div class="panel-content">
             <div class="ast-tree" id="astOutput">
-              <span style="color: var(--color-text-secondary)">点击"解析 AST"按钮查看语法树</span>
+              <span style="color: var(--color-text-secondary)">
+                Tıklayın"ayrıştırmak AST"sözdizimi ağacını görüntülemek için düğme
+              </span>
             </div>
           </div>
           <div class="stats" id="stats">
-            <span>节点数: -</span>
-            <span>深度: -</span>
+            <span>Düğüm sayısı: -</span>
+            <span>Derinlik: -</span>
           </div>
         </div>
       </div>

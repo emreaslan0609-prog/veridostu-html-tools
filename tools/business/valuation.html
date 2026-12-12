@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>企业估值计算器 - WebUtils</title>
+    <title>İş Değerleme Hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="使用多种方法估算企业价值" />
-    <meta name="keywords" content="企业估值 PE PB DCF" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="İş değerini tahmin etmek için birden fazla yöntem kullanın" />
+    <meta name="keywords" content="iş değerlemesi PE PB DCF" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/business/valuation" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/business/valuation" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="企业估值计算器 - WebUtils" />
-    <meta property="og:description" content="使用多种方法估算企业价值" />
+    <meta property="og:title" content="İş Değerleme Hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="İş değerini tahmin etmek için birden fazla yöntem kullanın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/business/valuation" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/business/valuation" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="企业估值计算器 - WebUtils" />
-    <meta name="twitter:description" content="使用多种方法估算企业价值" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="İş Değerleme Hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="İş değerini tahmin etmek için birden fazla yöntem kullanın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "商业工具",
-            "item": "https://tools.realtime-ai.chat/tools/business/"
+            "name": "İş araçları",
+            "item": "https://tools.veridostu.com/tools/business/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "企业估值计算器",
-            "item": "https://tools.realtime-ai.chat/tools/business/valuation"
+            "name": "İş Değerleme Hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/business/valuation"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "企业估值计算器 - WebUtils",
+        "name": "İş Değerleme Hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -481,168 +487,180 @@
         z-index: 100;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌓"
+        >
           🌓
         </button>
-        <h1>💎 企业估值计算器</h1>
-        <p class="subtitle">使用多种方法估算企业价值</p>
+        <h1>İş Değerleme Hesaplayıcısı</h1>
+        <p class="subtitle">İş değerini tahmin etmek için birden fazla yöntem kullanın</p>
 
         <div class="card">
-          <div class="card-title">📊 财务数据</div>
+          <div class="card-title">📊 mali veriler</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-----------">年营业收入 (万元)</label>
+              <label for="input-----------">yıllık işletme geliri (On bin yuan)</label>
               <input
                 type="number"
                 id="revenue"
                 value="1000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">年净利润 (万元)</label>
+              <label for="input----------">yıllık net kar (On bin yuan)</label>
               <input
                 type="number"
                 id="netProfit"
                 value="100"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-ebitda-----">EBITDA (万元)</label>
+              <label for="input-ebitda-----">EBITDA (On bin yuan)</label>
               <input
                 type="number"
                 id="ebitda"
                 value="150"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">净资产 (万元)</label>
+              <label for="input---------">net değer (On bin yuan)</label>
               <input
                 type="number"
                 id="netAssets"
                 value="500"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📈 估值参数</div>
+          <div class="card-title">📈 Değerleme parametreleri</div>
           <div class="grid">
             <div class="form-group">
-              <label>行业</label>
+              <label>Endüstri</label>
               <select id="industry">
-                <option value="tech">科技/互联网</option>
-                <option value="manufacturing">制造业</option>
-                <option value="retail">零售/消费</option>
-                <option value="service">服务业</option>
-                <option value="finance">金融</option>
+                <option value="tech">Teknoloji/internet</option>
+                <option value="manufacturing">İmalat</option>
+                <option value="retail">perakende/tüketim</option>
+                <option value="service">Hizmet sektörü</option>
+                <option value="finance">Finans</option>
               </select>
             </div>
             <div class="form-group">
-              <label>增长阶段</label>
+              <label>büyüme aşaması</label>
               <select id="stage">
-                <option value="early">早期成长</option>
-                <option value="growth">快速增长</option>
-                <option value="mature">成熟期</option>
-                <option value="decline">衰退期</option>
+                <option value="early">erken büyüme</option>
+                <option value="growth">hızlı büyüme</option>
+                <option value="mature">olgun aşama</option>
+                <option value="decline">durgunluk dönemi</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="input----------">预期增长率 (%)</label>
+              <label for="input----------">beklenen büyüme oranı (%)</label>
               <input
                 type="number"
                 id="growthRate"
                 value="20"
                 step="1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input--------">贴现率 (%)</label>
+              <label for="input--------">indirim oranı (%)</label>
               <input
                 type="number"
                 id="discountRate"
                 value="15"
                 step="1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算估值">
-            计算估值
+          <button class="btn btn-primary" onclick="calculate()" aria-label="Değerlemeyi hesapla">
+            Değerlemeyi hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">综合估值区间</div>
+            <div class="highlight-label">Kapsamlı değerleme aralığı</div>
             <div class="highlight-value" id="valuationRange"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📊 多种估值方法</div>
+            <div class="card-title">📊 Çeşitli değerleme yöntemleri</div>
             <div class="valuation-grid">
               <div class="valuation-card">
-                <div class="valuation-method">市盈率法 (P/E)</div>
+                <div class="valuation-method">F/K oranı yöntemi (P/E)</div>
                 <div class="valuation-value" id="peValuation"></div>
-                <div class="valuation-formula">净利润 × PE倍数</div>
+                <div class="valuation-formula">net kar × PEçoklu</div>
               </div>
               <div class="valuation-card">
-                <div class="valuation-method">市销率法 (P/S)</div>
+                <div class="valuation-method">fiyat-satış oranı (P/S)</div>
                 <div class="valuation-value" id="psValuation"></div>
-                <div class="valuation-formula">营收 × PS倍数</div>
+                <div class="valuation-formula">gelir × PSçoklu</div>
               </div>
               <div class="valuation-card">
-                <div class="valuation-method">EV/EBITDA法</div>
+                <div class="valuation-method">EV/EBITDAhukuk</div>
                 <div class="valuation-value" id="evValuation"></div>
-                <div class="valuation-formula">EBITDA × EV倍数</div>
+                <div class="valuation-formula">EBITDA × EVçoklu</div>
               </div>
               <div class="valuation-card">
-                <div class="valuation-method">市净率法 (P/B)</div>
+                <div class="valuation-method">fiyat/kitap oranı yöntemi (P/B)</div>
                 <div class="valuation-value" id="pbValuation"></div>
-                <div class="valuation-formula">净资产 × PB倍数</div>
+                <div class="valuation-formula">net değer × PBçoklu</div>
               </div>
               <div class="valuation-card">
-                <div class="valuation-method">DCF法 (简化)</div>
+                <div class="valuation-method">DCFhukuk (Basitleştir)</div>
                 <div class="valuation-value" id="dcfValuation"></div>
-                <div class="valuation-formula">未来现金流现值</div>
+                <div class="valuation-formula">gelecekteki nakit akışlarının bugünkü değeri</div>
               </div>
             </div>
 
             <div class="note">
-              <strong>估值说明：</strong>
+              <strong>Değerleme açıklaması:</strong>
               <br />
-              1. P/E法适用于盈利稳定的成熟企业
+              1. P/EKanun, istikrarlı karlara sahip olgun şirketler için geçerlidir
               <br />
-              2. P/S法适用于高增长但尚未盈利的企业
+              2. P/SYöntem, hızlı büyüyen ancak henüz kâr edemeyen şirketlere uygulanabilir.
               <br />
-              3. EV/EBITDA法可消除资本结构和折旧差异的影响
+              3. EV/EBITDAyöntemi sermaye yapısının ve amortisman farklılıklarının etkilerini
+              ortadan kaldırabilir
               <br />
-              4. P/B法适用于重资产行业
+              4. P/BYasa ağır varlık endüstrileri için geçerlidir
               <br />
-              5. DCF法基于未来现金流预测，适用于可预测性强的企业
+              5. DCFYöntem gelecekteki nakit akışı tahminlerine dayanmaktadır ve güçlü
+              öngörülebilirliğe sahip şirketler için uygundur.
               <br />
               <br />
-              <em>* 以上仅为参考估值，实际估值需结合更多因素综合判断</em>
+              <em>
+                * Yukarıdakiler yalnızca referans değerlemedir. Gerçek değerlemenin daha fazla
+                faktöre dayalı olarak kapsamlı bir şekilde değerlendirilmesi gerekir.
+              </em>
             </div>
           </div>
         </div>

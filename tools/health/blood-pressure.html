@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>血压分析工具 - WebUtils</title>
+    <title>Kan basıncı analiz aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="血压分类评估和健康建议" />
-    <meta name="keywords" content="血压 高血压 低血压 健康" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Kan basıncı sınıflandırma değerlendirmesi ve sağlık tavsiyesi"
+    />
+    <meta name="keywords" content="kan basıncı yüksek tansiyon düşük tansiyon sağlık" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/blood-pressure" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/blood-pressure" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="血压分析工具 - WebUtils" />
-    <meta property="og:description" content="血压分类评估和健康建议" />
+    <meta property="og:title" content="Kan basıncı analiz aracı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Kan basıncı sınıflandırma değerlendirmesi ve sağlık tavsiyesi"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/health/blood-pressure" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/blood-pressure" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="血压分析工具 - WebUtils" />
-    <meta name="twitter:description" content="血压分类评估和健康建议" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kan basıncı analiz aracı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Kan basıncı sınıflandırma değerlendirmesi ve sağlık tavsiyesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "血压分析工具",
-            "item": "https://tools.realtime-ai.chat/tools/health/blood-pressure"
+            "name": "Kan basıncı analiz aracı",
+            "item": "https://tools.veridostu.com/tools/health/blood-pressure"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "血压分析工具 - WebUtils",
+        "name": "Kan basıncı analiz aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1051,25 +1060,27 @@
         color: var(--color-text-secondary);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">血压分析工具</h1>
+    <h1 class="tool-page-heading">Kan basıncı analiz aracı</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- Breadcrumb Navigation -->
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <a href="../..#health" data-file-href="../../index.html#health">健康工具</a>
+            <a href="../..#health" data-file-href="../../index.html#health">sağlık araçları</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">血压分析工具</span>
+            <span class="breadcrumb-current">Kan basıncı analiz aracı</span>
           </nav>
 
           <!-- Input Section -->
           <div class="grid">
             <div class="card">
-              <h2 class="card-title">输入血压</h2>
+              <h2 class="card-title">Kan basıncını girin</h2>
               <div class="bp-display">
                 <div class="bp-value">
                   <input
@@ -1080,7 +1091,7 @@
                     max="250"
                     oninput="analyze()"
                   />
-                  <div class="label">收缩压 (高压)</div>
+                  <div class="label">sistolik kan basıncı (yüksek basınç)</div>
                 </div>
                 <div class="bp-separator">/</div>
                 <div class="bp-value">
@@ -1092,30 +1103,36 @@
                     max="150"
                     oninput="analyze()"
                   />
-                  <div class="label">舒张压 (低压)</div>
+                  <div class="label">diyastolik kan basıncı (alçak basınç)</div>
                 </div>
               </div>
 
               <div class="input-group">
-                <label>心率 (次/分钟, 可选)</label>
-                <input type="number" id="pulse" placeholder="输入心率" min="40" max="200" />
+                <label>kalp atış hızı (kez/dakika, İsteğe bağlı)</label>
+                <input
+                  type="number"
+                  id="pulse"
+                  placeholder="Kalp atış hızını girin"
+                  min="40"
+                  max="200"
+                />
               </div>
 
               <div style="display: flex; gap: var(--space-3); flex-wrap: wrap">
-                <button class="primary" onclick="saveReading()">保存记录</button>
-                <button class="secondary" onclick="clearHistory()">清除历史</button>
+                <button class="primary" onclick="saveReading()">Kayıtları saklayın</button>
+                <button class="secondary" onclick="clearHistory()">geçmişi temizle</button>
               </div>
             </div>
 
             <!-- Result Hero -->
             <div>
               <div class="result-hero" id="resultHero">
-                <div class="category" id="categoryName">正常血压</div>
-                <div class="desc" id="categoryDesc">血压处于健康范围</div>
+                <div class="category" id="categoryName">normal kan basıncı</div>
+                <div class="desc" id="categoryDesc">Kan basıncı sağlıklı aralıkta</div>
               </div>
 
               <div class="card">
-                <h2 class="card-title">血压分布图</h2>
+                <h2 class="card-title">kan basıncı dağılım haritası</h2>
                 <div class="bp-chart" id="bpChart">
                   <div class="bp-zones" id="bpZones"></div>
                   <div class="bp-marker" id="bpMarker"></div>
@@ -1129,8 +1146,8 @@
                     margin-top: var(--space-2);
                   "
                 >
-                  <span>舒张压 (mmHg)</span>
-                  <span>收缩压 (mmHg) →</span>
+                  <span>diyastolik kan basıncı (mmHg)</span>
+                  <span>sistolik kan basıncı (mmHg) →</span>
                 </div>
               </div>
             </div>
@@ -1139,20 +1156,20 @@
           <!-- Classification & History -->
           <div class="grid">
             <div class="card">
-              <h2 class="card-title">血压分类标准</h2>
+              <h2 class="card-title">kan basıncı sınıflandırma standartları</h2>
               <table>
                 <thead>
                   <tr>
-                    <th>分类</th>
-                    <th>收缩压</th>
-                    <th>舒张压</th>
+                    <th>sınıflandırma</th>
+                    <th>sistolik kan basıncı</th>
+                    <th>diyastolik kan basıncı</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td>
                       <span class="range-dot" style="background: #22c55e"></span>
-                      理想
+                      ideal
                     </td>
                     <td>&lt;120</td>
                     <td>&lt;80</td>
@@ -1160,7 +1177,7 @@
                   <tr>
                     <td>
                       <span class="range-dot" style="background: #3b82f6"></span>
-                      正常
+                      normal
                     </td>
                     <td>120-129</td>
                     <td>&lt;80</td>
@@ -1168,7 +1185,7 @@
                   <tr>
                     <td>
                       <span class="range-dot" style="background: #eab308"></span>
-                      偏高
+                      Yüksek tarafta
                     </td>
                     <td>130-139</td>
                     <td>80-89</td>
@@ -1176,7 +1193,7 @@
                   <tr>
                     <td>
                       <span class="range-dot" style="background: #f97316"></span>
-                      高血压1级
+                      yüksek tansiyon1seviye
                     </td>
                     <td>140-159</td>
                     <td>90-99</td>
@@ -1184,7 +1201,7 @@
                   <tr>
                     <td>
                       <span class="range-dot" style="background: #ef4444"></span>
-                      高血压2级
+                      yüksek tansiyon2seviye
                     </td>
                     <td>160-179</td>
                     <td>100-109</td>
@@ -1192,7 +1209,7 @@
                   <tr>
                     <td>
                       <span class="range-dot" style="background: #991b1b"></span>
-                      高血压危象
+                      hipertansif kriz
                     </td>
                     <td>≥180</td>
                     <td>≥110</td>
@@ -1203,12 +1220,12 @@
 
             <div class="card">
               <h2 class="card-title">
-                <span>历史记录</span>
+                <span>Tarih</span>
                 <span
                   style="font-size: 0.875rem; color: var(--color-text-secondary); font-weight: 400"
                   id="recordCount"
                 >
-                  0 条记录
+                  0 kayıtlar
                 </span>
               </h2>
               <div id="history" style="max-height: 300px; overflow-y: auto"></div>
@@ -1217,13 +1234,15 @@
 
           <!-- Health Tips -->
           <div class="card">
-            <h2 class="card-title">健康建议</h2>
+            <h2 class="card-title">sağlık tavsiyesi</h2>
             <div class="tips" id="tips"></div>
           </div>
 
           <!-- Note -->
           <div class="note">
-            血压值会受到多种因素影响，包括情绪、运动、饮食等。建议在安静状态下测量，每天固定时间测量2-3次。如血压持续异常，请及时就医。
+            Kan basıncı değerleri ruh hali, egzersiz, diyet vb. birçok faktörden etkilenir. Her gün
+            sessiz bir ortamda ve sabit bir saatte ölçüm yapılması önerilir.2-3kez. Kan basıncınız
+            anormal olmaya devam ederse lütfen derhal tıbbi yardım alın..
           </div>
         </div>
       </main>
@@ -1237,20 +1256,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "健康工具",
-            "item": "https://tools.realtime-ai.chat/#health"
+            "name": "sağlık araçları",
+            "item": "https://tools.veridostu.com/#health"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "血压分析工具",
-            "item": "https://tools.realtime-ai.chat/tools/health/blood-pressure"
+            "name": "Kan basıncı analiz aracı",
+            "item": "https://tools.veridostu.com/tools/health/blood-pressure"
           }
         ]
       }

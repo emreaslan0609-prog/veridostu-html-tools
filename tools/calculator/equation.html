@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>方程求解器 - WebUtils</title>
+    <title>denklem çözücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="方程求解器，在线使用，计算器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="方程求解器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Denklem çözücü, çevrimiçi kullanım, hesap makinesi, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="denklem çözücü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/equation" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/equation" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="方程求解器 - WebUtils" />
+    <meta property="og:title" content="denklem çözücü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="方程求解器，在线使用，计算器，浏览器本地运行无需上传"
+      content="Denklem çözücü, çevrimiçi kullanım, hesap makinesi, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/calculator/equation" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/calculator/equation" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="方程求解器 - WebUtils" />
+    <meta name="twitter:title" content="denklem çözücü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="方程求解器，在线使用，计算器，浏览器本地运行无需上传"
+      content="Denklem çözücü, çevrimiçi kullanım, hesap makinesi, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "方程求解器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/equation"
+            "name": "denklem çözücü",
+            "item": "https://tools.veridostu.com/tools/calculator/equation"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "方程求解器 - WebUtils",
+        "name": "denklem çözücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -469,33 +472,60 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <div class="header">
-          <h1>方程求解器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+          <h1>denklem çözücü</h1>
+          <button
+            class="theme-toggle"
+            onclick="toggleTheme()"
+            title="temayı değiştir"
+            aria-label="🌓"
+          >
             🌓
           </button>
         </div>
 
         <article>
           <div class="tabs">
-            <button class="tab active" onclick="switchTab('linear')" aria-label="一元一次方程">
-              一元一次方程
+            <button
+              class="tab active"
+              onclick="switchTab('linear')"
+              aria-label="bir değişkenin doğrusal denklemi"
+            >
+              bir değişkenin doğrusal denklemi
             </button>
-            <button class="tab" onclick="switchTab('quadratic')" aria-label="一元二次方程">
-              一元二次方程
+            <button
+              class="tab"
+              onclick="switchTab('quadratic')"
+              aria-label="Bir değişkenin ikinci dereceden denklemi"
+            >
+              Bir değişkenin ikinci dereceden denklemi
             </button>
-            <button class="tab" onclick="switchTab('system2')" aria-label="二元一次方程组">
-              二元一次方程组
+            <button
+              class="tab"
+              onclick="switchTab('system2')"
+              aria-label="İki değişkenli doğrusal denklem sistemi"
+            >
+              İki değişkenli doğrusal denklem sistemi
             </button>
-            <button class="tab" onclick="switchTab('system3')" aria-label="三元一次方程组">
-              三元一次方程组
+            <button
+              class="tab"
+              onclick="switchTab('system3')"
+              aria-label="Üç değişkenli doğrusal denklem sistemi"
+            >
+              Üç değişkenli doğrusal denklem sistemi
             </button>
-            <button class="tab" onclick="switchTab('cubic')" aria-label="一元三次方程">
-              一元三次方程
+            <button
+              class="tab"
+              onclick="switchTab('cubic')"
+              aria-label="bir değişkenin kübik denklemi"
+            >
+              bir değişkenin kübik denklemi
             </button>
           </div>
 
@@ -506,46 +536,48 @@
 
             <div class="grid-inputs">
               <div>
-                <label for="input-a-----">a (系数)</label>
+                <label for="input-a-----">a (katsayı)</label>
                 <input
                   type="number"
                   id="linearA"
                   value="2"
                   step="any"
                   oninput="updateLinearPreview()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input-b-----">b (常数)</label>
+                <label for="input-b-----">b (sabit)</label>
                 <input
                   type="number"
                   id="linearB"
                   value="3"
                   step="any"
                   oninput="updateLinearPreview()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input-c-------">c (等号右边)</label>
+                <label for="input-c-------">c (eşittir işaretinin sağ tarafı)</label>
                 <input
                   type="number"
                   id="linearC"
                   value="7"
                   step="any"
                   oninput="updateLinearPreview()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
 
             <div class="btn-group">
-              <button onclick="solveLinear()" aria-label="求解">求解</button>
-              <button class="secondary" onclick="clearLinear()" aria-label="清空">清空</button>
+              <button onclick="solveLinear()" aria-label="Çöz">Çöz</button>
+              <button class="secondary" onclick="clearLinear()" aria-label="Temizle">
+                Temizle
+              </button>
             </div>
           </div>
 
@@ -556,46 +588,48 @@
 
             <div class="grid-inputs">
               <div>
-                <label for="input-a--x----">a (x²系数)</label>
+                <label for="input-a--x----">a (x²katsayı)</label>
                 <input
                   type="number"
                   id="quadA"
                   value="1"
                   step="any"
                   oninput="updateQuadraticPreview()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input-b--x---">b (x系数)</label>
+                <label for="input-b--x---">b (xkatsayı)</label>
                 <input
                   type="number"
                   id="quadB"
                   value="-5"
                   step="any"
                   oninput="updateQuadraticPreview()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input-c------">c (常数项)</label>
+                <label for="input-c------">c (sabit terim)</label>
                 <input
                   type="number"
                   id="quadC"
                   value="6"
                   step="any"
                   oninput="updateQuadraticPreview()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
 
             <div class="btn-group">
-              <button onclick="solveQuadratic()" aria-label="求解">求解</button>
-              <button class="secondary" onclick="clearQuadratic()" aria-label="清空">清空</button>
+              <button onclick="solveQuadratic()" aria-label="Çöz">Çöz</button>
+              <button class="secondary" onclick="clearQuadratic()" aria-label="Temizle">
+                Temizle
+              </button>
             </div>
           </div>
 
@@ -614,8 +648,8 @@
                   id="s2a1"
                   value="2"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>x +</span>
                 <input
@@ -623,8 +657,8 @@
                   id="s2b1"
                   value="3"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>y =</span>
                 <input
@@ -632,8 +666,8 @@
                   id="s2c1"
                   value="8"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="matrix-row">
@@ -642,8 +676,8 @@
                   id="s2a2"
                   value="4"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>x +</span>
                 <input
@@ -651,8 +685,8 @@
                   id="s2b2"
                   value="-1"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>y =</span>
                 <input
@@ -660,15 +694,17 @@
                   id="s2c2"
                   value="2"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
 
             <div class="btn-group">
-              <button onclick="solveSystem2()" aria-label="求解">求解</button>
-              <button class="secondary" onclick="clearSystem2()" aria-label="清空">清空</button>
+              <button onclick="solveSystem2()" aria-label="Çöz">Çöz</button>
+              <button class="secondary" onclick="clearSystem2()" aria-label="Temizle">
+                Temizle
+              </button>
             </div>
           </div>
 
@@ -689,8 +725,8 @@
                   id="s3a1"
                   value="1"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>x +</span>
                 <input
@@ -698,8 +734,8 @@
                   id="s3b1"
                   value="2"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>y +</span>
                 <input
@@ -707,8 +743,8 @@
                   id="s3c1"
                   value="3"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>z =</span>
                 <input
@@ -716,8 +752,8 @@
                   id="s3d1"
                   value="14"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="matrix-row">
@@ -726,8 +762,8 @@
                   id="s3a2"
                   value="2"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>x +</span>
                 <input
@@ -735,8 +771,8 @@
                   id="s3b2"
                   value="-1"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>y +</span>
                 <input
@@ -744,8 +780,8 @@
                   id="s3c2"
                   value="1"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>z =</span>
                 <input
@@ -753,8 +789,8 @@
                   id="s3d2"
                   value="3"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="matrix-row">
@@ -763,8 +799,8 @@
                   id="s3a3"
                   value="3"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>x +</span>
                 <input
@@ -772,8 +808,8 @@
                   id="s3b3"
                   value="1"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>y +</span>
                 <input
@@ -781,8 +817,8 @@
                   id="s3c3"
                   value="-2"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span>z =</span>
                 <input
@@ -790,15 +826,17 @@
                   id="s3d3"
                   value="1"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
 
             <div class="btn-group">
-              <button onclick="solveSystem3()" aria-label="求解">求解</button>
-              <button class="secondary" onclick="clearSystem3()" aria-label="清空">清空</button>
+              <button onclick="solveSystem3()" aria-label="Çöz">Çöz</button>
+              <button class="secondary" onclick="clearSystem3()" aria-label="Temizle">
+                Temizle
+              </button>
             </div>
           </div>
 
@@ -809,64 +847,64 @@
 
             <div class="grid-inputs">
               <div>
-                <label for="input-a--x----">a (x³系数)</label>
+                <label for="input-a--x----">a (x³katsayı)</label>
                 <input
                   type="number"
                   id="cubicA"
                   value="1"
                   step="any"
                   oninput="updateCubicPreview()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input-b--x----">b (x²系数)</label>
+                <label for="input-b--x----">b (x²katsayı)</label>
                 <input
                   type="number"
                   id="cubicB"
                   value="-6"
                   step="any"
                   oninput="updateCubicPreview()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input-c--x---">c (x系数)</label>
+                <label for="input-c--x---">c (xkatsayı)</label>
                 <input
                   type="number"
                   id="cubicC"
                   value="11"
                   step="any"
                   oninput="updateCubicPreview()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label for="input-d------">d (常数项)</label>
+                <label for="input-d------">d (sabit terim)</label>
                 <input
                   type="number"
                   id="cubicD"
                   value="-6"
                   step="any"
                   oninput="updateCubicPreview()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
 
             <div class="btn-group">
-              <button onclick="solveCubic()" aria-label="求解">求解</button>
-              <button class="secondary" onclick="clearCubic()" aria-label="清空">清空</button>
+              <button onclick="solveCubic()" aria-label="Çöz">Çöz</button>
+              <button class="secondary" onclick="clearCubic()" aria-label="Temizle">Temizle</button>
             </div>
           </div>
 
           <div class="result-box">
             <h2 id="result">--</h2>
-            <p id="resultDetail">输入系数并点击求解</p>
+            <p id="resultDetail">Katsayıları girin ve Çöz'e tıklayın</p>
           </div>
 
           <div class="step-box" id="steps" style="display: none"></div>

@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS 滤镜生成器(设计版) - WebUtils</title>
+    <title>CSS filtre üreteci(Tasarım versiyonu) | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="CSS filter 滤镜效果可视化编辑器" />
-    <meta name="keywords" content="filter 滤镜 blur grayscale sepia CSS 滤镜生成器(设计版)" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="CSS filter Filtre efekti görsel düzenleyicisi" />
+    <meta
+      name="keywords"
+      content="filter filtre blur grayscale sepia CSS filtre üreteci(Tasarım versiyonu)"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/design/css-filter-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/css-filter-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS 滤镜生成器(设计版) - WebUtils" />
-    <meta property="og:description" content="CSS filter 滤镜效果可视化编辑器" />
+    <meta property="og:title" content="CSS filtre üreteci(Tasarım versiyonu) - Veridostu Araçlar" />
+    <meta property="og:description" content="CSS filter Filtre efekti görsel düzenleyicisi" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/css-filter-generator"
+      content="https://tools.veridostu.com/tools/design/css-filter-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS 滤镜生成器(设计版) - WebUtils" />
-    <meta name="twitter:description" content="CSS filter 滤镜效果可视化编辑器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="CSS filtre üreteci(Tasarım versiyonu) - Veridostu Araçlar"
+    />
+    <meta name="twitter:description" content="CSS filter Filtre efekti görsel düzenleyicisi" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS 滤镜生成器(设计版)",
-            "item": "https://tools.realtime-ai.chat/tools/design/css-filter-generator"
+            "name": "CSS filtre üreteci(Tasarım versiyonu)",
+            "item": "https://tools.veridostu.com/tools/design/css-filter-generator"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS 滤镜生成器(设计版) - WebUtils",
+        "name": "CSS filtre üreteci(Tasarım versiyonu) - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -483,25 +489,33 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>CSS 滤镜生成器</h1>
-        <p class="desc">可视化调整图像的 CSS filter 滤镜效果</p>
+        <h1>CSS filtre üreteci(Tasarım versiyonu)</h1>
+        <p class="desc">Görüntüleri görsel olarak ayarlayın CSS filter filtre efekti</p>
 
         <div class="card">
           <div class="presets">
-            <button class="preset" onclick="applyPreset('none')" aria-label="原图">原图</button>
-            <button class="preset" onclick="applyPreset('grayscale')" aria-label="灰度">
-              灰度
+            <button class="preset" onclick="applyPreset('none')" aria-label="Orijinal resim">
+              Orijinal resim
             </button>
-            <button class="preset" onclick="applyPreset('sepia')" aria-label="复古">复古</button>
-            <button class="preset" onclick="applyPreset('vintage')" aria-label="怀旧">怀旧</button>
-            <button class="preset" onclick="applyPreset('vivid')" aria-label="鲜艳">鲜艳</button>
-            <button class="preset" onclick="applyPreset('dramatic')" aria-label="戏剧">戏剧</button>
+            <button class="preset" onclick="applyPreset('grayscale')" aria-label="Gri tonlamalı">
+              Gri tonlamalı
+            </button>
+            <button class="preset" onclick="applyPreset('sepia')" aria-label="retro">retro</button>
+            <button class="preset" onclick="applyPreset('vintage')" aria-label="nostalji">
+              nostalji
+            </button>
+            <button class="preset" onclick="applyPreset('vivid')" aria-label="parlak">
+              parlak
+            </button>
+            <button class="preset" onclick="applyPreset('dramatic')" aria-label="dram">dram</button>
           </div>
 
           <div class="preview">
@@ -510,26 +524,26 @@
                 <img
                   id="originalImg"
                   src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23667eea'/%3E%3Cstop offset='100%25' style='stop-color:%23764ba2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='300' fill='url(%23g)'/%3E%3Ccircle cx='100' cy='80' r='40' fill='%23fff' opacity='0.8'/%3E%3Ccircle cx='300' cy='220' r='60' fill='%23ff6b6b' opacity='0.6'/%3E%3Crect x='150' y='100' width='100' height='100' fill='%2348dbfb' opacity='0.7'/%3E%3C/svg%3E"
-                  alt="原图"
+                  alt="Orijinal resim"
                 />
               </div>
-              <p class="preview-label">原图</p>
+              <p class="preview-label">Orijinal resim</p>
             </div>
             <div>
               <div class="preview-box">
                 <img
                   id="filteredImg"
                   src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23667eea'/%3E%3Cstop offset='100%25' style='stop-color:%23764ba2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='300' fill='url(%23g)'/%3E%3Ccircle cx='100' cy='80' r='40' fill='%23fff' opacity='0.8'/%3E%3Ccircle cx='300' cy='220' r='60' fill='%23ff6b6b' opacity='0.6'/%3E%3Crect x='150' y='100' width='100' height='100' fill='%2348dbfb' opacity='0.7'/%3E%3C/svg%3E"
-                  alt="滤镜效果"
+                  alt="filtre efekti"
                 />
               </div>
-              <p class="preview-label">滤镜效果</p>
+              <p class="preview-label">filtre efekti</p>
             </div>
           </div>
 
           <div class="controls">
             <div class="control-row">
-              <label for="input---">模糊</label>
+              <label for="input---">bulanık</label>
               <input
                 type="range"
                 id="blur"
@@ -542,7 +556,7 @@
               <span class="value" id="blurVal">0px</span>
             </div>
             <div class="control-row">
-              <label for="input---">亮度</label>
+              <label for="input---">parlaklık</label>
               <input
                 type="range"
                 id="brightness"
@@ -554,7 +568,7 @@
               <span class="value" id="brightnessVal">100%</span>
             </div>
             <div class="control-row">
-              <label for="input----">对比度</label>
+              <label for="input----">Kontrast</label>
               <input
                 type="range"
                 id="contrast"
@@ -566,7 +580,7 @@
               <span class="value" id="contrastVal">100%</span>
             </div>
             <div class="control-row">
-              <label for="input---">灰度</label>
+              <label for="input---">Gri tonlamalı</label>
               <input
                 type="range"
                 id="grayscale"
@@ -578,7 +592,7 @@
               <span class="value" id="grayscaleVal">0%</span>
             </div>
             <div class="control-row">
-              <label for="input-----">色相旋转</label>
+              <label for="input-----">Ton döndürme</label>
               <input
                 type="range"
                 id="hueRotate"
@@ -590,7 +604,7 @@
               <span class="value" id="hueRotateVal">0deg</span>
             </div>
             <div class="control-row">
-              <label for="input---">反色</label>
+              <label for="input---">ters renk</label>
               <input
                 type="range"
                 id="invert"
@@ -602,7 +616,7 @@
               <span class="value" id="invertVal">0%</span>
             </div>
             <div class="control-row">
-              <label for="input----">透明度</label>
+              <label for="input----">Şeffaflık</label>
               <input
                 type="range"
                 id="opacity"
@@ -614,7 +628,7 @@
               <span class="value" id="opacityVal">100%</span>
             </div>
             <div class="control-row">
-              <label for="input----">饱和度</label>
+              <label for="input----">doygunluk</label>
               <input
                 type="range"
                 id="saturate"
@@ -626,7 +640,7 @@
               <span class="value" id="saturateVal">100%</span>
             </div>
             <div class="control-row">
-              <label for="input----">棕褐色</label>
+              <label for="input----">bronzluk</label>
               <input type="range" id="sepia" min="0" max="100" value="0" oninput="updateFilter()" />
               <span class="value" id="sepiaVal">0%</span>
             </div>
@@ -635,18 +649,18 @@
           <div class="output" style="margin-top: 20px">
             <textarea id="cssOutput" readonly=""></textarea>
             <div class="btn-row">
-              <button class="btn primary" onclick="copyCSS()" aria-label="复制 CSS">
-                复制 CSS
+              <button class="btn primary" onclick="copyCSS()" aria-label="Kopyala CSS">
+                Kopyala CSS
               </button>
-              <button class="btn" onclick="resetFilter()" aria-label="重置">重置</button>
+              <button class="btn" onclick="resetFilter()" aria-label="Sıfırla">Sıfırla</button>
             </div>
             <div class="status" id="status"></div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

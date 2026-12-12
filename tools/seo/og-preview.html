@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Open Graph 预览器 - WebUtils</title>
+    <title>Open Graph Önizleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Open Graph 预览器，在线使用，SEO 工具，浏览器本地运行无需上传"
+      content="Open Graph Önizleyici, çevrimiçi kullanın, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="open graph 预览器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="open graph Önizleyici" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/seo/og-preview" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/seo/og-preview" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Open Graph 预览器 - WebUtils" />
+    <meta property="og:title" content="Open Graph Önizleyici - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Open Graph 预览器，在线使用，SEO 工具，浏览器本地运行无需上传"
+      content="Open Graph Önizleyici, çevrimiçi kullanın, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/seo/og-preview" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/seo/og-preview" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Open Graph 预览器 - WebUtils" />
+    <meta name="twitter:title" content="Open Graph Önizleyici - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Open Graph 预览器，在线使用，SEO 工具，浏览器本地运行无需上传"
+      content="Open Graph Önizleyici, çevrimiçi kullanın, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "SEO 工具",
-            "item": "https://tools.realtime-ai.chat/tools/seo/"
+            "name": "SEO Araçlar",
+            "item": "https://tools.veridostu.com/tools/seo/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Open Graph 预览器",
-            "item": "https://tools.realtime-ai.chat/tools/seo/og-preview"
+            "name": "Open Graph Önizleyici",
+            "item": "https://tools.veridostu.com/tools/seo/og-preview"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Open Graph 预览器 - WebUtils",
+        "name": "Open Graph Önizleyici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -737,17 +737,19 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🔍 Open Graph 预览器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <h1>Open Graph Önizleyici</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
         </header>
 
         <div class="card">
-          <div class="card-title">🌐 输入 URL</div>
+          <div class="card-title">🌐 Girdi URL</div>
           <div class="form-group">
             <div class="input-group">
               <input
@@ -758,18 +760,18 @@
               />
               <button class="btn btn-primary" id="fetchBtn" onclick="fetchOG()">
                 <span>🔍</span>
-                获取预览
+                Önizlemeyi al
               </button>
             </div>
           </div>
           <div id="historyList" style="display: none">
-            <small style="color: var(--muted-color)">最近检测:</small>
+            <small style="color: var(--muted-color)">Son tespit:</small>
           </div>
         </div>
 
         <div id="resultSection" style="display: none">
           <div class="card">
-            <div class="card-title">👀 社交媒体预览</div>
+            <div class="card-title">👀 Sosyal medya önizlemesi</div>
             <div class="preview-grid">
               <div class="preview-item">
                 <div class="preview-header">📘 Facebook</div>
@@ -777,8 +779,8 @@
                   <div class="image" id="fbImage">🖼️</div>
                   <div class="content">
                     <div class="domain" id="fbDomain">EXAMPLE.COM</div>
-                    <div class="title" id="fbTitle">页面标题</div>
-                    <div class="description" id="fbDesc">页面描述</div>
+                    <div class="title" id="fbTitle">Sayfa başlığı</div>
+                    <div class="description" id="fbDesc">Sayfa açıklaması</div>
                   </div>
                 </div>
               </div>
@@ -788,8 +790,8 @@
                   <div class="image" id="twImage">🖼️</div>
                   <div class="content">
                     <div class="domain" id="twDomain">example.com</div>
-                    <div class="title" id="twTitle">页面标题</div>
-                    <div class="description" id="twDesc">页面描述</div>
+                    <div class="title" id="twTitle">Sayfa başlığı</div>
+                    <div class="description" id="twDesc">Sayfa açıklaması</div>
                   </div>
                 </div>
               </div>
@@ -798,7 +800,7 @@
                 <div class="linkedin-card">
                   <div class="image" id="liImage">🖼️</div>
                   <div class="content">
-                    <div class="title" id="liTitle">页面标题</div>
+                    <div class="title" id="liTitle">Sayfa başlığı</div>
                     <div class="domain" id="liDomain">example.com</div>
                   </div>
                 </div>
@@ -808,8 +810,8 @@
                 <div class="slack-card">
                   <div class="content">
                     <div class="domain" id="slDomain">example.com</div>
-                    <div class="title" id="slTitle">页面标题</div>
-                    <div class="description" id="slDesc">页面描述</div>
+                    <div class="title" id="slTitle">Sayfa başlığı</div>
+                    <div class="description" id="slDesc">Sayfa açıklaması</div>
                   </div>
                   <div class="image" id="slImage">🖼️</div>
                 </div>
@@ -818,14 +820,14 @@
           </div>
 
           <div class="card">
-            <div class="card-title">📊 Meta 标签详情</div>
+            <div class="card-title">📊 Meta Etiket ayrıntıları</div>
             <table class="meta-table" id="metaTable">
               <tbody></tbody>
             </table>
           </div>
 
           <div class="card">
-            <div class="card-title">✅ SEO 检查建议</div>
+            <div class="card-title">✅ SEO Önerileri kontrol edin</div>
             <div id="recommendations"></div>
           </div>
         </div>
@@ -833,8 +835,11 @@
         <div id="emptyState" class="card">
           <div class="empty-state">
             <div class="icon">🔗</div>
-            <h3>输入 URL 开始预览</h3>
-            <p>输入任意网页地址，查看其在各大社交平台的分享预览效果</p>
+            <h3>Girdi URL Önizlemeyi başlat</h3>
+            <p>
+              Büyük sosyal platformlarda paylaşım önizlemesini görüntülemek için herhangi bir web
+              sayfası adresini girin
+            </p>
           </div>
         </div>
       </div>
@@ -911,7 +916,7 @@
           image: "",
           type: "website",
           siteName: domain,
-          locale: "zh_CN",
+          locale: "tr_TR",
           twitter: { card: "summary_large_image", site: "", creator: "" }
         };
         renderPreviews();

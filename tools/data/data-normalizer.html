@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Data Normalizer - WebUtils</title>
+    <title>Veri Normalleştirici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Data Normalizer，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Data Normalizer, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta name="keywords" content="data normalizer" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/data-normalizer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/data-normalizer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Data Normalizer - WebUtils" />
+    <meta property="og:title" content="Data Normalizer - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Data Normalizer，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Data Normalizer, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/data-normalizer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/data-normalizer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Data Normalizer - WebUtils" />
+    <meta name="twitter:title" content="Data Normalizer - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Data Normalizer，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Data Normalizer, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Data Normalizer",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-normalizer"
+            "item": "https://tools.veridostu.com/tools/data/data-normalizer"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Data Normalizer - WebUtils",
+        "name": "Data Normalizer - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -712,6 +712,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -720,33 +722,36 @@
           <div class="tool-header">
             <div class="tool-icon">N</div>
             <div class="tool-info">
-              <h1>数据归一化</h1>
-              <p class="desc">支持 Min-Max、Z-score、小数定标等归一化方法，自定义范围</p>
+              <h1>Veri Normalleştirici</h1>
+              <p class="desc">
+                destek Min-Max, Z-score, Ondalık ölçeklendirme, özel aralık gibi normalleştirme
+                yöntemleri
+              </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPaste" class="btn">粘贴</button>
-              <button id="btnNormalize" class="btn btn-primary">归一化</button>
-              <button id="btnSample" class="btn">示例</button>
+              <button id="btnPaste" class="btn">Yapıştır</button>
+              <button id="btnNormalize" class="btn btn-primary">normalleştirme</button>
+              <button id="btnSample" class="btn">Örnek</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopy" class="btn">复制</button>
-              <button id="btnShare" class="btn">分享</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnCopy" class="btn">Kopyala</button>
+              <button id="btnShare" class="btn">Paylaş</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
           <div class="options-bar">
             <div class="option-item">
-              <span>方法:</span>
+              <span>yöntem:</span>
               <select id="method">
                 <option value="minmax">Min-Max</option>
                 <option value="zscore">Z-score</option>
-                <option value="decimal">小数定标</option>
+                <option value="decimal">ondalık ölçeklendirme</option>
               </select>
             </div>
             <div class="option-item">
-              <span>范围:</span>
+              <span>aralık:</span>
               <div class="range-inputs">
                 <input type="number" id="rangeMin" value="0" step="any" />
                 <span class="range-separator">~</span>
@@ -754,23 +759,23 @@
               </div>
             </div>
             <div class="option-item">
-              <span>精度:</span>
+              <span>doğruluk:</span>
               <input type="number" id="precision" value="4" min="0" max="10" />
             </div>
           </div>
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">输入 (每行一个或逗号分隔)</span>
+                <span class="panel-label">Girdi (Her satıra bir tane veya virgülle ayrılmış)</span>
               </div>
               <textarea
                 id="input"
                 class="panel-textarea"
-                placeholder="输入数字，每行一个或用逗号分隔：
+                placeholder="Her satıra bir tane olacak şekilde veya virgülle ayırarak sayıları girin:
 
 10, 25, 30, 45, 50
 
-或者：
+veya:
 10
 25
 30
@@ -781,13 +786,13 @@
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">输出 (原值 → 归一化值)</span>
+                <span class="panel-label">Çıktı (orijinal değer → normalleştirilmiş değer)</span>
               </div>
               <textarea
                 id="output"
                 class="panel-textarea"
                 readonly=""
-                placeholder="归一化结果..."
+                placeholder="Normalleştirilmiş sonuçlar..."
                 spellcheck="false"
               ></textarea>
             </div>
@@ -795,19 +800,19 @@
           <div class="stats-grid">
             <div class="stat-box">
               <div class="stat-value" id="statMin">-</div>
-              <div class="stat-label">最小值</div>
+              <div class="stat-label">minimum değer</div>
             </div>
             <div class="stat-box">
               <div class="stat-value" id="statMax">-</div>
-              <div class="stat-label">最大值</div>
+              <div class="stat-label">maksimum değer</div>
             </div>
             <div class="stat-box">
               <div class="stat-value" id="statMean">-</div>
-              <div class="stat-label">平均值</div>
+              <div class="stat-label">ortalama</div>
             </div>
             <div class="stat-box">
               <div class="stat-value" id="statStd">-</div>
-              <div class="stat-label">标准差</div>
+              <div class="stat-label">standart sapma</div>
             </div>
           </div>
           <div class="status-bar">
@@ -816,13 +821,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -836,20 +845,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/#data"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/#data"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数据归一化",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-normalizer"
+            "name": "Veri normalleştirme",
+            "item": "https://tools.veridostu.com/tools/data/data-normalizer"
           }
         ]
       }

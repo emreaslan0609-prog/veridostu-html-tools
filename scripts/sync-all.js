@@ -156,7 +156,7 @@ function ensureToolPagePublicUrls(tools) {
     if (!fs.existsSync(abs)) continue;
 
     const html = fs.readFileSync(abs, 'utf8');
-    let next = html.replace(/https:\/\/tools\.realtime-ai\.chat\/[^"'<>\s]+\.html/g, (url) =>
+    let next = html.replace(/https:\/\/tools\.veridostu\.com\/[^"'<>\s]+\.html/g, (url) =>
       publicUrl(url.slice(SITE_URL.length))
     );
 
@@ -319,17 +319,17 @@ function relToolHref(catId, toolPath) {
  */
 function categoryPageHtml(catId, cat, catTools) {
   const name = cat.name;
-  const intro = cat.intro || `${name}相关的在线工具集合。`;
+  const intro = cat.intro || `${name} kategorisindeki çevrimiçi araçlar.`;
   const icon = cat.icon || '📦';
   const count = catTools.length;
   const canonical = publicUrl(`tools/${catId}/index.html`);
-  const title = `${name} - 在线工具合集（${count}个）| WebUtils`;
+  const title = `${name} (${count} araç) | Veridostu Araçlar`;
 
   const breadcrumb = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: '首页', item: SITE_URL + '/' },
+      { '@type': 'ListItem', position: 1, name: 'Ana sayfa', item: SITE_URL + '/' },
       { '@type': 'ListItem', position: 2, name: name, item: canonical }
     ]
   };
@@ -366,22 +366,22 @@ function categoryPageHtml(catId, cat, catTools) {
     .join('\n');
 
   return `<!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <title>${escapeHtml(title)}</title>
     <meta name="description" content="${escapeAttr(intro)}" />
-    <meta name="keywords" content="${escapeAttr(name + ',在线工具,免费工具,' + name + '大全')}" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="${escapeAttr(name + ', çevrimiçi araçlar, ücretsiz araçlar')}" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="${canonical}" />
     <meta property="og:title" content="${escapeAttr(title)}" />
     <meta property="og:description" content="${escapeAttr(intro)}" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="${canonical}" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
     <meta property="og:image" content="${SITE_URL}/social-preview.png" />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="${escapeAttr(title)}" />
@@ -410,6 +410,8 @@ ${toJsonLd(collection)}
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#1a1a1a" media="(prefers-color-scheme: dark)" />
     <script src="../../assets/js/tool-chrome.js"></script>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <main class="cat-main">
@@ -417,13 +419,13 @@ ${toJsonLd(collection)}
         <div class="cat-hero-icon">${escapeHtml(icon)}</div>
         <h1>${escapeHtml(name)}</h1>
         <p class="cat-intro">${escapeHtml(intro)}</p>
-        <p class="cat-meta">${count} 个工具 · 纯本地运行 · 免费 · 无广告</p>
+        <p class="cat-meta">${count} araç · Tarayıcı tabanlı · Ücretsiz</p>
       </header>
       <section class="cat-grid">
 ${cards}
       </section>
       <footer class="cat-footer">
-        <a href="../../" data-file-href="../../index.html">← 返回 WebUtils 全部工具</a>
+        <a href="../../" data-file-href="../../index.html">← Tüm Veridostu araçları</a>
       </footer>
     </main>
   </body>
@@ -507,9 +509,9 @@ function main() {
 
   // 生成 CATEGORIES 数组
   const categoriesItems = [
-    "      { id: 'all', name: '全部', icon: '🏠' },",
-    "      { id: 'favorites', name: '收藏', icon: '⭐' },",
-    "      { id: 'recent', name: '最近', icon: '🕐' },"
+    "      { id: 'all', name: 'Tümü', icon: '🏠' },",
+    "      { id: 'favorites', name: 'Favoriler', icon: '⭐' },",
+    "      { id: 'recent', name: 'Son kullanılanlar', icon: '🕐' },"
   ];
 
   for (const catId of sortedCategories) {
@@ -658,51 +660,14 @@ function updateIndexHtml(categoriesJs, toolsJs, toolCount, categoryCount) {
  * 更新 README.md
  */
 function updateReadme(toolCount, categoryCount) {
-  try {
-    if (!fs.existsSync(README_MD)) {
-      return false;
-    }
-
-    let readme = fs.readFileSync(README_MD, 'utf8');
-    const original = readme;
-
-    // 更新 badge
-    readme = readme.replace(/Tools-\d+\+-/g, `Tools-${toolCount}+-`);
-
-    // 更新标题
-    readme = readme.replace(/(🚀\s*)?\d+\+\s*纯前端/g, `🚀 ${toolCount}+ 纯前端`);
-
-    // 更新工具列表标题
-    readme = readme.replace(/工具列表[^)]*\(\d+\s*个\)/g, `工具列表 (${toolCount} 个)`);
-    readme = readme.replace(/#工具列表-\d+-个/g, `#工具列表-${toolCount}-个`);
-
-    // 更新正文中所有 "X+ 个 [修饰词] 工具(集)?" 表述（如 "查看全部 1001+ 个工具"）
-    readme = readme.replace(
-      /\d+\+?\s*个(浏览器端实用|纯前端实用|纯前端开发者|纯前端|实用|开发者)?\s*工具(集)?/g,
-      (_m, modifier, suffix) => `${toolCount}+ 个${modifier || ''}工具${suffix || ''}`
-    );
-
-    if (readme !== original) {
-      fs.writeFileSync(README_MD, readme);
-      // 运行 prettier 格式化，确保表格列宽等与项目代码风格一致
-      try {
-        execFileSync('npx', ['prettier', '--write', README_MD], {
-          encoding: 'utf8',
-          stdio: ['pipe', 'pipe', 'pipe']
-        });
-      } catch {
-        // prettier 不可用时静默失败
-      }
-      console.log(`✅ README.md: ${toolCount}+ 工具`);
-      return true;
-    }
-
-    console.log('⏭️  README.md: 无需更新');
-    return false;
-  } catch (err) {
-    console.log(`⚠️  README.md: ${err.message}`);
-    return false;
-  }
+  const original = fs.readFileSync(README_MD, 'utf8');
+  const updated = original.replace(
+    /<!-- stats:start -->[\s\S]*?<!-- stats:end -->/,
+    `<!-- stats:start -->${toolCount} araç · ${categoryCount} kategori<!-- stats:end -->`
+  );
+  if (updated === original) return false;
+  fs.writeFileSync(README_MD, updated);
+  return true;
 }
 
 /**
@@ -799,32 +764,14 @@ function updateSitemap(tools, toolCount, categoryPages = []) {
  * 更新 manifest.json
  */
 function updateManifest(toolCount) {
-  try {
-    if (!fs.existsSync(MANIFEST_JSON)) {
-      return false;
-    }
-
-    let manifest = fs.readFileSync(MANIFEST_JSON, 'utf8');
-    const original = manifest;
-
-    // 更新描述中的工具数量 (覆盖所有 "X+ 个 [修饰词] 工具(集)?" 表述)
-    manifest = manifest.replace(
-      /\d+\+?\s*个(浏览器端实用|纯前端实用|纯前端开发者|纯前端|实用|开发者)?\s*工具(集)?/g,
-      (_m, modifier, suffix) => `${toolCount}+ 个${modifier || ''}工具${suffix || ''}`
-    );
-
-    if (manifest !== original) {
-      fs.writeFileSync(MANIFEST_JSON, manifest);
-      console.log(`✅ manifest.json: ${toolCount}+ 工具`);
-      return true;
-    }
-
-    console.log('⏭️  manifest.json: 无需更新');
-    return false;
-  } catch (err) {
-    console.log(`⚠️  manifest.json: ${err.message}`);
-    return false;
-  }
+  const original = fs.readFileSync(MANIFEST_JSON, 'utf8');
+  const manifest = JSON.parse(original);
+  manifest.description = `${toolCount} ücretsiz tarayıcı aracı. Çoğu işlem yereldir; ağ araçları üçüncü taraf hizmetlere bağlanabilir.`;
+  const updated = JSON.stringify(manifest, null, 2) + '\n';
+  if (updated === original) return false;
+  fs.writeFileSync(MANIFEST_JSON, updated);
+  execFileSync(process.execPath, [path.join(ROOT_DIR, 'node_modules/prettier/bin/prettier.cjs'), '--write', MANIFEST_JSON], { stdio: 'pipe' });
+  return true;
 }
 
 /**
@@ -835,7 +782,7 @@ function updateManifest(toolCount) {
  */
 function updateI18n(toolCount) {
   let changed = false;
-  for (const file of [EN_JSON, ZH_JSON]) {
+  for (const file of [EN_JSON, ZH_JSON, path.join(ROOT_DIR, 'i18n', 'tr.json')]) {
     try {
       if (!fs.existsSync(file)) continue;
       const original = fs.readFileSync(file, 'utf8');
@@ -862,18 +809,15 @@ function updateLlmsTxt(toolCount, categories, groupedTools, sortedCategories) {
   try {
     const TOP_PER_CATEGORY = 6;
 
-    const header = `# WebUtils
+    const header = `# Veridostu Araçlar
 
-> WebUtils 包含 ${toolCount}+ 个浏览器端工具。多数格式化、计算和生成工具在本地页面处理输入；HTTP、REST、WebSocket、DNS/IP 等网络工具会连接用户选择或页面标明的第三方服务。
+> ${toolCount} ücretsiz tarayıcı aracı. Metin, geliştirici, görsel, hesaplama ve dönüştürme işlemleri için Türkçe arayüz.
 
-WebUtils 提供开发者日常工作中常用的各类工具：JSON/YAML/XML 格式化与转换、Base64/URL/Unicode 编解码、时间戳与时区转换、二维码生成、图片压缩、正则表达式测试、哈希计算等。
+Çoğu araç verileri tarayıcınızda işler. Ağ istemcileri, API, CDN ve harici kaynak kullanan araçlar üçüncü taraf hizmetlere bağlanabilir. Çevrimdışı kullanım aracın bağımlılıklarına ve önbelleğe bağlıdır.
 
-技术特点：
-
-- 静态优先：工具以独立 HTML 页面为入口，源码无需前端框架运行时
-- 本地优先：本地计算工具不把输入发送给 WebUtils 后端
-- 网络透明：网络工具和外部资源会连接第三方，不能承诺完全离线
-- 可移植：standalone 导出会内联仓库内共享资源，外部依赖仍保持外链
+- Web sitesi: ${SITE_URL}/
+- Kaynak kod: https://github.com/emreaslan0609-prog/veridostu-html-tools
+- Statik HTML, CSS ve JavaScript; sunucu tarafı çalışma zamanı gerekmez.
 `;
 
     const sections = [];
@@ -894,10 +838,10 @@ WebUtils 提供开发者日常工作中常用的各类工具：JSON/YAML/XML 格
       sections.push(`## ${catInfo.name}\n\n${lines.join('\n')}`);
     }
 
-    const footer = `## Optional
+    const footer = `## Bağlantılar
 
-- [GitHub 仓库](https://github.com/chicogong/html-tools): 源代码、Issue 反馈、贡献指南
-- [完整工具列表](${SITE_URL}/): 首页查看全部 ${toolCount}+ 工具
+- [GitHub deposu](https://github.com/emreaslan0609-prog/veridostu-html-tools): Kaynak kod ve katkılar.
+- [Tüm araçlar](${SITE_URL}/): ${toolCount} aracı keşfedin.
 `;
 
     const txt = `${header}\n${sections.join('\n\n')}\n\n${footer}`;

@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>色盲模拟器 - WebUtils</title>
+    <title>Renk körlüğü simülatörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="模拟不同类型色盲用户看到的颜色效果" />
-    <meta name="keywords" content="色盲 模拟器 colorblind simulator accessibility 无障碍 a11y" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Farklı renk körlüğü türlerine sahip kullanıcılar tarafından görülen renk efektlerini simüle edin"
+    />
+    <meta
+      name="keywords"
+      content="Renk Körlüğü Simülatörü colorblind simulator accessibility Erişilebilirlik a11y"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/color-blindness" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/color-blindness" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="色盲模拟器 - WebUtils" />
-    <meta property="og:description" content="模拟不同类型色盲用户看到的颜色效果" />
+    <meta property="og:title" content="renk körlüğü simülatörü - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Farklı renk körlüğü türlerine sahip kullanıcılar tarafından görülen renk efektlerini simüle edin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/color-blindness" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/color-blindness" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="色盲模拟器 - WebUtils" />
-    <meta name="twitter:description" content="模拟不同类型色盲用户看到的颜色效果" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="renk körlüğü simülatörü - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Farklı renk körlüğü türlerine sahip kullanıcılar tarafından görülen renk efektlerini simüle edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "色盲模拟器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/color-blindness"
+            "name": "renk körlüğü simülatörü",
+            "item": "https://tools.veridostu.com/tools/dev/color-blindness"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "色盲模拟器 - WebUtils",
+        "name": "renk körlüğü simülatörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -613,48 +625,63 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
-        <h1>色盲模拟器</h1>
-        <p class="desc">模拟不同类型色盲用户看到的颜色效果，帮助测试设计的无障碍性</p>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
+        <h1>Renk körlüğü simülatörü</h1>
+        <p class="desc">
+          Tasarımın erişilebilirliğini test etmeye yardımcı olmak için farklı renk körlüğü türlerine
+          sahip kullanıcılar tarafından görülen renk efektlerini simüle edin
+        </p>
 
         <div class="main-card">
           <div class="input-section">
-            <h3>选择颜色或上传图片</h3>
+            <h3>Bir renk seçin veya bir resim yükleyin</h3>
             <div class="color-input-row">
               <div class="color-picker-group">
-                <label for="fgColor">前景色</label>
-                <input type="color" id="fgColor" value="#ff0000" aria-label="前景色选择器" />
+                <label for="fgColor">ön plan rengi</label>
+                <input
+                  type="color"
+                  id="fgColor"
+                  value="#ff0000"
+                  aria-label="Ön plan rengi seçici"
+                />
                 <input
                   type="text"
                   id="fgHex"
                   value="#ff0000"
                   placeholder="#ff0000"
-                  aria-label="前景色十六进制值"
+                  aria-label="Ön plan renginin onaltılık değeri"
                 />
               </div>
               <div class="color-picker-group">
-                <label for="bgColor">背景色</label>
-                <input type="color" id="bgColor" value="#00ff00" aria-label="背景色选择器" />
+                <label for="bgColor">arka plan rengi</label>
+                <input
+                  type="color"
+                  id="bgColor"
+                  value="#00ff00"
+                  aria-label="Arka plan rengi seçici"
+                />
                 <input
                   type="text"
                   id="bgHex"
                   value="#00ff00"
                   placeholder="#00ff00"
-                  aria-label="背景色十六进制值"
+                  aria-label="Arka plan renginin onaltılık değeri"
                 />
               </div>
               <div class="upload-area" id="uploadArea">
-                <label for="imageInput" class="visually-hidden">上传图片</label>
-                <span>📷 点击或拖拽上传图片</span>
+                <label for="imageInput" class="visually-hidden">Resimleri yükle</label>
+                <span>📷 Resimleri yüklemek için tıklayın veya sürükleyin</span>
                 <input
                   type="file"
                   id="imageInput"
                   accept="image/*"
-                  aria-label="上传图片用于色盲模拟"
+                  aria-label="Renk körlüğü simülasyonu için görselleri yükleyin"
                 />
               </div>
             </div>
@@ -665,23 +692,32 @@
           </div>
 
           <div class="info-section">
-            <h3>色盲类型说明</h3>
+            <h3>Renk körlüğü türlerinin açıklaması</h3>
             <div class="info-grid">
               <div class="info-card">
-                <h4>红色盲 (Protanopia)</h4>
-                <p>无法感知红色光，约占男性 1%。红色看起来像暗黄色或棕色。</p>
+                <h4>protanopi (Protanopia)</h4>
+                <p>
+                  Erkeklerin yaklaşık %1'i kırmızı ışığı algılayamıyor 1%.Kırmızı koyu sarı veya
+                  kahverengiye benziyor.
+                </p>
               </div>
               <div class="info-card">
-                <h4>绿色盲 (Deuteranopia)</h4>
-                <p>无法感知绿色光，是最常见的色盲类型，约占男性 6%。</p>
+                <h4>döteranopi (Deuteranopia)</h4>
+                <p>
+                  Yeşil ışığı algılayamama, renk körlüğünün en yaygın türüdür ve erkeklerin yaklaşık
+                  %1'ini oluşturur. 6%.
+                </p>
               </div>
               <div class="info-card">
-                <h4>蓝色盲 (Tritanopia)</h4>
-                <p>无法感知蓝色光，非常罕见，约占人群 0.01%。</p>
+                <h4>tritanopi (Tritanopia)</h4>
+                <p>Çok nadir görülen mavi ışığı algılayamayan popülasyonun yaklaşık %1'i 0.01%.</p>
               </div>
               <div class="info-card">
-                <h4>全色盲 (Achromatopsia)</h4>
-                <p>完全无法感知颜色，只能看到灰度，极为罕见。</p>
+                <h4>tam renk körlüğü (Achromatopsia)</h4>
+                <p>
+                  Renkleri tamamen algılayamıyor ve yalnızca gri tonlamayı görebiliyor, son derece
+                  nadir.
+                </p>
               </div>
             </div>
           </div>
@@ -691,8 +727,8 @@
           <a href="https://github.com/nicepkg/html-tools" target="_blank" rel="noreferrer">
             View source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

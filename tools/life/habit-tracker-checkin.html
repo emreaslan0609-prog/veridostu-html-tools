@@ -1,37 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>习惯打卡追踪器 - WebUtils</title>
+    <title>Alışkanlık yumruk izci | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="追踪每日习惯，建立良好生活方式" />
-    <meta name="keywords" content="习惯 打卡 追踪 目标 habit tracker daily routine goal" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Günlük alışkanlıkları takip edin ve iyi bir yaşam tarzı oluşturun"
+    />
+    <meta
+      name="keywords"
+      content="Hedeflerinizi kontrol etmeye ve takip etmeye alışın habit tracker daily routine goal"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/habit-tracker-checkin" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/habit-tracker-checkin" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="习惯打卡追踪器 - WebUtils" />
-    <meta property="og:description" content="追踪每日习惯，建立良好生活方式" />
+    <meta property="og:title" content="Alışkanlık yumruk izci - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Günlük alışkanlıkları takip edin ve iyi bir yaşam tarzı oluşturun"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/life/habit-tracker-checkin"
+      content="https://tools.veridostu.com/tools/life/habit-tracker-checkin"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="习惯打卡追踪器 - WebUtils" />
-    <meta name="twitter:description" content="追踪每日习惯，建立良好生活方式" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Alışkanlık yumruk izci - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Günlük alışkanlıkları takip edin ve iyi bir yaşam tarzı oluşturun"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "习惯打卡追踪器",
-            "item": "https://tools.realtime-ai.chat/tools/life/habit-tracker-checkin"
+            "name": "Alışkanlık yumruk izci",
+            "item": "https://tools.veridostu.com/tools/life/habit-tracker-checkin"
           }
         ]
       }
@@ -72,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "习惯打卡追踪器 - WebUtils",
+        "name": "Alışkanlık yumruk izci - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -588,38 +600,40 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">习惯追踪</span>
+          <span class="breadcrumb-current">Alışkanlık takibi</span>
         </nav>
 
-        <h1>✅ 习惯打卡追踪器</h1>
-        <p class="subtitle">坚持每日打卡，养成良好习惯</p>
+        <h1>Alışkanlık yumruk izci</h1>
+        <p class="subtitle">Her gün kontrol etmeye devam edin ve iyi alışkanlıklar geliştirin</p>
 
         <div class="add-habit">
           <input
             type="text"
             id="newHabitInput"
-            placeholder="输入新习惯，如：每日阅读30分钟"
+            placeholder="Yeni bir alışkanlık edinin, örneğin: günlük okuma30dakika"
             onkeypress="handleEnter(event)"
           />
-          <button onclick="addHabit()">+ 添加习惯</button>
+          <button onclick="addHabit()">+ Bir alışkanlık ekleyin</button>
         </div>
 
         <div class="habits-list" id="habitsList">
           <div class="empty-state">
             <div class="icon">📝</div>
             <div>
-              还没有添加习惯
+              Henüz hiçbir alışkanlık eklenmedi
               <br />
-              开始添加你想要坚持的好习惯吧！
+              Bağlı kalmak istediğiniz iyi alışkanlıkları eklemeye başlayın!
             </div>
           </div>
         </div>

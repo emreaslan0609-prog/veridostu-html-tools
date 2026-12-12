@@ -1,40 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>新拟态生成器 - WebUtils</title>
+    <title>Neomorfik Jeneratör | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="CSS 新拟态风格效果生成器" />
-    <meta name="keywords" content="neumorphism 新拟态 soft ui" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="CSS Yeni taklit tarzı efekt oluşturucu" />
+    <meta name="keywords" content="neumorphism yeni taklitçilik soft ui" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/design/neumorphism-generator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/neumorphism-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="新拟态生成器 - WebUtils" />
-    <meta property="og:description" content="CSS 新拟态风格效果生成器" />
+    <meta property="og:title" content="Neomorfik Jeneratör - Veridostu Araçlar" />
+    <meta property="og:description" content="CSS Yeni taklit tarzı efekt oluşturucu" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/neumorphism-generator"
+      content="https://tools.veridostu.com/tools/design/neumorphism-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="新拟态生成器 - WebUtils" />
-    <meta name="twitter:description" content="CSS 新拟态风格效果生成器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Neomorfik Jeneratör - Veridostu Araçlar" />
+    <meta name="twitter:description" content="CSS Yeni taklit tarzı efekt oluşturucu" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "新拟态生成器",
-            "item": "https://tools.realtime-ai.chat/tools/design/neumorphism-generator"
+            "name": "Neomorfik Jeneratör",
+            "item": "https://tools.veridostu.com/tools/design/neumorphism-generator"
           }
         ]
       }
@@ -75,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "新拟态生成器 - WebUtils",
+        "name": "Neomorfik Jeneratör - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -475,14 +472,16 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>新拟态生成器</h1>
-        <p class="desc">生成 Neumorphism 软UI效果 CSS</p>
+        <h1>Neomorfik Jeneratör</h1>
+        <p class="desc">Oluştur Neumorphism yumuşakUIEtki CSS</p>
 
         <div class="card">
           <div class="shape-btns">
@@ -490,28 +489,33 @@
               class="shape-btn active"
               onclick="setShape('flat')"
               id="btnFlat"
-              aria-label="平面"
+              aria-label="Uçak"
             >
-              平面
+              Uçak
             </button>
             <button
               class="shape-btn"
               onclick="setShape('concave')"
               id="btnConcave"
-              aria-label="凹面"
+              aria-label="içbükey"
             >
-              凹面
+              içbükey
             </button>
-            <button class="shape-btn" onclick="setShape('convex')" id="btnConvex" aria-label="凸面">
-              凸面
+            <button
+              class="shape-btn"
+              onclick="setShape('convex')"
+              id="btnConvex"
+              aria-label="dışbükey yüzey"
+            >
+              dışbükey yüzey
             </button>
             <button
               class="shape-btn"
               onclick="setShape('pressed')"
               id="btnPressed"
-              aria-label="按下"
+              aria-label="basın"
             >
-              按下
+              basın
             </button>
           </div>
 
@@ -521,32 +525,32 @@
 
           <div class="controls">
             <div class="control-group">
-              <label for="input-----">背景颜色</label>
+              <label for="input-----">arka plan rengi</label>
               <input
                 type="color"
                 id="bgColor"
                 value="#e0e5ec"
                 oninput="updateNeu()"
-                aria-label="颜色选择器"
+                aria-label="renk seçici"
               />
             </div>
             <div class="control-group">
               <label>
-                模糊程度:
+                belirsizlik derecesi:
                 <span class="value" id="blurVal">30px</span>
               </label>
               <input type="range" id="blur" min="0" max="100" value="30" oninput="updateNeu()" />
             </div>
             <div class="control-group">
               <label>
-                距离:
+                mesafe:
                 <span class="value" id="distanceVal">10px</span>
               </label>
               <input type="range" id="distance" min="0" max="50" value="10" oninput="updateNeu()" />
             </div>
             <div class="control-group">
               <label>
-                强度:
+                yoğunluk:
                 <span class="value" id="intensityVal">0.15</span>
               </label>
               <input
@@ -560,7 +564,7 @@
             </div>
             <div class="control-group">
               <label>
-                圆角:
+                yuvarlatılmış köşeler:
                 <span class="value" id="radiusVal">50px</span>
               </label>
               <input type="range" id="radius" min="0" max="100" value="50" oninput="updateNeu()" />
@@ -569,15 +573,20 @@
 
           <div class="output">
             <textarea id="output" readonly=""></textarea>
-            <button class="btn" onclick="copyCSS()" style="margin-top: 12px" aria-label="复制 CSS">
-              复制 CSS
+            <button
+              class="btn"
+              onclick="copyCSS()"
+              style="margin-top: 12px"
+              aria-label="Kopyala CSS"
+            >
+              Kopyala CSS
             </button>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

@@ -1,34 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>税后薪资工具(商业版) - WebUtils</title>
+    <title>Vergi sonrası bordro aracı(İşletme sürümü) | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算税后工资和社保扣款" />
-    <meta name="keywords" content="工资 薪资 税后工资 社保 税后工资计算器 税后薪资工具(商业版)" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Vergi sonrası ücretleri ve sosyal güvenlik kesintilerini hesaplayın"
+    />
+    <meta
+      name="keywords"
+      content="Maaş Maaş Vergi Sonrası Maaş Sosyal Güvenlik Vergi Sonrası Maaş Hesaplama Vergi Sonrası Maaş Aracı(İşletme sürümü)"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/business/salary" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/business/salary" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="税后薪资工具(商业版) - WebUtils" />
-    <meta property="og:description" content="计算税后工资和社保扣款" />
+    <meta
+      property="og:title"
+      content="Vergi sonrası bordro aracı(İşletme sürümü) - Veridostu Araçlar"
+    />
+    <meta
+      property="og:description"
+      content="Vergi sonrası ücretleri ve sosyal güvenlik kesintilerini hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/business/salary" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/business/salary" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="税后薪资工具(商业版) - WebUtils" />
-    <meta name="twitter:description" content="计算税后工资和社保扣款" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="Vergi sonrası bordro aracı(İşletme sürümü) - Veridostu Araçlar"
+    />
+    <meta
+      name="twitter:description"
+      content="Vergi sonrası ücretleri ve sosyal güvenlik kesintilerini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "商业工具",
-            "item": "https://tools.realtime-ai.chat/tools/business/"
+            "name": "İş araçları",
+            "item": "https://tools.veridostu.com/tools/business/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "税后薪资工具(商业版)",
-            "item": "https://tools.realtime-ai.chat/tools/business/salary"
+            "name": "Vergi sonrası bordro aracı(İşletme sürümü)",
+            "item": "https://tools.veridostu.com/tools/business/salary"
           }
         ]
       }
@@ -69,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "税后薪资工具(商业版) - WebUtils",
+        "name": "Vergi sonrası bordro aracı(İşletme sürümü) - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -488,208 +506,218 @@
         z-index: 100;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌓"
+        >
           🌓
         </button>
-        <h1>💰 工资计算器</h1>
-        <p class="subtitle">计算五险一金和个税，得出实发工资</p>
+        <h1>Vergi sonrası bordro aracı(İşletme sürümü)</h1>
+        <p class="subtitle">
+          Gerçek maaşı almak için beş sosyal sigortayı, bir konut fonunu ve kişisel vergiyi
+          hesaplayın
+        </p>
 
         <div class="card">
-          <div class="card-title">📋 基本信息</div>
+          <div class="card-title">📋 Temel bilgiler</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input---------">税前月薪 (元)</label>
+              <label for="input---------">Vergi öncesi aylık maaş (yuan)</label>
               <input
                 type="number"
                 id="grossSalary"
                 value="15000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">社保缴纳基数 (元)</label>
+              <label for="input-----------">Sosyal güvenlik ödeme tabanı (yuan)</label>
               <input
                 type="number"
                 id="socialBase"
                 value="15000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input------------">公积金缴纳基数 (元)</label>
+              <label for="input------------">İhtiyat fonu ödeme tabanı (yuan)</label>
               <input
                 type="number"
                 id="fundBase"
                 value="15000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">公积金比例 (%)</label>
+              <label for="input----------">İhtiyat fonu oranı (%)</label>
               <input
                 type="number"
                 id="fundRate"
                 value="12"
                 min="5"
                 max="12"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">🏠 专项附加扣除</div>
+          <div class="card-title">🏠 Özel ek kesintiler</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-----------">子女教育 (元/月)</label>
+              <label for="input-----------">Çocuk eğitimi (yuan/ay)</label>
               <input
                 type="number"
                 id="childEducation"
                 value="0"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">继续教育 (元/月)</label>
+              <label for="input-----------">sürekli eğitim (yuan/ay)</label>
               <input
                 type="number"
                 id="continuingEducation"
                 value="0"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------------">住房贷款利息 (元/月)</label>
+              <label for="input-------------">konut kredisi faizi (yuan/ay)</label>
               <input
                 type="number"
                 id="housingLoan"
                 value="0"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">住房租金 (元/月)</label>
+              <label for="input-----------">konut kirası (yuan/ay)</label>
               <input
                 type="number"
                 id="housingRent"
                 value="0"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">赡养老人 (元/月)</label>
+              <label for="input-----------">Yaşlılara destek olun (yuan/ay)</label>
               <input
                 type="number"
                 id="elderlySupport"
                 value="0"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input------------">婴幼儿照护 (元/月)</label>
+              <label for="input------------">Bebek bakımı (yuan/ay)</label>
               <input
                 type="number"
                 id="babycare"
                 value="0"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算工资">
-            计算工资
+          <button class="btn btn-primary" onclick="calculate()" aria-label="Maaş hesapla">
+            Maaş hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">实发工资</div>
+            <div class="highlight-label">fiili ücretler</div>
             <div class="highlight-value" id="netSalary"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📊 工资构成</div>
+            <div class="card-title">📊 Maaş kompozisyonu</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">五险个人</div>
+                <div class="result-label">Bireyler için beş sigorta</div>
                 <div class="result-value" id="socialPersonal"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">公积金个人</div>
+                <div class="result-label">ihtiyat fonu bireysel</div>
                 <div class="result-value" id="fundPersonal"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">个人所得税</div>
+                <div class="result-label">kişisel gelir vergisi</div>
                 <div class="result-value" id="incomeTax"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">总扣除</div>
+                <div class="result-label">toplam kesintiler</div>
                 <div class="result-value" id="totalDeduction"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">📋 详细明细</div>
+            <div class="card-title">📋 Detaylı ayrıntılar</div>
             <div class="breakdown">
               <div class="breakdown-item">
-                <span class="breakdown-label">税前工资</span>
+                <span class="breakdown-label">Vergi öncesi maaş</span>
                 <span class="breakdown-value" id="detailGross"></span>
               </div>
               <div class="breakdown-item">
-                <span class="breakdown-label">养老保险 (8%)</span>
+                <span class="breakdown-label">Emeklilik sigortası (8%)</span>
                 <span class="breakdown-value deduct" id="detailPension"></span>
               </div>
               <div class="breakdown-item">
-                <span class="breakdown-label">医疗保险 (2%)</span>
+                <span class="breakdown-label">sağlık sigortası (2%)</span>
                 <span class="breakdown-value deduct" id="detailMedical"></span>
               </div>
               <div class="breakdown-item">
-                <span class="breakdown-label">失业保险 (0.5%)</span>
+                <span class="breakdown-label">işsizlik sigortası (0.5%)</span>
                 <span class="breakdown-value deduct" id="detailUnemployment"></span>
               </div>
               <div class="breakdown-item">
-                <span class="breakdown-label">住房公积金</span>
+                <span class="breakdown-label">konut yardım fonu</span>
                 <span class="breakdown-value deduct" id="detailFund"></span>
               </div>
               <div class="breakdown-item">
-                <span class="breakdown-label">专项附加扣除</span>
+                <span class="breakdown-label">Özel ek kesintiler</span>
                 <span class="breakdown-value" id="detailSpecial"></span>
               </div>
               <div class="breakdown-item">
-                <span class="breakdown-label">应纳税所得额</span>
+                <span class="breakdown-label">vergiye tabi gelir</span>
                 <span class="breakdown-value" id="detailTaxable"></span>
               </div>
               <div class="breakdown-item">
-                <span class="breakdown-label">个人所得税</span>
+                <span class="breakdown-label">kişisel gelir vergisi</span>
                 <span class="breakdown-value deduct" id="detailTax"></span>
               </div>
               <div class="breakdown-item" style="font-weight: 600">
-                <span class="breakdown-label">实发工资</span>
+                <span class="breakdown-label">fiili ücretler</span>
                 <span
                   class="breakdown-value"
                   style="color: var(--accent-green)"
@@ -700,18 +728,18 @@
           </div>
 
           <div class="card">
-            <div class="card-title">🏢 企业成本</div>
+            <div class="card-title">🏢 işletme maliyeti</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">五险企业</div>
+                <div class="result-label">Beş sigorta şirketi</div>
                 <div class="result-value" id="socialCompany"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">公积金企业</div>
+                <div class="result-label">İhtiyat Fonu İşletmesi</div>
                 <div class="result-value" id="fundCompany"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">用工总成本</div>
+                <div class="result-label">toplam işçilik maliyeti</div>
                 <div class="result-value" id="totalCost"></div>
               </div>
             </div>

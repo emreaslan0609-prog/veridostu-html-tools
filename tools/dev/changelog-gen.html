@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CHANGELOG 生成器 - WebUtils</title>
+    <title>CHANGELOG oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CHANGELOG 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CHANGELOG Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="changelog gen changelog 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="changelog gen changelog Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/changelog-gen" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/changelog-gen" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CHANGELOG 生成器 - WebUtils" />
+    <meta property="og:title" content="CHANGELOG Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="CHANGELOG 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CHANGELOG Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/changelog-gen" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/changelog-gen" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CHANGELOG 生成器 - WebUtils" />
+    <meta name="twitter:title" content="CHANGELOG Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="CHANGELOG 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CHANGELOG Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CHANGELOG 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/changelog-gen"
+            "name": "CHANGELOG Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/changelog-gen"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CHANGELOG 生成器 - WebUtils",
+        "name": "CHANGELOG Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -564,83 +564,85 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <div class="header">
-          <h1>CHANGELOG 生成器</h1>
-          <button id="themeToggle" class="outline">深色模式</button>
+          <h1>CHANGELOG oluşturucu</h1>
+          <button id="themeToggle" class="outline">karanlık mod</button>
         </div>
 
         <div class="main-content">
           <div class="left-panel">
             <div class="panel">
-              <h3>版本信息</h3>
+              <h3>Sürüm bilgisi</h3>
               <div class="form-row">
                 <label>
-                  版本号
+                  sürüm numarası
                   <input type="text" id="version" placeholder="1.0.0" />
                 </label>
                 <label>
-                  发布日期
+                  Çıkış tarihi
                   <input type="date" id="releaseDate" />
                 </label>
               </div>
-              <button onclick="addVersion()" style="width: 100%">添加版本</button>
+              <button onclick="addVersion()" style="width: 100%">Sürüm ekle</button>
             </div>
 
             <div class="panel" style="margin-top: 1rem">
-              <h3>版本列表</h3>
+              <h3>Sürüm listesi</h3>
               <div class="version-list" id="versionList">
-                <div class="empty-state">暂无版本，请先添加版本</div>
+                <div class="empty-state">Henüz bir sürüm yok, lütfen önce bir sürüm ekleyin</div>
               </div>
             </div>
 
             <div class="panel" style="margin-top: 1rem; display: none" id="entryPanel">
-              <h3>添加变更记录</h3>
+              <h3>Değişiklik kaydı ekle</h3>
               <label>
-                变更类型
+                Türü değiştir
                 <select id="changeType">
-                  <option value="added">Added - 新增功能</option>
-                  <option value="changed">Changed - 功能变更</option>
-                  <option value="deprecated">Deprecated - 即将废弃</option>
-                  <option value="removed">Removed - 已删除</option>
-                  <option value="fixed">Fixed - Bug修复</option>
-                  <option value="security">Security - 安全更新</option>
+                  <option value="added">Added - Yeni özellikler</option>
+                  <option value="changed">Changed - İşlev değişiklikleri</option>
+                  <option value="deprecated">Deprecated - Terk edilmek üzere</option>
+                  <option value="removed">Removed - Silindi</option>
+                  <option value="fixed">Fixed - BugOnarım</option>
+                  <option value="security">Security - Güvenlik güncellemeleri</option>
                 </select>
               </label>
               <label>
-                变更描述
-                <input type="text" id="changeDesc" placeholder="描述变更内容..." />
+                Açıklamayı değiştir
+                <input type="text" id="changeDesc" placeholder="Değişiklikleri açıklayın..." />
               </label>
-              <button onclick="addEntry()" style="width: 100%">添加记录</button>
+              <button onclick="addEntry()" style="width: 100%">Kayıt ekle</button>
             </div>
 
             <div class="panel" style="margin-top: 1rem" id="entriesPanel">
               <h3>
-                当前版本变更
+                Mevcut sürüm değişiklikleri
                 <span id="currentVersionLabel"></span>
               </h3>
               <div class="entry-list" id="entryList">
-                <div class="empty-state">请先选择一个版本</div>
+                <div class="empty-state">Lütfen önce bir sürüm seçin</div>
               </div>
             </div>
           </div>
 
           <div class="right-panel">
             <div class="panel">
-              <h3>预览输出</h3>
+              <h3>Çıktıyı önizleyin</h3>
               <div class="toolbar">
-                <button class="secondary" onclick="copyChangelog()">复制内容</button>
-                <button class="secondary" onclick="downloadChangelog()">下载文件</button>
-                <button class="secondary" onclick="clearAll()">清空全部</button>
-                <button class="secondary" onclick="loadExample()">加载示例</button>
+                <button class="secondary" onclick="copyChangelog()">İçeriği kopyala</button>
+                <button class="secondary" onclick="downloadChangelog()">Dosyayı indir</button>
+                <button class="secondary" onclick="clearAll()">Tümünü temizle</button>
+                <button class="secondary" onclick="loadExample()">Örnekler yükleniyor</button>
               </div>
               <div class="preview-area" id="preview">
-                # Changelog 所有项目的显著变更都将记录在此文件中。 格式基于 [Keep a
-                Changelog](https://keepachangelog.com/zh-CN/1.0.0/)， 本项目遵循
-                [语义化版本](https://semver.org/lang/zh-CN/)。
+                # Changelog Projedeki tüm önemli değişiklikler bu dosyaya kaydedilecektir. Format
+                dayanmaktadır [Keep a Changelog](https://keepachangelog.com/zh-CN/1.0.0/), Bu proje
+                aşağıdaki gibidir [anlamsal versiyon](https://semver.org/lang/zh-CN/).
               </div>
             </div>
           </div>

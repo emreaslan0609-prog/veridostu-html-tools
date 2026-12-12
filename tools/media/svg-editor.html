@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>SVG 编辑器 - WebUtils</title>
+    <title>SVG Editör | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="SVG 编辑器，在线编辑，媒体工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="svg 编辑器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="SVG Düzenleyici, çevrimiçi düzenleme, medya araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
+    <meta name="keywords" content="svg Editör" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/svg-editor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/svg-editor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="SVG 编辑器 - WebUtils" />
+    <meta property="og:title" content="SVG Editör - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="SVG 编辑器，在线编辑，媒体工具，浏览器本地运行无需上传"
+      content="SVG Düzenleyici, çevrimiçi düzenleme, medya araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/svg-editor" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/svg-editor" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="SVG 编辑器 - WebUtils" />
+    <meta name="twitter:title" content="SVG Editör - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="SVG 编辑器，在线编辑，媒体工具，浏览器本地运行无需上传"
+      content="SVG Düzenleyici, çevrimiçi düzenleme, medya araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SVG 编辑器",
-            "item": "https://tools.realtime-ai.chat/tools/media/svg-editor"
+            "name": "SVG Editör",
+            "item": "https://tools.veridostu.com/tools/media/svg-editor"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "SVG 编辑器 - WebUtils",
+        "name": "SVG Editör - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -620,21 +623,27 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <nav class="breadcrumb">
-        <a href="../.." data-file-href="../../index.html">首页</a>
+        <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
         <span>›</span>
-        SVG 编辑器
+        SVG Editör
       </nav>
       <div class="header">
-        <h1>✏️ SVG 编辑器</h1>
+        <h1>SVG Editör</h1>
         <div class="header-actions">
-          <button class="btn" onclick="formatSvg()" aria-label="📐 格式化">📐 格式化</button>
-          <button class="btn" onclick="copySvg()" aria-label="📋 复制">📋 复制</button>
-          <button class="btn" onclick="downloadSvg()" aria-label="💾 下载 SVG">💾 下载 SVG</button>
-          <button class="btn" onclick="downloadPng()" aria-label="🖼️ 下载 PNG">🖼️ 下载 PNG</button>
+          <button class="btn" onclick="formatSvg()" aria-label="📐 Biçim">📐 Biçim</button>
+          <button class="btn" onclick="copySvg()" aria-label="📋 Kopyala">📋 Kopyala</button>
+          <button class="btn" onclick="downloadSvg()" aria-label="💾 İndir SVG">
+            💾 İndir SVG
+          </button>
+          <button class="btn" onclick="downloadPng()" aria-label="🖼️ İndir PNG">
+            🖼️ İndir PNG
+          </button>
           <button class="btn" onclick="toggleTheme()" aria-label="🌓">🌓</button>
         </div>
       </div>
@@ -642,34 +651,34 @@
       <div class="main-container">
         <div class="sidebar">
           <div class="sidebar-section">
-            <div class="sidebar-title">📦 图形模板</div>
+            <div class="sidebar-title">📦 grafik şablonu</div>
             <div class="templates-grid" id="templatesGrid"></div>
           </div>
           <div class="sidebar-section">
-            <div class="sidebar-title">🎨 快速设置</div>
+            <div class="sidebar-title">🎨 Hızlı ayarlar</div>
             <div class="color-picker-group">
               <div class="color-row">
-                <label for="input----">填充色</label>
+                <label for="input----">dolgu rengi</label>
                 <input
                   type="color"
                   id="fillColor"
                   value="#3b82f6"
                   onchange="updateColors()"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
               </div>
               <div class="color-row">
-                <label for="input----">描边色</label>
+                <label for="input----">Kontur rengi</label>
                 <input
                   type="color"
                   id="strokeColor"
                   value="#1e40af"
                   onchange="updateColors()"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
               </div>
               <div class="color-row">
-                <label for="input----">描边宽</label>
+                <label for="input----">kontur genişliği</label>
                 <input
                   type="number"
                   id="strokeWidth"
@@ -677,8 +686,8 @@
                   min="0"
                   max="20"
                   onchange="updateColors()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
@@ -686,37 +695,45 @@
         </div>
 
         <div class="editor-container">
-          <div class="editor-header">📝 SVG 代码</div>
+          <div class="editor-header">📝 SVG kod</div>
           <textarea
             class="code-editor"
             id="svgEditor"
             spellcheck="false"
-            placeholder="输入 SVG 代码..."
+            placeholder="Girdi SVG kod..."
           ></textarea>
         </div>
 
         <div class="preview-container">
           <div class="preview-header">
-            <span>👁️ 预览</span>
+            <span>👁️ Önizleme</span>
             <div class="preview-bg-btns">
               <button
                 class="preview-bg-btn checker active"
                 onclick="setBg('checker')"
-                title="透明背景"
+                title="Şeffaf arka plan"
               ></button>
               <button
                 class="preview-bg-btn white"
                 onclick="setBg('white')"
-                title="白色背景"
+                title="beyaz arka plan"
               ></button>
-              <button class="preview-bg-btn gray" onclick="setBg('gray')" title="灰色背景"></button>
-              <button class="preview-bg-btn dark" onclick="setBg('dark')" title="深色背景"></button>
+              <button
+                class="preview-bg-btn gray"
+                onclick="setBg('gray')"
+                title="gri arka plan"
+              ></button>
+              <button
+                class="preview-bg-btn dark"
+                onclick="setBg('dark')"
+                title="koyu arka plan"
+              ></button>
             </div>
           </div>
           <div class="preview-area bg-checker" id="previewArea">
             <div id="svgPreview"></div>
           </div>
-          <div class="preview-info" id="previewInfo">尺寸: - × -</div>
+          <div class="preview-info" id="previewInfo">Boyut: - × -</div>
         </div>
       </div>
     </div>

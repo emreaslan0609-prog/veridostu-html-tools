@@ -1,43 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>AI API 价格计算器 - WebUtils</title>
+    <title>AI API fiyat hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="对比当前主流 AI API 官方价，估算单模型成本，以及主 Agent 大模型 + 子 Agent 小模型 + 缓存的一次任务成本。计算在浏览器本地完成。"
+      content="Mevcut ana akımı karşılaştırın AI API Resmi fiyat, tahmini tek model maliyeti ve ana Agent büyük model + oğul Agent küçük modeli + Önbelleğe alınmış bir görevin maliyeti. Hesaplama tarayıcıda yerel olarak yapılır."
     />
-    <meta name="keywords" content="ai api 价格计算器 缓存 大模型 小模型 agent" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="ai api Fiyat Hesaplayıcı Önbellek Büyük Model Küçük Model agent"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/ai/ai-pricing" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/ai/ai-pricing" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="AI API 价格计算器 - WebUtils" />
+    <meta property="og:title" content="AI API fiyat hesaplayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="对比当前主流 AI API 官方价，估算单模型成本，以及主 Agent 大模型 + 子 Agent 小模型 + 缓存的一次任务成本。计算在浏览器本地完成。"
+      content="Mevcut ana akımı karşılaştırın AI API Resmi fiyat, tahmini tek model maliyeti ve ana Agent büyük model + oğul Agent küçük modeli + Önbelleğe alınmış bir görevin maliyeti. Hesaplama tarayıcıda yerel olarak yapılır."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/ai/ai-pricing" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/ai/ai-pricing" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="AI API 价格计算器 - WebUtils" />
+    <meta name="twitter:title" content="AI API fiyat hesaplayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="对比当前主流 AI API 官方价，估算单模型成本，以及主 Agent 大模型 + 子 Agent 小模型 + 缓存的一次任务成本。计算在浏览器本地完成。"
+      content="Mevcut ana akımı karşılaştırın AI API Resmi fiyat, tahmini tek model maliyeti ve ana Agent büyük model + oğul Agent küçük modeli + Önbelleğe alınmış bir görevin maliyeti. Hesaplama tarayıcıda yerel olarak yapılır."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "AI 工具",
-            "item": "https://tools.realtime-ai.chat/tools/ai/"
+            "name": "AI Araçlar",
+            "item": "https://tools.veridostu.com/tools/ai/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "AI API 价格计算器",
-            "item": "https://tools.realtime-ai.chat/tools/ai/ai-pricing"
+            "name": "AI API fiyat hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/ai/ai-pricing"
           }
         ]
       }
@@ -78,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "AI API 价格计算器 - WebUtils",
+        "name": "AI API fiyat hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -430,36 +433,40 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <main id="main-content" class="price-wrap">
       <header class="price-head">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
         <div class="head-actions">
-          <span class="price-badge">价格更新时间：2026年10月20日（Asia/Singapore）</span>
+          <span class="price-badge">Fiyat güncelleme zamanı:2026yıl10ay20gün(Asia/Singapore)</span>
           <button
             type="button"
             class="theme-toggle tb-btn"
             onclick="toggleTheme()"
-            title="切换主题"
+            title="temayı değiştir"
           >
-            切换主题
+            temayı değiştir
           </button>
         </div>
-        <h1>AI API 价格计算器</h1>
+        <h1>AI API fiyat hesaplayıcı</h1>
         <p>
-          对比已核过的官方 API 价，估算单模型周期成本；也可按「主 Agent 用大模型 + 子 Agent 用小模型
-          +
-          提示缓存」估算一次任务。计算在浏览器本地完成，不上传用量。价格来自核价日公开页，页面不实时拉取厂商接口。字体由
-          Google Fonts 加载。
+          Doğrulanmış resmi görevliyle karşılaştırın API tek bir modelin döngü maliyetini tahmin
+          etmek için fiyat; ayrıca tuşuna da basabilirsiniz「Tanrım Agent Büyük modeller kullanın +
+          oğul Agent Küçük modeller kullanın + İstem önbelleği」Bir görevi tahmin edin. Hesaplama
+          tarayıcıda yerel olarak yapılır ve kullanım yüklenmez. Fiyat, fiyat doğrulama gününde
+          genel sayfadan geliyor ve sayfa, üretici arayüzünü gerçek zamanlı olarak çekmiyor. Yazı
+          tipi: Google Fonts Yük.
         </p>
       </header>
 
       <section class="price-card" aria-labelledby="usage-heading">
-        <h2 id="usage-heading">单模型用量</h2>
+        <h2 id="usage-heading">Tek model kullanımı</h2>
         <div class="grid-2">
           <div>
-            <label class="tb-label" for="inputTokens">输入 tokens（每次请求）</label>
+            <label class="tb-label" for="inputTokens">Girdi tokens(istek başına)</label>
             <input
               class="tb-input"
               type="number"
@@ -470,10 +477,10 @@
               value="1000"
               min="0"
             />
-            <div class="field-hint">约 750 个英文单词 / 500 个中文字</div>
+            <div class="field-hint">yaklaşık. 750 İngilizce kelimeler / 500 Çince karakterler</div>
           </div>
           <div>
-            <label class="tb-label" for="outputTokens">输出 tokens（每次请求）</label>
+            <label class="tb-label" for="outputTokens">Çıktı tokens(istek başına)</label>
             <input
               class="tb-input"
               type="number"
@@ -486,7 +493,7 @@
             />
           </div>
           <div>
-            <label class="tb-label" for="dailyRequests">每日请求次数</label>
+            <label class="tb-label" for="dailyRequests">Günlük istek sayısı</label>
             <input
               class="tb-input"
               type="number"
@@ -499,37 +506,39 @@
             />
           </div>
           <div>
-            <label class="tb-label" for="period">计算周期</label>
+            <label class="tb-label" for="period">Hesaplama döngüsü</label>
             <select class="tb-select" id="period" name="period">
-              <option value="1">每天</option>
-              <option value="7">每周</option>
-              <option value="30" selected>每月</option>
-              <option value="365">每年</option>
+              <option value="1">her gün</option>
+              <option value="7">haftalık</option>
+              <option value="30" selected>aylık</option>
+              <option value="365">her yıl</option>
             </select>
           </div>
         </div>
       </section>
 
       <section class="price-card" aria-labelledby="models-heading">
-        <h2 id="models-heading">选择要对比的模型</h2>
+        <h2 id="models-heading">Karşılaştırmak için bir model seçin</h2>
         <p class="card-lead">
-          只列出核价日有官方数字的模型。无价模型见页底「待核」，不会出现在对比表。
+          Yalnızca fiyat doğrulama tarihinde resmi rakamların yer aldığı modeller listelenmektedir.
+          Paha biçilmez modeller sayfanın alt kısmına bakın「Doğrulanacak」, Karşılaştırma
+          tablosunda görünmeyecek.
         </p>
         <div class="model-grid" id="modelGrid"></div>
       </section>
 
       <section class="price-card" aria-labelledby="compare-heading">
-        <h2 id="compare-heading">成本对比</h2>
+        <h2 id="compare-heading">maliyet karşılaştırması</h2>
         <div style="overflow-x: auto">
           <table class="results-table">
             <thead>
               <tr>
-                <th>模型</th>
-                <th>输入 $/M</th>
-                <th>输出 $/M</th>
-                <th>缓存读 $/M</th>
-                <th>单次成本</th>
-                <th>周期总成本</th>
+                <th>modeli</th>
+                <th>Girdi $/M</th>
+                <th>Çıktı $/M</th>
+                <th>önbellek okuma $/M</th>
+                <th>yolculuk başına maliyet</th>
+                <th>toplam çevrim maliyeti</th>
               </tr>
             </thead>
             <tbody id="resultsBody"></tbody>
@@ -539,26 +548,27 @@
       </section>
 
       <section class="price-card" aria-labelledby="agent-heading">
-        <h2 id="agent-heading">一次任务：大模型 + 小模型 + 缓存</h2>
+        <h2 id="agent-heading">Tek görev: büyük model + küçük modeli + önbellek</h2>
         <p class="card-lead">
-          主 Agent 走大模型，子 Agent 走小模型。缓存命中按官方 cache read
-          计价，未命中与未缓存输入按输入价。本估算不含首次 cache write 溢价、Batch、Fast、区域加价或
-          Gemini 缓存存储小时费。
+          Tanrım Agent Büyük modele git, alt Agent Küçük modele gidin. Önbellek basın yetkilisini
+          vurdu cache read Fiyatlandırma, kaçırılanlar ve önbelleğe alınmamış girişler, giriş
+          fiyatına göre belirlenir. Bu tahmin ilkini içermiyor cache write prim, Batch, Fast,
+          Bölgesel fiyat artışı veya Gemini Önbellek depolama saatlik ücreti.
         </p>
         <div class="grid-2">
           <div>
-            <label class="tb-label" for="mainModel">主 Agent（大模型）</label>
+            <label class="tb-label" for="mainModel">Tanrım Agent(büyük model)</label>
             <select class="tb-select" id="mainModel" name="mainModel"></select>
           </div>
           <div>
-            <label class="tb-label" for="subModel">子 Agent（小模型）</label>
+            <label class="tb-label" for="subModel">oğul Agent(küçük modeli)</label>
             <select class="tb-select" id="subModel" name="subModel"></select>
           </div>
         </div>
-        <h3 class="tb-label" style="margin-top: 20px">主 Agent tokens</h3>
+        <h3 class="tb-label" style="margin-top: 20px">Tanrım Agent tokens</h3>
         <div class="grid-4">
           <div>
-            <label class="tb-label" for="mainCached">缓存前缀</label>
+            <label class="tb-label" for="mainCached">önbellek öneki</label>
             <input
               class="tb-input"
               type="number"
@@ -571,7 +581,7 @@
             />
           </div>
           <div>
-            <label class="tb-label" for="mainHit">缓存命中率 %</label>
+            <label class="tb-label" for="mainHit">Önbellek isabet oranı %</label>
             <input
               class="tb-input"
               type="number"
@@ -585,7 +595,7 @@
             />
           </div>
           <div>
-            <label class="tb-label" for="mainFresh">未缓存输入</label>
+            <label class="tb-label" for="mainFresh">Giriş önbelleğe alınmadı</label>
             <input
               class="tb-input"
               type="number"
@@ -598,7 +608,7 @@
             />
           </div>
           <div>
-            <label class="tb-label" for="mainOutput">输出</label>
+            <label class="tb-label" for="mainOutput">Çıktı</label>
             <input
               class="tb-input"
               type="number"
@@ -611,10 +621,10 @@
             />
           </div>
         </div>
-        <h3 class="tb-label" style="margin-top: 20px">子 Agent tokens</h3>
+        <h3 class="tb-label" style="margin-top: 20px">oğul Agent tokens</h3>
         <div class="grid-4">
           <div>
-            <label class="tb-label" for="subCalls">调用次数</label>
+            <label class="tb-label" for="subCalls">Arama sayısı</label>
             <input
               class="tb-input"
               type="number"
@@ -627,7 +637,7 @@
             />
           </div>
           <div>
-            <label class="tb-label" for="subCached">每次缓存前缀</label>
+            <label class="tb-label" for="subCached">Her önbellek öneki</label>
             <input
               class="tb-input"
               type="number"
@@ -640,7 +650,7 @@
             />
           </div>
           <div>
-            <label class="tb-label" for="subHit">缓存命中率 %</label>
+            <label class="tb-label" for="subHit">Önbellek isabet oranı %</label>
             <input
               class="tb-input"
               type="number"
@@ -654,7 +664,7 @@
             />
           </div>
           <div>
-            <label class="tb-label" for="subFresh">每次未缓存输入</label>
+            <label class="tb-label" for="subFresh">Girişin önbelleğini her seferinde kaldır</label>
             <input
               class="tb-input"
               type="number"
@@ -669,7 +679,7 @@
         </div>
         <div class="grid-2" style="margin-top: 16px">
           <div>
-            <label class="tb-label" for="subOutput">每次输出</label>
+            <label class="tb-label" for="subOutput">her seferinde çıktı</label>
             <input
               class="tb-input"
               type="number"
@@ -683,46 +693,52 @@
           </div>
         </div>
         <div style="margin-top: 24px" aria-live="polite">
-          <div class="stat-label">一次任务合计</div>
+          <div class="stat-label">Toplam görev sayısı</div>
           <div class="task-total" id="taskTotal">$0.000000</div>
           <ul class="breakdown" id="taskBreakdown"></ul>
         </div>
       </section>
 
       <section class="price-card" aria-labelledby="examples-heading">
-        <h2 id="examples-heading">算例（与手算同一条公式）</h2>
+        <h2 id="examples-heading">Hesaplama örneği (el hesaplamasıyla aynı formül))</h2>
         <p class="card-lead">
-          三个算例的页内合计已与核价表手算对齐。点「填入估算器」会写入上方表单并重算。
+          Üç hesaplama örneğinin sayfadaki toplamları, çekirdek fiyat tablosunun elle
+          hesaplamalarıyla uyumlu hale getirildi. nokta「Tahminciyi doldurun」Yukarıdaki forma yazıp
+          yeniden hesaplanacak.
         </p>
         <div class="example-grid" id="exampleGrid"></div>
       </section>
 
       <section class="price-card" aria-labelledby="pending-heading">
-        <h2 id="pending-heading">待核（不写数字）</h2>
+        <h2 id="pending-heading">Doğrulanacak (numara yazmayın))</h2>
         <ul class="pending-list">
-          <li>o1-mini：官方 Standard 价表当日无此行。</li>
-          <li>Claude 3.5 Sonnet：官方模型价表当日无此行。</li>
-          <li>Gemini 2.0 Flash：Gemini API 价表当日无此行。</li>
-          <li>DeepSeek V3 / R1：官方现价表只有 Flash 与 V4 Pro。</li>
-          <li>Llama 3.3 70B / Llama 3.1 405B：未找到 Meta 第一方官方 API 价单。</li>
+          <li>o1-mini:resmi Standard O günkü fiyat listesinde böyle bir yolculuk yok.</li>
+          <li>Claude 3.5 Sonnet:O günkü resmi model fiyat listesinde böyle bir yolculuk yok.</li>
+          <li>Gemini 2.0 Flash:Gemini API O günkü fiyat listesinde böyle bir yolculuk yok.</li>
+          <li>DeepSeek V3 / R1:Resmi güncel fiyat listesi yalnızca Flash ile V4 Pro.</li>
+          <li>
+            Llama 3.3 70B / Llama 3.1 405B:bulunamadı Meta birinci taraf yetkilisi API fiyat
+            listesi.
+          </li>
         </ul>
       </section>
 
       <section class="price-card" aria-labelledby="notes-heading">
-        <h2 id="notes-heading">说明与来源</h2>
+        <h2 id="notes-heading">Açıklama ve Kaynak</h2>
         <p class="card-lead">
-          价格单位为美元。实际账单可能因批量折扣、首次 cache
-          write、区域、高峰/非高峰而不同。缺官方价的模型标待核，不编数字。
+          Fiyatlar ABD doları cinsindendir. İlk seferde toplu indirimler nedeniyle gerçek fatura
+          farklılık gösterebilir cache write, alan, zirve/Zirve değil ama farklı. Resmi fiyatları
+          bulunmayan modeller doğrulamaya tabi tutulmakta ve rakamlar derlenmemektedir..
         </p>
         <ul class="source-list">
           <li>
-            OpenAI API：
+            OpenAI API:
             <a href="https://platform.openai.com/docs/pricing" rel="noopener noreferrer">
               platform.openai.com/docs/pricing
             </a>
           </li>
           <li>
-            Anthropic API：
+            Anthropic API:
             <a
               href="https://docs.anthropic.com/en/docs/about-claude/pricing"
               rel="noopener noreferrer"
@@ -731,25 +747,25 @@
             </a>
           </li>
           <li>
-            Claude Haiku 5.5 / Sonnet 5.5 缓存读降价：
+            Claude Haiku 5.5 / Sonnet 5.5 Önbellek okuma fiyat indirimi:
             <a href="https://www.anthropic.com/claude-haiku-5-5" rel="noopener noreferrer">
               anthropic.com/claude-haiku-5-5
             </a>
           </li>
           <li>
-            Gemini API：
+            Gemini API:
             <a href="https://ai.google.dev/gemini-api/docs/pricing" rel="noopener noreferrer">
               ai.google.dev/gemini-api/docs/pricing
             </a>
           </li>
           <li>
-            DeepSeek：
+            DeepSeek:
             <a href="https://api-docs.deepseek.com/quick_start/pricing" rel="noopener noreferrer">
               api-docs.deepseek.com/quick_start/pricing
             </a>
           </li>
         </ul>
-        <div class="update-time">价格更新时间：2026年10月20日（Asia/Singapore）</div>
+        <div class="update-time">Fiyat güncelleme zamanı:2026yıl10ay20gün(Asia/Singapore)</div>
       </section>
     </main>
 

@@ -1,43 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>排列组合计算器 - WebUtils</title>
+    <title>Permütasyon ve kombinasyon hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="排列组合计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Permütasyon ve kombinasyon hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel işlem"
     />
-    <meta name="keywords" content="排列组合计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="Permütasyon ve kombinasyon hesaplayıcısı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/permutation" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/permutation" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="排列组合计算器 - WebUtils" />
+    <meta
+      property="og:title"
+      content="Permütasyon ve kombinasyon hesaplayıcısı - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="排列组合计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Permütasyon ve kombinasyon hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel işlem"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/calculator/permutation" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/calculator/permutation" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="排列组合计算器 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="Permütasyon ve kombinasyon hesaplayıcısı - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="排列组合计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Permütasyon ve kombinasyon hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel işlem"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "排列组合计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/permutation"
+            "name": "Permütasyon ve kombinasyon hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/calculator/permutation"
           }
         ]
       }
@@ -78,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "排列组合计算器 - WebUtils",
+        "name": "Permütasyon ve kombinasyon hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -464,58 +470,65 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <div class="header">
-          <h1>排列组合计算器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>Permütasyon ve kombinasyon hesaplayıcısı</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </div>
 
         <article>
           <div class="tabs">
-            <button class="tab active" onclick="switchTab('permutation')">排列 P(n,r)</button>
-            <button class="tab" onclick="switchTab('combination')">组合 C(n,r)</button>
-            <button class="tab" onclick="switchTab('factorial')">阶乘 n!</button>
-            <button class="tab" onclick="switchTab('multi')">多重排列/组合</button>
-            <button class="tab" onclick="switchTab('circular')">圆排列</button>
+            <button class="tab active" onclick="switchTab('permutation')">düzenlemek P(n,r)</button>
+            <button class="tab" onclick="switchTab('combination')">kombinasyon C(n,r)</button>
+            <button class="tab" onclick="switchTab('factorial')">faktöriyel n!</button>
+            <button class="tab" onclick="switchTab('multi')">
+              çoklu permütasyonlar/kombinasyon
+            </button>
+            <button class="tab" onclick="switchTab('circular')">dairesel düzenleme</button>
           </div>
 
           <!-- Permutation Tab -->
           <div id="permutation-tab" class="tab-content active">
             <div class="formula-box">
-              <div class="formula-title">排列公式 P(n,r) = n! / (n-r)!</div>
-              <div>从n个不同元素中取出r个元素的排列数（考虑顺序）</div>
+              <div class="formula-title">düzenleme formülü P(n,r) = n! / (n-r)!</div>
+              <div>
+                itibarennfarklı elementlerden elde edilenrelemanların permütasyon sayısı (sıra
+                dikkate alınarak))
+              </div>
             </div>
 
             <div class="grid-inputs">
               <label>
-                总元素数 (n)
+                toplam eleman sayısı (n)
                 <input type="number" id="permN" value="5" min="0" max="170" />
               </label>
               <label>
-                取出元素数 (r)
+                Eleman sayısını alın (r)
                 <input type="number" id="permR" value="3" min="0" max="170" />
               </label>
             </div>
 
             <label>
               <input type="checkbox" id="permRepeat" />
-              允许重复 (可重复排列: n^r)
+              Kopyalara izin ver (Tekrarlanabilir düzenleme: n^r)
             </label>
 
             <div class="btn-group">
-              <button onclick="calculatePermutation()">计算排列</button>
-              <button class="secondary" onclick="clearPermutation()">清空</button>
+              <button onclick="calculatePermutation()">Permütasyonu hesapla</button>
+              <button class="secondary" onclick="clearPermutation()">Temizle</button>
             </div>
 
             <div class="example-box">
-              <div class="example-title">应用场景</div>
+              <div class="example-title">Uygulama senaryoları</div>
               <ul>
-                <li>从5人中选3人排队：P(5,3) = 60种</li>
-                <li>4位数密码（0-9可重复）：10^4 = 10000种</li>
-                <li>赛跑前三名排名：P(n,3)</li>
+                <li>itibaren5Seçilmiş olan3İnsanlar sıraya giriyor:P(5,3) = 60türler</li>
+                <li>4haneli şifre(0-9Tekrarlanabilir):10^4 = 10000türler</li>
+                <li>Yarışta ilk üçe girenler:P(n,3)</li>
               </ul>
             </div>
           </div>
@@ -523,37 +536,40 @@
           <!-- Combination Tab -->
           <div id="combination-tab" class="tab-content">
             <div class="formula-box">
-              <div class="formula-title">组合公式 C(n,r) = n! / (r! × (n-r)!)</div>
-              <div>从n个不同元素中取出r个元素的组合数（不考虑顺序）</div>
+              <div class="formula-title">Kombinasyon formülü C(n,r) = n! / (r! × (n-r)!)</div>
+              <div>
+                itibarennfarklı elementlerden elde edilenreleman kombinasyonlarının sayısı (sıradan
+                bağımsız olarak))
+              </div>
             </div>
 
             <div class="grid-inputs">
               <label>
-                总元素数 (n)
+                toplam eleman sayısı (n)
                 <input type="number" id="combN" value="5" min="0" max="1000" />
               </label>
               <label>
-                取出元素数 (r)
+                Eleman sayısını alın (r)
                 <input type="number" id="combR" value="3" min="0" max="1000" />
               </label>
             </div>
 
             <label>
               <input type="checkbox" id="combRepeat" />
-              允许重复 (可重复组合: C(n+r-1, r))
+              Kopyalara izin ver (Tekrarlanabilir kombinasyonlar: C(n+r-1, r))
             </label>
 
             <div class="btn-group">
-              <button onclick="calculateCombination()">计算组合</button>
-              <button class="secondary" onclick="clearCombination()">清空</button>
+              <button onclick="calculateCombination()">Kombinasyonu hesapla</button>
+              <button class="secondary" onclick="clearCombination()">Temizle</button>
             </div>
 
             <div class="example-box">
-              <div class="example-title">应用场景</div>
+              <div class="example-title">Uygulama senaryoları</div>
               <ul>
-                <li>从5人中选3人组队：C(5,3) = 10种</li>
-                <li>彩票选号（从45选6）：C(45,6) = 8,145,060种</li>
-                <li>扑克牌抽5张：C(52,5) = 2,598,960种</li>
+                <li>itibaren5Seçilmiş olan3insanlar bir araya geliyor:C(5,3) = 10türler</li>
+                <li>Piyango numarası seçimi (45seç6):C(45,6) = 8,145,060türler</li>
+                <li>poker kartı çekilişi5Zhang:C(52,5) = 2,598,960türler</li>
               </ul>
             </div>
           </div>
@@ -561,18 +577,20 @@
           <!-- Factorial Tab -->
           <div id="factorial-tab" class="tab-content">
             <div class="formula-box">
-              <div class="formula-title">阶乘公式 n! = n × (n-1) × (n-2) × ... × 2 × 1</div>
-              <div>n个不同元素的全排列数</div>
+              <div class="formula-title">
+                faktöriyel formül n! = n × (n-1) × (n-2) × ... × 2 × 1
+              </div>
+              <div>nfarklı elemanların toplam permütasyon sayısı</div>
             </div>
 
             <div class="grid-inputs">
               <label>
-                数值 (n)
+                sayısal değer (n)
                 <input type="number" id="factN" value="5" min="0" max="170" />
               </label>
             </div>
 
-            <label>常用阶乘值</label>
+            <label>Yaygın olarak kullanılan faktöriyel değerler</label>
             <div class="quick-calc">
               <button class="quick-btn secondary" onclick="quickFactorial(5)">5!</button>
               <button class="quick-btn secondary" onclick="quickFactorial(10)">10!</button>
@@ -582,44 +600,44 @@
             </div>
 
             <div class="btn-group">
-              <button onclick="calculateFactorial()">计算阶乘</button>
-              <button class="secondary" onclick="clearFactorial()">清空</button>
+              <button onclick="calculateFactorial()">Faktöriyel hesapla</button>
+              <button class="secondary" onclick="clearFactorial()">Temizle</button>
             </div>
           </div>
 
           <!-- Multi-permutation Tab -->
           <div id="multi-tab" class="tab-content">
             <div class="formula-box">
-              <div class="formula-title">多重排列公式</div>
+              <div class="formula-title">Çoklu permütasyon formülü</div>
               <div>n! / (n1! × n2! × ... × nk!)</div>
-              <div>n个元素中有重复元素的排列数</div>
+              <div>nÖğeler arasında tekrarlanan öğeler içeren permütasyon sayısı</div>
             </div>
 
             <div class="grid-inputs">
               <label>
-                总元素数 (n)
+                toplam eleman sayısı (n)
                 <input type="number" id="multiN" value="5" min="1" max="170" />
               </label>
             </div>
 
             <label>
-              各类元素个数（用逗号分隔）
-              <input type="text" id="multiCounts" value="2,2,1" placeholder="例如: 2,2,1" />
+              Her türden öğe sayısı (virgülle ayrılmış olarak))
+              <input type="text" id="multiCounts" value="2,2,1" placeholder="örneğin: 2,2,1" />
             </label>
             <p style="font-size: 0.875rem; color: var(--pico-muted-color)">
-              例如: AABBC 共5个元素，A有2个，B有2个，C有1个，输入: 2,2,1
+              örneğin: AABBC toplam5elemanlar, AEvet2bir, BEvet2bir, CEvet1, girin: 2,2,1
             </p>
 
             <div class="btn-group">
-              <button onclick="calculateMulti()">计算多重排列</button>
-              <button class="secondary" onclick="clearMulti()">清空</button>
+              <button onclick="calculateMulti()">Birden çok permütasyonu hesaplayın</button>
+              <button class="secondary" onclick="clearMulti()">Temizle</button>
             </div>
 
             <div class="example-box">
-              <div class="example-title">应用场景</div>
+              <div class="example-title">Uygulama senaryoları</div>
               <ul>
-                <li>MISSISSIPPI的排列数：11!/(4!×4!×2!×1!) = 34,650种</li>
-                <li>分配相同物品给不同人</li>
+                <li>MISSISSIPPIpermütasyon sayısı:11!/(4!×4!×2!×1!) = 34,650türler</li>
+                <li>Aynı eşyaları farklı kişilere dağıtın</li>
               </ul>
             </div>
           </div>
@@ -627,39 +645,39 @@
           <!-- Circular Permutation Tab -->
           <div id="circular-tab" class="tab-content">
             <div class="formula-box">
-              <div class="formula-title">圆排列公式 = (n-1)!</div>
-              <div>n个不同元素围成一圈的排列数</div>
+              <div class="formula-title">Daire düzenleme formülü = (n-1)!</div>
+              <div>nBir dairedeki farklı elemanların diziliş sayısı</div>
             </div>
 
             <div class="grid-inputs">
               <label>
-                元素数 (n)
+                eleman sayısı (n)
                 <input type="number" id="circularN" value="5" min="1" max="170" />
               </label>
             </div>
 
             <label>
               <input type="checkbox" id="circularNecklace" />
-              项链问题（考虑翻转对称，除以2）
+              Kolye problemi (çevirme simetrisini düşünün, şuna bölün:2)
             </label>
 
             <div class="btn-group">
-              <button onclick="calculateCircular()">计算圆排列</button>
-              <button class="secondary" onclick="clearCircular()">清空</button>
+              <button onclick="calculateCircular()">Daire düzenlemesini hesapla</button>
+              <button class="secondary" onclick="clearCircular()">Temizle</button>
             </div>
 
             <div class="example-box">
-              <div class="example-title">应用场景</div>
+              <div class="example-title">Uygulama senaryoları</div>
               <ul>
-                <li>5人围圆桌坐的方式：(5-1)! = 24种</li>
-                <li>项链珠子排列（可翻转）：(n-1)!/2</li>
+                <li>5İnsanların yuvarlak masa etrafında oturma şekli:(5-1)! = 24türler</li>
+                <li>Kolye boncuk düzenlemesi (tersine çevrilebilir)):(n-1)!/2</li>
               </ul>
             </div>
           </div>
 
           <div class="result-box">
             <h2 id="result">--</h2>
-            <p id="resultDetail">输入数值并点击计算</p>
+            <p id="resultDetail">Değeri girin ve Hesapla'ya tıklayın</p>
           </div>
 
           <div class="step-box" id="steps" style="display: none"></div>

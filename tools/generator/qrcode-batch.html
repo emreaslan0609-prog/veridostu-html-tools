@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>批量二维码生成器 - WebUtils</title>
+    <title>Toplu QR kodu oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="批量二维码生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Toplu QR kod oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yükleme yapmadan tarayıcı yerel işlemi"
     />
-    <meta name="keywords" content="批量二维码生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="Toplu QR kodu oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/qrcode-batch" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/qrcode-batch" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="批量二维码生成器 - WebUtils" />
+    <meta property="og:title" content="Toplu QR kodu oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="批量二维码生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Toplu QR kod oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yükleme yapmadan tarayıcı yerel işlemi"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/qrcode-batch" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/qrcode-batch" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="批量二维码生成器 - WebUtils" />
+    <meta name="twitter:title" content="Toplu QR kodu oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="批量二维码生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Toplu QR kod oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yükleme yapmadan tarayıcı yerel işlemi"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "批量二维码生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/qrcode-batch"
+            "name": "Toplu QR kodu oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/qrcode-batch"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "批量二维码生成器 - WebUtils",
+        "name": "Toplu QR kodu oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -705,19 +705,23 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>批量二维码生成器</h1>
-          <p class="subtitle">一次生成多个二维码，支持批量下载</p>
+          <h1>Toplu QR kodu oluşturucu</h1>
+          <p class="subtitle">
+            Aynı anda birden fazla QR kodu oluşturun ve toplu indirmeyi destekleyin
+          </p>
         </header>
 
         <div class="panel">
-          <h2 class="panel-title">输入内容</h2>
+          <h2 class="panel-title">İçeriği girin</h2>
           <div class="input-section">
-            <label>批量内容 (每行一个)</label>
+            <label>toplu içerik (her satıra bir tane)</label>
             <textarea
               id="batchInput"
               placeholder="https://example.com
@@ -728,12 +732,15 @@ Hello World
 https://example.com
 https://github.com
 https://google.com</textarea>
-            <p class="input-hint">每行输入一个内容，支持网址、文本等。空行会被忽略。</p>
+            <p class="input-hint">
+              Her satıra bir içerik, destekleyici URL, metin vb. girin. Boş satırlar dikkate
+              alınmaz.
+            </p>
           </div>
 
           <div class="options-grid">
             <div class="option-item">
-              <label>尺寸 (px)</label>
+              <label>Boyut (px)</label>
               <select id="qrSize">
                 <option value="128">128 x 128</option>
                 <option value="200" selected="">200 x 200</option>
@@ -744,7 +751,7 @@ https://google.com</textarea>
               </select>
             </div>
             <div class="option-item">
-              <label>容错级别</label>
+              <label>hata tolerans düzeyi</label>
               <select id="errorLevel">
                 <option value="L">L (7%)</option>
                 <option value="M" selected="">M (15%)</option>
@@ -753,51 +760,51 @@ https://google.com</textarea>
               </select>
             </div>
             <div class="option-item">
-              <label>边距</label>
+              <label>marj</label>
               <select id="margin">
-                <option value="0">无边距</option>
+                <option value="0">Kenarlıksız</option>
                 <option value="1">1</option>
                 <option value="2" selected="">2</option>
                 <option value="4">4</option>
               </select>
             </div>
             <div class="option-item">
-              <label>前景色</label>
+              <label>ön plan rengi</label>
               <div class="color-input">
                 <input
                   type="color"
                   id="darkColor"
                   value="#000000"
                   onchange="syncColorInput('dark')"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
                 <input
                   type="text"
                   id="darkColorText"
                   value="#000000"
                   onchange="syncColorPicker('dark')"
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
               </div>
             </div>
             <div class="option-item">
-              <label>背景色</label>
+              <label>arka plan rengi</label>
               <div class="color-input">
                 <input
                   type="color"
                   id="lightColor"
                   value="#ffffff"
                   onchange="syncColorInput('light')"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
                 <input
                   type="text"
                   id="lightColorText"
                   value="#ffffff"
                   onchange="syncColorPicker('light')"
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
               </div>
             </div>
@@ -806,33 +813,33 @@ https://google.com</textarea>
           <div class="btn-row">
             <button class="btn btn-primary" onclick="generateAll()">
               <span>⚡</span>
-              批量生成
+              Toplu üretim
             </button>
             <button class="btn btn-secondary" onclick="clearInput()">
               <span>🗑️</span>
-              清空
+              Temizle
             </button>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">生成结果</h2>
+          <h2 class="panel-title">Sonuç oluştur</h2>
 
           <div class="stats" id="stats" style="display: none">
             <div class="stat-item">
               <span class="stat-value" id="totalCount">0</span>
-              <span class="stat-label">总数</span>
+              <span class="stat-label">toplam</span>
             </div>
             <button class="btn btn-primary" onclick="downloadAll()" id="downloadAllBtn" disabled="">
               <span>📦</span>
-              全部下载 (ZIP)
+              Tümünü indir (ZIP)
             </button>
           </div>
 
           <div class="qr-grid" id="qrGrid">
             <div class="empty-state">
               <div class="icon">📱</div>
-              <p>输入内容后点击"批量生成"</p>
+              <p>İçeriği girdikten sonra tıklayın"Toplu üretim"</p>
             </div>
           </div>
         </div>

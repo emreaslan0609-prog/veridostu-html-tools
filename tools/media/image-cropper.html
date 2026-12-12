@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片裁剪工具 - WebUtils</title>
+    <title>Resim kırpma aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="自由裁剪或按比例裁剪图片" />
-    <meta name="keywords" content="image crop 图片 裁剪 剪切" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Görüntüleri serbestçe veya orantılı olarak kırpın" />
+    <meta name="keywords" content="image crop resim kırpma" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-cropper" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-cropper" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片裁剪工具 - WebUtils" />
-    <meta property="og:description" content="自由裁剪或按比例裁剪图片" />
+    <meta property="og:title" content="Resim kırpma aracı - Veridostu Araçlar" />
+    <meta property="og:description" content="Görüntüleri serbestçe veya orantılı olarak kırpın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-cropper" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-cropper" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片裁剪工具 - WebUtils" />
-    <meta name="twitter:description" content="自由裁剪或按比例裁剪图片" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Resim kırpma aracı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Görüntüleri serbestçe veya orantılı olarak kırpın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片裁剪工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-cropper"
+            "name": "Resim kırpma aracı",
+            "item": "https://tools.veridostu.com/tools/media/image-cropper"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片裁剪工具 - WebUtils",
+        "name": "Resim kırpma aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -490,11 +490,13 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>✂️ 图片裁剪工具</h1>
+        <h1>Resim kırpma aracı</h1>
         <div class="card">
           <div
             class="upload-area"
@@ -502,11 +504,11 @@
             onclick="document.getElementById('fileInput').click()"
           >
             <div class="upload-icon">📁</div>
-            <p>点击或拖拽图片到这里</p>
+            <p>Resmi buraya tıklayın veya sürükleyin</p>
             <input type="file" id="fileInput" accept="image/*" hidden="" />
           </div>
           <div class="presets">
-            <button class="preset" onclick="setRatio(null)" aria-label="自由">自由</button>
+            <button class="preset" onclick="setRatio(null)" aria-label="özgürlük">özgürlük</button>
             <button class="preset" onclick="setRatio(1)" aria-label="1:1">1:1</button>
             <button class="preset" onclick="setRatio(16 / 9)" aria-label="16:9">16:9</button>
             <button class="preset" onclick="setRatio(4 / 3)" aria-label="4:3">4:3</button>
@@ -514,7 +516,7 @@
             <button class="preset" onclick="setRatio(9 / 16)" aria-label="9:16">9:16</button>
           </div>
           <div class="crop-container" id="cropContainer">
-            <img id="cropImage" alt="待裁剪图片" />
+            <img id="cropImage" alt="Kırpılacak resim" />
             <div class="crop-box" id="cropBox">
               <div class="crop-handle nw" data-handle="nw"></div>
               <div class="crop-handle ne" data-handle="ne"></div>
@@ -524,7 +526,7 @@
           </div>
           <div class="info" id="info" style="display: none">
             <span>
-              裁剪区域:
+              mahsul alanı:
               <strong id="cropSize">-</strong>
             </span>
           </div>
@@ -533,9 +535,9 @@
             id="cropBtn"
             onclick="cropImage()"
             disabled=""
-            aria-label="裁剪并下载"
+            aria-label="Kırp ve indir"
           >
-            裁剪并下载
+            Kırp ve indir
           </button>
         </div>
       </div>

@@ -218,7 +218,7 @@ function renderCategories() {
 // ==================== 渲染工具卡片 ====================
 let renderedCount = 0;
 
-const CLEAN_URL_HOSTS = new Set(['tools.realtime-ai.chat', 'localhost', '127.0.0.1']);
+const CLEAN_URL_HOSTS = new Set(['tools.veridostu.com', 'localhost', '127.0.0.1']);
 const CLEAN_URL_HOST_SUFFIXES = ['.vercel.app', '.netlify.app', '.pages.dev'];
 
 function hostSupportsCleanUrls() {
@@ -291,7 +291,8 @@ function createToolCard(tool, index) {
 
   const tag = document.createElement('span');
   tag.className = 'tool-tag';
-  tag.textContent = tool.category;
+  tag.textContent =
+    CATEGORIES.find((category) => category.id === tool.category)?.name || tool.category;
 
   const arrow = document.createElement('span');
   arrow.className = 'tool-arrow';

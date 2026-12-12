@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>String Escape - WebUtils</title>
+    <title>Dizeden Kaçış | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="String Escape，在线使用，开发工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="String Escape, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="string escape" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/string-escape" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/string-escape" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="String Escape - WebUtils" />
+    <meta property="og:title" content="String Escape - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="String Escape，在线使用，开发工具，浏览器本地运行无需上传"
+      content="String Escape, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/string-escape" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/string-escape" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="String Escape - WebUtils" />
+    <meta name="twitter:title" content="String Escape - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="String Escape，在线使用，开发工具，浏览器本地运行无需上传"
+      content="String Escape, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "String Escape",
-            "item": "https://tools.realtime-ai.chat/tools/dev/string-escape"
+            "item": "https://tools.veridostu.com/tools/dev/string-escape"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "String Escape - WebUtils",
+        "name": "String Escape - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -488,93 +491,95 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()">☀️</button>
-        <h1>字符串转义工具</h1>
-        <p class="desc">转义和反转义字符串</p>
+        <h1>Dizeden Kaçış</h1>
+        <p class="desc">Dizelerden kaçış ve kaçışı kaldırma</p>
 
         <div class="card">
           <div class="options">
-            <label>语言/格式:</label>
+            <label>dil/Biçim:</label>
             <select id="format">
               <option value="javascript">JavaScript / JSON</option>
               <option value="html">HTML</option>
               <option value="url">URL</option>
               <option value="unicode">Unicode</option>
-              <option value="regex">正则表达式</option>
+              <option value="regex">düzenli ifade</option>
             </select>
           </div>
 
           <div class="btn-row">
-            <button class="btn primary" onclick="escapeStr()">转义 →</button>
-            <button class="btn primary" onclick="unescapeStr()">← 反转义</button>
-            <button class="btn" onclick="copyOutput()">复制结果</button>
-            <button class="btn" onclick="clearAll()">清空</button>
+            <button class="btn primary" onclick="escapeStr()">kaçış →</button>
+            <button class="btn primary" onclick="unescapeStr()">← Kaçmayı önleyen</button>
+            <button class="btn" onclick="copyOutput()">Sonuçları kopyala</button>
+            <button class="btn" onclick="clearAll()">Temizle</button>
           </div>
 
           <div class="editor-grid">
             <div class="editor-section">
-              <h4>输入</h4>
-              <textarea id="input" placeholder="输入要转义的文本...">
+              <h4>Girdi</h4>
+              <textarea id="input" placeholder="Kaçmak için metni girin...">
 Hello "World"
 This is a	tab and
 new line.</textarea>
             </div>
             <div class="editor-section">
-              <h4>输出</h4>
+              <h4>Çıktı</h4>
               <textarea id="output" readonly=""></textarea>
             </div>
           </div>
 
           <div class="escape-table">
-            <h4>常用转义字符</h4>
+            <h4>Yaygın olarak kullanılan kaçış karakterleri</h4>
             <table>
               <tbody>
                 <tr>
-                  <th>字符</th>
+                  <th>karakter</th>
                   <th>JavaScript</th>
                   <th>HTML</th>
                   <th>URL</th>
-                  <th>描述</th>
+                  <th>Açıklama</th>
                 </tr>
                 <tr>
-                  <td>换行</td>
+                  <td>yeni satır</td>
                   <td><code>\n</code></td>
                   <td><code>&lt;br&gt;</code></td>
                   <td><code>%0A</code></td>
-                  <td>换行符</td>
+                  <td>yeni satır karakteri</td>
                 </tr>
                 <tr>
                   <td>Tab</td>
                   <td><code>\t</code></td>
                   <td><code>&amp;#9;</code></td>
                   <td><code>%09</code></td>
-                  <td>制表符</td>
+                  <td>sekme karakteri</td>
                 </tr>
                 <tr>
                   <td>"</td>
                   <td><code>\"</code></td>
                   <td><code>&amp;quot;</code></td>
                   <td><code>%22</code></td>
-                  <td>双引号</td>
+                  <td>çift tırnak</td>
                 </tr>
                 <tr>
                   <td>'</td>
                   <td><code>\'</code></td>
                   <td><code>&amp;#39;</code></td>
                   <td><code>%27</code></td>
-                  <td>单引号</td>
+                  <td>tek alıntı</td>
                 </tr>
                 <tr>
                   <td>\</td>
                   <td><code>\\</code></td>
                   <td><code>\</code></td>
                   <td><code>%5C</code></td>
-                  <td>反斜杠</td>
+                  <td>ters eğik çizgi</td>
                 </tr>
               </tbody>
             </table>
@@ -582,8 +587,8 @@ new line.</textarea>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

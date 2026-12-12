@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Slug Generator - WebUtils</title>
+    <title>Sümüklüböcek Jeneratörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Slug Generator，在线使用，文本工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Slug Generator, Çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
     <meta name="keywords" content="slug generator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/slug-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/slug-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Slug Generator - WebUtils" />
+    <meta property="og:title" content="Slug Generator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Slug Generator，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Slug Generator, Çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/slug-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/slug-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Slug Generator - WebUtils" />
+    <meta name="twitter:title" content="Slug Generator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Slug Generator，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Slug Generator, Çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Slug Generator",
-            "item": "https://tools.realtime-ai.chat/tools/text/slug-generator"
+            "item": "https://tools.veridostu.com/tools/text/slug-generator"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Slug Generator - WebUtils",
+        "name": "Slug Generator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -478,55 +481,57 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🔗 URL Slug生成器</h1>
+        <h1>Sümüklüböcek Jeneratörü</h1>
         <div class="card">
           <div class="input-group">
-            <label>输入文本</label>
+            <label>Metni girin</label>
             <input
               type="text"
               id="input"
-              placeholder="输入标题或文本..."
+              placeholder="Başlık veya metni girin..."
               value="Hello World! 这是一个测试"
             />
           </div>
           <div class="options">
             <label class="option">
               <input type="checkbox" id="lowercase" checked="" />
-              小写
+              küçük harf
             </label>
             <label class="option">
               <input type="checkbox" id="removeChinese" />
-              移除中文
+              Çince'yi kaldır
             </label>
             <label class="option">
               <input type="checkbox" id="maxLength" />
-              限制长度
+              Sınır uzunluğu
             </label>
           </div>
           <div class="input-group">
-            <label>分隔符</label>
+            <label>sınırlayıcı</label>
             <select id="separator">
-              <option value="-">连字符 (-)</option>
-              <option value="_">下划线 (_)</option>
-              <option value=".">点 (.)</option>
-              <option value="">无</option>
+              <option value="-">kısa çizgi (-)</option>
+              <option value="_">Altı çizili (_)</option>
+              <option value=".">nokta (.)</option>
+              <option value="">Yok</option>
             </select>
           </div>
           <div class="result">
-            <div class="result-label">生成的Slug</div>
-            <div class="result-value" id="output">hello-world-这是一个测试</div>
+            <div class="result-label">oluşturulanSlug</div>
+            <div class="result-value" id="output">hello-world-bu bir test</div>
           </div>
-          <button class="copy-btn" onclick="copySlug()">复制Slug</button>
+          <button class="copy-btn" onclick="copySlug()">KopyalaSlug</button>
           <div class="examples">
-            <div class="examples-title">常见用途</div>
-            <div class="example-item">• 网页URL路径</div>
-            <div class="example-item">• 文件命名</div>
-            <div class="example-item">• 数据库标识符</div>
-            <div class="example-item">• SEO友好链接</div>
+            <div class="examples-title">Yaygın kullanımlar</div>
+            <div class="example-item">• web sayfasıURLyol</div>
+            <div class="example-item">• Dosya adlandırma</div>
+            <div class="example-item">• veritabanı tanımlayıcı</div>
+            <div class="example-item">• SEODost bağlantılar</div>
           </div>
         </div>
       </div>

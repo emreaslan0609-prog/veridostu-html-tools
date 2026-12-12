@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片水印 - WebUtils</title>
+    <title>Resim filigranı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="为图片添加文字或图片水印，支持平铺" />
-    <meta name="keywords" content="图片 水印 watermark 文字 logo" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Resimlere metin veya resim filigranı ekleyin, döşemeleri destekleyin"
+    />
+    <meta name="keywords" content="Resim filigranı watermark metin logo" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-watermark" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-watermark" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片水印 - WebUtils" />
-    <meta property="og:description" content="为图片添加文字或图片水印，支持平铺" />
+    <meta property="og:title" content="Resim filigranı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Resimlere metin veya resim filigranı ekleyin, döşemeleri destekleyin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-watermark" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-watermark" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片水印 - WebUtils" />
-    <meta name="twitter:description" content="为图片添加文字或图片水印，支持平铺" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Resim filigranı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Resimlere metin veya resim filigranı ekleyin, döşemeleri destekleyin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片水印",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-watermark"
+            "name": "Resim filigranı",
+            "item": "https://tools.veridostu.com/tools/media/image-watermark"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片水印 - WebUtils",
+        "name": "Resim filigranı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -655,21 +664,23 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>图片水印</h1>
-        <p class="subtitle">为图片添加文字或图片水印</p>
+        <h1>Resim filigranı</h1>
+        <p class="subtitle">Resimlere metin veya resim filigranı ekleme</p>
 
         <div class="layout">
           <div class="main-area">
             <div class="card">
               <div class="upload-area" id="uploadArea">
                 <div class="upload-icon">🖼️</div>
-                <p>点击或拖拽图片到此处</p>
+                <p>Resmi buraya tıklayın veya sürükleyin</p>
                 <p style="font-size: 12px; color: var(--color-text-secondary); margin-top: 8px">
-                  支持 JPG、PNG、WebP 格式
+                  destek JPG, PNG, WebP Biçim
                 </p>
                 <input type="file" id="fileInput" accept="image/*" />
               </div>
@@ -682,18 +693,18 @@
           <div class="sidebar">
             <div class="card">
               <div class="tabs">
-                <button class="tab-btn active" data-tab="text">文字水印</button>
-                <button class="tab-btn" data-tab="image">图片水印</button>
+                <button class="tab-btn active" data-tab="text">metin filigranı</button>
+                <button class="tab-btn" data-tab="image">Resim filigranı</button>
               </div>
 
               <div class="tab-content active" id="textTab">
                 <div class="control-group">
-                  <label>水印文字</label>
-                  <textarea id="watermarkText" rows="2" placeholder="请输入水印文字">
-© WebUtils</textarea>
+                  <label>filigran metni</label>
+                  <textarea id="watermarkText" rows="2" placeholder="Lütfen filigran metnini girin">
+© Veridostu Araçlar</textarea>
                 </div>
                 <div class="control-group">
-                  <label>字体</label>
+                  <label>yazı tipi</label>
                   <select id="fontFamily">
                     <option value="Arial">Arial</option>
                     <option value="Helvetica">Helvetica</option>
@@ -705,22 +716,22 @@
                   </select>
                 </div>
                 <div class="control-group">
-                  <label>字体大小</label>
+                  <label>yazı tipi boyutu</label>
                   <div class="range-row">
                     <input type="range" id="fontSize" min="12" max="200" value="48" />
                     <span class="range-value" id="fontSizeValue">48px</span>
                   </div>
                 </div>
                 <div class="control-group">
-                  <label for="input-----">文字颜色</label>
-                  <input type="color" id="textColor" value="#ffffff" aria-label="颜色选择器" />
+                  <label for="input-----">metin rengi</label>
+                  <input type="color" id="textColor" value="#ffffff" aria-label="renk seçici" />
                 </div>
                 <div class="control-group">
-                  <label for="input-----">描边颜色</label>
-                  <input type="color" id="strokeColor" value="#000000" aria-label="颜色选择器" />
+                  <label for="input-----">kontur rengi</label>
+                  <input type="color" id="strokeColor" value="#000000" aria-label="renk seçici" />
                 </div>
                 <div class="control-group">
-                  <label>描边宽度</label>
+                  <label>kontur genişliği</label>
                   <div class="range-row">
                     <input type="range" id="strokeWidth" min="0" max="10" value="2" />
                     <span class="range-value" id="strokeWidthValue">2px</span>
@@ -730,7 +741,7 @@
 
               <div class="tab-content" id="imageTab">
                 <div class="control-group">
-                  <label for="input-----">水印图片</label>
+                  <label for="input-----">filigran resmi</label>
                   <input
                     type="file"
                     id="watermarkImageInput"
@@ -738,11 +749,11 @@
                     style="padding: 8px"
                   />
                   <div class="watermark-image-preview" id="watermarkPreview">
-                    <span>未选择图片</span>
+                    <span>Resim seçilmedi</span>
                   </div>
                 </div>
                 <div class="control-group">
-                  <label>水印大小</label>
+                  <label>Filigran boyutu</label>
                   <div class="range-row">
                     <input type="range" id="watermarkScale" min="5" max="100" value="20" />
                     <span class="range-value" id="watermarkScaleValue">20%</span>
@@ -750,10 +761,10 @@
                 </div>
               </div>
 
-              <div class="section-title" style="margin-top: 20px">通用设置</div>
+              <div class="section-title" style="margin-top: 20px">Genel ayarlar</div>
 
               <div class="control-group">
-                <label>透明度</label>
+                <label>Şeffaflık</label>
                 <div class="range-row">
                   <input type="range" id="opacity" min="0.1" max="1" step="0.1" value="0.7" />
                   <span class="range-value" id="opacityValue">70%</span>
@@ -761,7 +772,7 @@
               </div>
 
               <div class="control-group">
-                <label>旋转角度</label>
+                <label>dönme açısı</label>
                 <div class="range-row">
                   <input type="range" id="rotation" min="-180" max="180" value="0" />
                   <span class="range-value" id="rotationValue">0°</span>
@@ -769,7 +780,7 @@
               </div>
 
               <div class="control-group">
-                <label>位置</label>
+                <label>konum</label>
                 <div class="position-grid">
                   <button class="pos-btn" data-pos="nw">↖</button>
                   <button class="pos-btn" data-pos="n">↑</button>
@@ -786,12 +797,12 @@
               <div class="control-group">
                 <label>
                   <input type="checkbox" id="tileMode" />
-                  平铺水印
+                  Döşeme filigranı
                 </label>
               </div>
 
-              <button class="btn btn-secondary" id="resetBtn">重新选择图片</button>
-              <button class="btn btn-primary" id="downloadBtn" disabled="">下载图片</button>
+              <button class="btn btn-secondary" id="resetBtn">Resmi yeniden seç</button>
+              <button class="btn btn-primary" id="downloadBtn" disabled="">Resimleri indir</button>
             </div>
           </div>
         </div>

@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Glob 模式测试 - WebUtils</title>
+    <title>Glob desen testi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Glob 模式匹配测试" />
-    <meta name="keywords" content="glob 模式测试" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Glob desen eşleştirme testi" />
+    <meta name="keywords" content="glob desen testi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/glob-tester" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/glob-tester" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Glob 模式测试 - WebUtils" />
-    <meta property="og:description" content="Glob 模式匹配测试" />
+    <meta property="og:title" content="Glob desen testi - Veridostu Araçlar" />
+    <meta property="og:description" content="Glob desen eşleştirme testi" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/glob-tester" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/glob-tester" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Glob 模式测试 - WebUtils" />
-    <meta name="twitter:description" content="Glob 模式匹配测试" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Glob desen testi - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Glob desen eşleştirme testi" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Glob 模式测试",
-            "item": "https://tools.realtime-ai.chat/tools/dev/glob-tester"
+            "name": "Glob desen testi",
+            "item": "https://tools.veridostu.com/tools/dev/glob-tester"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Glob 模式测试 - WebUtils",
+        "name": "Glob desen testi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -791,38 +791,45 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <header>
-          <h1>Glob 模式测试</h1>
-          <p class="desc">测试 glob 通配符模式匹配文件路径，支持 *, **, ?, [], {} 等语法</p>
+          <h1>Glob desen testi</h1>
+          <p class="desc">
+            test glob Joker karakter deseniyle eşleşen dosya yolları desteklenir *, **, ?, [], {}
+            vb. Dilbilgisi
+          </p>
         </header>
 
         <div class="card">
           <div class="btn-row">
-            <button id="btnPaste">粘贴路径</button>
-            <button id="btnShare">分享链接</button>
-            <button id="btnClear">清空</button>
+            <button id="btnPaste">Yolu yapıştır</button>
+            <button id="btnShare">bağlantıyı paylaş</button>
+            <button id="btnClear">Temizle</button>
           </div>
 
-          <label class="section-label">Glob 模式</label>
+          <label class="section-label">Glob mod</label>
           <div class="pattern-input-wrapper">
             <input
               type="text"
               id="pattern"
               class="pattern-input"
-              placeholder="输入 glob 模式，如 **/*.js"
+              placeholder="Girdi glob modu gibi **/*.js"
             />
           </div>
 
-          <div id="explanation" class="pattern-explanation">输入 glob 模式后将显示模式说明</div>
+          <div id="explanation" class="pattern-explanation">
+            Girdi glob Modun açıklaması, moddan sonra görüntülenecektir
+          </div>
 
           <div class="presets">
-            <div class="presets-title">常用模式：</div>
+            <div class="presets-title">Ortak desenler:</div>
             <div class="presets-list">
               <button class="preset-btn" data-pattern="*.js">*.js</button>
               <button class="preset-btn" data-pattern="**/*.ts">**/*.ts</button>
@@ -835,10 +842,10 @@
             </div>
           </div>
 
-          <label class="section-label" for="paths">文件路径（每行一个）</label>
+          <label class="section-label" for="paths">Dosya yolları (satır başına bir tane))</label>
           <textarea
             id="paths"
-            placeholder="输入文件路径，每行一个，如：
+            placeholder="Her satıra bir tane gelecek şekilde dosya yolunu girin, örneğin:
 src/index.js
 src/utils/helper.ts
 tests/unit/test.spec.js
@@ -848,60 +855,62 @@ node_modules/lodash/index.js"
 
           <div class="stats">
             <div class="stat-item">
-              <span class="stat-label">总数</span>
+              <span class="stat-label">toplam</span>
               <span class="stat-value" id="totalCount">0</span>
             </div>
             <div class="stat-item">
-              <span class="stat-label">匹配</span>
+              <span class="stat-label">maç</span>
               <span class="stat-value matched" id="matchedCount">0</span>
             </div>
             <div class="stat-item">
-              <span class="stat-label">未匹配</span>
+              <span class="stat-label">Eşleşmedi</span>
               <span class="stat-value unmatched" id="unmatchedCount">0</span>
             </div>
           </div>
 
           <div class="results-section">
-            <label class="section-label">匹配结果</label>
+            <label class="section-label">Maç sonuçları</label>
             <div class="results-list" id="resultsList">
-              <div class="no-paths">请输入文件路径进行测试</div>
+              <div class="no-paths">Lütfen test için dosya yolunu girin</div>
             </div>
           </div>
 
           <div class="syntax-reference">
-            <div class="syntax-title">Glob 语法参考</div>
+            <div class="syntax-title">Glob Dilbilgisi referansı</div>
             <div class="syntax-grid">
               <div class="syntax-item">
                 <span class="syntax-pattern">*</span>
-                <span class="syntax-desc">匹配任意字符（不含路径分隔符）</span>
+                <span class="syntax-desc">
+                  Herhangi bir karakterle eşleşir (yol ayırıcılar hariç))
+                </span>
               </div>
               <div class="syntax-item">
                 <span class="syntax-pattern">**</span>
-                <span class="syntax-desc">匹配任意层级目录</span>
+                <span class="syntax-desc">Herhangi bir dizin düzeyiyle eşleştirin</span>
               </div>
               <div class="syntax-item">
                 <span class="syntax-pattern">?</span>
-                <span class="syntax-desc">匹配单个任意字符</span>
+                <span class="syntax-desc">Herhangi bir tek karakterle eşleşir</span>
               </div>
               <div class="syntax-item">
                 <span class="syntax-pattern">[abc]</span>
-                <span class="syntax-desc">匹配括号内的任意一个字符</span>
+                <span class="syntax-desc">Parantez içindeki herhangi bir karakteri eşleştirin</span>
               </div>
               <div class="syntax-item">
                 <span class="syntax-pattern">[a-z]</span>
-                <span class="syntax-desc">匹配字符范围</span>
+                <span class="syntax-desc">Karakter aralığını eşleştir</span>
               </div>
               <div class="syntax-item">
                 <span class="syntax-pattern">{a,b}</span>
-                <span class="syntax-desc">匹配任意一个选项</span>
+                <span class="syntax-desc">Herhangi bir seçeneği eşleştirin</span>
               </div>
               <div class="syntax-item">
                 <span class="syntax-pattern">!(x)</span>
-                <span class="syntax-desc">排除匹配（否定模式）</span>
+                <span class="syntax-desc">Eşleşmeleri hariç tut (negatif model)</span>
               </div>
               <div class="syntax-item">
                 <span class="syntax-pattern">@(a|b)</span>
-                <span class="syntax-desc">匹配 a 或 b 中的一个</span>
+                <span class="syntax-desc">maç a veya b biri</span>
               </div>
             </div>
           </div>
@@ -909,14 +918,14 @@ node_modules/lodash/index.js"
 
         <footer>
           <a
-            href="https://github.com/chicogong/html-tools/blob/main/tools/dev/glob-tester.html"
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools/blob/main/tools/dev/glob-tester.html"
             target="_blank"
             rel="noreferrer"
           >
             View source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

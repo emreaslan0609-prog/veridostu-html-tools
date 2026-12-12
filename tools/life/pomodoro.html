@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>番茄钟 - WebUtils</title>
+    <title>Pomodoro | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="番茄工作法计时器" />
-    <meta name="keywords" content="番茄钟 life" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Pomodoro Tekniği Zamanlayıcı" />
+    <meta name="keywords" content="Pomodoro life" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/pomodoro" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/pomodoro" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="番茄钟 - WebUtils" />
-    <meta property="og:description" content="番茄工作法计时器" />
+    <meta property="og:title" content="Pomodoro - Veridostu Araçlar" />
+    <meta property="og:description" content="Pomodoro Tekniği Zamanlayıcı" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/pomodoro" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/pomodoro" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="番茄钟 - WebUtils" />
-    <meta name="twitter:description" content="番茄工作法计时器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Pomodoro - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Pomodoro Tekniği Zamanlayıcı" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "番茄钟",
-            "item": "https://tools.realtime-ai.chat/tools/life/pomodoro"
+            "name": "Pomodoro",
+            "item": "https://tools.veridostu.com/tools/life/pomodoro"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "番茄钟 - WebUtils",
+        "name": "Pomodoro - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -432,26 +432,28 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🍅 番茄钟</h1>
-        <div class="mode" id="mode">工作时间</div>
+        <h1>Pomodoro</h1>
+        <div class="mode" id="mode">çalışma saatleri</div>
         <div class="timer" id="timer">25:00</div>
         <div class="btns">
-          <button class="btn primary" id="startBtn" onclick="toggleTimer()">开始</button>
-          <button class="btn secondary" onclick="resetTimer()">重置</button>
+          <button class="btn primary" id="startBtn" onclick="toggleTimer()">başlangıç</button>
+          <button class="btn secondary" onclick="resetTimer()">Sıfırla</button>
         </div>
         <div class="settings">
-          <div class="setting active" onclick="setMode('work')">工作 25分</div>
-          <div class="setting" onclick="setMode('short')">短休 5分</div>
-          <div class="setting" onclick="setMode('long')">长休 15分</div>
+          <div class="setting active" onclick="setMode('work')">iş 25puan</div>
+          <div class="setting" onclick="setMode('short')">kısa mola 5puan</div>
+          <div class="setting" onclick="setMode('long')">uzun dinlenme 15puan</div>
         </div>
         <div class="count">
-          完成番茄:
+          Bitmiş Domates:
           <span id="count">0</span>
-          个
+          bir
         </div>
       </div>
     </div>

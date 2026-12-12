@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>VO₂max 估算器 - WebUtils</title>
+    <title>VO₂max tahminci | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="通过 Cooper 12 分钟跑或静息心率公式估算最大摄氧量（VO₂max），评估心肺适能等级。"
+      content="Geçmek Cooper 12 Maksimum oksijen alımını tahmin etmek için dakika koşu veya dinlenme kalp atış hızı formülü(VO₂max), Kardiyorespiratuar kondisyon düzeyini değerlendirin."
     />
     <meta
       name="keywords"
-      content="vo2max 最大摄氧量 有氧能力 cooper test rockport 心肺 健身 跑步 运动"
+      content="vo2max maksimum oksijen alımı aerobik kapasitesi cooper test rockport kardiyo fitness koşu egzersizi"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/vo2max-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/vo2max-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="VO₂max 估算器 - WebUtils" />
+    <meta property="og:title" content="VO₂max tahminci - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="通过 Cooper 12 分钟跑或静息心率公式估算最大摄氧量（VO₂max），评估心肺适能等级。"
+      content="Geçmek Cooper 12 Maksimum oksijen alımını tahmin etmek için dakika koşu veya dinlenme kalp atış hızı formülü(VO₂max), Kardiyorespiratuar kondisyon düzeyini değerlendirin."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/health/vo2max-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/vo2max-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="VO₂max 估算器 - WebUtils" />
+    <meta name="twitter:title" content="VO₂max tahminci - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="通过 Cooper 12 分钟跑或静息心率公式估算最大摄氧量（VO₂max），评估心肺适能等级。"
+      content="Geçmek Cooper 12 Maksimum oksijen alımını tahmin etmek için dakika koşu veya dinlenme kalp atış hızı formülü(VO₂max), Kardiyorespiratuar kondisyon düzeyini değerlendirin."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "VO₂max 估算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/vo2max-calculator"
+            "name": "VO₂max tahminci",
+            "item": "https://tools.veridostu.com/tools/health/vo2max-calculator"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "VO₂max 估算器 - WebUtils",
+        "name": "VO₂max tahminci - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1103,6 +1100,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1111,21 +1110,25 @@
           <div class="tool-header">
             <div class="tool-icon">🫁</div>
             <div class="tool-info">
-              <h1>VO₂max 估算器</h1>
-              <p class="desc">通过 Cooper 跑步测试或静息心率公式估算最大摄氧量，评估心肺适能等级</p>
+              <h1>VO₂max tahminci</h1>
+              <p class="desc">
+                Geçmek Cooper Maksimum VO2'yi tahmin etmek ve kardiyorespiratuar kondisyon
+                seviyesini değerlendirmek için testi veya dinlenme kalp atış hızı formülünü
+                çalıştırın
+              </p>
             </div>
           </div>
 
           <!-- 方法选择 -->
-          <div class="method-tabs" role="tablist" aria-label="估算方法">
+          <div class="method-tabs" role="tablist" aria-label="Tahmin yöntemi">
             <button id="tabCooper" class="method-tab active" role="tab" aria-selected="true">
-              Cooper 12 分钟跑
+              Cooper 12 dakika koşusu
             </button>
             <button id="tabHR" class="method-tab" role="tab" aria-selected="false">
-              静息心率法
+              dinlenme kalp atış hızı yöntemi
             </button>
             <button id="tabRockport" class="method-tab" role="tab" aria-selected="false">
-              Rockport 步行测试
+              Rockport yürüme testi
             </button>
           </div>
 
@@ -1133,7 +1136,9 @@
           <div id="sectionCooper" class="input-section active">
             <div class="input-grid">
               <div class="field-group">
-                <label class="field-label" for="cooperDist">12 分钟跑距离</label>
+                <label class="field-label" for="cooperDist">
+                  12 dakika cinsinden koşu mesafesi
+                </label>
                 <input
                   id="cooperDist"
                   class="field-input"
@@ -1141,12 +1146,12 @@
                   min="500"
                   max="6000"
                   step="10"
-                  placeholder="例如 2400"
+                  placeholder="örneğin 2400"
                 />
-                <span class="field-hint">单位：米（建议在操场测量）</span>
+                <span class="field-hint">Birim: Metre (oyun alanında ölçülmesi önerilir))</span>
               </div>
               <div class="field-group">
-                <label class="field-label" for="cooperAge">年龄</label>
+                <label class="field-label" for="cooperAge">yaş</label>
                 <input
                   id="cooperAge"
                   class="field-input"
@@ -1154,21 +1159,23 @@
                   min="10"
                   max="100"
                   step="1"
-                  placeholder="例如 30"
+                  placeholder="örneğin 30"
                 />
-                <span class="field-hint">用于查对应年龄段评级表</span>
+                <span class="field-hint">
+                  İlgili yaş grubuna ait derecelendirme tablosunu kontrol etmek için kullanılır
+                </span>
               </div>
               <div class="field-group">
-                <label class="field-label" for="cooperSex">性别</label>
+                <label class="field-label" for="cooperSex">cinsiyet</label>
                 <select id="cooperSex" class="field-select">
-                  <option value="male">男</option>
-                  <option value="female">女</option>
+                  <option value="male">erkek</option>
+                  <option value="female">kadın</option>
                 </select>
               </div>
             </div>
             <div class="formula-note">
-              <strong>公式：</strong>
-              VO₂max = (距离米 − 504.9) ÷ 44.73 &nbsp;·&nbsp;Cooper K. H. (1968)
+              <strong>formül:</strong>
+              VO₂max = (Mesafe ölçerler − 504.9) ÷ 44.73 &nbsp;·&nbsp;Cooper K. H. (1968)
             </div>
           </div>
 
@@ -1176,7 +1183,7 @@
           <div id="sectionHR" class="input-section">
             <div class="input-grid">
               <div class="field-group">
-                <label class="field-label" for="hrResting">静息心率（RHR）</label>
+                <label class="field-label" for="hrResting">dinlenme kalp atış hızı(RHR)</label>
                 <input
                   id="hrResting"
                   class="field-input"
@@ -1184,12 +1191,12 @@
                   min="30"
                   max="120"
                   step="1"
-                  placeholder="例如 60"
+                  placeholder="örneğin 60"
                 />
-                <span class="field-hint">bpm，早晨起床前测量最准</span>
+                <span class="field-hint">bpm, Sabah kalkmadan önce ölçüm yapmak en doğrudur</span>
               </div>
               <div class="field-group">
-                <label class="field-label" for="hrAge">年龄</label>
+                <label class="field-label" for="hrAge">yaş</label>
                 <input
                   id="hrAge"
                   class="field-input"
@@ -1197,22 +1204,24 @@
                   min="10"
                   max="100"
                   step="1"
-                  placeholder="例如 30"
+                  placeholder="örneğin 30"
                 />
-                <span class="field-hint">用于计算最大心率（220 − 年龄）</span>
+                <span class="field-hint">
+                  Maksimum kalp atış hızını hesaplamak için kullanılır(220 − yaş)
+                </span>
               </div>
               <div class="field-group">
-                <label class="field-label" for="hrSex">性别</label>
+                <label class="field-label" for="hrSex">cinsiyet</label>
                 <select id="hrSex" class="field-select">
-                  <option value="male">男</option>
-                  <option value="female">女</option>
+                  <option value="male">erkek</option>
+                  <option value="female">kadın</option>
                 </select>
               </div>
             </div>
             <div class="formula-note">
-              <strong>公式：</strong>
-              VO₂max = 15 × (最大心率 ÷ 静息心率) &nbsp;·&nbsp;Uth et al. (2004) &nbsp;|&nbsp;
-              最大心率 = 220 − 年龄
+              <strong>formül:</strong>
+              VO₂max = 15 × (maksimum kalp atış hızı ÷ dinlenme kalp atış hızı) &nbsp;·&nbsp;Uth et
+              al. (2004) &nbsp;|&nbsp; maksimum kalp atış hızı = 220 − yaş
             </div>
           </div>
 
@@ -1220,7 +1229,7 @@
           <div id="sectionRockport" class="input-section">
             <div class="input-grid">
               <div class="field-group">
-                <label class="field-label" for="rpTime">1.6 km 步行时间</label>
+                <label class="field-label" for="rpTime">1.6 km Yürüyüş zamanı</label>
                 <input
                   id="rpTime"
                   class="field-input"
@@ -1228,12 +1237,14 @@
                   min="8"
                   max="30"
                   step="0.1"
-                  placeholder="例如 14.5"
+                  placeholder="örneğin 14.5"
                 />
-                <span class="field-hint">分钟（走完 1600 m 所需时间）</span>
+                <span class="field-hint">dakika (tamamlandı) 1600 m gerekli zaman)</span>
               </div>
               <div class="field-group">
-                <label class="field-label" for="rpHR">完成后即时心率</label>
+                <label class="field-label" for="rpHR">
+                  Tamamlandıktan sonra anlık kalp atış hızı
+                </label>
                 <input
                   id="rpHR"
                   class="field-input"
@@ -1241,12 +1252,12 @@
                   min="50"
                   max="220"
                   step="1"
-                  placeholder="例如 130"
+                  placeholder="örneğin 130"
                 />
-                <span class="field-hint">bpm，步行结束后立即测量</span>
+                <span class="field-hint">bpm, Yürüyüşten hemen sonra ölçün</span>
               </div>
               <div class="field-group">
-                <label class="field-label" for="rpWeight">体重</label>
+                <label class="field-label" for="rpWeight">ağırlık</label>
                 <input
                   id="rpWeight"
                   class="field-input"
@@ -1254,12 +1265,12 @@
                   min="20"
                   max="300"
                   step="0.1"
-                  placeholder="例如 70"
+                  placeholder="örneğin 70"
                 />
-                <span class="field-hint">千克（kg）</span>
+                <span class="field-hint">kilogram(kg)</span>
               </div>
               <div class="field-group">
-                <label class="field-label" for="rpAge">年龄</label>
+                <label class="field-label" for="rpAge">yaş</label>
                 <input
                   id="rpAge"
                   class="field-input"
@@ -1267,29 +1278,30 @@
                   min="10"
                   max="100"
                   step="1"
-                  placeholder="例如 30"
+                  placeholder="örneğin 30"
                 />
               </div>
               <div class="field-group">
-                <label class="field-label" for="rpSex">性别</label>
+                <label class="field-label" for="rpSex">cinsiyet</label>
                 <select id="rpSex" class="field-select">
-                  <option value="male">男</option>
-                  <option value="female">女</option>
+                  <option value="male">erkek</option>
+                  <option value="female">kadın</option>
                 </select>
               </div>
             </div>
             <div class="formula-note">
-              <strong>公式：</strong>
-              VO₂max = 132.853 − (0.0769 × 体重磅) − (0.3877 × 年龄) + (6.315 × 性别系数) − (3.2649
-              × 时间) − (0.1565 × 心率) &nbsp;·&nbsp; Kline et al. (1987)
+              <strong>formül:</strong>
+              VO₂max = 132.853 − (0.0769 × pound cinsinden vücut ağırlığı) − (0.3877 × yaş) + (6.315
+              × Cinsiyet katsayısı) − (3.2649 × zaman) − (0.1565 × kalp atış hızı) &nbsp;·&nbsp;
+              Kline et al. (1987)
             </div>
           </div>
 
           <!-- 计算按钮 -->
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnCalc" class="btn btn-primary">计算 VO₂max</button>
-              <button id="btnReset" class="btn">重置</button>
+              <button id="btnCalc" class="btn btn-primary">Hesapla VO₂max</button>
+              <button id="btnReset" class="btn">Sıfırla</button>
             </div>
           </div>
 
@@ -1307,33 +1319,35 @@
                   <div id="ratingFill" class="rating-fill" style="width: 0%"></div>
                 </div>
                 <div class="rating-scale">
-                  <span>极差 (&lt;20)</span>
-                  <span>良好 (50)</span>
-                  <span>优秀 (&gt;70)</span>
+                  <span>Çok fakir (&lt;20)</span>
+                  <span>iyi (50)</span>
+                  <span>Mükemmel (&gt;70)</span>
                 </div>
               </div>
             </div>
 
             <!-- 参考表格 -->
             <div class="fitness-table">
-              <div class="fitness-table-title">年龄 / 性别对应等级参考（ml/kg/min）</div>
+              <div class="fitness-table-title">
+                yaş / Cinsiyet uyumu düzeyi referansı(ml/kg/min)
+              </div>
               <table id="referenceTable">
                 <thead>
                   <tr>
-                    <th>等级</th>
-                    <th>男 20–29</th>
-                    <th>男 30–39</th>
-                    <th>男 40–49</th>
-                    <th>女 20–29</th>
-                    <th>女 30–39</th>
-                    <th>女 40–49</th>
+                    <th>seviye</th>
+                    <th>erkek 20–29</th>
+                    <th>erkek 30–39</th>
+                    <th>erkek 40–49</th>
+                    <th>kadın 20–29</th>
+                    <th>kadın 30–39</th>
+                    <th>kadın 40–49</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td>
                       <span class="dot" style="background: #f43f5e"></span>
-                      极差
+                      Çok fakir
                     </td>
                     <td>&lt; 33</td>
                     <td>&lt; 31</td>
@@ -1345,7 +1359,7 @@
                   <tr>
                     <td>
                       <span class="dot" style="background: #ff9f1c"></span>
-                      差
+                      Zayıf
                     </td>
                     <td>33–36</td>
                     <td>31–34</td>
@@ -1357,7 +1371,7 @@
                   <tr>
                     <td>
                       <span class="dot" style="background: #fbbf24"></span>
-                      一般
+                      Ortalama
                     </td>
                     <td>37–41</td>
                     <td>35–39</td>
@@ -1369,7 +1383,7 @@
                   <tr>
                     <td>
                       <span class="dot" style="background: #4cc9f0"></span>
-                      良好
+                      iyi
                     </td>
                     <td>42–46</td>
                     <td>40–44</td>
@@ -1381,7 +1395,7 @@
                   <tr>
                     <td>
                       <span class="dot" style="background: #10b981"></span>
-                      优秀
+                      Mükemmel
                     </td>
                     <td>47–52</td>
                     <td>45–50</td>
@@ -1393,7 +1407,7 @@
                   <tr>
                     <td>
                       <span class="dot" style="background: #00f5d4"></span>
-                      精英
+                      Elit
                     </td>
                     <td>&gt; 52</td>
                     <td>&gt; 50</td>
@@ -1416,24 +1430,28 @@
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statGrade">—</span>
-                <span class="stat-label">等级</span>
+                <span class="stat-label">seviye</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statPct">—</span>
-                <span class="stat-label">百分位</span>
+                <span class="stat-label">yüzdelik dilim</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1447,20 +1465,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/#health"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/#health"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "VO₂max 估算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/vo2max-calculator"
+            "name": "VO₂max tahminci",
+            "item": "https://tools.veridostu.com/tools/health/vo2max-calculator"
           }
         ]
       }

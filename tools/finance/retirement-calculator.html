@@ -1,40 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>退休计算器 - WebUtils</title>
+    <title>emeklilik hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算退休所需资金和储蓄计划" />
-    <meta name="keywords" content="退休 养老 储蓄 规划 养老金" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Emeklilik fonlarını ve tasarruf planını hesaplayın" />
+    <meta name="keywords" content="emeklilik emeklilik tasarruf planlaması emeklilik" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/finance/retirement-calculator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/finance/retirement-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="退休计算器 - WebUtils" />
-    <meta property="og:description" content="计算退休所需资金和储蓄计划" />
+    <meta property="og:title" content="emeklilik hesaplayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Emeklilik fonlarını ve tasarruf planını hesaplayın" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/finance/retirement-calculator"
+      content="https://tools.veridostu.com/tools/finance/retirement-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="退休计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算退休所需资金和储蓄计划" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="emeklilik hesaplayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Emeklilik fonlarını ve tasarruf planını hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/tools/finance/"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/tools/finance/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "退休计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/retirement-calculator"
+            "name": "emeklilik hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/finance/retirement-calculator"
           }
         ]
       }
@@ -75,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "退休计算器 - WebUtils",
+        "name": "emeklilik hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -533,153 +530,155 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>🏖️ 退休计算器</h1>
-        <p class="subtitle">计算退休所需资金和储蓄计划</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>emeklilik hesaplayıcısı</h1>
+        <p class="subtitle">Emeklilik fonlarını ve tasarruf planını hesaplayın</p>
 
         <div class="grid">
           <div class="card">
-            <div class="card-title">基本信息</div>
+            <div class="card-title">Temel bilgiler</div>
             <div class="form-group">
-              <label for="input-----">当前年龄</label>
+              <label for="input-----">şimdiki yaş</label>
               <input
                 type="number"
                 id="currentAge"
                 value="30"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------">计划退休年龄</label>
+              <label for="input-------">planlanan emeklilik yaşı</label>
               <input
                 type="number"
                 id="retireAge"
                 value="60"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----">预期寿命</label>
+              <label for="input-----">yaşam beklentisi</label>
               <input
                 type="number"
                 id="lifeExpectancy"
                 value="85"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">财务信息</div>
+            <div class="card-title">mali bilgiler</div>
             <div class="form-group">
-              <label for="input-----------">当前退休储蓄 (元)</label>
+              <label for="input-----------">Mevcut emeklilik tasarrufları (yuan)</label>
               <input
                 type="number"
                 id="currentSavings"
                 value="100000"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">每月储蓄金额 (元)</label>
+              <label for="input-----------">aylık tasarruf tutarı (yuan)</label>
               <input
                 type="number"
                 id="monthlySavings"
                 value="5000"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input------------">预期年化收益率 (%)</label>
+              <label for="input------------">Beklenen yıllık getiri (%)</label>
               <input
                 type="number"
                 id="returnRate"
                 value="6"
                 step="0.1"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">退休后支出</div>
+            <div class="card-title">Emeklilik sonrası harcamalar</div>
             <div class="form-group">
-              <label for="input------------">退休后每月支出 (元)</label>
+              <label for="input------------">Emeklilik sonrası aylık masraflar (yuan)</label>
               <input
                 type="number"
                 id="monthlyExpense"
                 value="8000"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input--------">通胀率 (%)</label>
+              <label for="input--------">enflasyon oranı (%)</label>
               <input
                 type="number"
                 id="inflationRate"
                 value="3"
                 step="0.1"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input--------------">预计社保养老金 (元/月)</label>
+              <label for="input--------------">Tahmini sosyal güvenlik emekliliği (yuan/ay)</label>
               <input
                 type="number"
                 id="pension"
                 value="3000"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div>
             <div class="result-hero">
-              <div class="label">退休所需资金</div>
+              <div class="label">Emeklilik için gerekli finansman</div>
               <div class="big" id="targetAmount">¥0</div>
-              <div class="tip">不含社保，仅个人储蓄部分</div>
+              <div class="tip">Sosyal güvenlik hariçtir, yalnızca kişisel tasarruflar</div>
             </div>
 
             <div class="card" style="margin-top: 20px">
-              <div class="card-title">预测结果</div>
+              <div class="card-title">Tahmin sonuçları</div>
               <div class="result-row">
-                <span class="label">距离退休还有</span>
-                <span class="value" id="yearsToRetire">0 年</span>
+                <span class="label">Hala emeklilikten çok uzaktayız</span>
+                <span class="value" id="yearsToRetire">0 yıl</span>
               </div>
               <div class="result-row">
-                <span class="label">退休时预计积累</span>
+                <span class="label">Emeklilikte beklenen birikim</span>
                 <span class="value" id="projectedSavings">¥0</span>
               </div>
               <div class="result-row">
-                <span class="label">资金缺口/盈余</span>
+                <span class="label">fon açığı/fazlalık</span>
                 <span class="value" id="gap">¥0</span>
               </div>
 
               <div class="progress-section">
                 <div class="progress-label">
-                  <span>目标达成进度</span>
+                  <span>Hedefe ulaşma ilerlemesi</span>
                   <span id="progressPercent">0%</span>
                 </div>
                 <div class="progress-bar">
@@ -693,21 +692,23 @@
         </div>
 
         <div class="card">
-          <div class="card-title">详细分析</div>
+          <div class="card-title">Detaylı analiz</div>
           <div class="result-row">
-            <span class="label">退休后每月支出（考虑通胀）</span>
+            <span class="label">
+              Emeklilik sonrası aylık giderler (enflasyon dikkate alınarak))
+            </span>
             <span class="value" id="futureExpense">¥0</span>
           </div>
           <div class="result-row">
-            <span class="label">每月净支出（扣除社保）</span>
+            <span class="label">Net aylık giderler (sosyal güvenlik hariç))</span>
             <span class="value" id="netExpense">¥0</span>
           </div>
           <div class="result-row">
-            <span class="label">退休后生活年数</span>
-            <span class="value" id="retirementYears">0 年</span>
+            <span class="label">Emeklilik sonrası yaşam yılları</span>
+            <span class="value" id="retirementYears">0 yıl</span>
           </div>
           <div class="result-row">
-            <span class="label">建议每月储蓄</span>
+            <span class="label">Önerilen aylık tasarruflar</span>
             <span class="value" id="suggestedSavings">¥0</span>
           </div>
         </div>

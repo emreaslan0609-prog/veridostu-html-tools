@@ -1,43 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS 压缩/美化工具 - WebUtils</title>
+    <title>CSS sıkıştırıcı ve düzenleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CSS 压缩/美化工具，在线使用，开发工具，浏览器本地运行无需上传"
+      content="CSS Sıkıştırma/Güzelleştirme aracı, çevrimiçi kullanım, geliştirme aracı, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="keywords" content="css 压缩/美化工具" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="css Sıkıştırma/güzelleştirme araçları" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-minifier" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-minifier" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS 压缩/美化工具 - WebUtils" />
+    <meta property="og:title" content="CSS Sıkıştırma/güzelleştirme araçları - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="CSS 压缩/美化工具，在线使用，开发工具，浏览器本地运行无需上传"
+      content="CSS Sıkıştırma/Güzelleştirme aracı, çevrimiçi kullanım, geliştirme aracı, yüklemeden tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-minifier" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-minifier" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS 压缩/美化工具 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="CSS Sıkıştırma/güzelleştirme araçları - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="CSS 压缩/美化工具，在线使用，开发工具，浏览器本地运行无需上传"
+      content="CSS Sıkıştırma/Güzelleştirme aracı, çevrimiçi kullanım, geliştirme aracı, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS 压缩/美化工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-minifier"
+            "name": "CSS Sıkıştırma/güzelleştirme araçları",
+            "item": "https://tools.veridostu.com/tools/dev/css-minifier"
           }
         ]
       }
@@ -78,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS 压缩/美化工具 - WebUtils",
+        "name": "CSS Sıkıştırma/güzelleştirme araçları - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -457,65 +460,67 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>CSS 代码压缩器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <h1>CSS sıkıştırıcı ve düzenleyici</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
         </header>
 
         <div class="options-panel">
           <label>
             <input type="checkbox" id="opt-remove-comments" checked="" />
-            移除注释
+            Yorumları kaldır
           </label>
           <label>
             <input type="checkbox" id="opt-remove-whitespace" checked="" />
-            移除空白
+            Beyaz alanı kaldır
           </label>
           <label>
             <input type="checkbox" id="opt-remove-semicolon" checked="" />
-            移除末尾分号
+            Sondaki noktalı virgülü kaldır
           </label>
           <label>
             <input type="checkbox" id="opt-shorten-colors" checked="" />
-            简化颜色值
+            Renk değerlerini basitleştirin
           </label>
           <label>
             <input type="checkbox" id="opt-shorten-zero" checked="" />
-            简化零值
+            Sıfır değerleri basitleştirin
           </label>
           <label>
             <input type="checkbox" id="opt-merge-selectors" />
-            合并相同选择器
+            Aynı seçicileri birleştir
           </label>
         </div>
 
         <div class="compression-info">
           <div class="info-item">
             <div class="value" id="original-size">0</div>
-            <div class="label">原始大小 (bytes)</div>
+            <div class="label">orijinal boyut (bytes)</div>
           </div>
           <div class="info-item">
             <div class="value" id="minified-size">0</div>
-            <div class="label">压缩后 (bytes)</div>
+            <div class="label">Sıkıştırmadan sonra (bytes)</div>
           </div>
           <div class="info-item">
             <div class="value savings-positive" id="savings">0%</div>
-            <div class="label">节省空间</div>
+            <div class="label">yerden tasarruf edin</div>
           </div>
           <div class="info-item">
             <div class="value" id="gzip-estimate">0</div>
-            <div class="label">Gzip 估算 (bytes)</div>
+            <div class="label">Gzip tahmin (bytes)</div>
           </div>
         </div>
 
         <div class="editor-container">
           <div class="editor-panel">
-            <label for="css-input">CSS 输入</label>
-            <textarea id="css-input" placeholder="在此输入 CSS 代码...">
+            <label for="css-input">CSS Girdi</label>
+            <textarea id="css-input" placeholder="Buraya girin CSS kod...">
 /* 主容器样式 */
 .container {
     width: 100%;
@@ -592,55 +597,55 @@
         gap: 10px;
     }
 }</textarea>
-            <div class="stats" id="input-stats">行数: 0 | 选择器: 0 | 属性: 0</div>
+            <div class="stats" id="input-stats">Satır sayısı: 0 | seçici: 0 | Özellikler: 0</div>
           </div>
 
           <div class="editor-panel">
-            <label for="css-output">压缩后的 CSS</label>
+            <label for="css-output">sıkıştırılmış CSS</label>
             <textarea
               id="css-output"
               readonly=""
-              placeholder="压缩后的 CSS 将显示在这里..."
+              placeholder="sıkıştırılmış CSS burada gösterilecek..."
             ></textarea>
-            <div class="stats" id="output-stats">行数: 0</div>
+            <div class="stats" id="output-stats">Satır sayısı: 0</div>
           </div>
         </div>
 
         <div class="button-group">
-          <button onclick="minifyCSS()">压缩</button>
-          <button class="secondary" onclick="beautifyCSS()">美化</button>
-          <button class="secondary" onclick="copyCSS()">复制结果</button>
-          <button class="secondary" onclick="downloadCSS()">下载文件</button>
-          <button class="secondary" onclick="clearAll()">清空</button>
-          <button class="secondary" onclick="loadSample()">加载示例</button>
+          <button onclick="minifyCSS()">Sıkıştırma</button>
+          <button class="secondary" onclick="beautifyCSS()">güzelleştirmek</button>
+          <button class="secondary" onclick="copyCSS()">Sonuçları kopyala</button>
+          <button class="secondary" onclick="downloadCSS()">Dosyayı indir</button>
+          <button class="secondary" onclick="clearAll()">Temizle</button>
+          <button class="secondary" onclick="loadSample()">Örnekler yükleniyor</button>
         </div>
 
         <details>
-          <summary>压缩选项说明</summary>
+          <summary>Sıkıştırma seçeneği açıklaması</summary>
           <ul>
             <li>
-              <strong>移除注释</strong>
-              - 删除所有 CSS 注释 (/* ... */)
+              <strong>Yorumları kaldır</strong>
+              - Tümünü sil CSS Yorum (/* ... */)
             </li>
             <li>
-              <strong>移除空白</strong>
-              - 删除不必要的空格、换行和制表符
+              <strong>Beyaz alanı kaldır</strong>
+              - Gereksiz boşlukları, yeni satırları ve sekmeleri kaldırın
             </li>
             <li>
-              <strong>移除末尾分号</strong>
-              - 删除规则块最后一个声明的分号
+              <strong>Sondaki noktalı virgülü kaldır</strong>
+              - Kural bloğundaki son ifadeden noktalı virgülü kaldırın
             </li>
             <li>
-              <strong>简化颜色值</strong>
-              - 将 #ffffff 转换为 #fff，rgb() 转换为十六进制
+              <strong>Renk değerlerini basitleştirin</strong>
+              - irade #ffffff Şuna dönüştür: #fff, rgb() Onaltılı sayıya dönüştür
             </li>
             <li>
-              <strong>简化零值</strong>
-              - 将 0px, 0em 等转换为 0
+              <strong>Sıfır değerleri basitleştirin</strong>
+              - irade 0px, 0em vb. dönüştürüldü 0
             </li>
             <li>
-              <strong>合并相同选择器</strong>
-              - 合并具有相同选择器的规则块
+              <strong>Aynı seçicileri birleştir</strong>
+              - Kural bloklarını aynı seçiciyle birleştirme
             </li>
           </ul>
         </details>

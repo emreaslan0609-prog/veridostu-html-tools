@@ -1,40 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>二进制翻译器 - WebUtils</title>
+    <title>ikili çevirmen | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="文本与二进制、十进制、十六进制、八进制互转" />
+    <meta
+      name="description"
+      content="Metni ikili, ondalık, onaltılı ve sekizli tabana dönüştürün"
+    />
     <meta
       name="keywords"
-      content="进制转换 二进制 十进制 十六进制 八进制 binary hex octal 二进制翻译器"
+      content="Temel dönüşüm ikili ondalık onaltılık sekizli binary hex octal ikili çevirmen"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/binary-translator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/binary-translator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="二进制翻译器 - WebUtils" />
-    <meta property="og:description" content="文本与二进制、十进制、十六进制、八进制互转" />
+    <meta property="og:title" content="ikili çevirmen - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Metni ikili, ondalık, onaltılı ve sekizli tabana dönüştürün"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/converter/binary-translator"
+      content="https://tools.veridostu.com/tools/converter/binary-translator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="二进制翻译器 - WebUtils" />
-    <meta name="twitter:description" content="文本与二进制、十进制、十六进制、八进制互转" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="ikili çevirmen - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Metni ikili, ondalık, onaltılı ve sekizli tabana dönüştürün"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "二进制翻译器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/binary-translator"
+            "name": "ikili çevirmen",
+            "item": "https://tools.veridostu.com/tools/converter/binary-translator"
           }
         ]
       }
@@ -75,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "二进制翻译器 - WebUtils",
+        "name": "ikili çevirmen - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -542,71 +551,73 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>二进制转换器</h1>
+        <h1>ikili çevirmen</h1>
         <div class="card">
           <div class="input-group">
             <label>
               <span class="label-icon label-text">Aa</span>
-              文本
+              metin
             </label>
             <div class="input-wrapper">
-              <textarea id="textInput" placeholder="输入文本..."></textarea>
-              <button class="copy-btn" onclick="copyValue('textInput')">复制</button>
+              <textarea id="textInput" placeholder="Metni girin..."></textarea>
+              <button class="copy-btn" onclick="copyValue('textInput')">Kopyala</button>
             </div>
           </div>
           <div class="input-group">
             <label>
               <span class="label-icon label-bin">01</span>
-              二进制 (Binary)
+              ikili (Binary)
             </label>
             <div class="input-wrapper">
               <textarea
                 id="binaryInput"
                 placeholder="01001000 01100101 01101100 01101100 01101111"
               ></textarea>
-              <button class="copy-btn" onclick="copyValue('binaryInput')">复制</button>
+              <button class="copy-btn" onclick="copyValue('binaryInput')">Kopyala</button>
             </div>
           </div>
           <div class="input-group">
             <label>
               <span class="label-icon label-dec">10</span>
-              十进制 (Decimal)
+              ondalık sayı (Decimal)
             </label>
             <div class="input-wrapper">
               <textarea id="decimalInput" placeholder="72 101 108 108 111"></textarea>
-              <button class="copy-btn" onclick="copyValue('decimalInput')">复制</button>
+              <button class="copy-btn" onclick="copyValue('decimalInput')">Kopyala</button>
             </div>
           </div>
           <div class="input-group">
             <label>
               <span class="label-icon label-hex">0x</span>
-              十六进制 (Hexadecimal)
+              onaltılık (Hexadecimal)
             </label>
             <div class="input-wrapper">
               <textarea id="hexInput" placeholder="48 65 6C 6C 6F"></textarea>
-              <button class="copy-btn" onclick="copyValue('hexInput')">复制</button>
+              <button class="copy-btn" onclick="copyValue('hexInput')">Kopyala</button>
             </div>
           </div>
           <div class="input-group">
             <label>
               <span class="label-icon label-oct">8</span>
-              八进制 (Octal)
+              sekizli (Octal)
             </label>
             <div class="input-wrapper">
               <textarea id="octalInput" placeholder="110 145 154 154 157"></textarea>
-              <button class="copy-btn" onclick="copyValue('octalInput')">复制</button>
+              <button class="copy-btn" onclick="copyValue('octalInput')">Kopyala</button>
             </div>
           </div>
           <div class="btn-group">
-            <button class="btn btn-secondary" onclick="clearAll()">清空</button>
-            <button class="btn btn-primary" onclick="loadSample()">加载示例</button>
+            <button class="btn btn-secondary" onclick="clearAll()">Temizle</button>
+            <button class="btn btn-primary" onclick="loadSample()">Örnekler yükleniyor</button>
           </div>
           <div class="info-section">
-            <h3>字符详情</h3>
+            <h3>Karakter ayrıntıları</h3>
             <div class="char-display" id="charDisplay"></div>
           </div>
         </div>

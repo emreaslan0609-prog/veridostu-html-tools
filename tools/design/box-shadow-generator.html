@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>阴影生成器 - WebUtils</title>
+    <title>gölge oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="CSS box-shadow 阴影效果可视化编辑器" />
-    <meta name="keywords" content="shadow 阴影 box-shadow css" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="CSS box-shadow Gölge efekti görsel düzenleyicisi" />
+    <meta name="keywords" content="shadow gölge box-shadow css" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/design/box-shadow-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/box-shadow-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="阴影生成器 - WebUtils" />
-    <meta property="og:description" content="CSS box-shadow 阴影效果可视化编辑器" />
+    <meta property="og:title" content="gölge oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="CSS box-shadow Gölge efekti görsel düzenleyicisi" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/box-shadow-generator"
+      content="https://tools.veridostu.com/tools/design/box-shadow-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="阴影生成器 - WebUtils" />
-    <meta name="twitter:description" content="CSS box-shadow 阴影效果可视化编辑器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="gölge oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="CSS box-shadow Gölge efekti görsel düzenleyicisi" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "阴影生成器",
-            "item": "https://tools.realtime-ai.chat/tools/design/box-shadow-generator"
+            "name": "gölge oluşturucu",
+            "item": "https://tools.veridostu.com/tools/design/box-shadow-generator"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "阴影生成器 - WebUtils",
+        "name": "gölge oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -517,34 +517,40 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>CSS 阴影生成器</h1>
-        <p class="desc">可视化创建 CSS box-shadow 效果</p>
+        <h1>gölge oluşturucu</h1>
+        <p class="desc">Görsel yaratım CSS box-shadow Etki</p>
 
         <div class="card">
           <div class="presets">
-            <button class="preset" onclick="applyPreset('soft')" aria-label="柔和">柔和</button>
-            <button class="preset" onclick="applyPreset('medium')" aria-label="中等">中等</button>
-            <button class="preset" onclick="applyPreset('hard')" aria-label="硬朗">硬朗</button>
-            <button class="preset" onclick="applyPreset('layered')" aria-label="层叠">层叠</button>
-            <button class="preset" onclick="applyPreset('inset')" aria-label="内阴影">
-              内阴影
+            <button class="preset" onclick="applyPreset('soft')" aria-label="Yumuşak">
+              Yumuşak
             </button>
-            <button class="preset" onclick="applyPreset('neon')" aria-label="霓虹">霓虹</button>
+            <button class="preset" onclick="applyPreset('medium')" aria-label="orta">orta</button>
+            <button class="preset" onclick="applyPreset('hard')" aria-label="Sert">Sert</button>
+            <button class="preset" onclick="applyPreset('layered')" aria-label="çağlayan">
+              çağlayan
+            </button>
+            <button class="preset" onclick="applyPreset('inset')" aria-label="iç gölge">
+              iç gölge
+            </button>
+            <button class="preset" onclick="applyPreset('neon')" aria-label="neon">neon</button>
           </div>
 
           <div class="preview-area">
-            <div class="preview-box" id="previewBox">预览效果</div>
+            <div class="preview-box" id="previewBox">Önizleme efekti</div>
           </div>
 
           <div class="controls">
             <div class="control-group">
-              <label for="input-----">水平偏移</label>
+              <label for="input-----">yatay ofset</label>
               <input
                 type="range"
                 id="offsetX"
@@ -556,7 +562,7 @@
               <span class="value-display" id="offsetXVal">5px</span>
             </div>
             <div class="control-group">
-              <label for="input-----">垂直偏移</label>
+              <label for="input-----">dikey ofset</label>
               <input
                 type="range"
                 id="offsetY"
@@ -568,12 +574,12 @@
               <span class="value-display" id="offsetYVal">5px</span>
             </div>
             <div class="control-group">
-              <label for="input-----">模糊半径</label>
+              <label for="input-----">bulanıklık yarıçapı</label>
               <input type="range" id="blur" min="0" max="100" value="15" oninput="updateShadow()" />
               <span class="value-display" id="blurVal">15px</span>
             </div>
             <div class="control-group">
-              <label for="input-----">扩展半径</label>
+              <label for="input-----">Genişleme yarıçapı</label>
               <input
                 type="range"
                 id="spread"
@@ -585,15 +591,15 @@
               <span class="value-display" id="spreadVal">0px</span>
             </div>
             <div class="control-group">
-              <label for="input-----">阴影颜色</label>
+              <label for="input-----">gölge rengi</label>
               <input
                 type="color"
                 id="shadowColor"
                 value="#000000"
                 oninput="updateShadow()"
-                aria-label="颜色选择器"
+                aria-label="renk seçici"
               />
-              <label for="input----">透明度</label>
+              <label for="input----">Şeffaflık</label>
               <input
                 type="range"
                 id="opacity"
@@ -607,7 +613,7 @@
             <div class="control-group">
               <label class="checkbox-label">
                 <input type="checkbox" id="inset" onchange="updateShadow()" />
-                内阴影 (inset)
+                iç gölge (inset)
               </label>
             </div>
           </div>
@@ -615,18 +621,18 @@
           <div class="output">
             <textarea id="cssOutput" readonly=""></textarea>
             <div class="btn-row">
-              <button class="btn primary" onclick="copyCSS()" aria-label="复制 CSS">
-                复制 CSS
+              <button class="btn primary" onclick="copyCSS()" aria-label="Kopyala CSS">
+                Kopyala CSS
               </button>
-              <button class="btn" onclick="resetShadow()" aria-label="重置">重置</button>
+              <button class="btn" onclick="resetShadow()" aria-label="Sıfırla">Sıfırla</button>
             </div>
             <div class="status" id="status"></div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

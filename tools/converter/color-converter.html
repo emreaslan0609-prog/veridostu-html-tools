@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>颜色格式转换器 - WebUtils</title>
+    <title>renk formatı dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="颜色格式转换" />
-    <meta name="keywords" content="颜色 HEX RGB HSL 转换 颜色格式转换器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Renk formatı dönüşümü" />
+    <meta name="keywords" content="renk HEX RGB HSL Renk Formatı Dönüştürücüyü Dönüştür" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/converter/color-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/converter/color-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="颜色格式转换器 - WebUtils" />
-    <meta property="og:description" content="颜色格式转换" />
+    <meta property="og:title" content="renk formatı dönüştürücü - Veridostu Araçlar" />
+    <meta property="og:description" content="Renk formatı dönüşümü" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/converter/color-converter"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/converter/color-converter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="颜色格式转换器 - WebUtils" />
-    <meta name="twitter:description" content="颜色格式转换" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="renk formatı dönüştürücü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Renk formatı dönüşümü" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/"
+            "name": "Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/converter/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "颜色格式转换器",
-            "item": "https://tools.realtime-ai.chat/tools/converter/color-converter"
+            "name": "renk formatı dönüştürücü",
+            "item": "https://tools.veridostu.com/tools/converter/color-converter"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "颜色格式转换器 - WebUtils",
+        "name": "renk formatı dönüştürücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -432,16 +429,18 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🎨 颜色转换器</h1>
+        <h1>renk formatı dönüştürücü</h1>
         <div class="card">
           <div class="color-preview" id="preview" style="background: #667eea"></div>
           <div class="input-group">
-            <label for="input------">颜色选择器</label>
-            <input type="color" id="picker" value="#667eea" aria-label="颜色选择器" />
+            <label for="input------">renk seçici</label>
+            <input type="color" id="picker" value="#667eea" aria-label="renk seçici" />
           </div>
           <div class="input-group">
             <label for="input-hex">HEX</label>
@@ -449,8 +448,8 @@
               type="text"
               id="hex"
               value="#667eea"
-              aria-label="文本输入框"
-              placeholder="请输入文本输入框"
+              aria-label="Metin giriş kutusu"
+              placeholder="Lütfen metin giriş kutusuna girin"
             />
           </div>
           <div class="input-group">
@@ -459,8 +458,8 @@
               type="text"
               id="rgb"
               value="rgb(102, 126, 234)"
-              aria-label="文本输入框"
-              placeholder="请输入文本输入框"
+              aria-label="Metin giriş kutusu"
+              placeholder="Lütfen metin giriş kutusuna girin"
             />
           </div>
           <div class="input-group">
@@ -469,8 +468,8 @@
               type="text"
               id="hsl"
               value="hsl(229, 76%, 66%)"
-              aria-label="文本输入框"
-              placeholder="请输入文本输入框"
+              aria-label="Metin giriş kutusu"
+              placeholder="Lütfen metin giriş kutusuna girin"
             />
           </div>
         </div>

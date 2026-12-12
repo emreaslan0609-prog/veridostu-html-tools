@@ -1,46 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>SVG Sprite 生成器 - WebUtils</title>
+    <title>SVG Sprite Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="上传多个 SVG 图标，合并生成 <svg> symbol sprite 文件，并输出每个图标的 <use> 引用代码。"
+      content="Birden fazla yükle SVG Birleştirmeyle oluşturulan simge <svg> symbol sprite dosyalayın ve her simgenin çıktısını alın <use> Teklif kodu."
     />
-    <meta name="keywords" content="svg sprite symbol icon sprite <use> svg icons bundle 图标合并" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="svg sprite symbol icon sprite <use> svg icons bundle Simge birleştirme"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/svg-sprite-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/svg-sprite-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="SVG Sprite 生成器 - WebUtils" />
+    <meta property="og:title" content="SVG Sprite Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="上传多个 SVG 图标，合并生成 <svg> symbol sprite 文件，并输出每个图标的 <use> 引用代码。"
+      content="Birden fazla yükle SVG Birleştirmeyle oluşturulan simge <svg> symbol sprite dosyalayın ve her simgenin çıktısını alın <use> Teklif kodu."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/svg-sprite-generator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/svg-sprite-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="SVG Sprite 生成器 - WebUtils" />
+    <meta name="twitter:title" content="SVG Sprite Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="上传多个 SVG 图标，合并生成 <svg> symbol sprite 文件，并输出每个图标的 <use> 引用代码。"
+      content="Birden fazla yükle SVG Birleştirmeyle oluşturulan simge <svg> symbol sprite dosyalayın ve her simgenin çıktısını alın <use> Teklif kodu."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SVG Sprite 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/svg-sprite-generator"
+            "name": "SVG Sprite Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/svg-sprite-generator"
           }
         ]
       }
@@ -81,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "SVG Sprite 生成器 - WebUtils",
+        "name": "SVG Sprite Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -960,6 +960,8 @@
         font-size: 0.875rem;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -968,51 +970,57 @@
           <div class="tool-header">
             <div class="tool-icon">🎯</div>
             <div class="tool-info">
-              <h1>SVG Sprite 生成器</h1>
+              <h1>SVG Sprite Oluşturucular</h1>
               <p class="desc">
-                上传多个 SVG 图标，合并为 symbol sprite，并输出每个图标的 &lt;use&gt; 引用代码
+                Birden fazla yükle SVG simgeler birleştirildi symbol sprite, ve çıktısını alın
+                &lt;use&gt; Teklif kodu
               </p>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnGenerate" class="btn btn-primary">生成 Sprite</button>
-              <button id="btnDownload" class="btn">下载 SVG</button>
-              <button id="btnCopySprite" class="btn">复制 Sprite</button>
+              <button id="btnGenerate" class="btn btn-primary">Oluştur Sprite</button>
+              <button id="btnDownload" class="btn">İndir SVG</button>
+              <button id="btnCopySprite" class="btn">Kopyala Sprite</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopyUse" class="btn">复制 use 代码</button>
-              <button id="btnClearAll" class="btn">清空</button>
+              <button id="btnCopyUse" class="btn">Kopyala use kod</button>
+              <button id="btnClearAll" class="btn">Temizle</button>
             </div>
           </div>
 
           <div class="options-bar">
             <div class="option-item">
               <input type="checkbox" id="optStripFill" checked="" />
-              <label for="optStripFill">移除 fill 属性（继承颜色）</label>
+              <label for="optStripFill">Kaldır fill Özellikler (kalıtsal renk)</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="optStripStroke" />
-              <label for="optStripStroke">移除 stroke 属性</label>
+              <label for="optStripStroke">Kaldır stroke Özellikler</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="optHidden" checked="" />
-              <label for="optHidden">sprite 使用 display:none 隐藏</label>
+              <label for="optHidden">sprite Kullanım display:none saklamak</label>
             </div>
           </div>
 
           <!-- 拖放区 -->
           <div id="dropZone" class="drop-zone">
             <span class="drop-zone-icon">📁</span>
-            <p class="drop-zone-text">拖放 SVG 文件到这里，或点击选择文件</p>
-            <p class="drop-zone-hint">支持多文件同时上传，仅接受 .svg 文件</p>
+            <p class="drop-zone-text">
+              sürükle ve bırak SVG Burada dosyalayın veya dosyayı seçmek için tıklayın
+            </p>
+            <p class="drop-zone-hint">
+              Aynı anda birden fazla dosya yüklemeyi destekler, yalnızca kabul eder .svg Dosya
+            </p>
             <input type="file" id="fileInput" accept=".svg,image/svg+xml" multiple="" />
           </div>
 
           <!-- 图标列表 -->
           <div id="iconListEmpty" class="empty-state">
-            还没有上传任何图标，上传后可在此预览并重命名
+            Henüz herhangi bir simge yüklenmedi. Yükledikten sonra burada önizleyebilir ve yeniden
+            adlandırabilirsiniz.
           </div>
           <div id="iconList" class="icon-list" style="display: none"></div>
 
@@ -1020,25 +1028,25 @@
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">Sprite SVG 输出</span>
+                <span class="panel-label">Sprite SVG Çıktı</span>
               </div>
               <textarea
                 id="spriteOutput"
                 class="panel-textarea"
                 readonly=""
-                placeholder="生成的 SVG sprite 代码将显示在这里..."
+                placeholder="oluşturulan SVG sprite Kod burada görünecek..."
                 spellcheck="false"
               ></textarea>
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">use 引用代码</span>
+                <span class="panel-label">use Teklif kodu</span>
               </div>
               <textarea
                 id="useOutput"
                 class="panel-textarea"
                 readonly=""
-                placeholder="每个图标的 use 代码将显示在这里..."
+                placeholder="her simge için use Kod burada görünecek..."
                 spellcheck="false"
               ></textarea>
             </div>
@@ -1049,24 +1057,28 @@
             <div id="stats" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="statIcons">0</span>
-                <span class="stat-label">图标</span>
+                <span class="stat-label">simge</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statSize">0 B</span>
-                <span class="stat-label">大小</span>
+                <span class="stat-label">boyut</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1080,20 +1092,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SVG Sprite 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/svg-sprite-generator"
+            "name": "SVG Sprite Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/svg-sprite-generator"
           }
         ]
       }

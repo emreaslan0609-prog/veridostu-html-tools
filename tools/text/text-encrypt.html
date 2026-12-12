@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文本加密工具 - WebUtils</title>
+    <title>metin şifreleme aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="文本加密工具，在线使用，文本工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="text encrypt 文本加密工具" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Metin şifreleme aracı, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="text encrypt metin şifreleme aracı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/text-encrypt" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/text-encrypt" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文本加密工具 - WebUtils" />
+    <meta property="og:title" content="metin şifreleme aracı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="文本加密工具，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Metin şifreleme aracı, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/text-encrypt" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/text-encrypt" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文本加密工具 - WebUtils" />
+    <meta name="twitter:title" content="metin şifreleme aracı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="文本加密工具，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Metin şifreleme aracı, çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本加密工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/text-encrypt"
+            "name": "metin şifreleme aracı",
+            "item": "https://tools.veridostu.com/tools/text/text-encrypt"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文本加密工具 - WebUtils",
+        "name": "metin şifreleme aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -510,22 +513,24 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>文本加密工具</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>metin şifreleme aracı</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </header>
 
         <div class="mode-toggle">
-          <button id="encryptMode" class="active" onclick="setMode('encrypt')">加密</button>
-          <button id="decryptMode" onclick="setMode('decrypt')">解密</button>
+          <button id="encryptMode" class="active" onclick="setMode('encrypt')">Şifreleme</button>
+          <button id="decryptMode" onclick="setMode('decrypt')">Şifreyi çöz</button>
         </div>
 
         <section class="options-section">
-          <h3>选择加密算法</h3>
+          <h3>Şifreleme algoritmasını seçin</h3>
           <div class="algorithm-select" id="algorithmSelect">
             <div
               class="algorithm-item selected"
@@ -533,64 +538,64 @@
               onclick="selectAlgorithm(this)"
             >
               <strong>Base64</strong>
-              <small>编码转换，非真正加密</small>
+              <small>Kod dönüştürme, gerçek şifreleme değil</small>
             </div>
             <div class="algorithm-item" data-algorithm="caesar" onclick="selectAlgorithm(this)">
-              <strong>凯撒密码</strong>
-              <small>经典位移加密</small>
+              <strong>Sezar şifresi</strong>
+              <small>Klasik yer değiştirme şifrelemesi</small>
             </div>
             <div class="algorithm-item" data-algorithm="rot13" onclick="selectAlgorithm(this)">
               <strong>ROT13</strong>
-              <small>字母位移13位</small>
+              <small>harf yer değiştirmesi13Bit</small>
             </div>
             <div class="algorithm-item" data-algorithm="vigenere" onclick="selectAlgorithm(this)">
-              <strong>维吉尼亚密码</strong>
-              <small>多表替换加密</small>
+              <strong>Virginia şifresi</strong>
+              <small>Çoklu tablo değiştirme şifrelemesi</small>
             </div>
             <div class="algorithm-item" data-algorithm="xor" onclick="selectAlgorithm(this)">
-              <strong>XOR加密</strong>
-              <small>异或运算加密</small>
+              <strong>XORŞifreleme</strong>
+              <small>XOR işlemi şifrelemesi</small>
             </div>
             <div class="algorithm-item" data-algorithm="aes" onclick="selectAlgorithm(this)">
               <strong>AES-256</strong>
-              <small>高级加密标准</small>
+              <small>Gelişmiş Şifreleme Standardı</small>
             </div>
             <div class="algorithm-item" data-algorithm="reverse" onclick="selectAlgorithm(this)">
-              <strong>反转</strong>
-              <small>字符顺序反转</small>
+              <strong>ters</strong>
+              <small>ters karakter sırası</small>
             </div>
             <div class="algorithm-item" data-algorithm="morse" onclick="selectAlgorithm(this)">
-              <strong>摩尔斯电码</strong>
-              <small>点划编码</small>
+              <strong>Mors kodu</strong>
+              <small>Nokta-çizgi kodlaması</small>
             </div>
             <div class="algorithm-item" data-algorithm="binary" onclick="selectAlgorithm(this)">
-              <strong>二进制</strong>
-              <small>二进制编码</small>
+              <strong>ikili</strong>
+              <small>ikili kodlama</small>
             </div>
             <div class="algorithm-item" data-algorithm="hex" onclick="selectAlgorithm(this)">
-              <strong>十六进制</strong>
-              <small>Hex编码</small>
+              <strong>onaltılık</strong>
+              <small>Hexkodlama</small>
             </div>
             <div class="algorithm-item" data-algorithm="unicode" onclick="selectAlgorithm(this)">
-              <strong>Unicode转义</strong>
-              <small>\uXXXX格式</small>
+              <strong>Unicodekaçış</strong>
+              <small>\uXXXXBiçim</small>
             </div>
             <div class="algorithm-item" data-algorithm="atbash" onclick="selectAlgorithm(this)">
-              <strong>阿特巴什密码</strong>
-              <small>字母表反转</small>
+              <strong>Atbash kodu</strong>
+              <small>Alfabe ters çevrildi</small>
             </div>
           </div>
 
           <div class="key-section" id="keySection" style="display: none">
             <div class="key-row">
               <div class="input-group">
-                <label for="keyInput" id="keyLabel">密钥</label>
-                <input type="text" id="keyInput" placeholder="输入密钥" />
+                <label for="keyInput" id="keyLabel">anahtar</label>
+                <input type="text" id="keyInput" placeholder="Anahtarı girin" />
               </div>
-              <button class="secondary" onclick="generateKey()">生成随机密钥</button>
+              <button class="secondary" onclick="generateKey()">Rastgele anahtarlar oluştur</button>
             </div>
             <div class="strength-meter" id="strengthMeter" style="display: none">
-              <small>密钥强度</small>
+              <small>Anahtar gücü</small>
               <div class="strength-bar">
                 <div class="strength-fill" id="strengthFill"></div>
               </div>
@@ -600,61 +605,79 @@
 
         <div class="editor-container">
           <div class="editor-box">
-            <label for="inputText" id="inputLabel">原文</label>
-            <textarea id="inputText" placeholder="输入要加密的文本"></textarea>
+            <label for="inputText" id="inputLabel">Orijinal metin</label>
+            <textarea id="inputText" placeholder="Şifrelenecek metni girin"></textarea>
           </div>
           <div class="editor-box">
-            <label for="outputText" id="outputLabel">密文</label>
-            <textarea id="outputText" readonly="" placeholder="加密结果将显示在这里"></textarea>
+            <label for="outputText" id="outputLabel">şifre metni</label>
+            <textarea
+              id="outputText"
+              readonly=""
+              placeholder="Şifreleme sonuçları burada görüntülenecek"
+            ></textarea>
           </div>
         </div>
 
         <div class="btn-group">
-          <button onclick="processText()" id="processBtn">加密</button>
-          <button class="secondary" onclick="swapTexts()">交换输入输出</button>
-          <button class="secondary" onclick="clearAll()">清空</button>
-          <button class="secondary" onclick="copyResult()">复制结果</button>
+          <button onclick="processText()" id="processBtn">Şifreleme</button>
+          <button class="secondary" onclick="swapTexts()">Giriş ve çıkışı değiştir</button>
+          <button class="secondary" onclick="clearAll()">Temizle</button>
+          <button class="secondary" onclick="copyResult()">Sonuçları kopyala</button>
         </div>
 
         <div id="message"></div>
 
         <details class="info-section">
-          <summary>算法说明</summary>
+          <summary>Algoritma açıklaması</summary>
           <div class="info-card">
             <h4>Base64</h4>
             <p>
-              一种将二进制数据编码为ASCII字符的方法。常用于传输数据，但不是真正的加密，容易被解码。
+              İkili verileri şu şekilde kodlayan bir yöntem:ASCIIKarakter yöntemi. Genellikle veri
+              iletmek için kullanılır, ancak gerçek anlamda şifrelenmez ve kolayca çözülebilir..
             </p>
           </div>
           <div class="info-card">
-            <h4>凯撒密码</h4>
+            <h4>Sezar şifresi</h4>
             <p>
-              最古老的加密方法之一，通过将字母表中的每个字母移动固定位置来加密。密钥为位移数（1-25）。
+              En eski şifreleme yöntemlerinden biri olan şifreleme, alfabedeki her harfin sabit bir
+              konuma taşınmasıyla çalışır. Anahtar yer değiştirme numarasıdır(1-25).
             </p>
           </div>
           <div class="info-card">
             <h4>ROT13</h4>
-            <p>凯撒密码的特例，固定位移13位。由于英文字母有26个，加密和解密使用相同操作。</p>
-          </div>
-          <div class="info-card">
-            <h4>维吉尼亚密码</h4>
             <p>
-              使用一系列不同的凯撒密码，通过关键字来确定每个字母的位移量。比单一凯撒密码更安全。
+              Sezar şifresinin özel durumu, sabit yer değiştirme13Biraz. İngilizce harfler
+              olduğundan26, şifreleme ve şifre çözme aynı işlemi kullanır.
             </p>
           </div>
           <div class="info-card">
-            <h4>XOR加密</h4>
-            <p>使用异或运算进行加密。简单但对于一次性密码本是理论上不可破解的。</p>
+            <h4>Virginia şifresi</h4>
+            <p>
+              Bir dizi farklı Sezar şifresi kullanılarak, her harfin yer değiştirme miktarı anahtar
+              kelimeye göre belirlenir. Tek bir Sezar şifresinden daha güvenli.
+            </p>
+          </div>
+          <div class="info-card">
+            <h4>XORŞifreleme</h4>
+            <p>
+              XOR işlemini kullanarak şifreleme. Tek kullanımlık pedler için basit ama teorik olarak
+              kırılmaz.
+            </p>
           </div>
           <div class="info-card">
             <h4>AES-256</h4>
             <p>
-              高级加密标准，目前最安全的对称加密算法之一。使用256位密钥，被广泛应用于各种安全通信。
+              Gelişmiş Şifreleme Standardı, mevcut en güvenli simetrik şifreleme algoritmalarından
+              biridir. Kullanım256Bit anahtarları çeşitli güvenli iletişimlerde yaygın olarak
+              kullanılır.
             </p>
           </div>
           <div class="info-card">
-            <h4>摩尔斯电码</h4>
-            <p>使用点（.）和划（-）的组合来表示字母和数字。历史上用于电报通信。</p>
+            <h4>Mors kodu</h4>
+            <p>
+              kullanım noktası(.)Barış(-)Harf ve sayıların birleşimi. Tarihsel olarak telgraf
+              iletişimi için kullanıldı.
+            </p>
           </div>
         </details>
       </main>

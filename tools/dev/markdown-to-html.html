@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Markdown 转 HTML 转换器 - WebUtils</title>
+    <title>Markdown HTML dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Markdown 转 HTML 转换器，多格式互转，开发工具，浏览器本地运行无需上传"
+      content="Markdown dönüş HTML Dönüştürücü, çoklu format dönüştürme, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="markdown to html markdown 转 html 转换器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="markdown to html markdown dönüş html Dönüştürücüler" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/markdown-to-html" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/markdown-to-html" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Markdown 转 HTML 转换器 - WebUtils" />
+    <meta property="og:title" content="Markdown dönüş HTML Dönüştürücüler - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Markdown 转 HTML 转换器，多格式互转，开发工具，浏览器本地运行无需上传"
+      content="Markdown dönüş HTML Dönüştürücü, çoklu format dönüştürme, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/markdown-to-html" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/markdown-to-html" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Markdown 转 HTML 转换器 - WebUtils" />
+    <meta name="twitter:title" content="Markdown dönüş HTML Dönüştürücüler - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Markdown 转 HTML 转换器，多格式互转，开发工具，浏览器本地运行无需上传"
+      content="Markdown dönüş HTML Dönüştürücü, çoklu format dönüştürme, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Markdown 转 HTML 转换器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/markdown-to-html"
+            "name": "Markdown dönüş HTML Dönüştürücüler",
+            "item": "https://tools.veridostu.com/tools/dev/markdown-to-html"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Markdown 转 HTML 转换器 - WebUtils",
+        "name": "Markdown dönüş HTML Dönüştürücüler - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -442,19 +442,21 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>Markdown 转 HTML 转换器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <h1>Markdown HTML dönüştürücü</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
         </header>
 
         <div class="editor-container">
           <div class="editor-panel">
-            <label for="markdown-input">Markdown 输入</label>
-            <textarea id="markdown-input" placeholder="在此输入 Markdown 内容...">
+            <label for="markdown-input">Markdown Girdi</label>
+            <textarea id="markdown-input" placeholder="Buraya girin Markdown içerik...">
 # 欢迎使用 Markdown 转换器
 
 这是一个**强大**的 Markdown 转 HTML 工具。
@@ -490,14 +492,14 @@ function hello() {
 &gt; 引用文字示例
 
 [访问链接](https://example.com)</textarea>
-            <div class="stats" id="input-stats">字符: 0 | 行数: 0</div>
+            <div class="stats" id="input-stats">karakter: 0 | Satır sayısı: 0</div>
           </div>
 
           <div class="editor-panel">
-            <label>输出结果</label>
+            <label>Çıktı sonuçları</label>
             <div class="tabs">
-              <button id="tab-preview" onclick="switchTab('preview')">预览</button>
-              <button id="tab-html" class="secondary" onclick="switchTab('html')">HTML 代码</button>
+              <button id="tab-preview" onclick="switchTab('preview')">Önizleme</button>
+              <button id="tab-html" class="secondary" onclick="switchTab('html')">HTML kod</button>
             </div>
             <div class="output-container">
               <div id="preview-output" class="output-content active preview-box"></div>
@@ -505,30 +507,33 @@ function hello() {
                 <textarea
                   id="html-code"
                   readonly=""
-                  placeholder="HTML 代码将显示在这里..."
+                  placeholder="HTML Kod burada görünecek..."
                 ></textarea>
               </div>
             </div>
-            <div class="stats" id="output-stats">HTML 字符: 0</div>
+            <div class="stats" id="output-stats">HTML karakter: 0</div>
           </div>
         </div>
 
         <div class="button-group">
-          <button onclick="convertMarkdown()">转换</button>
-          <button class="secondary" onclick="copyHTML()">复制 HTML</button>
-          <button class="secondary" onclick="downloadHTML()">下载 HTML</button>
-          <button class="secondary" onclick="clearAll()">清空</button>
-          <button class="secondary" onclick="loadSample()">加载示例</button>
+          <button onclick="convertMarkdown()">Dönüştür</button>
+          <button class="secondary" onclick="copyHTML()">Kopyala HTML</button>
+          <button class="secondary" onclick="downloadHTML()">İndir HTML</button>
+          <button class="secondary" onclick="clearAll()">Temizle</button>
+          <button class="secondary" onclick="loadSample()">Örnekler yükleniyor</button>
         </div>
 
         <details>
-          <summary>使用说明</summary>
+          <summary>Kullanım</summary>
           <ul>
-            <li>在左侧输入框中输入 Markdown 内容</li>
-            <li>点击"转换"按钮或内容会自动实时转换</li>
-            <li>切换"预览"和"HTML 代码"标签查看不同输出</li>
-            <li>使用"复制 HTML"按钮复制生成的代码</li>
-            <li>使用"下载 HTML"按钮下载完整的 HTML 文件</li>
+            <li>Sol giriş kutusuna girin Markdown içerik</li>
+            <li>
+              Tıklayın"Dönüştür"Düğmeler veya içerik gerçek zamanlı olarak otomatik olarak
+              dönüştürülür
+            </li>
+            <li>anahtar"Önizleme"ve"HTML kod"Farklı çıktıları görüntülemek için etiketler</li>
+            <li>Kullanım"Kopyala HTML"oluşturulan kodu kopyalamak için düğme</li>
+            <li>Kullanım"İndir HTML"Tamamını indirmek için düğmeye basın HTML Dosya</li>
           </ul>
         </details>
       </main>
@@ -617,11 +622,11 @@ function hello() {
       window.downloadHTML = function () {
         const html = document.getElementById("html-code").value;
         const fullHTML = `<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Markdown 转换结果 - WebUtils</title>
+    <title>Markdown 转换结果 - Veridostu Araçlar</title>
     <style>
         body { font-family: var(--font-sans); max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
         pre { background: #f4f4f4; padding: 1rem; overflow-x: auto; border-radius: 4px; }

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Countdown Timer - WebUtils</title>
+    <title>Geri Sayım Sayacı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Countdown Timer，在线使用，生活工具，浏览器本地运行无需上传"
+      content="Countdown Timer, Çevrimiçi kullanım, yaşam aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="countdown timer" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/countdown-timer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/countdown-timer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Countdown Timer - WebUtils" />
+    <meta property="og:title" content="Countdown Timer - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Countdown Timer，在线使用，生活工具，浏览器本地运行无需上传"
+      content="Countdown Timer, Çevrimiçi kullanım, yaşam aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/countdown-timer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/countdown-timer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Countdown Timer - WebUtils" />
+    <meta name="twitter:title" content="Countdown Timer - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Countdown Timer，在线使用，生活工具，浏览器本地运行无需上传"
+      content="Countdown Timer, Çevrimiçi kullanım, yaşam aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Countdown Timer",
-            "item": "https://tools.realtime-ai.chat/tools/life/countdown-timer"
+            "item": "https://tools.veridostu.com/tools/life/countdown-timer"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Countdown Timer - WebUtils",
+        "name": "Countdown Timer - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -514,19 +514,21 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>倒计时器</h1>
-        <p class="desc">设置倒计时提醒</p>
+        <h1>Geri Sayım Sayacı</h1>
+        <p class="desc">Geri sayım hatırlatıcısını ayarla</p>
 
         <div class="card">
           <div class="display" id="display">
             <div class="time" id="timeDisplay">00:00:00</div>
-            <div class="label" id="statusLabel">设置时间开始倒计时</div>
+            <div class="label" id="statusLabel">Geri sayımı başlatmak için zamanı ayarlayın</div>
             <div class="progress-bar">
               <div class="fill" id="progressFill" style="width: 0%"></div>
             </div>
@@ -534,89 +536,95 @@
 
           <div class="time-inputs" id="timeInputs">
             <div class="time-input">
-              <label for="input---">小时</label>
+              <label for="input---">saat</label>
               <input
                 type="number"
                 id="hours"
                 value="0"
                 min="0"
                 max="99"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="time-input">
-              <label for="input---">分钟</label>
+              <label for="input---">dakika</label>
               <input
                 type="number"
                 id="minutes"
                 value="5"
                 min="0"
                 max="59"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="time-input">
-              <label for="input--">秒</label>
+              <label for="input--">saniye</label>
               <input
                 type="number"
                 id="seconds"
                 value="0"
                 min="0"
                 max="59"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="btn-row">
-            <button class="btn primary" id="startBtn" onclick="startTimer()" aria-label="开始">
-              开始
+            <button class="btn primary" id="startBtn" onclick="startTimer()" aria-label="başlangıç">
+              başlangıç
             </button>
-            <button class="btn" id="pauseBtn" onclick="pauseTimer()" disabled="" aria-label="暂停">
-              暂停
+            <button
+              class="btn"
+              id="pauseBtn"
+              onclick="pauseTimer()"
+              disabled=""
+              aria-label="duraklatma"
+            >
+              duraklatma
             </button>
-            <button class="btn danger" id="resetBtn" onclick="resetTimer()" aria-label="重置">
-              重置
+            <button class="btn danger" id="resetBtn" onclick="resetTimer()" aria-label="Sıfırla">
+              Sıfırla
             </button>
           </div>
 
           <div class="presets">
-            <h4>快速设置</h4>
+            <h4>Hızlı ayarlar</h4>
             <div class="preset-grid">
-              <button class="preset-btn" onclick="setPreset(1, 0)" aria-label="1 分钟">
-                1 分钟
+              <button class="preset-btn" onclick="setPreset(1, 0)" aria-label="1 dakika">
+                1 dakika
               </button>
-              <button class="preset-btn" onclick="setPreset(3, 0)" aria-label="3 分钟">
-                3 分钟
+              <button class="preset-btn" onclick="setPreset(3, 0)" aria-label="3 dakika">
+                3 dakika
               </button>
-              <button class="preset-btn" onclick="setPreset(5, 0)" aria-label="5 分钟">
-                5 分钟
+              <button class="preset-btn" onclick="setPreset(5, 0)" aria-label="5 dakika">
+                5 dakika
               </button>
-              <button class="preset-btn" onclick="setPreset(10, 0)" aria-label="10 分钟">
-                10 分钟
+              <button class="preset-btn" onclick="setPreset(10, 0)" aria-label="10 dakika">
+                10 dakika
               </button>
-              <button class="preset-btn" onclick="setPreset(15, 0)" aria-label="15 分钟">
-                15 分钟
+              <button class="preset-btn" onclick="setPreset(15, 0)" aria-label="15 dakika">
+                15 dakika
               </button>
-              <button class="preset-btn" onclick="setPreset(25, 0)" aria-label="25 分钟">
-                25 分钟
+              <button class="preset-btn" onclick="setPreset(25, 0)" aria-label="25 dakika">
+                25 dakika
               </button>
-              <button class="preset-btn" onclick="setPreset(30, 0)" aria-label="30 分钟">
-                30 分钟
+              <button class="preset-btn" onclick="setPreset(30, 0)" aria-label="30 dakika">
+                30 dakika
               </button>
-              <button class="preset-btn" onclick="setPreset(60, 0)" aria-label="1 小时">
-                1 小时
+              <button class="preset-btn" onclick="setPreset(60, 0)" aria-label="1 saat">
+                1 saat
               </button>
             </div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>
@@ -706,7 +714,7 @@
         document.getElementById("statusLabel").textContent = "设置时间开始倒计时";
         document.getElementById("display").classList.remove("finished");
 
-        document.title = "倒计时器 - WebUtils";
+        document.title = "倒计时器 - Veridostu Araçlar";
       }
 
       function onFinished() {

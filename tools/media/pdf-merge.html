@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>PDF合并工具 - WebUtils</title>
+    <title>PDFBirleştirme aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="在线合并多个PDF文件，支持拖拽排序，完全本地处理" />
-    <meta name="keywords" content="pdf合并 merge pdf pdf工具 pdf组合 本地处理" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Birden fazla çevrimiçi birleştirmePDFDosyalar, sürükle ve bırak yöntemiyle sıralama desteği, tamamen yerel işleme"
+    />
+    <meta name="keywords" content="pdfbirleştirme merge pdf pdfAraçlar pdfBirleşik yerel işleme" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/pdf-merge" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/pdf-merge" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="PDF合并工具 - WebUtils" />
-    <meta property="og:description" content="在线合并多个PDF文件，支持拖拽排序，完全本地处理" />
+    <meta property="og:title" content="PDFBirleştirme aracı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Birden fazla çevrimiçi birleştirmePDFDosyalar, sürükle ve bırak yöntemiyle sıralama desteği, tamamen yerel işleme"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/pdf-merge" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/pdf-merge" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="PDF合并工具 - WebUtils" />
-    <meta name="twitter:description" content="在线合并多个PDF文件，支持拖拽排序，完全本地处理" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="PDFBirleştirme aracı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Birden fazla çevrimiçi birleştirmePDFDosyalar, sürükle ve bırak yöntemiyle sıralama desteği, tamamen yerel işleme"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "PDF合并工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/pdf-merge"
+            "name": "PDFBirleştirme aracı",
+            "item": "https://tools.veridostu.com/tools/media/pdf-merge"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "PDF合并工具 - WebUtils",
+        "name": "PDFBirleştirme aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -912,17 +921,18 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <div class="title-section">
-            <h1>
-              <span class="icon">📄</span>
-              PDF合并工具
-            </h1>
-            <p>合并多个PDF文件，拖拽排序，完全本地处理</p>
+            <h1>PDFBirleştirme aracı</h1>
+            <p>
+              Birden fazla birleştirPDFDosyalar, sürükleyip bırakarak sıralama, tamamen yerel işleme
+            </p>
           </div>
         </header>
 
@@ -942,13 +952,13 @@
                   <polyline points="17,8 12,3 7,8"></polyline>
                   <line x1="12" y1="3" x2="12" y2="15"></line>
                 </svg>
-                上传PDF文件
+                yüklePDFDosya
               </div>
 
               <div class="upload-zone" id="uploadZone">
                 <div class="icon">📁</div>
-                <h3>拖拽PDF文件到这里</h3>
-                <p>或点击选择文件 · 支持多文件上传</p>
+                <h3>sürüklePDFDosya buraya gelecek</h3>
+                <p>Veya bir dosya seçmek için tıklayın · Birden fazla dosya yüklemeyi destekler</p>
                 <input type="file" id="fileInput" accept=".pdf" multiple="" />
               </div>
 
@@ -964,14 +974,16 @@
                   <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
                   <polyline points="14,2 14,8 20,8"></polyline>
                 </svg>
-                文件列表
-                <span id="fileCount">(0个文件)</span>
+                dosya listesi
+                <span id="fileCount">(0dosyalar)</span>
               </div>
 
               <div class="file-list" id="fileList">
                 <div class="file-list-empty">
-                  <p>暂无文件，请上传PDF</p>
-                  <p style="margin-top: 8px">拖拽文件可调整合并顺序</p>
+                  <p>Henüz dosya yok, lütfen yükleyinPDF</p>
+                  <p style="margin-top: 8px">
+                    Birleştirme sırasını ayarlamak için dosyaları sürükleyip bırakın
+                  </p>
                 </div>
               </div>
             </div>
@@ -993,25 +1005,25 @@
                     d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"
                   ></path>
                 </svg>
-                统计信息
+                İstatistikler
               </div>
 
               <div class="stats-grid">
                 <div class="stat-item">
                   <div class="stat-value" id="statFiles">0</div>
-                  <div class="stat-label">文件数</div>
+                  <div class="stat-label">Dosya sayısı</div>
                 </div>
                 <div class="stat-item">
                   <div class="stat-value" id="statPages">0</div>
-                  <div class="stat-label">总页数</div>
+                  <div class="stat-label">Toplam sayfa</div>
                 </div>
                 <div class="stat-item">
                   <div class="stat-value" id="statSize">0</div>
-                  <div class="stat-label">总大小(MB)</div>
+                  <div class="stat-label">toplam boyut(MB)</div>
                 </div>
                 <div class="stat-item">
                   <div class="stat-value" id="statEstimate">-</div>
-                  <div class="stat-label">预计大小</div>
+                  <div class="stat-label">Tahmini boyut</div>
                 </div>
               </div>
             </div>
@@ -1029,7 +1041,7 @@
                   <polyline points="4,17 10,11 4,5"></polyline>
                   <line x1="12" y1="19" x2="20" y2="19"></line>
                 </svg>
-                操作
+                Operasyon
               </div>
 
               <div class="action-buttons">
@@ -1046,7 +1058,7 @@
                     <path d="M12 2v10.3"></path>
                     <path d="M4 12a4 4 0 0 0 4 4h8a4 4 0 0 0 0-8H4"></path>
                   </svg>
-                  合并PDF
+                  birleştirmePDF
                 </button>
                 <button class="btn btn-secondary" id="clearBtn" disabled="">
                   <svg
@@ -1062,14 +1074,14 @@
                       d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
                     ></path>
                   </svg>
-                  清空列表
+                  Listeyi temizle
                 </button>
               </div>
 
               <div class="privacy-note">
                 <p>
                   <span class="icon">🔒</span>
-                  所有处理在本地完成，文件不会上传到任何服务器
+                  Tüm işlemler yerel olarak yapılır, dosyalar herhangi bir sunucuya yüklenmez
                 </p>
               </div>
             </div>

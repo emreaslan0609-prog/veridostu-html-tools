@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>package.json 生成器 - WebUtils</title>
+    <title>package.json Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="package.json 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="package.json Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="package.json 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="package.json Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/package-json-gen" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/package-json-gen" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="package.json 生成器 - WebUtils" />
+    <meta property="og:title" content="package.json Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="package.json 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="package.json Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/package-json-gen" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/package-json-gen" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="package.json 生成器 - WebUtils" />
+    <meta name="twitter:title" content="package.json Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="package.json 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="package.json Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "package.json 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/package-json-gen"
+            "name": "package.json Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/package-json-gen"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "package.json 生成器 - WebUtils",
+        "name": "package.json Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -480,63 +480,65 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
-        <h1>📦 package.json 生成器</h1>
-        <p>可视化创建 Node.js 项目配置文件</p>
+        <h1>package.json Oluşturucular</h1>
+        <p>Görsel yaratım Node.js Proje yapılandırma dosyası</p>
 
         <div class="grid-layout">
           <section>
             <article>
               <header>
-                <h3>项目基本信息</h3>
+                <h3>Proje temel bilgileri</h3>
               </header>
               <div class="grid">
                 <label>
-                  项目名称
+                  Proje adı
                   <input type="text" id="pkgName" value="my-project" onchange="generateOutput()" />
                 </label>
                 <label>
-                  版本号
+                  sürüm numarası
                   <input type="text" id="pkgVersion" value="1.0.0" onchange="generateOutput()" />
                 </label>
               </div>
               <label>
-                描述
+                Açıklama
                 <input
                   type="text"
                   id="pkgDescription"
-                  placeholder="项目描述"
+                  placeholder="Proje açıklaması"
                   onchange="generateOutput()"
                 />
               </label>
               <div class="grid">
                 <label>
-                  入口文件
+                  Giriş dosyası
                   <input type="text" id="pkgMain" value="index.js" onchange="generateOutput()" />
                 </label>
                 <label>
-                  类型
+                  Tür
                   <select id="pkgType" onchange="generateOutput()">
-                    <option value="">CommonJS (默认)</option>
+                    <option value="">CommonJS (Varsayılan)</option>
                     <option value="module">ES Module</option>
                   </select>
                 </label>
               </div>
               <div class="grid">
                 <label>
-                  作者
+                  Yazar
                   <input
                     type="text"
                     id="pkgAuthor"
-                    placeholder="作者名"
+                    placeholder="Yazar adı"
                     onchange="generateOutput()"
                   />
                 </label>
                 <label>
-                  许可证
+                  lisans
                   <select id="pkgLicense" onchange="generateOutput()">
                     <option value="MIT">MIT</option>
                     <option value="ISC">ISC</option>
@@ -549,13 +551,13 @@
               </div>
               <label>
                 <input type="checkbox" id="pkgPrivate" onchange="generateOutput()" />
-                私有包（不发布到 npm）
+                Özel paket (şurada yayınlanmadı) npm)
               </label>
             </article>
 
             <article>
               <header>
-                <h3>快速模板</h3>
+                <h3>hızlı şablon</h3>
               </header>
               <div class="btn-group">
                 <button class="template-btn outline" onclick="addTemplate('express')">
@@ -566,7 +568,9 @@
                 <button class="template-btn outline" onclick="addTemplate('typescript')">
                   TypeScript
                 </button>
-                <button class="template-btn outline" onclick="addTemplate('cli')">CLI 工具</button>
+                <button class="template-btn outline" onclick="addTemplate('cli')">
+                  CLI Araçlar
+                </button>
                 <button class="template-btn outline" onclick="addTemplate('api')">REST API</button>
               </div>
             </article>
@@ -574,8 +578,8 @@
             <article>
               <header>
                 <div style="display: flex; justify-content: space-between; align-items: center">
-                  <h3>Scripts 脚本</h3>
-                  <button class="outline" onclick="addScript()">+ 添加</button>
+                  <h3>Scripts senaryo</h3>
+                  <button class="outline" onclick="addScript()">+ Ekle</button>
                 </div>
               </header>
               <div id="scriptsContainer"></div>
@@ -584,12 +588,12 @@
             <article>
               <header>
                 <div style="display: flex; justify-content: space-between; align-items: center">
-                  <h3>Dependencies 依赖</h3>
-                  <button class="outline" onclick="addDependency('dep')">+ 添加</button>
+                  <h3>Dependencies bağlı</h3>
+                  <button class="outline" onclick="addDependency('dep')">+ Ekle</button>
                 </div>
               </header>
               <div class="popular-deps">
-                <small>常用:</small>
+                <small>Yaygın olarak kullanılan:</small>
                 <button class="popular-dep outline" onclick="quickAddDep('express', 'dep')">
                   express
                 </button>
@@ -612,12 +616,12 @@
             <article>
               <header>
                 <div style="display: flex; justify-content: space-between; align-items: center">
-                  <h3>DevDependencies 开发依赖</h3>
-                  <button class="outline" onclick="addDependency('dev')">+ 添加</button>
+                  <h3>DevDependencies Geliştirme bağımlılıkları</h3>
+                  <button class="outline" onclick="addDependency('dev')">+ Ekle</button>
                 </div>
               </header>
               <div class="popular-deps">
-                <small>常用:</small>
+                <small>Yaygın olarak kullanılan:</small>
                 <button class="popular-dep outline" onclick="quickAddDep('typescript', 'dev')">
                   typescript
                 </button>
@@ -639,10 +643,10 @@
 
             <article>
               <details>
-                <summary>高级配置</summary>
+                <summary>Gelişmiş yapılandırma</summary>
 
                 <label>
-                  关键词（逗号分隔）
+                  Anahtar kelimeler (virgülle ayrılmış)
                   <input
                     type="text"
                     id="pkgKeywords"
@@ -652,7 +656,7 @@
                 </label>
 
                 <label>
-                  仓库 URL
+                  depo URL
                   <input
                     type="text"
                     id="pkgRepository"
@@ -662,7 +666,7 @@
                 </label>
 
                 <label>
-                  主页
+                  Ana sayfa
                   <input
                     type="text"
                     id="pkgHomepage"
@@ -672,7 +676,7 @@
                 </label>
 
                 <label>
-                  Bug 报告地址
+                  Bug Adresi bildir
                   <input
                     type="text"
                     id="pkgBugs"
@@ -683,7 +687,7 @@
 
                 <div class="grid">
                   <label>
-                    Node 引擎版本
+                    Node Motor versiyonu
                     <input
                       type="text"
                       id="pkgNodeEngine"
@@ -692,7 +696,7 @@
                     />
                   </label>
                   <label>
-                    npm 引擎版本
+                    npm Motor versiyonu
                     <input
                       type="text"
                       id="pkgNpmEngine"
@@ -703,12 +707,12 @@
                 </div>
 
                 <label>
-                  可执行文件名 (bin)
+                  Yürütülebilir dosya adı (bin)
                   <input type="text" id="pkgBin" placeholder="my-cli" onchange="generateOutput()" />
                 </label>
 
                 <label>
-                  files (发布时包含的文件，逗号分隔)
+                  files (Yayınlanırken eklenecek dosyalar, virgülle ayrılmış)
                   <input
                     type="text"
                     id="pkgFiles"
@@ -724,10 +728,10 @@
             <article>
               <header>
                 <div style="display: flex; justify-content: space-between; align-items: center">
-                  <h3>生成结果</h3>
+                  <h3>Sonuç oluştur</h3>
                   <div class="btn-group">
-                    <button class="outline" onclick="copyOutput()">📋 复制</button>
-                    <button class="outline" onclick="downloadFile()">💾 下载</button>
+                    <button class="outline" onclick="copyOutput()">📋 Kopyala</button>
+                    <button class="outline" onclick="downloadFile()">💾 İndir</button>
                   </div>
                 </div>
               </header>
@@ -736,10 +740,12 @@
 
             <article>
               <header>
-                <h3>安装命令</h3>
+                <h3>Kurulum komutu</h3>
               </header>
               <pre><code id="installCmd"></code></pre>
-              <button class="outline" onclick="copyInstallCmd()">📋 复制安装命令</button>
+              <button class="outline" onclick="copyInstallCmd()">
+                📋 Kurulum komutunu kopyalayın
+              </button>
             </article>
           </section>
         </div>

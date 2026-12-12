@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>生肖查询工具 - WebUtils</title>
+    <title>Burç Arama Aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="根据年份查询生肖" />
-    <meta name="keywords" content="生肖 属相 年份 十二生肖" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Zodyak burcunu yıla göre sorgulama" />
+    <meta name="keywords" content="burç yılı burçlar" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/chinese/chinese-zodiac" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/chinese/chinese-zodiac" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="生肖查询工具 - WebUtils" />
-    <meta property="og:description" content="根据年份查询生肖" />
+    <meta property="og:title" content="Burç Arama Aracı - Veridostu Araçlar" />
+    <meta property="og:description" content="Zodyak burcunu yıla göre sorgulama" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/chinese/chinese-zodiac" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/chinese/chinese-zodiac" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="生肖查询工具 - WebUtils" />
-    <meta name="twitter:description" content="根据年份查询生肖" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Burç Arama Aracı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Zodyak burcunu yıla göre sorgulama" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "中文工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/"
+            "name": "Çince araçları",
+            "item": "https://tools.veridostu.com/tools/chinese/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "生肖查询工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/chinese-zodiac"
+            "name": "Burç Arama Aracı",
+            "item": "https://tools.veridostu.com/tools/chinese/chinese-zodiac"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "生肖查询工具 - WebUtils",
+        "name": "Burç Arama Aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -616,73 +616,75 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>生肖查询工具</h1>
-        <p class="subtitle">根据出生年份查询生肖及相关信息</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Burç Arama Aracı</h1>
+        <p class="subtitle">Doğum yılına göre burç ve ilgili bilgileri sorgulama</p>
 
         <div class="card">
-          <div class="card-title">输入出生年份</div>
+          <div class="card-title">Doğum yılını girin</div>
           <div class="input-row">
             <div class="form-group">
-              <label>出生年份</label>
-              <input type="number" id="yearInput" placeholder="如：1990" min="1900" max="2100" />
+              <label>doğum yılı</label>
+              <input type="number" id="yearInput" placeholder="Mesela:1990" min="1900" max="2100" />
             </div>
-            <button class="btn" onclick="query()">查询</button>
+            <button class="btn" onclick="query()">Sorgu</button>
           </div>
         </div>
 
         <div class="card hidden" id="resultCard">
           <div class="result-hero">
             <div class="emoji" id="zodiacEmoji">🐲</div>
-            <div class="zodiac-name" id="zodiacName">龙</div>
-            <div class="ganzhi" id="ganzhi">甲辰年</div>
+            <div class="zodiac-name" id="zodiacName">Ejderha</div>
+            <div class="ganzhi" id="ganzhi">Jiachen yılı</div>
           </div>
 
           <div class="info-grid">
             <div class="info-item">
-              <div class="label">地支</div>
-              <div class="value highlight" id="dizhi">辰</div>
+              <div class="label">Dünyevi Dallar</div>
+              <div class="value highlight" id="dizhi">Çen</div>
             </div>
             <div class="info-item">
-              <div class="label">五行</div>
-              <div class="value" id="wuxing">土</div>
+              <div class="label">beş element</div>
+              <div class="value" id="wuxing">toprak</div>
             </div>
             <div class="info-item">
-              <div class="label">阴阳</div>
-              <div class="value" id="yinyang">阳</div>
+              <div class="label">Yin ve Yang</div>
+              <div class="value" id="yinyang">Yang</div>
             </div>
             <div class="info-item">
-              <div class="label">幸运数字</div>
+              <div class="label">şanslı numara</div>
               <div class="value" id="luckyNum">1, 6, 7</div>
             </div>
             <div class="info-item">
-              <div class="label">幸运颜色</div>
-              <div class="value" id="luckyColor">金色、银色</div>
+              <div class="label">şanslı renk</div>
+              <div class="value" id="luckyColor">altın, gümüş</div>
             </div>
             <div class="info-item">
-              <div class="label">幸运花</div>
-              <div class="value" id="luckyFlower">龙吐珠</div>
+              <div class="label">şanslı çiçek</div>
+              <div class="value" id="luckyFlower">Ejderha boncuk tükürür</div>
             </div>
           </div>
 
           <div class="traits">
-            <h3>性格特点</h3>
+            <h3>Karakter özellikleri</h3>
             <div class="trait-tags" id="traits"></div>
           </div>
 
           <div class="compatibility">
-            <h3 style="font-size: 1rem; color: var(--text-secondary)">生肖配对</h3>
+            <h3 style="font-size: 1rem; color: var(--text-secondary)">Zodyak eşleştirme</h3>
             <div class="compat-row">
               <div class="compat-group">
-                <div class="title">相合生肖</div>
+                <div class="title">Uyumlu burçlar</div>
                 <div class="compat-items" id="goodMatch"></div>
               </div>
               <div class="compat-group">
-                <div class="title">相冲生肖</div>
+                <div class="title">Karşıt burçlar</div>
                 <div class="compat-items" id="badMatch"></div>
               </div>
             </div>
@@ -690,7 +692,7 @@
         </div>
 
         <div class="card">
-          <div class="card-title">十二生肖</div>
+          <div class="card-title">zodyak işaretleri</div>
           <div class="zodiac-grid" id="zodiacGrid"></div>
         </div>
       </div>

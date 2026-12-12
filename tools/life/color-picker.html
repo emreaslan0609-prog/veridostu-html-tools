@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>颜色选择器 - WebUtils</title>
+    <title>renk seçici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="颜色选择和转换工具，支持 RGB/HSL/HEX 格式，对比度预览" />
-    <meta name="keywords" content="颜色 取色 RGB HSL HEX 调色板 前端 设计" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Renk seçimi ve dönüştürme araçları, destek RGB/HSL/HEX format, kontrast önizlemesi"
+    />
+    <meta name="keywords" content="renk seç renk RGB HSL HEX renk paleti ön uç tasarımı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/color-picker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/color-picker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="颜色选择器 - WebUtils" />
+    <meta property="og:title" content="renk seçici - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="颜色选择和转换工具，支持 RGB/HSL/HEX 格式，对比度预览"
+      content="Renk seçimi ve dönüştürme araçları, destek RGB/HSL/HEX format, kontrast önizlemesi"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/color-picker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/color-picker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="颜色选择器 - WebUtils" />
+    <meta name="twitter:title" content="renk seçici - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="颜色选择和转换工具，支持 RGB/HSL/HEX 格式，对比度预览"
+      content="Renk seçimi ve dönüştürme araçları, destek RGB/HSL/HEX format, kontrast önizlemesi"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "颜色选择器",
-            "item": "https://tools.realtime-ai.chat/tools/life/color-picker"
+            "name": "renk seçici",
+            "item": "https://tools.veridostu.com/tools/life/color-picker"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "颜色选择器 - WebUtils",
+        "name": "renk seçici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -692,12 +695,14 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🎨 颜色选择器</h1>
-        <p class="subtitle">选择颜色，获取 HEX、RGB、HSL 等格式代码</p>
+        <h1>renk seçici</h1>
+        <p class="subtitle">Rengi seçin ve alın HEX, RGB, HSL Eşit format kodu</p>
 
         <div class="card">
           <div class="color-preview-large">
@@ -712,7 +717,7 @@
                 id="nativePicker"
                 value="#e91e63"
                 oninput="onNativePickerChange()"
-                aria-label="颜色选择器"
+                aria-label="renk seçici"
               />
             </div>
             <div class="picker-right">
@@ -724,7 +729,7 @@
               <div class="tab-panel active" id="rgbPanel">
                 <div class="slider-group">
                   <div class="slider-label">
-                    <span>R (红)</span>
+                    <span>R (kırmızı)</span>
                     <span class="slider-value" id="rValue">233</span>
                   </div>
                   <input
@@ -739,7 +744,7 @@
                 </div>
                 <div class="slider-group">
                   <div class="slider-label">
-                    <span>G (绿)</span>
+                    <span>G (yeşil)</span>
                     <span class="slider-value" id="gValue">30</span>
                   </div>
                   <input
@@ -754,7 +759,7 @@
                 </div>
                 <div class="slider-group">
                   <div class="slider-label">
-                    <span>B (蓝)</span>
+                    <span>B (mavi)</span>
                     <span class="slider-value" id="bValue">99</span>
                   </div>
                   <input
@@ -772,7 +777,7 @@
               <div class="tab-panel" id="hslPanel">
                 <div class="slider-group">
                   <div class="slider-label">
-                    <span>H (色相)</span>
+                    <span>H (renk tonu)</span>
                     <span class="slider-value" id="hValue">340</span>
                   </div>
                   <input
@@ -787,7 +792,7 @@
                 </div>
                 <div class="slider-group">
                   <div class="slider-label">
-                    <span>S (饱和度)</span>
+                    <span>S (doygunluk)</span>
                     <span class="slider-value" id="sValue">82</span>
                   </div>
                   <input
@@ -802,7 +807,7 @@
                 </div>
                 <div class="slider-group">
                   <div class="slider-label">
-                    <span>L (亮度)</span>
+                    <span>L (parlaklık)</span>
                     <span class="slider-value" id="lValue">52</span>
                   </div>
                   <input
@@ -819,7 +824,7 @@
 
               <div class="slider-group">
                 <div class="slider-label">
-                  <span>A (透明度)</span>
+                  <span>A (Şeffaflık)</span>
                   <span class="slider-value" id="aValue">100%</span>
                 </div>
                 <input
@@ -844,11 +849,11 @@
                 id="hexInput"
                 value="#E91E63"
                 oninput="onHexInput()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <button class="format-copy" onclick="copyFormat('hex')" aria-label="复制">
-                复制
+              <button class="format-copy" onclick="copyFormat('hex')" aria-label="Kopyala">
+                Kopyala
               </button>
             </div>
             <div class="format-item">
@@ -859,11 +864,11 @@
                 id="rgbInput"
                 value="rgb(233, 30, 99)"
                 readonly=""
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <button class="format-copy" onclick="copyFormat('rgb')" aria-label="复制">
-                复制
+              <button class="format-copy" onclick="copyFormat('rgb')" aria-label="Kopyala">
+                Kopyala
               </button>
             </div>
             <div class="format-item">
@@ -874,11 +879,11 @@
                 id="rgbaInput"
                 value="rgba(233, 30, 99, 1)"
                 readonly=""
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <button class="format-copy" onclick="copyFormat('rgba')" aria-label="复制">
-                复制
+              <button class="format-copy" onclick="copyFormat('rgba')" aria-label="Kopyala">
+                Kopyala
               </button>
             </div>
             <div class="format-item">
@@ -889,78 +894,94 @@
                 id="hslInput"
                 value="hsl(340, 82%, 52%)"
                 readonly=""
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <button class="format-copy" onclick="copyFormat('hsl')" aria-label="复制">
-                复制
+              <button class="format-copy" onclick="copyFormat('hsl')" aria-label="Kopyala">
+                Kopyala
               </button>
             </div>
           </div>
 
           <div class="contrast-section">
-            <div class="section-title">对比度预览</div>
+            <div class="section-title">Kontrast önizlemesi</div>
             <div class="contrast-preview">
               <div class="contrast-box" id="contrastWhite">
-                <div class="contrast-text">白色文字</div>
-                <div class="contrast-ratio" id="ratioWhite">对比度: -</div>
+                <div class="contrast-text">beyaz metin</div>
+                <div class="contrast-ratio" id="ratioWhite">Kontrast: -</div>
               </div>
               <div class="contrast-box" id="contrastBlack">
-                <div class="contrast-text">黑色文字</div>
-                <div class="contrast-ratio" id="ratioBlack">对比度: -</div>
+                <div class="contrast-text">siyah metin</div>
+                <div class="contrast-ratio" id="ratioBlack">Kontrast: -</div>
               </div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="section-title">🎭 预设调色板</div>
+          <div class="section-title">🎭 önceden ayarlanmış renk paleti</div>
           <div class="palette-grid" id="paletteGrid"></div>
         </div>
 
         <div class="card">
-          <div class="section-title">📜 历史颜色</div>
+          <div class="section-title">📜 tarihsel renk</div>
           <div class="history-colors" id="historyColors">
-            <div style="color: #888; font-size: 14px">选择颜色后会自动保存到历史</div>
+            <div style="color: #888; font-size: 14px">
+              Bir renk seçildiğinde otomatik olarak geçmişe kaydedilir
+            </div>
           </div>
         </div>
       </div>
       <section class="faq-section container">
-        <h2>常见问题</h2>
+        <h2>SSS</h2>
         <details class="faq-item">
-          <summary>颜色选择器工具安全吗？选择的颜色数据会上传服务器吗？</summary>
+          <summary>
+            Renk seçme aracı güvenli mi? Seçilen renk verileri sunucuya yüklenecek mi??
+          </summary>
           <p>
-            完全安全。所有颜色计算和格式转换都在浏览器本地完成，不会向任何服务器发送数据，历史记录也只保存在你自己的浏览器本地存储中。
+            Tamamen güvenli. Tüm renk hesaplamaları ve format dönüşümleri tarayıcıda yerel olarak
+            yapılır, herhangi bir sunucuya veri gönderilmez ve geçmiş yalnızca tarayıcınızın yerel
+            deposuna kaydedilir..
           </p>
         </details>
         <details class="faq-item">
-          <summary>HEX、RGB、RGBA、HSL 这几种颜色格式有什么区别？</summary>
+          <summary>HEX, RGB, RGBA, HSL Bu renk formatları arasındaki fark nedir??</summary>
           <p>
-            HEX 是 6 位十六进制表示法（如 #E91E63），常用于 CSS 和设计工具；RGB 用三个 0-255
-            的数值表示红绿蓝；RGBA 在 RGB 基础上增加透明度通道（0-1）；HSL
-            用色相（0-360°）、饱和度和亮度表示，更贴近人类对颜色的直觉感知。
+            HEX Evet 6 bit onaltılık gösterim (örn. #E91E63), Yaygın olarak kullanılan CSS ve
+            tasarım araçları;RGB Üçünü kullan 0-255 Sayısal değer kırmızı, yeşil ve maviyi temsil
+            eder;RGBA içinde RGB Şunu temel alarak şeffaflık kanalı ekleyin:(0-1);HSL Ton
+            kullan(0-360°), Doygunluk ve parlaklık gösterimi, insanın sezgisel renk algısına daha
+            yakın.
           </p>
         </details>
         <details class="faq-item">
-          <summary>对比度预览有什么用？</summary>
+          <summary>Kontrast önizlemenin kullanımı nedir??</summary>
           <p>
-            对比度预览展示当前颜色作为背景时，白色文字和黑色文字各自的对比度比值。WCAG
-            无障碍标准要求正常文字对比度至少 4.5:1，大字体至少
-            3:1，可直接据此判断颜色是否符合可访问性要求。
+            Kontrast önizlemesi, geçerli renk arka plan olarak kullanıldığında beyaz metin ile siyah
+            metnin kontrast oranlarını gösterir..WCAG Erişilebilirlik standartları normal metin
+            kontrastının en az 4.5:1, En azından büyük yazı tipi 3:1, Bu, rengin erişilebilirlik
+            gereksinimlerini karşılayıp karşılamadığını doğrudan belirlemek için kullanılabilir..
           </p>
         </details>
         <details class="faq-item">
-          <summary>如何从页面上的颜色获取其颜色值？</summary>
+          <summary>Sayfadaki bir renkten renk değeri nasıl alınır??</summary>
           <p>
-            可以使用浏览器自带的取色器（在 Chrome DevTools 的颜色面板中），或者直接在本工具的 HEX
-            输入框中手动粘贴颜色代码；工具支持直接输入 # 开头的 6 位十六进制值并自动更新所有格式。
+            Tarayıcınızla birlikte gelen renk seçiciyi kullanabilirsiniz ( Chrome DevTools renk
+            panelinde) veya doğrudan aracın HEX Renk kodunu giriş kutusuna manuel olarak yapıştırın;
+            araç doğrudan girişi destekler # başlangıç 6 bit onaltılık değer ve tüm formatları
+            otomatik olarak günceller.
           </p>
         </details>
         <details class="faq-item">
-          <summary>历史颜色记录保存在哪里？清除浏览器数据会丢失吗？</summary>
+          <summary>
+            Tarihsel renk kayıtları nerede tutuluyor? Tarayıcı verilerinin temizlenmesi veri kaybına
+            neden olur mu??
+          </summary>
           <p>
-            历史颜色保存在浏览器的 localStorage 中，最多保留 20 条记录。清除浏览器缓存或
-            localStorage 数据后历史记录会丢失，建议在使用前复制所需颜色值到其他地方保存。
+            Tarayıcıya kaydedilen geçmiş renkler localStorage içinde, en fazla tutarak 20 kayıtları.
+            Tarayıcınızın önbelleğini temizleyin veya localStorage Veriler aktarıldıktan sonra
+            tarihsel kayıt kaybolacaktır. Kullanmadan önce gerekli renk değerinin kopyalanarak başka
+            bir yere kaydedilmesi önerilir..
           </p>
         </details>
       </section>
@@ -973,42 +994,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "颜色选择器工具安全吗？选择的颜色数据会上传服务器吗？",
+            "name": "Renk seçme aracı güvenli mi? Seçilen renk verileri sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有颜色计算和格式转换都在浏览器本地完成，不会向任何服务器发送数据，历史记录也只保存在你自己的浏览器本地存储中。"
+              "text": "Tamamen güvenli. Tüm renk hesaplamaları ve format dönüşümleri tarayıcıda yerel olarak yapılır, herhangi bir sunucuya veri gönderilmez ve geçmiş yalnızca tarayıcınızın yerel deposuna kaydedilir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "HEX、RGB、RGBA、HSL 这几种颜色格式有什么区别？",
+            "name": "HEX、RGB、RGBA、HSL Bu renk formatları arasındaki fark nedir?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "HEX 是 6 位十六进制表示法（如 #E91E63），常用于 CSS 和设计工具；RGB 用三个 0-255 的数值表示红绿蓝；RGBA 在 RGB 基础上增加透明度通道（0-1）；HSL 用色相（0-360°）、饱和度和亮度表示，更贴近人类对颜色的直觉感知。"
+              "text": "HEX Evet 6 bit onaltılık gösterim (örn. #E91E63），Yaygın olarak kullanılan CSS ve tasarım araçları；RGB Üçünü kullan 0-255 Sayısal değer kırmızı, yeşil ve maviyi temsil eder；RGBA içinde RGB Şunu temel alarak şeffaflık kanalı ekleyin:（0-1）；HSL Ton kullan（0-360°）、Doygunluk ve parlaklık gösterimi, insanın sezgisel renk algısına daha yakın。"
             }
           },
           {
             "@type": "Question",
-            "name": "对比度预览有什么用？",
+            "name": "Kontrast önizlemenin kullanımı nedir?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "对比度预览展示当前颜色作为背景时，白色文字和黑色文字各自的对比度比值。WCAG 无障碍标准要求正常文字对比度至少 4.5:1，大字体至少 3:1，可直接据此判断颜色是否符合可访问性要求。"
+              "text": "Kontrast önizlemesi, geçerli renk arka plan olarak kullanıldığında beyaz metin ile siyah metnin kontrast oranlarını gösterir.。WCAG Erişilebilirlik standartları normal metin kontrastının en az 4.5:1，En azından büyük yazı tipi 3:1，Bu, rengin erişilebilirlik gereksinimlerini karşılayıp karşılamadığını doğrudan belirlemek için kullanılabilir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "如何从页面上的颜色获取其颜色值？",
+            "name": "Sayfadaki bir renkten renk değeri nasıl alınır?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以使用浏览器自带的取色器（在 Chrome DevTools 的颜色面板中），或者直接在本工具的 HEX 输入框中手动粘贴颜色代码；工具支持直接输入 # 开头的 6 位十六进制值并自动更新所有格式。"
+              "text": "Tarayıcınızla birlikte gelen renk seçiciyi kullanabilirsiniz ( Chrome DevTools renk panelinde) veya doğrudan aracın HEX Renk kodunu giriş kutusuna manuel olarak yapıştırın; araç doğrudan girişi destekler # başlangıç 6 bit onaltılık değer ve tüm formatları otomatik olarak günceller。"
             }
           },
           {
             "@type": "Question",
-            "name": "历史颜色记录保存在哪里？清除浏览器数据会丢失吗？",
+            "name": "Tarihsel renk kayıtları nerede tutuluyor? Tarayıcı verilerinin temizlenmesi veri kaybına neden olur mu?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "历史颜色保存在浏览器的 localStorage 中，最多保留 20 条记录。清除浏览器缓存或 localStorage 数据后历史记录会丢失，建议在使用前复制所需颜色值到其他地方保存。"
+              "text": "Tarayıcıya kaydedilen geçmiş renkler localStorage içinde, en fazla tutarak 20 kayıtları. Tarayıcınızın önbelleğini temizleyin veya localStorage Veriler aktarıldıktan sonra tarihsel kayıt kaybolacaktır. Kullanmadan önce gerekli renk değerinin kopyalanarak başka bir yere kaydedilmesi önerilir.。"
             }
           }
         ]

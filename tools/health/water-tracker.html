@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>喝水提醒 - WebUtils</title>
+    <title>Su içme hatırlatıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="记录每日饮水量" />
-    <meta name="keywords" content="喝水 饮水 water tracker hydration" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Günlük su alımını kaydedin" />
+    <meta name="keywords" content="su iç su iç water tracker hydration" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/health/water-tracker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/water-tracker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="喝水提醒 - WebUtils" />
-    <meta property="og:description" content="记录每日饮水量" />
+    <meta property="og:title" content="Su içme hatırlatıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Günlük su alımını kaydedin" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/health/water-tracker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/health/water-tracker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="喝水提醒 - WebUtils" />
-    <meta name="twitter:description" content="记录每日饮水量" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Su içme hatırlatıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Günlük su alımını kaydedin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "喝水提醒",
-            "item": "https://tools.realtime-ai.chat/tools/health/water-tracker"
+            "name": "Su içme hatırlatıcısı",
+            "item": "https://tools.veridostu.com/tools/health/water-tracker"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "喝水提醒 - WebUtils",
+        "name": "Su içme hatırlatıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -624,26 +624,28 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">喝水提醒</span>
+          <span class="breadcrumb-current">Su içme hatırlatıcısı</span>
         </nav>
 
-        <h1>💧 喝水提醒</h1>
-        <p class="subtitle">记录每日饮水，养成健康习惯</p>
+        <h1>Su içme hatırlatıcısı</h1>
+        <p class="subtitle">Günlük su alımınızı kaydedin ve sağlıklı alışkanlıklar geliştirin</p>
 
         <div class="progress-card" id="progressCard">
-          <div class="progress-label">今日饮水量</div>
+          <div class="progress-label">Bugünkü su alımı</div>
           <div class="progress-value" id="currentAmount">0 ml</div>
           <div class="progress-target">
-            目标:
+            hedef:
             <span id="targetAmount">2000</span>
             ml
           </div>
@@ -674,27 +676,27 @@
         </div>
 
         <div class="custom-add">
-          <div class="custom-add-title">⚙️ 自定义</div>
+          <div class="custom-add-title">⚙️ Özelleştir</div>
           <div class="custom-input-group">
             <input
               type="number"
               id="customAmount"
-              placeholder="输入毫升数"
+              placeholder="Mililitre sayısını girin"
               min="1"
               max="2000"
               step="50"
             />
-            <button onclick="addCustom()">添加</button>
+            <button onclick="addCustom()">Ekle</button>
           </div>
         </div>
 
         <div class="history">
           <div class="history-title">
-            <span>📜 今日记录</span>
-            <span class="clear-btn" onclick="clearHistory()">清空</span>
+            <span>📜 Bugünkü rekor</span>
+            <span class="clear-btn" onclick="clearHistory()">Temizle</span>
           </div>
           <div class="history-list" id="historyList">
-            <div class="empty-history">今天还没有喝水记录</div>
+            <div class="empty-history">Bugün su içme rekoru yok</div>
           </div>
         </div>
 

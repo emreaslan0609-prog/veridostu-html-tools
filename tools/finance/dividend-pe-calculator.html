@@ -1,52 +1,55 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>股息率 / 市盈率计算器 - WebUtils</title>
+    <title>temettü getirisi / F/K Oranı Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="根据股价、每股收益、每股股息，计算市盈率（P/E）、股息率（Dividend Yield）、股息支付率等核心估值指标。"
+      content="Hisse senedi fiyatı, hisse başına kazanç ve hisse başına temettüye göre fiyat-kazanç oranını hesaplayın(P/E), temettü getirisi(Dividend Yield), Temettü ödeme oranı gibi temel değerleme göstergeleri."
     />
     <meta
       name="keywords"
-      content="dividend yield pe ratio p/e price earnings 股息率 市盈率 估值 股票分析 dividend payout"
+      content="dividend yield pe ratio p/e price earnings Temettü Getirisi Fiyat Kazanç Oranı Değerleme Hisse Senedi Analizi dividend payout"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/finance/dividend-pe-calculator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/finance/dividend-pe-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="股息率 / 市盈率计算器 - WebUtils" />
+    <meta
+      property="og:title"
+      content="temettü getirisi / F/K Oranı Hesaplayıcı - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="根据股价、每股收益、每股股息，计算市盈率（P/E）、股息率（Dividend Yield）、股息支付率等核心估值指标。"
+      content="Hisse senedi fiyatı, hisse başına kazanç ve hisse başına temettüye göre fiyat-kazanç oranını hesaplayın(P/E), temettü getirisi(Dividend Yield), Temettü ödeme oranı gibi temel değerleme göstergeleri."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/finance/dividend-pe-calculator"
+      content="https://tools.veridostu.com/tools/finance/dividend-pe-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="股息率 / 市盈率计算器 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="temettü getirisi / F/K Oranı Hesaplayıcı - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="根据股价、每股收益、每股股息，计算市盈率（P/E）、股息率（Dividend Yield）、股息支付率等核心估值指标。"
+      content="Hisse senedi fiyatı, hisse başına kazanç ve hisse başına temettüye göre fiyat-kazanç oranını hesaplayın(P/E), temettü getirisi(Dividend Yield), Temettü ödeme oranı gibi temel değerleme göstergeleri."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +68,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/tools/finance/"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/tools/finance/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "股息率 / 市盈率计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/dividend-pe-calculator"
+            "name": "temettü getirisi / F/K Oranı Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/finance/dividend-pe-calculator"
           }
         ]
       }
@@ -87,7 +90,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "股息率 / 市盈率计算器 - WebUtils",
+        "name": "temettü getirisi / F/K Oranı Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1081,6 +1084,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1089,9 +1094,11 @@
           <div class="tool-header">
             <div class="tool-icon">📈</div>
             <div class="tool-info">
-              <h1>股息率 / 市盈率计算器</h1>
+              <h1>temettü getirisi / F/K Oranı Hesaplayıcı</h1>
               <p class="desc">
-                输入股价、每股收益、每股股息，实时计算 P/E、股息率、股息支付率等核心估值指标
+                Gerçek zamanlı hesaplama için hisse senedi fiyatını, hisse başına kazancı ve hisse
+                başına temettüyü girin P/E, Temettü getirisi ve temettü ödeme oranı gibi temel
+                değerleme göstergeleri
               </p>
             </div>
           </div>
@@ -1100,77 +1107,77 @@
           <div class="inputs-grid">
             <div class="input-group">
               <label for="stockPrice">
-                股价
-                <span class="unit">（元 / 股）</span>
+                hisse senedi fiyatı
+                <span class="unit">(yuan / 股)</span>
               </label>
-              <input type="number" id="stockPrice" min="0" step="0.01" placeholder="例：50.00" />
+              <input type="number" id="stockPrice" min="0" step="0.01" placeholder="Örnek:50.00" />
             </div>
             <div class="input-group">
               <label for="eps">
-                每股收益 EPS
-                <span class="unit">（元 / 股）</span>
+                hisse başına kazanç EPS
+                <span class="unit">(yuan / 股)</span>
               </label>
-              <input type="number" id="eps" step="0.01" placeholder="例：3.00" />
+              <input type="number" id="eps" step="0.01" placeholder="Örnek:3.00" />
             </div>
             <div class="input-group">
               <label for="dps">
-                每股股息 DPS
-                <span class="unit">（元 / 股）</span>
+                hisse başına temettü DPS
+                <span class="unit">(yuan / 股)</span>
               </label>
-              <input type="number" id="dps" min="0" step="0.01" placeholder="例：1.20" />
+              <input type="number" id="dps" min="0" step="0.01" placeholder="Örnek:1.20" />
             </div>
             <div class="input-group">
               <label for="bookValue">
-                每股净资产
-                <span class="unit">（元 / 股，可选）</span>
+                Hisse başına net varlıklar
+                <span class="unit">(yuan / paylaşımlar, isteğe bağlı)</span>
               </label>
-              <input type="number" id="bookValue" min="0" step="0.01" placeholder="例：20.00" />
+              <input type="number" id="bookValue" min="0" step="0.01" placeholder="Örnek:20.00" />
             </div>
             <div class="input-group">
               <label for="revenue">
-                每股营收
-                <span class="unit">（元 / 股，可选）</span>
+                Hisse başına gelir
+                <span class="unit">(yuan / paylaşımlar, isteğe bağlı)</span>
               </label>
-              <input type="number" id="revenue" min="0" step="0.01" placeholder="例：15.00" />
+              <input type="number" id="revenue" min="0" step="0.01" placeholder="Örnek:15.00" />
             </div>
             <div class="input-group">
               <label for="shares">
-                总股本
-                <span class="unit">（亿股，可选）</span>
+                toplam sermaye
+                <span class="unit">(100 milyon hisse, isteğe bağlı)</span>
               </label>
-              <input type="number" id="shares" min="0" step="0.01" placeholder="例：10.00" />
+              <input type="number" id="shares" min="0" step="0.01" placeholder="Örnek:10.00" />
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnCalc" class="btn btn-primary">计算</button>
-              <button id="btnReset" class="btn">重置</button>
+              <button id="btnCalc" class="btn btn-primary">Hesapla</button>
+              <button id="btnReset" class="btn">Sıfırla</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopyResult" class="btn">复制结果</button>
-              <button id="btnExample" class="btn">示例数据</button>
+              <button id="btnCopyResult" class="btn">Sonuçları kopyala</button>
+              <button id="btnExample" class="btn">Örnek veriler</button>
             </div>
           </div>
 
           <!-- 主要结果 -->
           <div class="results-grid" id="resultsGrid">
             <div class="result-card highlight">
-              <div class="result-card-label">市盈率 P/E</div>
+              <div class="result-card-label">F/K oranı P/E</div>
               <div class="result-card-value na" id="peValue">—</div>
-              <div class="result-card-sub">股价 / 每股收益</div>
+              <div class="result-card-sub">hisse senedi fiyatı / hisse başına kazanç</div>
               <div id="peBadge" class="result-card-badge badge-neutral" style="display: none"></div>
             </div>
             <div class="result-card">
-              <div class="result-card-label">股息率</div>
+              <div class="result-card-label">temettü getirisi</div>
               <div class="result-card-value na" id="dyValue">—</div>
-              <div class="result-card-sub">每股股息 / 股价</div>
+              <div class="result-card-sub">hisse başına temettü / hisse senedi fiyatı</div>
               <div id="dyBadge" class="result-card-badge badge-neutral" style="display: none"></div>
             </div>
             <div class="result-card">
-              <div class="result-card-label">股息支付率</div>
+              <div class="result-card-label">temettü ödeme oranı</div>
               <div class="result-card-value na" id="payoutValue">—</div>
-              <div class="result-card-sub">每股股息 / 每股收益</div>
+              <div class="result-card-sub">hisse başına temettü / hisse başına kazanç</div>
               <div
                 id="payoutBadge"
                 class="result-card-badge badge-neutral"
@@ -1178,26 +1185,26 @@
               ></div>
             </div>
             <div class="result-card">
-              <div class="result-card-label">市净率 P/B</div>
+              <div class="result-card-label">fiyat/kitap oranı P/B</div>
               <div class="result-card-value na" id="pbValue">—</div>
-              <div class="result-card-sub">股价 / 每股净资产</div>
+              <div class="result-card-sub">hisse senedi fiyatı / Hisse başına net varlıklar</div>
               <div id="pbBadge" class="result-card-badge badge-neutral" style="display: none"></div>
             </div>
             <div class="result-card">
-              <div class="result-card-label">市销率 P/S</div>
+              <div class="result-card-label">fiyat/satış oranı P/S</div>
               <div class="result-card-value na" id="psValue">—</div>
-              <div class="result-card-sub">股价 / 每股营收</div>
+              <div class="result-card-sub">hisse senedi fiyatı / Hisse başına gelir</div>
             </div>
             <div class="result-card">
-              <div class="result-card-label">市值</div>
+              <div class="result-card-label">Piyasa değeri</div>
               <div class="result-card-value na" id="mcapValue">—</div>
-              <div class="result-card-sub">股价 × 总股本</div>
+              <div class="result-card-sub">hisse senedi fiyatı × toplam sermaye</div>
             </div>
           </div>
 
           <!-- 综合解读 -->
           <div class="interpretation-box" id="interpretBox" style="display: none">
-            <div class="interpretation-title">综合解读</div>
+            <div class="interpretation-title">Kapsamlı yorumlama</div>
             <ul class="interpretation-list" id="interpretList"></ul>
           </div>
 
@@ -1205,43 +1212,43 @@
 
           <!-- 参考基准表 -->
           <div class="interpretation-box">
-            <div class="interpretation-title">常见估值参考基准</div>
+            <div class="interpretation-title">Ortak değerleme referans kriterleri</div>
             <table class="reference-table">
               <thead>
                 <tr>
-                  <th>指标</th>
-                  <th>偏低（可能低估）</th>
-                  <th>合理区间</th>
-                  <th>偏高（可能高估）</th>
+                  <th>gösterge</th>
+                  <th>Düşük tarafta (muhtemelen hafife alınmış)</th>
+                  <th>Makul aralık</th>
+                  <th>Yüksek tarafta (muhtemelen abartılmış))</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>市盈率 P/E</td>
+                  <td>F/K oranı P/E</td>
                   <td>&lt; 10×</td>
                   <td>10× – 25×</td>
                   <td>&gt; 40×</td>
                 </tr>
                 <tr>
-                  <td>股息率</td>
+                  <td>temettü getirisi</td>
                   <td>&lt; 1%</td>
                   <td>2% – 5%</td>
-                  <td>&gt; 8%（需核查）</td>
+                  <td>&gt; 8%(Kontrol etmem gerekiyor)</td>
                 </tr>
                 <tr>
-                  <td>股息支付率</td>
+                  <td>temettü ödeme oranı</td>
                   <td>&lt; 20%</td>
                   <td>30% – 60%</td>
-                  <td>&gt; 80%（不可持续）</td>
+                  <td>&gt; 80%(Sürdürülemez)</td>
                 </tr>
                 <tr>
-                  <td>市净率 P/B</td>
+                  <td>fiyat/kitap oranı P/B</td>
                   <td>&lt; 1×</td>
                   <td>1× – 3×</td>
                   <td>&gt; 5×</td>
                 </tr>
                 <tr>
-                  <td>市销率 P/S</td>
+                  <td>fiyat/satış oranı P/S</td>
                   <td>&lt; 1×</td>
                   <td>1× – 3×</td>
                   <td>&gt; 5×</td>
@@ -1256,13 +1263,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1276,20 +1287,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/#finance"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/#finance"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "股息率 / 市盈率计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/dividend-pe-calculator"
+            "name": "temettü getirisi / F/K Oranı Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/finance/dividend-pe-calculator"
           }
         ]
       }

@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>日期计算器 - WebUtils</title>
+    <title>tarih hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算日期差异、日期推算、工作日统计" />
-    <meta name="keywords" content="日期 计算 工作日 天数差" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Tarih farklarını, tarih hesaplamalarını ve iş günü istatistiklerini hesaplayın"
+    />
+    <meta name="keywords" content="Tarih hesaplama iş günü gün farkı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/time/date-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/time/date-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="日期计算器 - WebUtils" />
-    <meta property="og:description" content="计算日期差异、日期推算、工作日统计" />
+    <meta property="og:title" content="tarih hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Tarih farklarını, tarih hesaplamalarını ve iş günü istatistiklerini hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/time/date-calculator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/time/date-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="日期计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算日期差异、日期推算、工作日统计" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="tarih hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Tarih farklarını, tarih hesaplamalarını ve iş günü istatistiklerini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "时间工具",
-            "item": "https://tools.realtime-ai.chat/tools/time/"
+            "name": "Zaman araçları",
+            "item": "https://tools.veridostu.com/tools/time/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "日期计算器",
-            "item": "https://tools.realtime-ai.chat/tools/time/date-calculator"
+            "name": "tarih hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/time/date-calculator"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "日期计算器 - WebUtils",
+        "name": "tarih hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -594,70 +603,88 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
         <header>
-          <h1>日期计算器</h1>
-          <p class="subtitle">计算两个日期之间的差异，或推算指定天数后的日期</p>
+          <h1>tarih hesaplayıcı</h1>
+          <p class="subtitle">
+            İki tarih arasındaki farkı hesaplayın veya belirli sayıda gün sonraki bir tarihi tahmin
+            edin
+          </p>
         </header>
 
         <div class="tabs">
-          <div class="tab active" data-tab="diff" onclick="switchTab('diff')">日期差计算</div>
-          <div class="tab" data-tab="add" onclick="switchTab('add')">日期推算</div>
-          <div class="tab" data-tab="workdays" onclick="switchTab('workdays')">工作日计算</div>
+          <div class="tab active" data-tab="diff" onclick="switchTab('diff')">
+            Tarih farkı hesaplaması
+          </div>
+          <div class="tab" data-tab="add" onclick="switchTab('add')">tarih hesaplama</div>
+          <div class="tab" data-tab="workdays" onclick="switchTab('workdays')">
+            Çalışma günü hesaplaması
+          </div>
         </div>
 
         <!-- 日期差计算 -->
         <div class="panel active" id="panel-diff">
-          <div class="section-title">计算两个日期之间的差异</div>
+          <div class="section-title">İki tarih arasındaki farkı hesaplayın</div>
           <div class="quick-dates">
-            <span class="quick-date" onclick="setQuickDate('diff', 'today')">今天</span>
-            <span class="quick-date" onclick="setQuickDate('diff', 'year-start')">本年初</span>
-            <span class="quick-date" onclick="setQuickDate('diff', 'year-end')">本年末</span>
-            <span class="quick-date" onclick="setQuickDate('diff', 'birthday')">生日计算</span>
+            <span class="quick-date" onclick="setQuickDate('diff', 'today')">bugün</span>
+            <span class="quick-date" onclick="setQuickDate('diff', 'year-start')">
+              bu yılın başlarında
+            </span>
+            <span class="quick-date" onclick="setQuickDate('diff', 'year-end')">Bu yılın sonu</span>
+            <span class="quick-date" onclick="setQuickDate('diff', 'birthday')">
+              doğum günü hesaplaması
+            </span>
           </div>
           <div class="input-row">
             <div class="input-group">
-              <label for="input-----">开始日期</label>
-              <input type="date" id="diffStart" aria-label="日期选择器" />
+              <label for="input-----">başlangıç tarihi</label>
+              <input type="date" id="diffStart" aria-label="tarih seçici" />
             </div>
             <div class="input-group">
-              <label for="input-----">结束日期</label>
-              <input type="date" id="diffEnd" aria-label="日期选择器" />
+              <label for="input-----">bitiş tarihi</label>
+              <input type="date" id="diffEnd" aria-label="tarih seçici" />
             </div>
-            <button class="btn btn-primary" onclick="calculateDiff()" aria-label="计算">
-              计算
+            <button class="btn btn-primary" onclick="calculateDiff()" aria-label="Hesapla">
+              Hesapla
             </button>
-            <button class="btn btn-secondary" onclick="swapDates()" aria-label="交换日期">
-              交换日期
+            <button class="btn btn-secondary" onclick="swapDates()" aria-label="değişim tarihi">
+              değişim tarihi
             </button>
           </div>
           <div class="result-section" id="diffResult" style="display: none">
             <div class="result-grid">
               <div class="result-card">
                 <div class="result-value" id="diffDays">0</div>
-                <div class="result-label">天</div>
+                <div class="result-label">gün</div>
               </div>
               <div class="result-card">
                 <div class="result-value" id="diffWeeks">0</div>
-                <div class="result-label">周</div>
+                <div class="result-label">hafta</div>
               </div>
               <div class="result-card">
                 <div class="result-value" id="diffMonths">0</div>
-                <div class="result-label">月</div>
+                <div class="result-label">ay</div>
               </div>
               <div class="result-card">
                 <div class="result-value" id="diffYears">0</div>
-                <div class="result-label">年</div>
+                <div class="result-label">yıl</div>
               </div>
             </div>
             <div class="result-detail">
-              <div class="result-detail-title">详细结果</div>
+              <div class="result-detail-title">Ayrıntılı sonuçlar</div>
               <div class="result-detail-text" id="diffDetail"></div>
             </div>
           </div>
@@ -665,39 +692,45 @@
 
         <!-- 日期推算 -->
         <div class="panel" id="panel-add">
-          <div class="section-title">从指定日期推算</div>
+          <div class="section-title">Belirtilen tarihten itibaren tahmin edilmiştir</div>
           <div class="quick-dates">
-            <span class="quick-date" onclick="setAddDays(7)">+1周</span>
-            <span class="quick-date" onclick="setAddDays(14)">+2周</span>
-            <span class="quick-date" onclick="setAddDays(30)">+30天</span>
-            <span class="quick-date" onclick="setAddDays(90)">+90天</span>
-            <span class="quick-date" onclick="setAddDays(365)">+1年</span>
-            <span class="quick-date" onclick="setAddDays(-7)">-1周</span>
-            <span class="quick-date" onclick="setAddDays(-30)">-30天</span>
+            <span class="quick-date" onclick="setAddDays(7)">+1hafta</span>
+            <span class="quick-date" onclick="setAddDays(14)">+2hafta</span>
+            <span class="quick-date" onclick="setAddDays(30)">+30gün</span>
+            <span class="quick-date" onclick="setAddDays(90)">+90gün</span>
+            <span class="quick-date" onclick="setAddDays(365)">+1yıl</span>
+            <span class="quick-date" onclick="setAddDays(-7)">-1hafta</span>
+            <span class="quick-date" onclick="setAddDays(-30)">-30gün</span>
           </div>
           <div class="input-row">
             <div class="input-group">
-              <label for="input-----">起始日期</label>
-              <input type="date" id="addStart" aria-label="日期选择器" />
+              <label for="input-----">başlangıç tarihi</label>
+              <input type="date" id="addStart" aria-label="tarih seçici" />
             </div>
             <div class="input-group">
-              <label for="input---">天数</label>
+              <label for="input---">günler</label>
               <input
                 type="number"
                 id="addDays"
                 value="30"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
-            <button class="btn btn-primary" onclick="calculateAdd()" aria-label="计算">计算</button>
-            <button class="btn btn-secondary" onclick="setToday('addStart')" aria-label="使用今天">
-              使用今天
+            <button class="btn btn-primary" onclick="calculateAdd()" aria-label="Hesapla">
+              Hesapla
+            </button>
+            <button
+              class="btn btn-secondary"
+              onclick="setToday('addStart')"
+              aria-label="Bugün kullanın"
+            >
+              Bugün kullanın
             </button>
           </div>
           <div class="result-section" id="addResult" style="display: none">
             <div class="result-detail">
-              <div class="result-detail-title">计算结果</div>
+              <div class="result-detail-title">Hesaplama sonucu</div>
               <div class="result-detail-text" id="addDetail"></div>
             </div>
           </div>
@@ -705,47 +738,54 @@
 
         <!-- 工作日计算 -->
         <div class="panel" id="panel-workdays">
-          <div class="section-title">计算工作日（排除周末）</div>
+          <div class="section-title">Çalışma günlerini hesaplayın (hafta sonları hariç))</div>
           <div class="input-row">
             <div class="input-group">
-              <label for="input-----">开始日期</label>
-              <input type="date" id="workStart" aria-label="日期选择器" />
+              <label for="input-----">başlangıç tarihi</label>
+              <input type="date" id="workStart" aria-label="tarih seçici" />
             </div>
             <div class="input-group">
-              <label for="input-----">结束日期</label>
-              <input type="date" id="workEnd" aria-label="日期选择器" />
+              <label for="input-----">bitiş tarihi</label>
+              <input type="date" id="workEnd" aria-label="tarih seçici" />
             </div>
-            <button class="btn btn-primary" onclick="calculateWorkdays()" aria-label="计算工作日">
-              计算工作日
+            <button
+              class="btn btn-primary"
+              onclick="calculateWorkdays()"
+              aria-label="Çalışma günlerini hesapla"
+            >
+              Çalışma günlerini hesapla
             </button>
           </div>
-          <div class="info-text">注：仅排除周末（周六、周日），不考虑法定节假日</div>
+          <div class="info-text">
+            Not: Yalnızca hafta sonları (Cumartesi ve Pazar) hariçtir, resmi tatiller dikkate
+            alınmaz
+          </div>
           <div class="result-section" id="workResult" style="display: none">
             <div class="result-grid">
               <div class="result-card">
                 <div class="result-value" id="workDays">0</div>
-                <div class="result-label">工作日</div>
+                <div class="result-label">iş günü</div>
               </div>
               <div class="result-card">
                 <div class="result-value" id="weekendDays">0</div>
-                <div class="result-label">周末天数</div>
+                <div class="result-label">hafta sonu günleri</div>
               </div>
               <div class="result-card">
                 <div class="result-value" id="totalDays">0</div>
-                <div class="result-label">总天数</div>
+                <div class="result-label">Toplam gün</div>
               </div>
             </div>
           </div>
         </div>
 
         <footer>
-          <a href="../.." data-file-href="../../index.html">返回工具列表</a>
+          <a href="../.." data-file-href="../../index.html">Araç listesine dön</a>
           ·
           <a
-            href="https://github.com/chicogong/html-tools/blob/master/tools/date-calculator.html"
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools/blob/master/tools/date-calculator.html"
             target="_blank"
           >
-            查看源代码
+            Kaynak kodunu görüntüle
           </a>
         </footer>
       </div>

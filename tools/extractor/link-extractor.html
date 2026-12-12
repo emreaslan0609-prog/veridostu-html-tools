@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>链接提取器 - WebUtils</title>
+    <title>bağlantı çıkarıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="从文本提取链接" />
-    <meta name="keywords" content="链接提取器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Metinden bağlantıları çıkarın" />
+    <meta name="keywords" content="bağlantı çıkarıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/extractor/link-extractor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/extractor/link-extractor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="链接提取器 - WebUtils" />
-    <meta property="og:description" content="从文本提取链接" />
+    <meta property="og:title" content="bağlantı çıkarıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Metinden bağlantıları çıkarın" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/extractor/link-extractor"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/extractor/link-extractor" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="链接提取器 - WebUtils" />
-    <meta name="twitter:description" content="从文本提取链接" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="bağlantı çıkarıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Metinden bağlantıları çıkarın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "提取器",
-            "item": "https://tools.realtime-ai.chat/tools/extractor/"
+            "name": "Veri çıkarma",
+            "item": "https://tools.veridostu.com/tools/extractor/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "链接提取器",
-            "item": "https://tools.realtime-ai.chat/tools/extractor/link-extractor"
+            "name": "bağlantı çıkarıcı",
+            "item": "https://tools.veridostu.com/tools/extractor/link-extractor"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "链接提取器 - WebUtils",
+        "name": "bağlantı çıkarıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -538,35 +535,39 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">🔗</span>
-              链接提取器
-            </h1>
-            <p class="desc">从HTML或文本中提取所有链接</p>
+            <h1>bağlantı çıkarıcı</h1>
+            <p class="desc">itibarenHTMLVeya metindeki tüm bağlantıları çıkarın</p>
           </div>
         </div>
         <div class="main-card">
-          <textarea id="input" placeholder="粘贴HTML代码或包含链接的文本..."></textarea>
+          <textarea
+            id="input"
+            placeholder="YapıştırHTMLBağlantı içeren kod veya metin..."
+          ></textarea>
           <div class="btns">
-            <button class="btn" onclick="extract()">提取链接</button>
-            <button class="btn btn-sec" onclick="copyAll()">复制全部</button>
+            <button class="btn" onclick="extract()">Bağlantıyı çıkar</button>
+            <button class="btn btn-sec" onclick="copyAll()">tümünü kopyala</button>
           </div>
           <div id="stats" class="stats"></div>
           <div class="results" id="results"></div>
         </div>
         <footer>
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+            <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+              GitHub
+            </a>
             ·
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

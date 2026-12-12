@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文本相似度计算 - WebUtils</title>
+    <title>Metin benzerliği hesaplaması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="文本相似度计算，快速计算结果，文本工具，浏览器本地运行无需上传"
+      content="Metin benzerliği hesaplaması, hızlı hesaplama sonuçları, metin araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="文本相似度计算" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="Metin benzerliği hesaplaması" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/text-similarity" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/text-similarity" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文本相似度计算 - WebUtils" />
+    <meta property="og:title" content="Metin benzerliği hesaplaması - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="文本相似度计算，快速计算结果，文本工具，浏览器本地运行无需上传"
+      content="Metin benzerliği hesaplaması, hızlı hesaplama sonuçları, metin araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/text-similarity" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/text-similarity" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文本相似度计算 - WebUtils" />
+    <meta name="twitter:title" content="Metin benzerliği hesaplaması - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="文本相似度计算，快速计算结果，文本工具，浏览器本地运行无需上传"
+      content="Metin benzerliği hesaplaması, hızlı hesaplama sonuçları, metin araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本相似度计算",
-            "item": "https://tools.realtime-ai.chat/tools/text/text-similarity"
+            "name": "Metin benzerliği hesaplaması",
+            "item": "https://tools.veridostu.com/tools/text/text-similarity"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文本相似度计算 - WebUtils",
+        "name": "Metin benzerliği hesaplaması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -485,59 +485,63 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>📊 文本相似度计算</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" aria-label="切换主题">🌙</button>
+          <h1>Metin benzerliği hesaplaması</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" aria-label="temayı değiştir">
+            🌙
+          </button>
         </header>
 
         <section class="text-inputs">
           <label>
-            文本 A
-            <textarea id="textA" placeholder="输入第一段文本..."></textarea>
+            metin A
+            <textarea id="textA" placeholder="İlk metni girin..."></textarea>
           </label>
           <label>
-            文本 B
-            <textarea id="textB" placeholder="输入第二段文本..."></textarea>
+            metin B
+            <textarea id="textB" placeholder="İkinci metni girin..."></textarea>
           </label>
         </section>
 
         <section class="controls">
           <div class="btn-group">
-            <button onclick="calculate()">📐 计算相似度</button>
-            <button class="secondary" onclick="swapTexts()">🔄 交换文本</button>
-            <button class="secondary" onclick="clearAll()">🗑️ 清空</button>
-            <button class="outline" onclick="loadExample()">📝 加载示例</button>
+            <button onclick="calculate()">📐 Benzerliği hesapla</button>
+            <button class="secondary" onclick="swapTexts()">🔄 metin alışverişi</button>
+            <button class="secondary" onclick="clearAll()">🗑️ Temizle</button>
+            <button class="outline" onclick="loadExample()">📝 Örnekler yükleniyor</button>
           </div>
         </section>
 
         <section class="result-section">
-          <h3>计算结果</h3>
+          <h3>Hesaplama sonucu</h3>
           <div class="result-cards">
             <div class="result-card">
-              <h4>余弦相似度</h4>
+              <h4>kosinüs benzerliği</h4>
               <div class="value" id="cosineSim">-</div>
               <div class="similarity-bar">
                 <div class="fill" id="cosineBar" style="width: 0"></div>
               </div>
             </div>
             <div class="result-card">
-              <h4>Jaccard 相似度</h4>
+              <h4>Jaccard benzerlik</h4>
               <div class="value" id="jaccardSim">-</div>
               <div class="similarity-bar">
                 <div class="fill" id="jaccardBar" style="width: 0"></div>
               </div>
             </div>
             <div class="result-card">
-              <h4>编辑距离</h4>
+              <h4>mesafeyi düzenle</h4>
               <div class="value" id="editDist">-</div>
               <div class="percent" id="editDistPercent"></div>
             </div>
             <div class="result-card">
-              <h4>最长公共子序列</h4>
+              <h4>en uzun ortak alt dizi</h4>
               <div class="value" id="lcsSim">-</div>
               <div class="similarity-bar">
                 <div class="fill" id="lcsBar" style="width: 0"></div>
@@ -552,28 +556,39 @@
 
         <section class="detail-section">
           <details>
-            <summary>差异对比</summary>
+            <summary>Fark karşılaştırması</summary>
             <div class="detail-box">
-              <div class="diff-view" id="diffView">计算后显示差异</div>
+              <div class="diff-view" id="diffView">Hesaplamadan sonra farkı göster</div>
             </div>
           </details>
         </section>
 
         <section class="algorithm-info">
           <details>
-            <summary>算法说明</summary>
+            <summary>Algoritma açıklaması</summary>
             <article>
-              <h4>余弦相似度 (Cosine Similarity)</h4>
-              <p>将文本转换为词频向量，计算向量夹角的余弦值。值域 [0, 1]，1 表示完全相同。</p>
+              <h4>kosinüs benzerliği (Cosine Similarity)</h4>
+              <p>
+                Metni bir kelime frekans vektörüne dönüştürün ve vektörler arasındaki açının
+                kosinüsünü hesaplayın. aralık [0, 1], 1 tamamen aynı anlama geliyor.
+              </p>
 
-              <h4>Jaccard 相似度</h4>
-              <p>计算两个集合的交集与并集的比值。值域 [0, 1]，适合比较词集重合度。</p>
+              <h4>Jaccard benzerlik</h4>
+              <p>
+                İki kümenin kesişim ve birleşiminin oranını hesaplar. aralık [0, 1], Kelime
+                kümelerinin örtüşmesini karşılaştırmak için uygundur.
+              </p>
 
-              <h4>编辑距离 (Levenshtein Distance)</h4>
-              <p>将一个字符串转换为另一个所需的最少操作数（插入、删除、替换）。数值越小越相似。</p>
+              <h4>mesafeyi düzenle (Levenshtein Distance)</h4>
+              <p>
+                Bir dizeyi diğerine dönüştürmek için gereken minimum işlem sayısı (ekleme, silme,
+                değiştirme). Değer ne kadar küçükse o kadar benzerdir.
+              </p>
 
-              <h4>最长公共子序列 (LCS)</h4>
-              <p>找出两个序列中最长的公共子序列长度，反映结构相似性。</p>
+              <h4>en uzun ortak alt dizi (LCS)</h4>
+              <p>
+                Yapısal benzerliği yansıtan iki dizideki en uzun ortak alt dizinin uzunluğunu bulun.
+              </p>
             </article>
           </details>
         </section>

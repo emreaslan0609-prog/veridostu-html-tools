@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JavaScript 在线运行 - WebUtils</title>
+    <title>JavaScript çalıştırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="JavaScript 在线运行，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JavaScript Çevrimiçi çalıştırın, çevrimiçi kullanın, araçlar geliştirin, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="keywords" content="javascript 在线运行" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="javascript Çevrimiçi çalıştırın" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/js-playground" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/js-playground" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JavaScript 在线运行 - WebUtils" />
+    <meta property="og:title" content="JavaScript Çevrimiçi çalıştırın - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="JavaScript 在线运行，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JavaScript Çevrimiçi çalıştırın, çevrimiçi kullanın, araçlar geliştirin, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/js-playground" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/js-playground" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JavaScript 在线运行 - WebUtils" />
+    <meta name="twitter:title" content="JavaScript Çevrimiçi çalıştırın - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="JavaScript 在线运行，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JavaScript Çevrimiçi çalıştırın, çevrimiçi kullanın, araçlar geliştirin, yükleme yapmadan tarayıcıda yerel olarak çalıştırın"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JavaScript 在线运行",
-            "item": "https://tools.realtime-ai.chat/tools/dev/js-playground"
+            "name": "JavaScript Çevrimiçi çalıştırın",
+            "item": "https://tools.veridostu.com/tools/dev/js-playground"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JavaScript 在线运行 - WebUtils",
+        "name": "JavaScript Çevrimiçi çalıştırın - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -607,22 +607,21 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <nav class="breadcrumb">
-        <a href="../.." data-file-href="../../index.html">首页</a>
+        <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
         <span>›</span>
-        JavaScript 在线运行
+        JavaScript Çevrimiçi çalıştırın
       </nav>
       <header>
-        <h1>
-          <span class="js-logo">JS</span>
-          JavaScript Playground
-        </h1>
+        <h1>JavaScript çalıştırıcı</h1>
         <div class="header-actions">
-          <button class="btn" onclick="formatCode()">🎨 格式化</button>
-          <button class="btn btn-primary" onclick="runCode()">▶ 运行</button>
+          <button class="btn" onclick="formatCode()">🎨 Biçim</button>
+          <button class="btn btn-primary" onclick="runCode()">▶ koşmak</button>
           <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
         </div>
       </header>
@@ -631,22 +630,24 @@
         <div class="editor-panel">
           <div class="examples-bar">
             <button class="example-btn" onclick="loadExample('hello')">Hello World</button>
-            <button class="example-btn" onclick="loadExample('array')">数组操作</button>
-            <button class="example-btn" onclick="loadExample('async')">异步/Promise</button>
+            <button class="example-btn" onclick="loadExample('array')">Dizi işlemleri</button>
+            <button class="example-btn" onclick="loadExample('async')">asenkron/Promise</button>
             <button class="example-btn" onclick="loadExample('fetch')">Fetch API</button>
             <button class="example-btn" onclick="loadExample('class')">ES6 Class</button>
-            <button class="example-btn" onclick="loadExample('destructure')">解构赋值</button>
+            <button class="example-btn" onclick="loadExample('destructure')">
+              Görevi yok etme
+            </button>
           </div>
           <div class="panel-header">
-            <span>📝 代码编辑器</span>
-            <span class="stats" id="editorStats">0 行 | 0 字符</span>
+            <span>📝 kod düzenleyici</span>
+            <span class="stats" id="editorStats">0 行 | 0 karakter</span>
           </div>
           <div class="editor-container">
             <textarea
               id="codeEditor"
               spellcheck="false"
-              placeholder="// 在这里输入 JavaScript 代码...
-// 按 Ctrl+Enter 或点击运行按钮执行
+              placeholder="// buraya girin JavaScript kod...
+// basın Ctrl+Enter Veya çalıştırmak için çalıştır düğmesine tıklayın
 
 console.log('Hello, World!');
 "
@@ -656,27 +657,27 @@ console.log('Hello, World!');
             <kbd>Ctrl</kbd>
             +
             <kbd>Enter</kbd>
-            运行代码 |
+            kodu çalıştır |
             <kbd>Ctrl</kbd>
             +
             <kbd>S</kbd>
-            格式化
+            Biçimlendir
           </div>
         </div>
 
         <div class="output-panel">
           <div class="panel-header">
-            <span>📺 控制台输出</span>
+            <span>📺 konsol çıkışı</span>
             <button
               class="btn btn-danger"
               onclick="clearConsole()"
               style="padding: 4px 10px; font-size: 12px"
             >
-              🗑️ 清空
+              🗑️ Temizle
             </button>
           </div>
           <div class="console-output" id="consoleOutput">
-            <div class="empty-console">运行代码后，输出将显示在这里...</div>
+            <div class="empty-console">Kodu çalıştırdıktan sonra çıktı burada görünecek...</div>
           </div>
         </div>
       </div>

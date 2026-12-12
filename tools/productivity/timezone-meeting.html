@@ -1,40 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>跨时区会议安排 - WebUtils</title>
+    <title>Farklı saat dilimlerinde toplantı düzenlemeleri | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="找到适合不同时区的会议时间" />
-    <meta name="keywords" content="时区 会议 timezone meeting planner" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Farklı saat dilimlerine uygun toplantı zamanlarını bulun" />
+    <meta name="keywords" content="saat dilimi toplantısı timezone meeting planner" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/productivity/timezone-meeting"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/productivity/timezone-meeting" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="跨时区会议安排 - WebUtils" />
-    <meta property="og:description" content="找到适合不同时区的会议时间" />
+    <meta
+      property="og:title"
+      content="Farklı saat dilimlerinde toplantı düzenlemeleri - Veridostu Araçlar"
+    />
+    <meta
+      property="og:description"
+      content="Farklı saat dilimlerine uygun toplantı zamanlarını bulun"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/productivity/timezone-meeting"
+      content="https://tools.veridostu.com/tools/productivity/timezone-meeting"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="跨时区会议安排 - WebUtils" />
-    <meta name="twitter:description" content="找到适合不同时区的会议时间" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="Farklı saat dilimlerinde toplantı düzenlemeleri - Veridostu Araçlar"
+    />
+    <meta
+      name="twitter:description"
+      content="Farklı saat dilimlerine uygun toplantı zamanlarını bulun"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "效率工具",
-            "item": "https://tools.realtime-ai.chat/tools/productivity/"
+            "name": "Verimlilik",
+            "item": "https://tools.veridostu.com/tools/productivity/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "跨时区会议安排",
-            "item": "https://tools.realtime-ai.chat/tools/productivity/timezone-meeting"
+            "name": "Farklı saat dilimlerinde toplantı düzenlemeleri",
+            "item": "https://tools.veridostu.com/tools/productivity/timezone-meeting"
           }
         ]
       }
@@ -75,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "跨时区会议安排 - WebUtils",
+        "name": "Farklı saat dilimlerinde toplantı düzenlemeleri - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -608,58 +617,60 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">跨时区会议</span>
+          <span class="breadcrumb-current">Saat dilimlerindeki toplantılar</span>
         </nav>
 
-        <h1>🌍 跨时区会议安排</h1>
-        <p class="subtitle">找到适合所有参会者的最佳会议时间</p>
+        <h1>Farklı saat dilimlerinde toplantı düzenlemeleri</h1>
+        <p class="subtitle">Tüm katılımcılar için en iyi toplantı zamanını bulun</p>
 
         <div class="card">
-          <div class="card-title">👥 参会者位置</div>
+          <div class="card-title">👥 Katılımcı konumu</div>
           <div class="locations" id="locations">
             <!-- Locations will be rendered here -->
           </div>
-          <button class="add-location" onclick="addLocation()">+ 添加位置</button>
+          <button class="add-location" onclick="addLocation()">+ Konum ekle</button>
         </div>
 
         <div class="card">
-          <div class="card-title">📋 会议时间安排</div>
+          <div class="card-title">📋 Toplantı programı</div>
           <div class="meeting-input">
-            <label>会议时间:</label>
+            <label>toplantı zamanı:</label>
             <input type="time" id="meetingTime" value="14:00" onchange="render()" />
-            <label>在时区:</label>
+            <label>saat diliminde:</label>
             <select id="baseTimezone" onchange="render()">
-              <option value="8">中国 (UTC+8)</option>
+              <option value="8">Çin (UTC+8)</option>
             </select>
           </div>
         </div>
 
         <div class="timeline">
-          <div class="card-title">⏰ 各地时间对照</div>
+          <div class="card-title">⏰ Farklı yerlerde zaman karşılaştırması</div>
           <div id="timelineContent">
             <!-- Timeline will be rendered here -->
           </div>
           <div class="legend">
             <div class="legend-item">
               <div class="legend-box work"></div>
-              <span>工作时间 (9-18)</span>
+              <span>çalışma saatleri (9-18)</span>
             </div>
             <div class="legend-item">
               <div class="legend-box awkward"></div>
-              <span>不便时间 (7-9, 18-22)</span>
+              <span>uygunsuz zaman (7-9, 18-22)</span>
             </div>
             <div class="legend-item">
               <div class="legend-box sleep"></div>
-              <span>休息时间 (22-7)</span>
+              <span>dinlenme zamanı (22-7)</span>
             </div>
           </div>
         </div>

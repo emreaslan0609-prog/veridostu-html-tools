@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>MIME 类型查询 - WebUtils</title>
+    <title>MIME Sorgu yazın | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="查询文件扩展名对应的 MIME 类型" />
-    <meta name="keywords" content="mime 类型 扩展名 content-type 文件类型" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="İlgili dosya uzantısını sorgulayın MIME Tür" />
+    <meta name="keywords" content="mime Uzantıyı yazın content-type Dosya türü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/mime-lookup" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/mime-lookup" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="MIME 类型查询 - WebUtils" />
-    <meta property="og:description" content="查询文件扩展名对应的 MIME 类型" />
+    <meta property="og:title" content="MIME Sorgu yazın - Veridostu Araçlar" />
+    <meta property="og:description" content="İlgili dosya uzantısını sorgulayın MIME Tür" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/mime-lookup" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/mime-lookup" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="MIME 类型查询 - WebUtils" />
-    <meta name="twitter:description" content="查询文件扩展名对应的 MIME 类型" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="MIME Sorgu yazın - Veridostu Araçlar" />
+    <meta name="twitter:description" content="İlgili dosya uzantısını sorgulayın MIME Tür" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "MIME 类型查询",
-            "item": "https://tools.realtime-ai.chat/tools/dev/mime-lookup"
+            "name": "MIME Sorgu yazın",
+            "item": "https://tools.veridostu.com/tools/dev/mime-lookup"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "MIME 类型查询 - WebUtils",
+        "name": "MIME Sorgu yazın - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -551,13 +551,17 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">☀️</button>
-        <h1>MIME 类型查询</h1>
-        <p class="desc">查询文件扩展名对应的 MIME 类型，或根据 MIME 类型查找扩展名</p>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">☀️</button>
+        <h1>MIME Sorgu yazın</h1>
+        <p class="desc">
+          İlgili dosya uzantısını sorgulayın MIME türüne veya buna göre MIME Arama uzantısını yazın
+        </p>
 
         <div class="stats" id="stats"></div>
 
@@ -565,23 +569,23 @@
           <input
             type="search"
             id="search"
-            placeholder="输入扩展名（如 .jpg）或 MIME 类型（如 image/jpeg）"
+            placeholder="Uzantıyı girin (ör. .jpg)veya MIME Tür (örneğin image/jpeg)"
             autofocus=""
           />
-          <div class="hint">支持搜索：扩展名、MIME 类型、描述</div>
+          <div class="hint">Destek araması: uzantı, MIME tür, açıklama</div>
         </div>
 
         <div class="results" id="results"></div>
 
         <footer>
           <a
-            href="https://github.com/chicogong/html-tools/blob/main/tools/dev/mime-lookup.html"
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools/blob/main/tools/dev/mime-lookup.html"
             target="_blank"
           >
             View source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

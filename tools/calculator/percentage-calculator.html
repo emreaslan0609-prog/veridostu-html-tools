@@ -1,40 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>百分比计算 - WebUtils</title>
+    <title>Yüzde hesaplama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="百分比计算器" />
-    <meta name="keywords" content="百分比计算 calculator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="yüzde hesaplayıcı" />
+    <meta name="keywords" content="Yüzde hesaplama calculator" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/percentage-calculator"
+      href="https://tools.veridostu.com/tools/calculator/percentage-calculator"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="百分比计算 - WebUtils" />
-    <meta property="og:description" content="百分比计算器" />
+    <meta property="og:title" content="Yüzde hesaplama - Veridostu Araçlar" />
+    <meta property="og:description" content="yüzde hesaplayıcı" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/percentage-calculator"
+      content="https://tools.veridostu.com/tools/calculator/percentage-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="百分比计算 - WebUtils" />
-    <meta name="twitter:description" content="百分比计算器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Yüzde hesaplama - Veridostu Araçlar" />
+    <meta name="twitter:description" content="yüzde hesaplayıcı" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "百分比计算",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/percentage-calculator"
+            "name": "Yüzde hesaplama",
+            "item": "https://tools.veridostu.com/tools/calculator/percentage-calculator"
           }
         ]
       }
@@ -75,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "百分比计算 - WebUtils",
+        "name": "Yüzde hesaplama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -777,9 +777,11 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">百分比计算</h1>
+    <h1 class="tool-page-heading">Yüzde hesaplama</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
@@ -787,10 +789,10 @@
           <div class="card">
             <h2 class="card-title">
               <span class="card-icon">📊</span>
-              计算百分比值
+              Yüzde değerini hesapla
             </h2>
             <div class="input-group">
-              <label>计算: X 的 Y% 是多少?</label>
+              <label>Hesapla: X arasında Y% ne kadar?</label>
               <div class="input-row">
                 <input
                   type="number"
@@ -800,7 +802,7 @@
                   placeholder="0"
                   step="any"
                 />
-                <span class="operator">的</span>
+                <span class="operator">arasında</span>
                 <input
                   type="number"
                   id="p1"
@@ -815,8 +817,8 @@
               </div>
             </div>
             <div class="example">
-              <strong>示例:</strong>
-              1000 的 15% = 150
+              <strong>Örnek:</strong>
+              1000 arasında 15% = 150
             </div>
           </div>
 
@@ -824,10 +826,10 @@
           <div class="card">
             <h2 class="card-title">
               <span class="card-icon">🔢</span>
-              计算百分比率
+              Yüzde oranını hesapla
             </h2>
             <div class="input-group">
-              <label>计算: X 是 Y 的百分之几?</label>
+              <label>Hesapla: X Evet Y yüzdesi?</label>
               <div class="input-row">
                 <input
                   type="number"
@@ -837,7 +839,7 @@
                   placeholder="0"
                   step="any"
                 />
-                <span class="operator">是</span>
+                <span class="operator">Evet</span>
                 <input
                   type="number"
                   id="t2"
@@ -846,14 +848,14 @@
                   placeholder="0"
                   step="any"
                 />
-                <span class="operator">的</span>
+                <span class="operator">arasında</span>
                 <span class="result-value" id="r2">0</span>
                 <span class="operator">%</span>
               </div>
             </div>
             <div class="example">
-              <strong>示例:</strong>
-              150 是 1000 的 15%
+              <strong>Örnek:</strong>
+              150 Evet 1000 arasında 15%
             </div>
           </div>
 
@@ -861,10 +863,10 @@
           <div class="card">
             <h2 class="card-title">
               <span class="card-icon">📈</span>
-              增减百分比
+              Yüzdeyi artırın veya azaltın
             </h2>
             <div class="input-group">
-              <label>计算: X 增加/减少 Y% 后是多少?</label>
+              <label>Hesapla: X artış/azaltmak Y% Ne kadar sonra?</label>
               <div class="input-row">
                 <input
                   type="number"
@@ -889,8 +891,8 @@
               </div>
             </div>
             <div class="example">
-              <strong>示例:</strong>
-              1000 + 15% = 1150，1000 - 15% = 850
+              <strong>Örnek:</strong>
+              1000 + 15% = 1150, 1000 - 15% = 850
             </div>
           </div>
 
@@ -898,17 +900,17 @@
           <div class="card">
             <h2 class="card-title">
               <span class="card-icon">📉</span>
-              百分比变化
+              Yüzde değişim
             </h2>
             <div class="input-group">
-              <label>计算: 从 X 到 Y 的百分比变化?</label>
+              <label>Hesapla: itibaren X varış Y yüzde değişim?</label>
               <div class="input-row">
                 <input
                   type="number"
                   id="v4"
                   class="number-input"
                   oninput="calc4()"
-                  placeholder="初始"
+                  placeholder="başlangıç"
                   step="any"
                 />
                 <span class="operator">→</span>
@@ -917,7 +919,7 @@
                   id="v5"
                   class="number-input"
                   oninput="calc4()"
-                  placeholder="最终"
+                  placeholder="sonunda"
                   step="any"
                 />
                 <span class="operator">=</span>
@@ -925,8 +927,8 @@
               </div>
             </div>
             <div class="example">
-              <strong>示例:</strong>
-              从 1000 到 1150 = +15%，从 1000 到 850 = -15%
+              <strong>Örnek:</strong>
+              itibaren 1000 varış 1150 = +15%, itibaren 1000 varış 850 = -15%
             </div>
           </div>
         </div>
@@ -941,20 +943,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/#calculator"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/#calculator"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "百分比计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/percentage-calculator"
+            "name": "yüzde hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/percentage-calculator"
           }
         ]
       }

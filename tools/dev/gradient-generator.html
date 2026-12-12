@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS 渐变生成器 - WebUtils</title>
+    <title>CSS gradyan üreteci | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CSS 渐变生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Degrade oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="css 渐变生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="css gradyan üreteci" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/gradient-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/gradient-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS 渐变生成器 - WebUtils" />
+    <meta property="og:title" content="CSS gradyan üreteci - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="CSS 渐变生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Degrade oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/gradient-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/gradient-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS 渐变生成器 - WebUtils" />
+    <meta name="twitter:title" content="CSS gradyan üreteci - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="CSS 渐变生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Degrade oluşturucu, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS 渐变生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/gradient-generator"
+            "name": "CSS gradyan üreteci",
+            "item": "https://tools.veridostu.com/tools/dev/gradient-generator"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS 渐变生成器 - WebUtils",
+        "name": "CSS gradyan üreteci - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -678,33 +678,39 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>CSS 渐变生成器</h1>
-          <p class="subtitle">可视化生成线性渐变和径向渐变</p>
+          <h1>CSS gradyan üreteci</h1>
+          <p class="subtitle">Görsel olarak doğrusal ve radyal degradeler oluşturun</p>
         </header>
 
         <div class="panel">
           <div class="preview-box" id="preview"></div>
 
           <div class="type-tabs">
-            <button class="type-tab active" onclick="setType('linear')" aria-label="线性渐变">
-              线性渐变
+            <button
+              class="type-tab active"
+              onclick="setType('linear')"
+              aria-label="doğrusal gradyan"
+            >
+              doğrusal gradyan
             </button>
-            <button class="type-tab" onclick="setType('radial')" aria-label="径向渐变">
-              径向渐变
+            <button class="type-tab" onclick="setType('radial')" aria-label="radyal eğim">
+              radyal eğim
             </button>
-            <button class="type-tab" onclick="setType('conic')" aria-label="锥形渐变">
-              锥形渐变
+            <button class="type-tab" onclick="setType('conic')" aria-label="konik gradyan">
+              konik gradyan
             </button>
           </div>
 
           <div class="controls-grid">
             <div class="control-item" id="angleControl">
-              <label for="input---">角度</label>
+              <label for="input---">açı</label>
               <input
                 type="range"
                 id="angle"
@@ -716,57 +722,65 @@
               <span id="angleValue">90°</span>
             </div>
             <div class="control-item" id="shapeControl" style="display: none">
-              <label>形状</label>
+              <label>şekil</label>
               <select id="shape" onchange="updateGradient()">
-                <option value="circle">圆形</option>
-                <option value="ellipse">椭圆</option>
+                <option value="circle">yuvarlak</option>
+                <option value="ellipse">elips</option>
               </select>
             </div>
             <div class="control-item" id="positionControl" style="display: none">
-              <label>位置</label>
+              <label>konum</label>
               <select id="position" onchange="updateGradient()">
-                <option value="center">中心</option>
-                <option value="top">上</option>
-                <option value="bottom">下</option>
-                <option value="left">左</option>
-                <option value="right">右</option>
-                <option value="top left">左上</option>
-                <option value="top right">右上</option>
-                <option value="bottom left">左下</option>
-                <option value="bottom right">右下</option>
+                <option value="center">Merkez</option>
+                <option value="top">üzerinde</option>
+                <option value="bottom">aşağı</option>
+                <option value="left">sol</option>
+                <option value="right">doğru</option>
+                <option value="top left">sol üst</option>
+                <option value="top right">sağ üst</option>
+                <option value="bottom left">sol alt</option>
+                <option value="bottom right">sağ alt</option>
               </select>
             </div>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">颜色节点</h2>
+          <h2 class="panel-title">renk düğümü</h2>
           <div class="color-stops" id="colorStops"></div>
           <div class="btn-row">
-            <button class="btn btn-secondary" onclick="addColorStop()" aria-label="+ 添加颜色">
-              + 添加颜色
+            <button class="btn btn-secondary" onclick="addColorStop()" aria-label="+ renk ekle">
+              + renk ekle
             </button>
-            <button class="btn btn-secondary" onclick="reverseColors()" aria-label="🔄 反转颜色">
-              🔄 反转颜色
+            <button
+              class="btn btn-secondary"
+              onclick="reverseColors()"
+              aria-label="🔄 Renkleri ters çevir"
+            >
+              🔄 Renkleri ters çevir
             </button>
-            <button class="btn btn-secondary" onclick="randomGradient()" aria-label="🎲 随机渐变">
-              🎲 随机渐变
+            <button
+              class="btn btn-secondary"
+              onclick="randomGradient()"
+              aria-label="🎲 rastgele degrade"
+            >
+              🎲 rastgele degrade
             </button>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">CSS 代码</h2>
+          <h2 class="panel-title">CSS kod</h2>
           <div class="code-output" id="codeOutput"></div>
           <div class="btn-row" style="margin-top: 15px">
-            <button class="btn btn-primary" onclick="copyCode()" aria-label="📋 复制代码">
-              📋 复制代码
+            <button class="btn btn-primary" onclick="copyCode()" aria-label="📋 Kodu kopyala">
+              📋 Kodu kopyala
             </button>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">预设渐变</h2>
+          <h2 class="panel-title">Önceden ayarlanmış degrade</h2>
           <div class="presets" id="presets"></div>
         </div>
       </div>

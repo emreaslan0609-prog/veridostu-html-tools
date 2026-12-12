@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>单词卡片工具 - WebUtils</title>
+    <title>Kelime kartı aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="单词记忆卡片" />
-    <meta name="keywords" content="单词 记忆 卡片 学习" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="kelime hafıza kartları" />
+    <meta name="keywords" content="kelime hafıza kartı öğrenme" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/education/flashcard" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/education/flashcard" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="单词卡片工具 - WebUtils" />
-    <meta property="og:description" content="单词记忆卡片" />
+    <meta property="og:title" content="Kelime kartı aracı - Veridostu Araçlar" />
+    <meta property="og:description" content="kelime hafıza kartları" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/education/flashcard" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/education/flashcard" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="单词卡片工具 - WebUtils" />
-    <meta name="twitter:description" content="单词记忆卡片" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kelime kartı aracı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="kelime hafıza kartları" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "单词卡片工具",
-            "item": "https://tools.realtime-ai.chat/tools/education/flashcard"
+            "name": "Kelime kartı aracı",
+            "item": "https://tools.veridostu.com/tools/education/flashcard"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "单词卡片工具 - WebUtils",
+        "name": "Kelime kartı aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -678,18 +678,20 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📚 单词卡片</h1>
-        <p class="subtitle">创建卡片组，高效记忆学习</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Kelime kartı aracı</h1>
+        <p class="subtitle">Verimli hafıza öğrenimi için kart desteleri oluşturun</p>
 
         <div class="tabs">
-          <button class="tab active" data-tab="study">学习</button>
-          <button class="tab" data-tab="manage">管理卡组</button>
-          <button class="tab" data-tab="import">导入</button>
+          <button class="tab active" data-tab="study">öğrenmek</button>
+          <button class="tab" data-tab="manage">Desteleri yönet</button>
+          <button class="tab" data-tab="import">ithalat</button>
         </div>
 
         <div id="studyTab">
@@ -707,7 +709,7 @@
                 <div class="flashcard-face flashcard-front">
                   <div class="flashcard-word" id="cardFront">-</div>
                   <div class="flashcard-phonetic" id="cardPhonetic"></div>
-                  <div class="flashcard-hint">点击翻转</div>
+                  <div class="flashcard-hint">Çevirmek için tıklayın</div>
                 </div>
                 <div class="flashcard-face flashcard-back">
                   <div class="flashcard-meaning" id="cardBack">-</div>
@@ -717,41 +719,41 @@
             </div>
 
             <div class="controls">
-              <button class="btn btn-danger" onclick="markCard('forgot')">😕 忘记</button>
-              <button class="btn btn-warning" onclick="markCard('hard')">🤔 模糊</button>
-              <button class="btn btn-success" onclick="markCard('easy')">😊 记住</button>
+              <button class="btn btn-danger" onclick="markCard('forgot')">😕 unut</button>
+              <button class="btn btn-warning" onclick="markCard('hard')">🤔 bulanık</button>
+              <button class="btn btn-success" onclick="markCard('easy')">😊 hatırla</button>
             </div>
 
             <div class="stats-row">
               <div class="stat-item success">
                 <div class="value" id="statEasy">0</div>
-                <div class="label">已掌握</div>
+                <div class="label">Ustalaşmış</div>
               </div>
               <div class="stat-item warning">
                 <div class="value" id="statHard">0</div>
-                <div class="label">需复习</div>
+                <div class="label">İnceleme gerekiyor</div>
               </div>
               <div class="stat-item danger">
                 <div class="value" id="statForgot">0</div>
-                <div class="label">未掌握</div>
+                <div class="label">Uzmanlaşmadım</div>
               </div>
               <div class="stat-item">
                 <div class="value" id="statRemaining">0</div>
-                <div class="label">剩余</div>
+                <div class="label">Kalan</div>
               </div>
             </div>
 
             <div class="controls">
-              <button class="btn btn-outline" onclick="restartStudy()">重新开始</button>
-              <button class="btn btn-outline" onclick="shuffleCards()">打乱顺序</button>
+              <button class="btn btn-outline" onclick="restartStudy()">Yeniden başla</button>
+              <button class="btn btn-outline" onclick="shuffleCards()">Sırayı karıştır</button>
             </div>
           </div>
 
           <div class="card" id="emptyState" style="display: none">
             <div class="empty-state">
               <div class="icon">📝</div>
-              <p>还没有卡片</p>
-              <p>请先导入或创建卡组</p>
+              <p>Henüz kart yok</p>
+              <p>Lütfen önce bir desteyi içe aktarın veya oluşturun</p>
             </div>
           </div>
         </div>
@@ -759,38 +761,40 @@
         <div id="manageTab" style="display: none">
           <div class="card">
             <div class="card-title">
-              <span>卡组列表</span>
-              <button class="btn btn-outline" onclick="createNewDeck()">+ 新建卡组</button>
+              <span>güverte listesi</span>
+              <button class="btn btn-outline" onclick="createNewDeck()">
+                + Yeni bir deste oluştur
+              </button>
             </div>
             <div class="deck-list" id="deckList"></div>
           </div>
 
           <div class="card" id="deckEditor" style="display: none">
-            <div class="card-title">编辑卡组</div>
+            <div class="card-title">Desteyi düzenle</div>
             <div style="margin-bottom: 16px">
               <label style="display: block; margin-bottom: 6px; color: var(--text-secondary)">
-                卡组名称
+                Kart grubu adı
               </label>
-              <input type="text" id="deckName" placeholder="输入卡组名称" />
+              <input type="text" id="deckName" placeholder="Deste adını girin" />
             </div>
             <div>
               <label style="display: block; margin-bottom: 6px; color: var(--text-secondary)">
-                卡片内容（每行一个：正面 | 背面 | 例句）
+                Kart içeriği (satır başına bir tane: ön | geri | Örnek cümleler)
               </label>
               <textarea
                 id="deckContent"
-                placeholder="apple | 苹果 | I like apples.
-book | 书 | This is a book."
+                placeholder="apple | elma | I like apples.
+book | kitap | This is a book."
               ></textarea>
             </div>
             <div class="btn-group">
-              <button class="btn btn-outline" onclick="cancelEdit()">取消</button>
+              <button class="btn btn-outline" onclick="cancelEdit()">İptal</button>
               <button
                 class="btn"
                 style="background: var(--accent-cyan); color: white"
                 onclick="saveDeck()"
               >
-                保存
+                kaydet
               </button>
             </div>
           </div>
@@ -798,36 +802,40 @@ book | 书 | This is a book."
 
         <div id="importTab" style="display: none">
           <div class="card">
-            <div class="card-title">导入卡片</div>
+            <div class="card-title">Kartları içe aktar</div>
             <div style="margin-bottom: 16px">
               <label style="display: block; margin-bottom: 6px; color: var(--text-secondary)">
-                卡组名称
+                Kart grubu adı
               </label>
-              <input type="text" id="importDeckName" placeholder="例如：英语单词" />
+              <input type="text" id="importDeckName" placeholder="Örneğin: İngilizce kelimeler" />
             </div>
             <div>
               <label style="display: block; margin-bottom: 6px; color: var(--text-secondary)">
-                卡片数据
+                kart verileri
               </label>
               <textarea
                 id="importData"
-                placeholder="每行一个卡片，格式：正面 | 背面 | 例句（可选）
+                placeholder="Her satıra bir kart, format: ön | geri | Örnek cümleler (isteğe bağlı)
 
-例如：
-apple | 苹果 | An apple a day keeps the doctor away.
-book | 书
-computer | 电脑 | I use a computer every day."
+örneğin:
+apple | elma | An apple a day keeps the doctor away.
+book | kitap
+computer | bilgisayar | I use a computer every day."
               ></textarea>
             </div>
-            <p class="import-hint">支持 CSV 格式，也可以使用制表符或逗号分隔</p>
+            <p class="import-hint">
+              destek CSV Biçim, ayrıca sekme veya virgülle ayrılmış olabilir
+            </p>
             <div class="btn-group">
-              <button class="btn btn-outline" onclick="loadSampleData()">加载示例</button>
+              <button class="btn btn-outline" onclick="loadSampleData()">
+                Örnekler yükleniyor
+              </button>
               <button
                 class="btn"
                 style="background: var(--accent-cyan); color: white"
                 onclick="importCards()"
               >
-                导入
+                ithalat
               </button>
             </div>
           </div>

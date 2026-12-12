@@ -1,40 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>折扣价格计算器 - WebUtils</title>
+    <title>İndirimli fiyat hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算商品折扣价、优惠金额和最终价格" />
-    <meta name="keywords" content="折扣 价格 优惠 打折 discount calculator price sale" />
-    <meta name="author" content="WebUtils" />
-    <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/shopping/discount-calculator"
+    <meta
+      name="description"
+      content="Ürün indirim fiyatını, indirim tutarını ve son fiyatı hesaplayın"
     />
+    <meta
+      name="keywords"
+      content="İndirimli Fiyat Teklifi İndirim discount calculator price sale"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/shopping/discount-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="折扣价格计算器 - WebUtils" />
-    <meta property="og:description" content="计算商品折扣价、优惠金额和最终价格" />
+    <meta property="og:title" content="İndirimli fiyat hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Ürün indirim fiyatını, indirim tutarını ve son fiyatı hesaplayın"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/shopping/discount-calculator"
+      content="https://tools.veridostu.com/tools/shopping/discount-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="折扣价格计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算商品折扣价、优惠金额和最终价格" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="İndirimli fiyat hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Ürün indirim fiyatını, indirim tutarını ve son fiyatı hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "折扣价格计算器",
-            "item": "https://tools.realtime-ai.chat/tools/shopping/discount-calculator"
+            "name": "İndirimli fiyat hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/shopping/discount-calculator"
           }
         ]
       }
@@ -75,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "折扣价格计算器 - WebUtils",
+        "name": "İndirimli fiyat hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -530,27 +539,34 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">折扣价格计算</span>
+          <span class="breadcrumb-current">İndirimli fiyat hesaplaması</span>
         </nav>
 
-        <h1>🏷️ 折扣价格计算器</h1>
-        <p class="subtitle">快速计算折扣后价格和优惠金额</p>
+        <h1>İndirimli fiyat hesaplayıcı</h1>
+        <p class="subtitle">İndirim sonrası fiyatı ve indirim tutarını hızla hesaplayın</p>
 
         <div class="card">
-          <div class="card-title">💰 商品信息</div>
+          <div class="card-title">💰 Ürün bilgileri</div>
           <div class="form-group">
-            <label for="input-------">原价 (元)</label>
+            <label for="input-------">orijinal fiyat (yuan)</label>
             <input
               type="number"
               id="originalPrice"
@@ -558,12 +574,12 @@
               min="0"
               step="0.01"
               oninput="calculate()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="form-group">
-            <label for="input-------">折扣 (%)</label>
+            <label for="input-------">İndirim (%)</label>
             <input
               type="number"
               id="discountPercent"
@@ -575,42 +591,60 @@
                 calculate();
                 updateActiveBtn();
               "
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
           <div class="discount-btns">
-            <button class="discount-btn" onclick="setDiscount(10)" aria-label="9折">9折</button>
-            <button class="discount-btn active" onclick="setDiscount(20)" aria-label="8折">
-              8折
+            <button class="discount-btn" onclick="setDiscount(10)" aria-label="9katlamak">
+              9katlamak
             </button>
-            <button class="discount-btn" onclick="setDiscount(30)" aria-label="7折">7折</button>
-            <button class="discount-btn" onclick="setDiscount(40)" aria-label="6折">6折</button>
-            <button class="discount-btn" onclick="setDiscount(50)" aria-label="5折">5折</button>
-            <button class="discount-btn" onclick="setDiscount(60)" aria-label="4折">4折</button>
-            <button class="discount-btn" onclick="setDiscount(70)" aria-label="3折">3折</button>
-            <button class="discount-btn" onclick="setDiscount(75)" aria-label="2.5折">2.5折</button>
-            <button class="discount-btn" onclick="setDiscount(80)" aria-label="2折">2折</button>
-            <button class="discount-btn" onclick="setDiscount(90)" aria-label="1折">1折</button>
+            <button class="discount-btn active" onclick="setDiscount(20)" aria-label="8katlamak">
+              8katlamak
+            </button>
+            <button class="discount-btn" onclick="setDiscount(30)" aria-label="7katlamak">
+              7katlamak
+            </button>
+            <button class="discount-btn" onclick="setDiscount(40)" aria-label="6katlamak">
+              6katlamak
+            </button>
+            <button class="discount-btn" onclick="setDiscount(50)" aria-label="5katlamak">
+              5katlamak
+            </button>
+            <button class="discount-btn" onclick="setDiscount(60)" aria-label="4katlamak">
+              4katlamak
+            </button>
+            <button class="discount-btn" onclick="setDiscount(70)" aria-label="3katlamak">
+              3katlamak
+            </button>
+            <button class="discount-btn" onclick="setDiscount(75)" aria-label="2.5katlamak">
+              2.5katlamak
+            </button>
+            <button class="discount-btn" onclick="setDiscount(80)" aria-label="2katlamak">
+              2katlamak
+            </button>
+            <button class="discount-btn" onclick="setDiscount(90)" aria-label="1katlamak">
+              1katlamak
+            </button>
           </div>
         </div>
 
         <div class="price-display">
           <div class="price-row">
-            <div class="price-label">原价</div>
+            <div class="price-label">orijinal fiyat</div>
             <div class="price-value original" id="displayOriginal">¥0.00</div>
           </div>
           <div class="price-row">
-            <div class="price-label">折扣</div>
+            <div class="price-label">İndirim</div>
             <div class="price-value" id="displayDiscount">0%</div>
           </div>
           <div class="price-row">
-            <div class="price-label">优惠金额</div>
+            <div class="price-label">İndirim tutarı</div>
             <div class="price-value saved" id="displaySaved">-¥0.00</div>
           </div>
           <div class="divider"></div>
           <div class="price-row">
-            <div class="price-label">实付金额</div>
+            <div class="price-label">Ödenen fiili tutar</div>
             <div class="price-value final" id="displayFinal">¥0.00</div>
           </div>
         </div>

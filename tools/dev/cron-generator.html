@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Cron 生成器 - WebUtils</title>
+    <title>Cron oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="可视化生成 Cron 表达式" />
-    <meta name="keywords" content="cron 定时任务 生成器 调度 scheduler" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Görsel nesil Cron ifade" />
+    <meta name="keywords" content="cron Zamanlanmış görev oluşturucu programı scheduler" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/cron-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/cron-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Cron 生成器 - WebUtils" />
-    <meta property="og:description" content="可视化生成 Cron 表达式" />
+    <meta property="og:title" content="Cron Oluşturucular - Veridostu Araçlar" />
+    <meta property="og:description" content="Görsel nesil Cron ifade" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/cron-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/cron-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Cron 生成器 - WebUtils" />
-    <meta name="twitter:description" content="可视化生成 Cron 表达式" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Cron Oluşturucular - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Görsel nesil Cron ifade" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Cron 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/cron-generator"
+            "name": "Cron Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/cron-generator"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Cron 生成器 - WebUtils",
+        "name": "Cron Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -426,96 +426,102 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>⏰ Cron生成器</h1>
+        <h1>Cron oluşturucu</h1>
         <div class="cron-display" id="cron">* * * * *</div>
         <div class="fields">
           <div class="field">
-            <label for="input---">分钟</label>
+            <label for="input---">dakika</label>
             <input
               type="text"
               id="minute"
               value="*"
               oninput="updateCron()"
-              aria-label="文本输入框"
-              placeholder="请输入文本输入框"
+              aria-label="Metin giriş kutusu"
+              placeholder="Lütfen metin giriş kutusuna girin"
             />
           </div>
           <div class="field">
-            <label for="input---">小时</label>
+            <label for="input---">saat</label>
             <input
               type="text"
               id="hour"
               value="*"
               oninput="updateCron()"
-              aria-label="文本输入框"
-              placeholder="请输入文本输入框"
+              aria-label="Metin giriş kutusu"
+              placeholder="Lütfen metin giriş kutusuna girin"
             />
           </div>
           <div class="field">
-            <label for="input--">日</label>
+            <label for="input--">gün</label>
             <input
               type="text"
               id="day"
               value="*"
               oninput="updateCron()"
-              aria-label="文本输入框"
-              placeholder="请输入文本输入框"
+              aria-label="Metin giriş kutusu"
+              placeholder="Lütfen metin giriş kutusuna girin"
             />
           </div>
           <div class="field">
-            <label for="input--">月</label>
+            <label for="input--">ay</label>
             <input
               type="text"
               id="month"
               value="*"
               oninput="updateCron()"
-              aria-label="文本输入框"
-              placeholder="请输入文本输入框"
+              aria-label="Metin giriş kutusu"
+              placeholder="Lütfen metin giriş kutusuna girin"
             />
           </div>
           <div class="field">
-            <label for="input---">星期</label>
+            <label for="input---">hafta</label>
             <input
               type="text"
               id="weekday"
               value="*"
               oninput="updateCron()"
-              aria-label="文本输入框"
-              placeholder="请输入文本输入框"
+              aria-label="Metin giriş kutusu"
+              placeholder="Lütfen metin giriş kutusuna girin"
             />
           </div>
         </div>
         <div class="presets">
-          <button class="preset" onclick="setPreset('* * * * *')" aria-label="每分钟">
-            每分钟
+          <button class="preset" onclick="setPreset('* * * * *')" aria-label="dakikada">
+            dakikada
           </button>
-          <button class="preset" onclick="setPreset('0 * * * *')" aria-label="每小时">
-            每小时
+          <button class="preset" onclick="setPreset('0 * * * *')" aria-label="saatlik">
+            saatlik
           </button>
-          <button class="preset" onclick="setPreset('0 0 * * *')" aria-label="每天午夜">
-            每天午夜
+          <button class="preset" onclick="setPreset('0 0 * * *')" aria-label="her gün gece yarısı">
+            her gün gece yarısı
           </button>
-          <button class="preset" onclick="setPreset('0 0 * * 0')" aria-label="每周日">
-            每周日
+          <button class="preset" onclick="setPreset('0 0 * * 0')" aria-label="her pazar">
+            her pazar
           </button>
-          <button class="preset" onclick="setPreset('0 0 1 * *')" aria-label="每月1号">
-            每月1号
+          <button class="preset" onclick="setPreset('0 0 1 * *')" aria-label="aylık1Hayır.">
+            aylık1Hayır.
           </button>
-          <button class="preset" onclick="setPreset('*/5 * * * *')" aria-label="每5分钟">
-            每5分钟
+          <button class="preset" onclick="setPreset('*/5 * * * *')" aria-label="her5dakika">
+            her5dakika
           </button>
-          <button class="preset" onclick="setPreset('0 */2 * * *')" aria-label="每2小时">
-            每2小时
+          <button class="preset" onclick="setPreset('0 */2 * * *')" aria-label="her2saat">
+            her2saat
           </button>
-          <button class="preset" onclick="setPreset('0 9-17 * * 1-5')" aria-label="工作时间">
-            工作时间
+          <button
+            class="preset"
+            onclick="setPreset('0 9-17 * * 1-5')"
+            aria-label="çalışma saatleri"
+          >
+            çalışma saatleri
           </button>
         </div>
-        <div class="description" id="desc">每分钟执行一次</div>
+        <div class="description" id="desc">Dakikada bir kez çalıştır</div>
       </div>
     </div>
 

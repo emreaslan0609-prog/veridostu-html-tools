@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文本大小写转换 - WebUtils</title>
+    <title>Metin durumu dönüşümü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="文本大小写转换，多格式互转，文本工具，浏览器本地运行无需上传"
+      content="Metin durumu dönüştürme, çok formatlı dönüştürme, metin aracı, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="文本大小写转换" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="Metin durumu dönüşümü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/case-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/case-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文本大小写转换 - WebUtils" />
+    <meta property="og:title" content="Metin durumu dönüşümü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="文本大小写转换，多格式互转，文本工具，浏览器本地运行无需上传"
+      content="Metin durumu dönüştürme, çok formatlı dönüştürme, metin aracı, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/case-converter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/case-converter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文本大小写转换 - WebUtils" />
+    <meta name="twitter:title" content="Metin durumu dönüşümü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="文本大小写转换，多格式互转，文本工具，浏览器本地运行无需上传"
+      content="Metin durumu dönüştürme, çok formatlı dönüştürme, metin aracı, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本大小写转换",
-            "item": "https://tools.realtime-ai.chat/tools/text/case-converter"
+            "name": "Metin durumu dönüşümü",
+            "item": "https://tools.veridostu.com/tools/text/case-converter"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文本大小写转换 - WebUtils",
+        "name": "Metin durumu dönüşümü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -800,68 +800,74 @@
         text-decoration: underline;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">文本大小写转换</h1>
+    <h1 class="tool-page-heading">Metin durumu dönüşümü</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- Input Card -->
           <div class="card">
-            <h2 class="card-title">输入文本</h2>
+            <h2 class="card-title">Metni girin</h2>
             <div class="input-group">
-              <label>待转换文本</label>
-              <textarea id="input" placeholder="输入要转换的文本..." spellcheck="false"></textarea>
+              <label>Dönüştürülecek metin</label>
+              <textarea
+                id="input"
+                placeholder="Dönüştürülecek metni girin..."
+                spellcheck="false"
+              ></textarea>
             </div>
           </div>
 
           <!-- Conversion Options Card -->
           <div class="card">
-            <h2 class="card-title">转换格式</h2>
-            <p class="card-subtitle">选择要转换的格式</p>
+            <h2 class="card-title">Formatı dönüştür</h2>
+            <p class="card-subtitle">Dönüştürülecek formatı seçin</p>
 
             <div class="btn-grid">
               <button class="convert-btn" data-mode="upper">
-                <span class="label">全部大写</span>
+                <span class="label">tamamı büyük harf</span>
                 <span class="example">HELLO WORLD</span>
               </button>
               <button class="convert-btn" data-mode="lower">
-                <span class="label">全部小写</span>
+                <span class="label">hepsi küçük harf</span>
                 <span class="example">hello world</span>
               </button>
               <button class="convert-btn" data-mode="title">
-                <span class="label">标题格式</span>
+                <span class="label">Başlık formatı</span>
                 <span class="example">Hello World</span>
               </button>
               <button class="convert-btn" data-mode="sentence">
-                <span class="label">句子格式</span>
+                <span class="label">Cümle formatı</span>
                 <span class="example">Hello world</span>
               </button>
               <button class="convert-btn" data-mode="camel">
-                <span class="label">驼峰命名</span>
+                <span class="label">Deve vakasının adlandırılması</span>
                 <span class="example">helloWorld</span>
               </button>
               <button class="convert-btn" data-mode="pascal">
-                <span class="label">帕斯卡命名</span>
+                <span class="label">Pascal'ın adını taşıyan</span>
                 <span class="example">HelloWorld</span>
               </button>
               <button class="convert-btn" data-mode="snake">
-                <span class="label">蛇形命名</span>
+                <span class="label">Yılan adlandırma</span>
                 <span class="example">hello_world</span>
               </button>
               <button class="convert-btn" data-mode="kebab">
-                <span class="label">短横线命名</span>
+                <span class="label">Çizgi adlandırma</span>
                 <span class="example">hello-world</span>
               </button>
               <button class="convert-btn" data-mode="constant">
-                <span class="label">常量命名</span>
+                <span class="label">Sabit adlandırma</span>
                 <span class="example">HELLO_WORLD</span>
               </button>
             </div>
 
             <div class="actions">
-              <button id="btnCopy">复制结果</button>
-              <button id="btnClear">清空</button>
+              <button id="btnCopy">Sonuçları kopyala</button>
+              <button id="btnClear">Temizle</button>
             </div>
 
             <div id="status" class="status"></div>
@@ -869,9 +875,11 @@
 
           <!-- Footer -->
           <footer>
-            <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-            · 纯前端 · 无服务器 ·
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+              GitHub
+            </a>
+            · Saf ön uç · sunucusuz ·
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </footer>
         </div>
       </main>
@@ -885,20 +893,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/#text"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/#text"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本大小写转换",
-            "item": "https://tools.realtime-ai.chat/tools/text/case-converter"
+            "name": "Metin durumu dönüşümü",
+            "item": "https://tools.veridostu.com/tools/text/case-converter"
           }
         ]
       }

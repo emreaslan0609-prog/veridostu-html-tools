@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Lorem Ipsum 生成器 - WebUtils</title>
+    <title>Lorem Ipsum Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Lorem Ipsum 生成器，一键在线生成，文本工具，浏览器本地运行无需上传"
+      content="Lorem Ipsum Jeneratör, tek tıklamayla çevrimiçi oluşturma, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="lorem ipsum 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="lorem ipsum Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/lorem-ipsum" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/lorem-ipsum" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Lorem Ipsum 生成器 - WebUtils" />
+    <meta property="og:title" content="Lorem Ipsum Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Lorem Ipsum 生成器，一键在线生成，文本工具，浏览器本地运行无需上传"
+      content="Lorem Ipsum Jeneratör, tek tıklamayla çevrimiçi oluşturma, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/lorem-ipsum" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/lorem-ipsum" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Lorem Ipsum 生成器 - WebUtils" />
+    <meta name="twitter:title" content="Lorem Ipsum Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Lorem Ipsum 生成器，一键在线生成，文本工具，浏览器本地运行无需上传"
+      content="Lorem Ipsum Jeneratör, tek tıklamayla çevrimiçi oluşturma, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Lorem Ipsum 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/text/lorem-ipsum"
+            "name": "Lorem Ipsum Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/text/lorem-ipsum"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Lorem Ipsum 生成器 - WebUtils",
+        "name": "Lorem Ipsum Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -470,62 +470,64 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📜 Lorem Ipsum生成器</h1>
+        <h1>Lorem Ipsum Oluşturucular</h1>
         <div class="card">
           <div class="controls">
             <div class="control-group">
-              <label>类型</label>
+              <label>Tür</label>
               <select id="type">
-                <option value="paragraphs">段落</option>
-                <option value="sentences">句子</option>
-                <option value="words">单词</option>
+                <option value="paragraphs">paragraf</option>
+                <option value="sentences">cümle</option>
+                <option value="words">kelime</option>
               </select>
             </div>
             <div class="control-group">
-              <label for="input---">数量</label>
+              <label for="input---">miktar</label>
               <input
                 type="number"
                 id="count"
                 value="3"
                 min="1"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="control-group">
-              <label>语言</label>
+              <label>dil</label>
               <select id="lang">
-                <option value="latin">拉丁文</option>
-                <option value="chinese">中文</option>
-                <option value="mixed">中英混合</option>
+                <option value="latin">Latince</option>
+                <option value="chinese">Çince</option>
+                <option value="mixed">Karışık Çince ve İngilizce</option>
               </select>
             </div>
           </div>
           <div class="btn-row">
-            <button class="btn btn-primary" onclick="generate()" aria-label="生成文本">
-              生成文本
+            <button class="btn btn-primary" onclick="generate()" aria-label="metin oluştur">
+              metin oluştur
             </button>
-            <button class="btn btn-secondary" onclick="copyText()" aria-label="复制文本">
-              复制文本
+            <button class="btn btn-secondary" onclick="copyText()" aria-label="metni kopyala">
+              metni kopyala
             </button>
           </div>
           <div class="output" id="output"></div>
           <div class="stats">
             <span>
-              字符:
+              karakter:
               <strong id="charCount">0</strong>
             </span>
             <span>
-              单词:
+              kelime:
               <strong id="wordCount">0</strong>
             </span>
             <span>
-              段落:
+              paragraf:
               <strong id="paraCount">0</strong>
             </span>
           </div>

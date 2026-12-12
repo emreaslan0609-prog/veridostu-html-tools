@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>律师费用计算器 - WebUtils</title>
+    <title>Avukat Ücreti Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="估算律师费用和诉讼成本" />
-    <meta name="keywords" content="律师费 诉讼费 法律费用 代理费" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Avukat ücretlerini ve dava masraflarını tahmin edin" />
+    <meta
+      name="keywords"
+      content="avukat ücretleri dava ücretleri yasal ücretler acentelik ücretleri"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/legal/lawyer-fee" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/legal/lawyer-fee" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="律师费用计算器 - WebUtils" />
-    <meta property="og:description" content="估算律师费用和诉讼成本" />
+    <meta property="og:title" content="Avukat Ücreti Hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Avukat ücretlerini ve dava masraflarını tahmin edin" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/legal/lawyer-fee" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/legal/lawyer-fee" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="律师费用计算器 - WebUtils" />
-    <meta name="twitter:description" content="估算律师费用和诉讼成本" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Avukat Ücreti Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Avukat ücretlerini ve dava masraflarını tahmin edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "法律合规",
-            "item": "https://tools.realtime-ai.chat/tools/legal/"
+            "name": "Hukuk ve uyum",
+            "item": "https://tools.veridostu.com/tools/legal/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "律师费用计算器",
-            "item": "https://tools.realtime-ai.chat/tools/legal/lawyer-fee"
+            "name": "Avukat Ücreti Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/legal/lawyer-fee"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "律师费用计算器 - WebUtils",
+        "name": "Avukat Ücreti Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -603,159 +609,170 @@
         text-decoration: underline;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
-        <h1>律师费用计算器</h1>
-        <p class="desc">根据案件类型和标的额估算律师代理费用（参考政府指导价）</p>
+        <h1>Avukat Ücreti Hesaplayıcı</h1>
+        <p class="desc">
+          Dava türüne ve konuya göre avukat ücretlerini tahmin edin (hükümet kılavuz fiyatlarına
+          bakın))
+        </p>
 
         <div class="card">
           <div class="form-row">
             <div class="form-group">
-              <label for="caseType">案件类型</label>
+              <label for="caseType">Vaka türü</label>
               <select id="caseType" onchange="updateFeeInfo()">
-                <option value="civil">民事诉讼案件</option>
-                <option value="criminal">刑事诉讼案件</option>
-                <option value="admin">行政诉讼案件</option>
-                <option value="arbitration">仲裁案件</option>
-                <option value="enforcement">执行案件</option>
-                <option value="nonlitigation">非诉讼法律事务</option>
-                <option value="consultation">法律咨询</option>
+                <option value="civil">sivil dava davaları</option>
+                <option value="criminal">cezai kovuşturma davası</option>
+                <option value="admin">İdari dava davaları</option>
+                <option value="arbitration">Tahkim davaları</option>
+                <option value="enforcement">infaz davası</option>
+                <option value="nonlitigation">Dava dışı hukuki işler</option>
+                <option value="consultation">hukuki tavsiye</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="region">所在地区</label>
+              <label for="region">alan</label>
               <select id="region">
-                <option value="beijing">北京</option>
-                <option value="shanghai">上海</option>
-                <option value="guangdong">广东</option>
-                <option value="jiangsu">江苏</option>
-                <option value="zhejiang">浙江</option>
-                <option value="other">其他地区</option>
+                <option value="beijing">Pekin</option>
+                <option value="shanghai">Şangay</option>
+                <option value="guangdong">Guangdong</option>
+                <option value="jiangsu">Jiangsu</option>
+                <option value="zhejiang">Zhejiang</option>
+                <option value="other">Diğer alanlar</option>
               </select>
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="amount">案件标的额（元）</label>
-              <input type="number" id="amount" placeholder="请输入标的金额" min="0" />
+              <label for="amount">Davanın miktarı (yuan)</label>
+              <input type="number" id="amount" placeholder="Lütfen hedef tutarı girin" min="0" />
             </div>
             <div class="form-group">
-              <label for="stage">诉讼阶段</label>
+              <label for="stage">dava aşaması</label>
               <select id="stage">
-                <option value="first">一审</option>
-                <option value="second">二审</option>
-                <option value="retrial">再审</option>
-                <option value="full">全程代理</option>
+                <option value="first">ilk örnek</option>
+                <option value="second">İkinci örnek</option>
+                <option value="retrial">Yeniden yargılama</option>
+                <option value="full">Tam ajans</option>
               </select>
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="complexity">案件复杂程度</label>
+              <label for="complexity">vaka karmaşıklığı</label>
               <select id="complexity">
-                <option value="simple">简单</option>
-                <option value="normal" selected="">一般</option>
-                <option value="complex">复杂</option>
-                <option value="major">重大疑难</option>
+                <option value="simple">basit</option>
+                <option value="normal" selected="">Ortalama</option>
+                <option value="complex">karmaşık</option>
+                <option value="major">Başlıca sorunlar</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="riskMode">收费模式</label>
+              <label for="riskMode">Şarj modeli</label>
               <select id="riskMode">
-                <option value="fixed">固定收费</option>
-                <option value="percentage">按标的比例</option>
-                <option value="risk">风险代理</option>
+                <option value="fixed">sabit ücret</option>
+                <option value="percentage">Hedef orana göre</option>
+                <option value="risk">risk temsilcisi</option>
               </select>
             </div>
           </div>
 
           <div class="btn-row">
-            <button class="primary" onclick="calculate()">计算费用</button>
-            <button onclick="clearForm()">清空</button>
+            <button class="primary" onclick="calculate()">Ücretleri hesapla</button>
+            <button onclick="clearForm()">Temizle</button>
           </div>
 
           <div id="status" class="status"></div>
 
           <div id="results" class="results">
-            <div class="results-title">费用估算结果</div>
+            <div class="results-title">Maliyet tahmini sonuçları</div>
 
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-item-label">律师代理费（参考）</div>
+                <div class="result-item-label">Avukat ücretleri (referans)</div>
                 <div id="lawyerFee" class="result-item-value">¥0</div>
               </div>
               <div class="result-item">
-                <div class="result-item-label">案件受理费</div>
+                <div class="result-item-label">Vaka kabul ücreti</div>
                 <div id="courtFee" class="result-item-value">¥0</div>
               </div>
               <div class="result-item">
-                <div class="result-item-label">预估总费用</div>
+                <div class="result-item-label">Tahmini toplam maliyet</div>
                 <div id="totalFee" class="result-item-value total">¥0</div>
               </div>
             </div>
 
             <div class="breakdown">
-              <div class="breakdown-title">费用明细</div>
+              <div class="breakdown-title">Maliyet ayrıntıları</div>
               <div id="breakdownList"></div>
             </div>
           </div>
 
           <div class="fee-table">
-            <div class="fee-table-title">律师服务收费参考标准（民事诉讼）</div>
+            <div class="fee-table-title">
+              Avukatlık hizmet ücretlerine ilişkin referans standartları (hukuk davası)
+            </div>
             <table>
               <thead>
                 <tr>
-                  <th>标的额范围</th>
-                  <th>收费比例</th>
-                  <th>累计基数</th>
+                  <th>Hedef miktar aralığı</th>
+                  <th>Şarj oranı</th>
+                  <th>Kümülatif taban</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td>10万元以下</td>
-                  <td>8%-10%，最低3000元</td>
+                  <td>1010.000 yuan'dan az</td>
+                  <td>8%-10%, en düşük3000yuan</td>
                   <td>-</td>
                 </tr>
                 <tr>
-                  <td>10万-100万</td>
+                  <td>10milyon-100milyon</td>
                   <td>5%-7%</td>
-                  <td>+5000元</td>
+                  <td>+5000yuan</td>
                 </tr>
                 <tr>
-                  <td>100万-500万</td>
+                  <td>100milyon-500milyon</td>
                   <td>3%-5%</td>
-                  <td>+55000元</td>
+                  <td>+55000yuan</td>
                 </tr>
                 <tr>
-                  <td>500万-1000万</td>
+                  <td>500milyon-1000milyon</td>
                   <td>2%-3%</td>
-                  <td>+205000元</td>
+                  <td>+205000yuan</td>
                 </tr>
                 <tr>
-                  <td>1000万以上</td>
+                  <td>1000On binden fazla</td>
                   <td>1%-2%</td>
-                  <td>+355000元</td>
+                  <td>+355000yuan</td>
                 </tr>
               </tbody>
             </table>
           </div>
 
           <div class="disclaimer">
-            <strong>免责声明：</strong>
-            本计算器提供的费用仅供参考，实际律师费用因地区、律所、律师资历、案件具体情况等因素而异。具体收费请与律师事务所协商确定。案件受理费按现行《诉讼费用交纳办法》计算，仅供参考。
+            <strong>Sorumluluk reddi beyanı:</strong>
+            Bu hesaplayıcıda belirtilen ücretler yalnızca referans amaçlıdır. Gerçek avukat
+            ücretleri bölge, hukuk firması, avukatın nitelikleri ve davanın özel koşulları gibi
+            faktörlere bağlı olarak değişiklik göstermektedir. Belirli ücretler için lütfen hukuk
+            firmasıyla görüşün. Dava kabul ücreti, mevcut &quot;Dava Ücretlerinin Ödenmesine İlişkin
+            Tedbirler&quot;e göre hesaplanır ve yalnızca referans amaçlıdır..
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

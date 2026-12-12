@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Cookie政策生成器 - WebUtils</title>
+    <title>Cookiepolitika oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成符合法规的Cookie政策" />
-    <meta name="keywords" content="cookie政策 cookies GDPR 隐私 追踪" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Mevzuat uyumluluğu oluşturunCookiePolitika" />
+    <meta name="keywords" content="cookiePolitika cookies GDPR Gizlilik Takibi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/legal/cookie-policy" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/legal/cookie-policy" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Cookie政策生成器 - WebUtils" />
-    <meta property="og:description" content="生成符合法规的Cookie政策" />
+    <meta property="og:title" content="Cookiepolitika oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="Mevzuat uyumluluğu oluşturunCookiePolitika" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/legal/cookie-policy" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/legal/cookie-policy" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Cookie政策生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成符合法规的Cookie政策" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Cookiepolitika oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Mevzuat uyumluluğu oluşturunCookiePolitika" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "法律合规",
-            "item": "https://tools.realtime-ai.chat/tools/legal/"
+            "name": "Hukuk ve uyum",
+            "item": "https://tools.veridostu.com/tools/legal/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Cookie政策生成器",
-            "item": "https://tools.realtime-ai.chat/tools/legal/cookie-policy"
+            "name": "Cookiepolitika oluşturucu",
+            "item": "https://tools.veridostu.com/tools/legal/cookie-policy"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Cookie政策生成器 - WebUtils",
+        "name": "Cookiepolitika oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -579,69 +579,78 @@
         text-decoration: underline;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
-        <h1>Cookie 政策生成器</h1>
-        <p class="desc">快速生成符合 GDPR 和隐私法规要求的 Cookie 政策文档</p>
+        <h1>Cookiepolitika oluşturucu</h1>
+        <p class="desc">
+          Eşleştirmeyi hızlı bir şekilde oluşturun GDPR ve gizlilik düzenlemeleri gerektirir Cookie
+          politika belgesi
+        </p>
 
         <div class="card">
           <div class="form-row">
             <div class="form-group">
-              <label for="companyName">公司/网站名称 *</label>
-              <input type="text" id="companyName" placeholder="例如：示例科技有限公司" />
+              <label for="companyName">şirket/Web sitesi adı *</label>
+              <input
+                type="text"
+                id="companyName"
+                placeholder="Örneğin: Örnek Technology Co., Ltd."
+              />
             </div>
             <div class="form-group">
-              <label for="websiteUrl">网站地址 *</label>
-              <input type="text" id="websiteUrl" placeholder="例如：https://example.com" />
+              <label for="websiteUrl">web sitesi adresi *</label>
+              <input type="text" id="websiteUrl" placeholder="örneğin:https://example.com" />
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="contactEmail">联系邮箱</label>
-              <input type="email" id="contactEmail" placeholder="例如：privacy@example.com" />
+              <label for="contactEmail">İletişim e-postası</label>
+              <input type="email" id="contactEmail" placeholder="örneğin:privacy@example.com" />
             </div>
             <div class="form-group">
-              <label for="language">输出语言</label>
+              <label for="language">Çıkış dili</label>
               <select id="language">
-                <option value="zh">中文</option>
+                <option value="zh">Çince</option>
                 <option value="en">English</option>
               </select>
             </div>
           </div>
 
-          <div class="section-title">使用的 Cookie 类型</div>
+          <div class="section-title">kullanılmış Cookie Tür</div>
           <div class="form-group">
             <div class="checkbox-group">
               <label>
                 <input type="checkbox" id="cookieEssential" checked="" />
-                必要 Cookie
+                gerekli Cookie
               </label>
               <label>
                 <input type="checkbox" id="cookieAnalytics" checked="" />
-                分析 Cookie
+                analiz Cookie
               </label>
               <label>
                 <input type="checkbox" id="cookieMarketing" />
-                营销 Cookie
+                Pazarlama Cookie
               </label>
               <label>
                 <input type="checkbox" id="cookieFunctional" />
-                功能 Cookie
+                İşlev Cookie
               </label>
               <label>
                 <input type="checkbox" id="cookieSocial" />
-                社交媒体 Cookie
+                Sosyal medya Cookie
               </label>
             </div>
           </div>
 
-          <div class="section-title">第三方服务</div>
+          <div class="section-title">Üçüncü taraf hizmetleri</div>
           <div class="form-group">
             <div class="checkbox-group">
               <label>
@@ -671,47 +680,47 @@
             </div>
           </div>
 
-          <div class="section-title">法规合规</div>
+          <div class="section-title">mevzuata uygunluk</div>
           <div class="form-group">
             <div class="checkbox-group">
               <label>
                 <input type="checkbox" id="lawGdpr" checked="" />
-                GDPR (欧盟)
+                GDPR (Avrupa Birliği)
               </label>
               <label>
                 <input type="checkbox" id="lawCcpa" />
-                CCPA (加州)
+                CCPA (Kaliforniya)
               </label>
               <label>
                 <input type="checkbox" id="lawPecr" />
-                PECR (英国)
+                PECR (Birleşik Krallık)
               </label>
             </div>
           </div>
 
           <div class="btn-row">
-            <button class="primary" onclick="generatePolicy()">生成 Cookie 政策</button>
-            <button onclick="copyOutput()">复制</button>
-            <button onclick="downloadPolicy()">下载</button>
-            <button onclick="clearForm()">清空</button>
+            <button class="primary" onclick="generatePolicy()">Oluştur Cookie Politika</button>
+            <button onclick="copyOutput()">Kopyala</button>
+            <button onclick="downloadPolicy()">İndir</button>
+            <button onclick="clearForm()">Temizle</button>
           </div>
 
           <div id="status" class="status"></div>
 
           <div class="output-section">
-            <label for="output">生成的 Cookie 政策</label>
+            <label for="output">oluşturulan Cookie Politika</label>
             <textarea
               id="output"
               class="output-area"
               readonly=""
-              placeholder="点击【生成 Cookie 政策】按钮生成内容..."
+              placeholder="[Oluştur'a tıklayın Cookie Policy] düğmesi içerik üretir..."
             ></textarea>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

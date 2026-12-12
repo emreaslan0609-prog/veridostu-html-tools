@@ -1,52 +1,55 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>最大重复次数 / 1RM 计算器 - WebUtils</title>
+    <title>Maksimum tekrar sayısı / 1RM Hesaplayıcılar | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="输入已完成的重量和次数，用 Epley / Brzycki / Lombardi 等公式估算训练最大力量（1RM）。"
+      content="Tamamlanan ağırlığı ve tekrarları kullanarak girin Epley / Brzycki / Lombardi Formülü kullanarak maksimum antrenman gücünü tahmin etme(1RM)."
     />
     <meta
       name="keywords"
-      content="1rm one rep max 最大力量 力量训练 健身 卧推 深蹲 epley brzycki"
+      content="1rm one rep max maksimum güç kuvvet antrenmanı fitness bench press squat epley brzycki"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/health/one-rep-max-calculator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/health/one-rep-max-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="最大重复次数 / 1RM 计算器 - WebUtils" />
+    <meta
+      property="og:title"
+      content="Maksimum tekrar sayısı / 1RM Hesaplayıcılar - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="输入已完成的重量和次数，用 Epley / Brzycki / Lombardi 等公式估算训练最大力量（1RM）。"
+      content="Tamamlanan ağırlığı ve tekrarları kullanarak girin Epley / Brzycki / Lombardi Formülü kullanarak maksimum antrenman gücünü tahmin etme(1RM)."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/health/one-rep-max-calculator"
+      content="https://tools.veridostu.com/tools/health/one-rep-max-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="最大重复次数 / 1RM 计算器 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="Maksimum tekrar sayısı / 1RM Hesaplayıcılar - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="输入已完成的重量和次数，用 Epley / Brzycki / Lombardi 等公式估算训练最大力量（1RM）。"
+      content="Tamamlanan ağırlığı ve tekrarları kullanarak girin Epley / Brzycki / Lombardi Formülü kullanarak maksimum antrenman gücünü tahmin etme(1RM)."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +68,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "最大重复次数 / 1RM 计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/one-rep-max-calculator"
+            "name": "Maksimum tekrar sayısı / 1RM Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/health/one-rep-max-calculator"
           }
         ]
       }
@@ -87,7 +90,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "最大重复次数 / 1RM 计算器 - WebUtils",
+        "name": "Maksimum tekrar sayısı / 1RM Hesaplayıcılar - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1078,6 +1081,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1086,16 +1091,17 @@
           <div class="tool-header">
             <div class="tool-icon">🏋️</div>
             <div class="tool-info">
-              <h1>最大重复次数 / 1RM 计算器</h1>
+              <h1>Maksimum tekrar sayısı / 1RM Hesaplayıcılar</h1>
               <p class="desc">
-                输入已完成的重量与次数，用多种公式估算最大力量（1RM），生成训练百分比表
+                Tamamlanan ağırlığı ve tekrarları girin ve maksimum gücünüzü tahmin etmek için
+                çeşitli formüller kullanın(1RM), Eğitim yüzdesi tablosu oluştur
               </p>
             </div>
           </div>
 
           <div class="input-grid">
             <div class="input-group">
-              <label for="weightInput">举起的重量</label>
+              <label for="weightInput">ağırlık kaldırıldı</label>
               <div class="input-row">
                 <input
                   id="weightInput"
@@ -1113,7 +1119,7 @@
               </div>
             </div>
             <div class="input-group">
-              <label for="repsInput">完成的次数（Reps）</label>
+              <label for="repsInput">Tamamlanan zamanlar(Reps)</label>
               <div class="input-row">
                 <input
                   id="repsInput"
@@ -1124,40 +1130,42 @@
                   step="1"
                   placeholder="5"
                 />
-                <span class="unit-badge">次</span>
+                <span class="unit-badge">kez</span>
               </div>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnCalc" class="btn btn-primary">计算 1RM</button>
-              <button id="btnReset" class="btn">重置</button>
+              <button id="btnCalc" class="btn btn-primary">Hesapla 1RM</button>
+              <button id="btnReset" class="btn">Sıfırla</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopyResult" class="btn">复制结果</button>
+              <button id="btnCopyResult" class="btn">Sonuçları kopyala</button>
             </div>
           </div>
 
           <div id="resultSection" class="result-section" style="display: none">
             <div class="result-headline">
-              <span class="result-label">估算 1RM</span>
+              <span class="result-label">tahmin 1RM</span>
               <span id="rm1Display" class="result-value">—</span>
               <span id="rm1Unit" class="result-unit">kg</span>
             </div>
 
-            <p class="section-title">各公式结果对比</p>
+            <p class="section-title">Her formülün sonuçlarının karşılaştırılması</p>
             <div class="formula-grid" id="formulaGrid"></div>
 
-            <p class="section-title" style="margin-top: var(--space-5)">训练负荷百分比参考表</p>
+            <p class="section-title" style="margin-top: var(--space-5)">
+              Antrenman yükü yüzdesi referans tablosu
+            </p>
             <div style="overflow-x: auto">
               <table class="percentage-table" id="pctTable">
                 <thead>
                   <tr>
                     <th>% 1RM</th>
-                    <th>重量</th>
-                    <th>建议次数</th>
-                    <th>目标</th>
+                    <th>ağırlık</th>
+                    <th>Önerilen zamanlar</th>
+                    <th>hedef</th>
                   </tr>
                 </thead>
                 <tbody id="pctBody"></tbody>
@@ -1166,9 +1174,11 @@
           </div>
 
           <div class="tip-box">
-            <strong>注意：</strong>
-            1RM 估算公式在次数为 2–10 次时最为准确，次数越多误差越大（超过 10
-            次精度下降明显）。建议以此结果为参考，结合实际训练感受调整负荷，切勿直接尝试极限重量以免受伤。
+            <strong>Not:</strong>
+            1RM Tahmin formülü bir dereceye sahiptir 2–10 En doğru olanı kaç kez olduğudur. Ne kadar
+            çok olursa, hata o kadar büyük olur (daha fazla 10 Doğruluk önemli ölçüde düşer). Bu
+            sonucun referans olarak kullanılması ve yükün gerçek antrenman deneyimine göre
+            ayarlanması önerilir. Yaralanmayı önlemek için aşırı ağırlığı doğrudan denemeyin..
           </div>
 
           <div class="status-bar">
@@ -1184,20 +1194,24 @@
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statAvg">—</span>
-                <span class="stat-label">平均</span>
+                <span class="stat-label">ortalama</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1211,20 +1225,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/#health"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/#health"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "最大重复次数 / 1RM 计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/one-rep-max-calculator"
+            "name": "Maksimum tekrar sayısı / 1RM Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/health/one-rep-max-calculator"
           }
         ]
       }

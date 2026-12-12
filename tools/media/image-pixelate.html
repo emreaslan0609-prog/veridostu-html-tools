@@ -1,34 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片像素化/马赛克 - WebUtils</title>
+    <title>Resim pikselleşmesi/mozaik | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="为图片添加像素化或马赛克效果" />
-    <meta name="keywords" content="pixelate mosaic 像素化 马赛克 模糊 打码" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Resimlerinize pikselli veya mozaik efekti ekleyin" />
+    <meta
+      name="keywords"
+      content="pixelate mosaic Pikselleştirme Mozaik Bulanıklaştırma Kodlaması"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-pixelate" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-pixelate" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片像素化/马赛克 - WebUtils" />
-    <meta property="og:description" content="为图片添加像素化或马赛克效果" />
+    <meta property="og:title" content="Resim pikselleşmesi/mozaik - Veridostu Araçlar" />
+    <meta property="og:description" content="Resimlerinize pikselli veya mozaik efekti ekleyin" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-pixelate" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-pixelate" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片像素化/马赛克 - WebUtils" />
-    <meta name="twitter:description" content="为图片添加像素化或马赛克效果" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Resim pikselleşmesi/mozaik - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Resimlerinize pikselli veya mozaik efekti ekleyin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片像素化/马赛克",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-pixelate"
+            "name": "Resim pikselleşmesi/mozaik",
+            "item": "https://tools.veridostu.com/tools/media/image-pixelate"
           }
         ]
       }
@@ -69,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片像素化/马赛克 - WebUtils",
+        "name": "Resim pikselleşmesi/mozaik - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -686,50 +689,52 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>🎨 图片像素化/马赛克</h1>
-          <p>为图片添加像素化或马赛克效果</p>
-          <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓 切换主题">
-            🌓 切换主题
+          <h1>Resim pikselleşmesi/mozaik</h1>
+          <p>Resimlerinize pikselli veya mozaik efekti ekleyin</p>
+          <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓 temayı değiştir">
+            🌓 temayı değiştir
           </button>
         </div>
 
         <div class="main-grid">
           <div class="panel">
-            <div class="panel-title">📤 上传图片</div>
+            <div class="panel-title">📤 Resimleri yükle</div>
             <div class="upload-zone" id="uploadZone">
               <input type="file" id="fileInput" accept="image/*" />
               <div class="upload-icon">📁</div>
-              <p>拖拽图片到此处</p>
-              <p style="font-size: 12px; opacity: 0.7">或点击选择文件</p>
+              <p>Resmi buraya sürükleyin</p>
+              <p style="font-size: 12px; opacity: 0.7">Veya bir dosya seçmek için tıklayın</p>
             </div>
 
-            <div class="panel-title">✨ 效果类型</div>
+            <div class="panel-title">✨ Efekt türü</div>
             <div class="effect-grid">
               <div class="effect-btn active" data-effect="pixelate" onclick="setEffect('pixelate')">
                 <div style="font-size: 24px; margin-bottom: 5px">▦</div>
-                <div class="effect-name">像素化</div>
+                <div class="effect-name">Pikselleştir</div>
               </div>
               <div class="effect-btn" data-effect="mosaic" onclick="setEffect('mosaic')">
                 <div style="font-size: 24px; margin-bottom: 5px">▧</div>
-                <div class="effect-name">马赛克</div>
+                <div class="effect-name">mozaik</div>
               </div>
               <div class="effect-btn" data-effect="blur" onclick="setEffect('blur')">
                 <div style="font-size: 24px; margin-bottom: 5px">◎</div>
-                <div class="effect-name">模糊</div>
+                <div class="effect-name">bulanık</div>
               </div>
               <div class="effect-btn" data-effect="oil" onclick="setEffect('oil')">
                 <div style="font-size: 24px; margin-bottom: 5px">🎨</div>
-                <div class="effect-name">油画</div>
+                <div class="effect-name">yağlıboya</div>
               </div>
             </div>
 
             <div class="control-group">
-              <label class="control-label">效果强度</label>
+              <label class="control-label">Etki gücü</label>
               <div class="control-row">
                 <input
                   type="range"
@@ -746,11 +751,13 @@
             <div class="region-mode">
               <label>
                 <input type="checkbox" id="regionMode" onchange="toggleRegionMode()" />
-                局部处理模式
+                yerel işleme modu
               </label>
-              <div class="region-hint">勾选后可用鼠标涂抹需要处理的区域</div>
+              <div class="region-hint">
+                Kontrol ettikten sonra fareyi kullanarak işlenmesi gereken alanı boyayabilirsiniz.
+              </div>
               <div class="brush-size hidden" id="brushSizeControl">
-                <label class="control-label">画笔大小</label>
+                <label class="control-label">fırça boyutu</label>
                 <div class="control-row">
                   <input type="range" id="brushSize" min="10" max="100" value="30" />
                   <span class="control-value" id="brushSizeVal">30</span>
@@ -760,10 +767,10 @@
 
             <div class="buttons-stack">
               <button class="btn btn-primary" id="applyBtn" onclick="applyEffect()" disabled="">
-                ✨ 应用效果
+                ✨ Uygulama etkisi
               </button>
               <button class="btn btn-secondary" id="resetBtn" onclick="resetImage()" disabled="">
-                🔄 重置图片
+                🔄 Resmi sıfırla
               </button>
               <button
                 class="btn btn-secondary"
@@ -771,23 +778,23 @@
                 onclick="downloadImage()"
                 disabled=""
               >
-                💾 下载图片
+                💾 Resimleri indir
               </button>
             </div>
           </div>
 
           <div class="panel">
-            <div class="panel-title">👁️ 预览</div>
+            <div class="panel-title">👁️ Önizleme</div>
             <div class="preview-container" id="previewContainer">
               <div class="preview-placeholder" id="placeholder">
                 <div class="icon">🖼️</div>
-                <p>上传图片开始处理</p>
+                <p>İşlemeyi başlatmak için görselleri yükleyin</p>
               </div>
               <canvas id="previewCanvas"></canvas>
             </div>
             <div class="image-info hidden" id="imageInfo">
-              <span id="imageDimensions">尺寸: -</span>
-              <span id="imageSize">大小: -</span>
+              <span id="imageDimensions">Boyut: -</span>
+              <span id="imageSize">boyut: -</span>
             </div>
           </div>
         </div>

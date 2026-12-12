@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Heatmap Generator - WebUtils</title>
+    <title>Isı Haritası Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Heatmap Generator，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Heatmap Generator, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta name="keywords" content="heatmap generator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/heatmap-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/heatmap-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Heatmap Generator - WebUtils" />
+    <meta property="og:title" content="Heatmap Generator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Heatmap Generator，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Heatmap Generator, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/heatmap-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/heatmap-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Heatmap Generator - WebUtils" />
+    <meta name="twitter:title" content="Heatmap Generator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Heatmap Generator，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Heatmap Generator, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Heatmap Generator",
-            "item": "https://tools.realtime-ai.chat/tools/data/heatmap-generator"
+            "item": "https://tools.veridostu.com/tools/data/heatmap-generator"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Heatmap Generator - WebUtils",
+        "name": "Heatmap Generator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -539,134 +539,143 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">热力图生成器</span>
+            <span class="breadcrumb-current">Isı haritası oluşturucu</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">🔥</span>
-              热力图生成器
-            </h1>
-            <p>创建数据热力图，支持CSV数据、颜色自定义、行列标签、PNG导出</p>
+            <h1>Isı Haritası Oluşturucu</h1>
+            <p>
+              Veri ısı haritası oluşturma, destekCSVVeri, renk özelleştirme, satır ve sütun
+              etiketleri, PNGİhracat
+            </p>
           </div>
         </header>
         <main class="main-content">
           <div class="tool-grid">
             <div class="settings-panel">
               <div class="tool-section">
-                <div class="section-title">数据输入 (CSV格式)</div>
+                <div class="section-title">Veri girişi (CSVBiçim)</div>
                 <div class="input-group">
-                  <label class="input-label">矩阵数据 (每行一行数据，值用逗号分隔)</label>
+                  <label class="input-label">
+                    matris verileri (Her satıra bir veri satırı, değerler virgülle ayrılmış)
+                  </label>
                   <textarea
                     id="dataInput"
-                    placeholder=",列A,列B,列C
+                    placeholder=",SütunA,SütunB,SütunC
 行1,10,20,30
 行2,15,25,35
 行3,20,30,40"
                   ></textarea>
                   <div class="sample-hint">
-                    提示: 第一行可作为列标签，第一列可作为行标签。如
+                    İpuçları: İlk satır sütun etiketi olarak, ilk sütun ise satır etiketi olarak
+                    kullanılabilir. Mesela
                     <code>,A,B,C</code>
-                    表示3列标签
+                    ekspres3Sütun etiketleri
                   </div>
                 </div>
                 <div class="checkbox-group">
                   <input type="checkbox" id="hasRowLabels" checked="" />
-                  <label for="hasRowLabels">第一列为行标签</label>
+                  <label for="hasRowLabels">İlk sütun satır etiketidir</label>
                 </div>
                 <div class="checkbox-group">
                   <input type="checkbox" id="hasColLabels" checked="" />
-                  <label for="hasColLabels">第一行为列标签</label>
+                  <label for="hasColLabels">İlk satır sütun etiketi</label>
                 </div>
               </div>
               <div class="tool-section">
-                <div class="section-title">颜色设置</div>
+                <div class="section-title">Renk ayarları</div>
                 <div class="color-row">
                   <div class="color-picker-wrapper">
-                    <span>低值</span>
+                    <span>düşük değer</span>
                     <input type="color" id="lowColor" value="#0d47a1" />
                   </div>
                   <div class="color-picker-wrapper">
-                    <span>中值</span>
+                    <span>medyan</span>
                     <input type="color" id="midColor" value="#fff176" />
                   </div>
                   <div class="color-picker-wrapper">
-                    <span>高值</span>
+                    <span>yüksek değer</span>
                     <input type="color" id="highColor" value="#b71c1c" />
                   </div>
                 </div>
                 <div id="gradientPreview" class="gradient-preview"></div>
                 <div class="preset-colors">
-                  <button class="preset-btn" onclick="applyPreset('cool')">冷色</button>
-                  <button class="preset-btn" onclick="applyPreset('warm')">暖色</button>
+                  <button class="preset-btn" onclick="applyPreset('cool')">güzel renk</button>
+                  <button class="preset-btn" onclick="applyPreset('warm')">sıcak renk</button>
                   <button class="preset-btn" onclick="applyPreset('viridis')">Viridis</button>
                   <button class="preset-btn" onclick="applyPreset('plasma')">Plasma</button>
-                  <button class="preset-btn" onclick="applyPreset('gray')">灰度</button>
+                  <button class="preset-btn" onclick="applyPreset('gray')">Gri tonlamalı</button>
                 </div>
               </div>
               <div class="tool-section">
-                <div class="section-title">显示选项</div>
+                <div class="section-title">Seçenekleri göster</div>
                 <div class="options-row">
                   <div class="input-group">
-                    <label class="input-label">单元格大小</label>
+                    <label class="input-label">hücre boyutu</label>
                     <input type="number" id="cellSize" value="50" min="20" max="200" />
                   </div>
                   <div class="input-group">
-                    <label class="input-label">字体大小</label>
+                    <label class="input-label">yazı tipi boyutu</label>
                     <input type="number" id="fontSize" value="12" min="8" max="24" />
                   </div>
                 </div>
                 <div class="checkbox-group">
                   <input type="checkbox" id="showValues" checked="" />
-                  <label for="showValues">显示数值</label>
+                  <label for="showValues">Ekran değeri</label>
                 </div>
                 <div class="checkbox-group">
                   <input type="checkbox" id="showLegend" checked="" />
-                  <label for="showLegend">显示图例</label>
+                  <label for="showLegend">Göstergeyi göster</label>
                 </div>
               </div>
               <div class="btn-row">
-                <button class="btn btn-primary" onclick="generateHeatmap()">生成热力图</button>
-                <button class="btn btn-secondary" onclick="loadSample()">示例数据</button>
+                <button class="btn btn-primary" onclick="generateHeatmap()">
+                  Isı haritası oluştur
+                </button>
+                <button class="btn btn-secondary" onclick="loadSample()">Örnek veriler</button>
               </div>
               <div class="btn-row" style="margin-top: 10px">
-                <button class="btn btn-secondary" onclick="exportPNG()">导出 PNG</button>
-                <button class="btn btn-secondary" onclick="clearAll()">清空</button>
+                <button class="btn btn-secondary" onclick="exportPNG()">İhracat PNG</button>
+                <button class="btn btn-secondary" onclick="clearAll()">Temizle</button>
               </div>
             </div>
             <div class="preview-panel">
               <div class="tool-section" style="height: 100%">
-                <div class="section-title">热力图预览</div>
+                <div class="section-title">Isı haritası önizlemesi</div>
                 <div class="canvas-container empty" id="canvasContainer">
-                  <span id="placeholder">输入数据并点击"生成热力图"查看结果</span>
+                  <span id="placeholder">
+                    Verileri girin ve tıklayın"Isı haritası oluştur"Sonuçları görüntüle
+                  </span>
                   <canvas id="heatmapCanvas" style="display: none"></canvas>
                 </div>
                 <div class="stats-row" id="statsRow" style="display: none">
                   <div class="stat-item">
-                    行数:
+                    Satır sayısı:
                     <span id="statRows">0</span>
                   </div>
                   <div class="stat-item">
-                    列数:
+                    Sütun sayısı:
                     <span id="statCols">0</span>
                   </div>
                   <div class="stat-item">
-                    最小值:
+                    minimum değer:
                     <span id="statMin">0</span>
                   </div>
                   <div class="stat-item">
-                    最大值:
+                    maksimum değer:
                     <span id="statMax">0</span>
                   </div>
                   <div class="stat-item">
-                    平均值:
+                    ortalama:
                     <span id="statAvg">0</span>
                   </div>
                 </div>
@@ -685,20 +694,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/#data"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/#data"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "热力图生成器",
-            "item": "https://tools.realtime-ai.chat/tools/data/heatmap-generator"
+            "name": "Isı haritası oluşturucu",
+            "item": "https://tools.veridostu.com/tools/data/heatmap-generator"
           }
         ]
       }

@@ -1,49 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>pH 值计算器 - WebUtils</title>
+    <title>pH değer hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="由氢离子浓度（[H⁺]）或 pOH 互算 pH，含 pH 刻度可视化、酸碱判定与常见溶液参考表。"
+      content="hidrojen iyonu konsantrasyonuna göre([H⁺])veya pOH Birbirinizi sayın pH, İçerir pH Ölçek görselleştirme, asit-baz belirleme ve ortak çözüm referans tablosu."
     />
-    <meta name="keywords" content="pH 酸碱度 氢离子 pOH 浓度 酸 碱 中性 水族箱 酿酒 化学" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="pH pH hidrojen iyonları pOH konsantrasyon asit baz nötr akvaryum şarap yapımı kimya"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/ph-scale-calculator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/ph-scale-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="pH 值计算器 - WebUtils" />
+    <meta property="og:title" content="pH değer hesaplayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="由氢离子浓度（[H⁺]）或 pOH 互算 pH，含 pH 刻度可视化、酸碱判定与常见溶液参考表。"
+      content="hidrojen iyonu konsantrasyonuna göre([H⁺])veya pOH Birbirinizi sayın pH, İçerir pH Ölçek görselleştirme, asit-baz belirleme ve ortak çözüm referans tablosu."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/ph-scale-calculator"
+      content="https://tools.veridostu.com/tools/calculator/ph-scale-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="pH 值计算器 - WebUtils" />
+    <meta name="twitter:title" content="pH değer hesaplayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="由氢离子浓度（[H⁺]）或 pOH 互算 pH，含 pH 刻度可视化、酸碱判定与常见溶液参考表。"
+      content="hidrojen iyonu konsantrasyonuna göre([H⁺])veya pOH Birbirinizi sayın pH, İçerir pH Ölçek görselleştirme, asit-baz belirleme ve ortak çözüm referans tablosu."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "pH 值计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/ph-scale-calculator"
+            "name": "pH değer hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/ph-scale-calculator"
           }
         ]
       }
@@ -84,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "pH 值计算器 - WebUtils",
+        "name": "pH değer hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1133,6 +1133,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1141,20 +1143,23 @@
           <div class="tool-header">
             <div class="tool-icon">⚗️</div>
             <div class="tool-info">
-              <h1>pH 值计算器</h1>
-              <p class="desc">由 [H⁺] 浓度、pOH 或直接输入 pH 互算，含刻度可视化与常见溶液参考表</p>
+              <h1>pH değer hesaplayıcı</h1>
+              <p class="desc">
+                tarafından [H⁺] konsantrasyon, pOH Veya doğrudan girin pH Ölçek görselleştirmesi ve
+                ortak çözüm referans tablosu dahil karşılıklı hesaplama
+              </p>
             </div>
           </div>
 
           <!-- 输入工具栏 -->
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnCalcFromH" class="btn btn-primary">由 [H⁺] 计算</button>
-              <button id="btnCalcFromPOH" class="btn btn-primary">由 pOH 计算</button>
-              <button id="btnCalcFromPH" class="btn btn-primary">由 pH 计算</button>
+              <button id="btnCalcFromH" class="btn btn-primary">tarafından [H⁺] Hesapla</button>
+              <button id="btnCalcFromPOH" class="btn btn-primary">tarafından pOH Hesapla</button>
+              <button id="btnCalcFromPH" class="btn btn-primary">tarafından pH Hesapla</button>
             </div>
             <div class="btn-group">
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
 
@@ -1165,13 +1170,13 @@
               <div class="input-section">
                 <!-- 输入模式 1：[H⁺] -->
                 <div id="inputH" class="input-group">
-                  <label for="hConc">氢离子浓度 [H⁺]</label>
+                  <label for="hConc">hidrojen iyonu konsantrasyonu [H⁺]</label>
                   <div class="input-row">
                     <input
                       id="hConc"
                       type="number"
                       class="ph-input"
-                      placeholder="例: 1e-7"
+                      placeholder="Örnek: 1e-7"
                       min="0"
                       step="any"
                     />
@@ -1181,13 +1186,13 @@
 
                 <!-- 输入模式 2：pOH -->
                 <div id="inputPOH" class="input-group">
-                  <label for="pohVal">pOH 值</label>
+                  <label for="pohVal">pOH değer</label>
                   <div class="input-row">
                     <input
                       id="pohVal"
                       type="number"
                       class="ph-input"
-                      placeholder="例: 7"
+                      placeholder="Örnek: 7"
                       min="0"
                       max="14"
                       step="any"
@@ -1198,13 +1203,13 @@
 
                 <!-- 输入模式 3：直接输入 pH -->
                 <div id="inputPH" class="input-group">
-                  <label for="phDirect">pH 值</label>
+                  <label for="phDirect">pH değer</label>
                   <div class="input-row">
                     <input
                       id="phDirect"
                       type="number"
                       class="ph-input"
-                      placeholder="例: 7"
+                      placeholder="Örnek: 7"
                       min="0"
                       max="14"
                       step="any"
@@ -1219,7 +1224,7 @@
                 <div class="result-main">
                   <span id="resultPhValue" class="result-ph-value">—</span>
                   <div>
-                    <div class="result-label">pH 值</div>
+                    <div class="result-label">pH değer</div>
                     <span id="resultBadge" class="result-badge"></span>
                   </div>
                 </div>
@@ -1245,7 +1250,7 @@
 
               <!-- pH 刻度可视化 -->
               <div class="ph-scale-wrap">
-                <div class="ph-scale-title">pH 刻度尺</div>
+                <div class="ph-scale-title">pH ölçek</div>
                 <div class="ph-scale-bar" id="scaleBar">
                   <div class="ph-scale-marker" id="scaleMarker" style="left: 50%"></div>
                 </div>
@@ -1267,9 +1272,9 @@
                   <span>14</span>
                 </div>
                 <div class="ph-scale-tags">
-                  <span style="color: #ff5050">← 强酸</span>
-                  <span>中性</span>
-                  <span style="color: #a040e0">强碱 →</span>
+                  <span style="color: #ff5050">← kuvvetli asit</span>
+                  <span>nötr</span>
+                  <span style="color: #a040e0">Güçlü taban →</span>
                 </div>
               </div>
 
@@ -1284,15 +1289,15 @@
             <!-- 右列：常见溶液参考表 -->
             <div class="ph-right">
               <div class="panel-label" style="margin-bottom: var(--space-2)">
-                常见溶液 pH 参考表
+                ortak çözümler pH Referans tablosu
               </div>
               <div class="ref-table-wrap">
                 <table class="ref-table">
                   <thead>
                     <tr>
-                      <th>溶液</th>
+                      <th>çözüm</th>
                       <th>pH</th>
-                      <th>性质</th>
+                      <th>doğa</th>
                     </tr>
                   </thead>
                   <tbody id="refTableBody"></tbody>
@@ -1303,13 +1308,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1323,20 +1332,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/#calculator"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/#calculator"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "pH 值计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/ph-scale-calculator"
+            "name": "pH değer hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/ph-scale-calculator"
           }
         ]
       }

@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>扫雷 - WebUtils</title>
+    <title>mayın temizleme | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="经典扫雷游戏，支持简单/中等/困难三种难度" />
-    <meta name="keywords" content="扫雷 minesweeper 游戏 经典 益智" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Basit destekli klasik mayın tarama gemisi oyunu/orta/Zorluk üç zorluk seviyesi"
+    />
+    <meta name="keywords" content="mayın temizleme minesweeper oyunlar klasik bulmaca" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/game/game-minesweeper" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/game/game-minesweeper" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="扫雷 - WebUtils" />
-    <meta property="og:description" content="经典扫雷游戏，支持简单/中等/困难三种难度" />
+    <meta property="og:title" content="mayın temizleme - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Basit destekli klasik mayın tarama gemisi oyunu/orta/Zorluk üç zorluk seviyesi"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/game/game-minesweeper" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/game/game-minesweeper" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="扫雷 - WebUtils" />
-    <meta name="twitter:description" content="经典扫雷游戏，支持简单/中等/困难三种难度" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="mayın temizleme - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Basit destekli klasik mayın tarama gemisi oyunu/orta/Zorluk üç zorluk seviyesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "小游戏",
-            "item": "https://tools.realtime-ai.chat/tools/game/"
+            "name": "Oyunlar",
+            "item": "https://tools.veridostu.com/tools/game/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "扫雷",
-            "item": "https://tools.realtime-ai.chat/tools/game/game-minesweeper"
+            "name": "mayın temizleme",
+            "item": "https://tools.veridostu.com/tools/game/game-minesweeper"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "扫雷 - WebUtils",
+        "name": "mayın temizleme - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -843,28 +852,30 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <nav class="breadcrumb">
-        <a href="../.." data-file-href="../../index.html">首页</a>
+        <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
         <span>›</span>
-        扫雷
+        mayın temizleme
       </nav>
       <div class="header">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>💣 扫雷</h1>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>mayın temizleme</h1>
         <div class="header-controls">
-          <button class="icon-btn" id="soundBtn" title="音效">🔊</button>
-          <button class="icon-btn" id="themeBtn" title="切换主题">🌙</button>
+          <button class="icon-btn" id="soundBtn" title="Ses efektleri">🔊</button>
+          <button class="icon-btn" id="themeBtn" title="temayı değiştir">🌙</button>
         </div>
       </div>
 
       <div class="game-container">
         <div class="difficulty-selector">
-          <button class="diff-btn active" data-diff="easy">简单 9×9</button>
-          <button class="diff-btn" data-diff="medium">中等 16×16</button>
-          <button class="diff-btn" data-diff="hard">困难 16×30</button>
+          <button class="diff-btn active" data-diff="easy">basit 9×9</button>
+          <button class="diff-btn" data-diff="medium">orta 16×16</button>
+          <button class="diff-btn" data-diff="hard">zor 16×30</button>
         </div>
 
         <div class="status-bar">
@@ -885,34 +896,34 @@
 
         <div class="mobile-controls">
           <div class="mode-toggle">
-            <button class="mode-btn active" id="digMode" title="挖掘模式">⛏️</button>
-            <button class="mode-btn" id="flagMode" title="标记模式">🚩</button>
+            <button class="mode-btn active" id="digMode" title="madencilik modu">⛏️</button>
+            <button class="mode-btn" id="flagMode" title="işaretleme modu">🚩</button>
           </div>
         </div>
 
         <div class="records" id="records">
-          <h3>🏆 最佳记录</h3>
+          <h3>🏆 en iyi kayıt</h3>
           <div class="record-row">
-            <span>简单</span>
+            <span>basit</span>
             <span id="recordEasy">--</span>
           </div>
           <div class="record-row">
-            <span>中等</span>
+            <span>orta</span>
             <span id="recordMedium">--</span>
           </div>
           <div class="record-row">
-            <span>困难</span>
+            <span>zor</span>
             <span id="recordHard">--</span>
           </div>
         </div>
 
         <div class="instructions">
-          <h3>操作说明</h3>
+          <h3>Kullanım Talimatları</h3>
           <ul>
-            <li>🖱️ 左键点击揭开格子</li>
-            <li>🖱️ 右键点击标记/取消地雷</li>
-            <li>📱 移动端切换模式后点击</li>
-            <li>💡 数字表示周围地雷数量</li>
+            <li>🖱️ Izgarayı ortaya çıkarmak için sol tıklayın</li>
+            <li>🖱️ İşaretçiye sağ tıklayın/mayınları iptal et</li>
+            <li>📱 Mobil terminalde modları değiştirdikten sonra tıklayın</li>
+            <li>💡 Sayılar çevredeki mayın sayısını temsil ediyor</li>
           </ul>
         </div>
       </div>
@@ -920,15 +931,15 @@
       <div class="game-overlay" id="overlay">
         <div class="overlay-content">
           <div class="overlay-icon" id="overlayIcon">🎉</div>
-          <div class="overlay-title" id="overlayTitle">胜利!</div>
+          <div class="overlay-title" id="overlayTitle">zafer!</div>
           <div class="overlay-stats" id="overlayStats">
             <div>
-              用时:
+              zaman:
               <span id="finalTime">0</span>
-              秒
+              saniye
             </div>
           </div>
-          <button class="play-btn" id="playAgainBtn">再来一局</button>
+          <button class="play-btn" id="playAgainBtn">Bir tur daha</button>
         </div>
       </div>
     </div>

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Json Path Finder - WebUtils</title>
+    <title>Json Yol Bulucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Json Path Finder，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Json Path Finder, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="json path finder" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-path-finder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-path-finder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Json Path Finder - WebUtils" />
+    <meta property="og:title" content="Json Path Finder - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Json Path Finder，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Json Path Finder, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-path-finder" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-path-finder" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Json Path Finder - WebUtils" />
+    <meta name="twitter:title" content="Json Path Finder - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Json Path Finder，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Json Path Finder, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Json Path Finder",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-path-finder"
+            "item": "https://tools.veridostu.com/tools/dev/json-path-finder"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Json Path Finder - WebUtils",
+        "name": "Json Path Finder - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -526,15 +526,17 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🔎 JSON路径查找器</h1>
+        <h1>Json Yol Bulucu</h1>
         <div class="layout">
           <div class="card">
-            <h3>输入JSON</h3>
-            <textarea id="jsonInput" oninput="parseJSON()" placeholder="粘贴JSON数据...">
+            <h3>GirdiJSON</h3>
+            <textarea id="jsonInput" oninput="parseJSON()" placeholder="YapıştırJSONveri...">
 {
   "user": {
     "name": "张三",
@@ -554,38 +556,38 @@
 }</textarea>
             <div class="stats">
               <span>
-                深度:
+                Derinlik:
                 <strong id="depth">0</strong>
               </span>
               <span>
-                键数:
+                Anahtar sayısı:
                 <strong id="keyCount">0</strong>
               </span>
               <span>
-                大小:
+                boyut:
                 <strong id="size">0</strong>
                 bytes
               </span>
             </div>
           </div>
           <div class="card">
-            <h3>JSON路径</h3>
+            <h3>JSONyol</h3>
             <div class="path-display">
-              <span id="currentPath">点击左侧树节点查看路径</span>
-              <button class="btn" onclick="copyPath()">复制</button>
+              <span id="currentPath">Yolu görüntülemek için soldaki ağaç düğümüne tıklayın</span>
+              <button class="btn" onclick="copyPath()">Kopyala</button>
             </div>
             <div class="search-box">
               <input
                 type="search"
                 id="searchInput"
-                placeholder="搜索键名或值..."
+                placeholder="Anahtar adını veya değerini arayın..."
                 oninput="searchJSON()"
               />
             </div>
-            <h3>JSON树</h3>
+            <h3>JSONağaç</h3>
             <div class="tree" id="jsonTree"></div>
             <div class="value-preview" id="valuePreview" style="display: none">
-              <h3>选中值</h3>
+              <h3>seçilen değer</h3>
               <pre id="selectedValue"></pre>
             </div>
           </div>

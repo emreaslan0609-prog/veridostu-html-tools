@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>科学计算器 - WebUtils</title>
+    <title>bilimsel hesap makinesi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="科学计算器，快速计算结果，计算器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="科学计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Bilimsel hesap makinesi, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcı yerel işlemi"
+    />
+    <meta name="keywords" content="bilimsel hesap makinesi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/scientific" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/scientific" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="科学计算器 - WebUtils" />
+    <meta property="og:title" content="bilimsel hesap makinesi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="科学计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Bilimsel hesap makinesi, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcı yerel işlemi"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/calculator/scientific" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/calculator/scientific" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="科学计算器 - WebUtils" />
+    <meta name="twitter:title" content="bilimsel hesap makinesi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="科学计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="Bilimsel hesap makinesi, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcı yerel işlemi"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "科学计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/scientific"
+            "name": "bilimsel hesap makinesi",
+            "item": "https://tools.veridostu.com/tools/calculator/scientific"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "科学计算器 - WebUtils",
+        "name": "bilimsel hesap makinesi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -433,13 +436,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>科学计算器</h1>
-          <button class="outline" onclick="toggleTheme()" id="themeBtn">🌙 深色</button>
+          <h1>bilimsel hesap makinesi</h1>
+          <button class="outline" onclick="toggleTheme()" id="themeBtn">🌙 Karanlık</button>
         </header>
 
         <div class="display-area">
@@ -504,11 +509,11 @@
         </div>
 
         <details>
-          <summary>计算历史</summary>
+          <summary>bilgi işlem geçmişi</summary>
           <div class="history-panel">
             <ul id="historyList"></ul>
           </div>
-          <button class="secondary outline" onclick="clearHistory()">清空历史</button>
+          <button class="secondary outline" onclick="clearHistory()">Geçmişi temizle</button>
         </details>
       </main>
     </div>

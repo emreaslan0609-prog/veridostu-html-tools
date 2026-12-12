@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>安全头检测器 - WebUtils</title>
+    <title>emniyet kafa dedektörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="安全头检测器，在线分析，安全工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="安全头检测器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Güvenlik başlığı dedektörü, çevrimiçi analiz, güvenlik araçları, yüklemeden tarayıcıda yerel olarak çalışan"
+    />
+    <meta name="keywords" content="emniyet kafa dedektörü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/security/headers-check" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/security/headers-check" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="安全头检测器 - WebUtils" />
+    <meta property="og:title" content="emniyet kafa dedektörü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="安全头检测器，在线分析，安全工具，浏览器本地运行无需上传"
+      content="Güvenlik başlığı dedektörü, çevrimiçi analiz, güvenlik araçları, yüklemeden tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/security/headers-check" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/security/headers-check" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="安全头检测器 - WebUtils" />
+    <meta name="twitter:title" content="emniyet kafa dedektörü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="安全头检测器，在线分析，安全工具，浏览器本地运行无需上传"
+      content="Güvenlik başlığı dedektörü, çevrimiçi analiz, güvenlik araçları, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "安全工具",
-            "item": "https://tools.realtime-ai.chat/tools/security/"
+            "name": "Güvenlik araçları",
+            "item": "https://tools.veridostu.com/tools/security/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "安全头检测器",
-            "item": "https://tools.realtime-ai.chat/tools/security/headers-check"
+            "name": "emniyet kafa dedektörü",
+            "item": "https://tools.veridostu.com/tools/security/headers-check"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "安全头检测器 - WebUtils",
+        "name": "emniyet kafa dedektörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -506,29 +509,34 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <div class="header">
-          <h1>安全头检测器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>emniyet kafa dedektörü</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </div>
 
         <article>
           <div class="info-box">
             <p>
-              <strong>HTTP 安全头</strong>
-              是 Web
-              服务器发送的响应头，用于保护网站免受各种攻击。本工具提供安全头的参考信息和最佳实践配置示例。
+              <strong>HTTP emniyet başlığı</strong>
+              Evet Web Web sitesini çeşitli saldırılardan korumak için sunucu tarafından gönderilen
+              yanıt başlığı. Bu araç, güvenlik başlıkları için referans bilgileri ve en iyi uygulama
+              yapılandırma örneklerini sağlar.
             </p>
           </div>
 
           <div class="tabs">
-            <button class="tab active" onclick="switchTab('headers')">安全头参考</button>
-            <button class="tab" onclick="switchTab('attacks')">攻击防护</button>
-            <button class="tab" onclick="switchTab('checklist')">安全检查清单</button>
-            <button class="tab" onclick="switchTab('generator')">配置生成器</button>
+            <button class="tab active" onclick="switchTab('headers')">
+              Güvenlik başlığı referansı
+            </button>
+            <button class="tab" onclick="switchTab('attacks')">Saldırı koruması</button>
+            <button class="tab" onclick="switchTab('checklist')">Güvenlik Kontrol Listesi</button>
+            <button class="tab" onclick="switchTab('generator')">Yapılandırma oluşturucu</button>
           </div>
 
           <!-- Security Headers Reference Tab -->
@@ -537,27 +545,27 @@
               <input
                 type="search"
                 id="headerSearch"
-                placeholder="搜索安全头..."
+                placeholder="Güvenlik başlıklarını arayın..."
                 oninput="filterHeaders()"
               />
             </div>
 
             <div class="filter-tags">
               <button class="filter-tag active" data-filter="all" onclick="setFilter('all')">
-                全部
+                Tümü
               </button>
               <button class="filter-tag" data-filter="critical" onclick="setFilter('critical')">
-                关键
+                anahtar
               </button>
               <button class="filter-tag" data-filter="important" onclick="setFilter('important')">
-                重要
+                önemli
               </button>
               <button
                 class="filter-tag"
                 data-filter="recommended"
                 onclick="setFilter('recommended')"
               >
-                推荐
+                Önerilen
               </button>
             </div>
 
@@ -577,11 +585,11 @@
           <!-- Config Generator Tab -->
           <div id="generator-tab" class="tab-content">
             <div class="info-box">
-              <h4>选择服务器类型生成配置</h4>
+              <h4>Yapılandırmayı oluşturmak için sunucu türünü seçin</h4>
             </div>
 
             <label>
-              服务器类型
+              Sunucu türü
               <select id="serverType" onchange="generateConfig()">
                 <option value="nginx">Nginx</option>
                 <option value="apache">Apache</option>
@@ -592,24 +600,24 @@
             </label>
 
             <fieldset>
-              <legend>选择要启用的安全头</legend>
+              <legend>Etkinleştirilecek güvenlik başlıklarını seçin</legend>
               <div id="headerCheckboxes"></div>
             </fieldset>
 
             <label>
-              CSP 策略级别
+              CSP politika düzeyi
               <select id="cspLevel" onchange="generateConfig()">
-                <option value="strict">严格 (推荐)</option>
-                <option value="moderate">中等</option>
-                <option value="permissive">宽松</option>
+                <option value="strict">katı (Önerilen)</option>
+                <option value="moderate">orta</option>
+                <option value="permissive">Gevşek</option>
               </select>
             </label>
 
             <div class="header-example" id="generatedConfig" style="min-height: 200px">
-              选择服务器类型和安全头后生成配置
+              Sunucu türünü ve güvenlik başlıklarını seçtikten sonra yapılandırmayı oluşturun
             </div>
 
-            <button onclick="copyConfig()">复制配置</button>
+            <button onclick="copyConfig()">Yapılandırmayı kopyala</button>
           </div>
         </article>
       </main>

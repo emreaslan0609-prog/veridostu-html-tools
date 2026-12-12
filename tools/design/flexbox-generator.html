@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Flexbox 生成器 - WebUtils</title>
+    <title>Flexbox Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="可视化 Flexbox 布局代码生成器" />
-    <meta name="keywords" content="flexbox 弹性布局 flex css layout" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Görselleştirme Flexbox Düzen kodu oluşturucu" />
+    <meta name="keywords" content="flexbox Esnek düzen flex css layout" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/design/flexbox-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/flexbox-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Flexbox 生成器 - WebUtils" />
-    <meta property="og:description" content="可视化 Flexbox 布局代码生成器" />
+    <meta property="og:title" content="Flexbox Oluşturucular - Veridostu Araçlar" />
+    <meta property="og:description" content="Görselleştirme Flexbox Düzen kodu oluşturucu" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/flexbox-generator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/design/flexbox-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Flexbox 生成器 - WebUtils" />
-    <meta name="twitter:description" content="可视化 Flexbox 布局代码生成器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Flexbox Oluşturucular - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Görselleştirme Flexbox Düzen kodu oluşturucu" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Flexbox 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/design/flexbox-generator"
+            "name": "Flexbox Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/design/flexbox-generator"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Flexbox 生成器 - WebUtils",
+        "name": "Flexbox Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -494,18 +491,20 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>CSS Flexbox 生成器</h1>
-        <p class="desc">可视化创建 CSS Flexbox 弹性布局</p>
+        <h1>Flexbox Oluşturucular</h1>
+        <p class="desc">Görsel yaratım CSS Flexbox Esnek düzen</p>
 
         <div class="card">
           <div class="items-control">
-            <label for="input-------">子元素数量:</label>
+            <label for="input-------">Alt öğelerin sayısı:</label>
             <input
               type="number"
               id="itemCount"
@@ -513,8 +512,8 @@
               min="1"
               max="12"
               onchange="updatePreview()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
 
@@ -526,7 +525,7 @@
             <div class="control-group">
               <h4>flex-direction</h4>
               <select id="flexDirection" onchange="updatePreview()">
-                <option value="row">row (默认)</option>
+                <option value="row">row (Varsayılan)</option>
                 <option value="row-reverse">row-reverse</option>
                 <option value="column">column</option>
                 <option value="column-reverse">column-reverse</option>
@@ -535,7 +534,7 @@
             <div class="control-group">
               <h4>flex-wrap</h4>
               <select id="flexWrap" onchange="updatePreview()">
-                <option value="nowrap">nowrap (默认)</option>
+                <option value="nowrap">nowrap (Varsayılan)</option>
                 <option value="wrap">wrap</option>
                 <option value="wrap-reverse">wrap-reverse</option>
               </select>
@@ -543,7 +542,7 @@
             <div class="control-group">
               <h4>justify-content</h4>
               <select id="justifyContent" onchange="updatePreview()">
-                <option value="flex-start">flex-start (默认)</option>
+                <option value="flex-start">flex-start (Varsayılan)</option>
                 <option value="flex-end">flex-end</option>
                 <option value="center">center</option>
                 <option value="space-between">space-between</option>
@@ -554,7 +553,7 @@
             <div class="control-group">
               <h4>align-items</h4>
               <select id="alignItems" onchange="updatePreview()">
-                <option value="stretch">stretch (默认)</option>
+                <option value="stretch">stretch (Varsayılan)</option>
                 <option value="flex-start">flex-start</option>
                 <option value="flex-end">flex-end</option>
                 <option value="center">center</option>
@@ -564,7 +563,7 @@
             <div class="control-group">
               <h4>align-content</h4>
               <select id="alignContent" onchange="updatePreview()">
-                <option value="normal">normal (默认)</option>
+                <option value="normal">normal (Varsayılan)</option>
                 <option value="flex-start">flex-start</option>
                 <option value="flex-end">flex-end</option>
                 <option value="center">center</option>
@@ -588,18 +587,18 @@
           <div class="output">
             <textarea id="cssOutput" readonly=""></textarea>
             <div class="btn-row">
-              <button class="btn primary" onclick="copyCSS()" aria-label="复制 CSS">
-                复制 CSS
+              <button class="btn primary" onclick="copyCSS()" aria-label="Kopyala CSS">
+                Kopyala CSS
               </button>
-              <button class="btn" onclick="resetFlex()" aria-label="重置">重置</button>
+              <button class="btn" onclick="resetFlex()" aria-label="Sıfırla">Sıfırla</button>
             </div>
             <div class="status" id="status"></div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>音频可视化器 - WebUtils</title>
+    <title>ses görselleştirici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="音频频谱可视化，支持波形、柱状等多种显示模式" />
-    <meta name="keywords" content="音频 可视化 频谱 波形 visualizer" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Dalga biçimi ve sütunlu gibi çoklu görüntüleme modlarını destekleyen ses spektrumu görselleştirmesi"
+    />
+    <meta name="keywords" content="ses görselleştirme spektrum dalga formu visualizer" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/audio-visualizer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/audio-visualizer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="音频可视化器 - WebUtils" />
-    <meta property="og:description" content="音频频谱可视化，支持波形、柱状等多种显示模式" />
+    <meta property="og:title" content="ses görselleştirici - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Dalga biçimi ve sütunlu gibi çoklu görüntüleme modlarını destekleyen ses spektrumu görselleştirmesi"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/audio-visualizer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/audio-visualizer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="音频可视化器 - WebUtils" />
-    <meta name="twitter:description" content="音频频谱可视化，支持波形、柱状等多种显示模式" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="ses görselleştirici - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Dalga biçimi ve sütunlu gibi çoklu görüntüleme modlarını destekleyen ses spektrumu görselleştirmesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "音频可视化器",
-            "item": "https://tools.realtime-ai.chat/tools/media/audio-visualizer"
+            "name": "ses görselleştirici",
+            "item": "https://tools.veridostu.com/tools/media/audio-visualizer"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "音频可视化器 - WebUtils",
+        "name": "ses görselleştirici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -493,16 +502,23 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
-        <h1>音频可视化器</h1>
-        <p class="subtitle">实时音频频谱可视化</p>
+        <h1>ses görselleştirici</h1>
+        <p class="subtitle">Gerçek zamanlı ses spektrumu görselleştirmesi</p>
 
         <div class="card">
           <div class="canvas-container">
@@ -511,10 +527,14 @@
 
           <div class="controls">
             <button class="btn" onclick="document.getElementById('fileInput').click()">
-              选择音频文件
+              Ses dosyasını seçin
             </button>
-            <button class="btn btn-secondary" onclick="useMicrophone()" aria-label="使用麦克风">
-              使用麦克风
+            <button
+              class="btn btn-secondary"
+              onclick="useMicrophone()"
+              aria-label="mikrofonu kullan"
+            >
+              mikrofonu kullan
             </button>
             <input
               type="file"
@@ -527,30 +547,34 @@
 
           <div class="controls">
             <div class="form-group">
-              <label>可视化样式</label>
+              <label>Görsel stil</label>
               <select id="vizType" onchange="vizType = this.value">
-                <option value="bars">频谱柱状图</option>
-                <option value="wave">波形图</option>
-                <option value="circle">圆形频谱</option>
+                <option value="bars">Spektral histogram</option>
+                <option value="wave">Dalga biçimi grafiği</option>
+                <option value="circle">dairesel spektrum</option>
               </select>
             </div>
             <div class="form-group">
-              <label>颜色主题</label>
+              <label>renk teması</label>
               <select id="colorTheme" onchange="colorTheme = this.value">
-                <option value="gradient">渐变</option>
-                <option value="cyan">青色</option>
-                <option value="red">红色</option>
-                <option value="rainbow">彩虹</option>
+                <option value="gradient">Gradyan</option>
+                <option value="cyan">camgöbeği</option>
+                <option value="red">kırmızı</option>
+                <option value="rainbow">gökkuşağı</option>
               </select>
             </div>
           </div>
 
           <audio id="audio" controls="" style="width: 100%; margin-bottom: 1rem"></audio>
-          <div class="status" id="status">选择音频文件或使用麦克风开始</div>
+          <div class="status" id="status">
+            Başlamak için bir ses dosyası seçin veya mikrofonunuzu kullanın
+          </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>

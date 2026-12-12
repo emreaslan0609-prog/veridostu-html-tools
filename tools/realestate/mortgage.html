@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>房贷月供计算器 - WebUtils</title>
+    <title>Mortgage aylık ödeme hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算房贷月供，对比两种还款方式" />
-    <meta name="keywords" content="房贷 月供 等额本息 等额本金 贷款 房贷月供计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Aylık ipotek ödemesini hesaplayın ve iki geri ödeme yöntemini karşılaştırın"
+    />
+    <meta
+      name="keywords"
+      content="İpotek aylık ödemesi eşit anapara ve faiz eşit anapara kredisi ipotek aylık ödeme hesaplayıcısı"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/realestate/mortgage" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/realestate/mortgage" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="房贷月供计算器 - WebUtils" />
-    <meta property="og:description" content="计算房贷月供，对比两种还款方式" />
+    <meta property="og:title" content="Mortgage aylık ödeme hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Aylık ipotek ödemesini hesaplayın ve iki geri ödeme yöntemini karşılaştırın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/realestate/mortgage" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/realestate/mortgage" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="房贷月供计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算房贷月供，对比两种还款方式" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Mortgage aylık ödeme hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Aylık ipotek ödemesini hesaplayın ve iki geri ödeme yöntemini karşılaştırın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "房产工具",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/"
+            "name": "Gayrimenkul",
+            "item": "https://tools.veridostu.com/tools/realestate/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "房贷月供计算器",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/mortgage"
+            "name": "Mortgage aylık ödeme hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/realestate/mortgage"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "房贷月供计算器 - WebUtils",
+        "name": "Mortgage aylık ödeme hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -622,23 +634,29 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🏠 房贷计算器</h1>
-        <p class="subtitle">支持等额本息和等额本金两种还款方式</p>
+        <h1>Mortgage aylık ödeme hesaplayıcısı</h1>
+        <p class="subtitle">
+          İki geri ödeme yöntemini destekler: eşit anapara ve faiz ve eşit anapara.
+        </p>
 
         <div class="tabs">
-          <button class="tab active" data-type="equal-payment">等额本息</button>
-          <button class="tab" data-type="equal-principal">等额本金</button>
+          <button class="tab active" data-type="equal-payment">
+            Anapara ve faizin eşit olması
+          </button>
+          <button class="tab" data-type="equal-principal">Eşit miktarda ana para</button>
         </div>
 
         <div class="grid">
           <div class="card">
-            <div class="card-title">贷款参数</div>
+            <div class="card-title">Kredi parametreleri</div>
             <div class="form-group">
-              <label>房屋总价</label>
+              <label>toplam ev fiyatı</label>
               <div class="input-group">
                 <input
                   type="number"
@@ -646,20 +664,20 @@
                   value="200"
                   min="0"
                   step="1"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <span class="unit">万元</span>
+                <span class="unit">On bin yuan</span>
               </div>
               <div class="quick-btns">
-                <button class="quick-btn" data-price="100">100万</button>
-                <button class="quick-btn" data-price="200">200万</button>
-                <button class="quick-btn" data-price="300">300万</button>
-                <button class="quick-btn" data-price="500">500万</button>
+                <button class="quick-btn" data-price="100">100milyon</button>
+                <button class="quick-btn" data-price="200">200milyon</button>
+                <button class="quick-btn" data-price="300">300milyon</button>
+                <button class="quick-btn" data-price="500">500milyon</button>
               </div>
             </div>
             <div class="form-group">
-              <label>首付比例</label>
+              <label>peşinat oranı</label>
               <div class="input-group">
                 <input
                   type="number"
@@ -668,8 +686,8 @@
                   min="0"
                   max="100"
                   step="1"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span class="unit">%</span>
               </div>
@@ -681,7 +699,7 @@
               </div>
             </div>
             <div class="form-group">
-              <label>贷款年限</label>
+              <label>Kredi vadesi</label>
               <div class="input-group">
                 <input
                   type="number"
@@ -690,20 +708,20 @@
                   min="1"
                   max="30"
                   step="1"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <span class="unit">年</span>
+                <span class="unit">yıl</span>
               </div>
               <div class="quick-btns">
-                <button class="quick-btn" data-years="10">10年</button>
-                <button class="quick-btn" data-years="20">20年</button>
-                <button class="quick-btn" data-years="25">25年</button>
-                <button class="quick-btn" data-years="30">30年</button>
+                <button class="quick-btn" data-years="10">10yıl</button>
+                <button class="quick-btn" data-years="20">20yıl</button>
+                <button class="quick-btn" data-years="25">25yıl</button>
+                <button class="quick-btn" data-years="30">30yıl</button>
               </div>
             </div>
             <div class="form-group">
-              <label>年利率</label>
+              <label>yıllık faiz oranı</label>
               <div class="input-group">
                 <input
                   type="number"
@@ -712,46 +730,46 @@
                   min="0"
                   max="20"
                   step="0.01"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span class="unit">%</span>
               </div>
               <div class="quick-btns">
-                <button class="quick-btn" data-rate="2.85">首套2.85%</button>
-                <button class="quick-btn" data-rate="3.1">基准3.1%</button>
-                <button class="quick-btn" data-rate="3.55">二套3.55%</button>
+                <button class="quick-btn" data-rate="2.85">ilk set2.85%</button>
+                <button class="quick-btn" data-rate="3.1">kıyaslama3.1%</button>
+                <button class="quick-btn" data-rate="3.55">İkinci set3.55%</button>
               </div>
             </div>
           </div>
 
           <div>
             <div class="result-hero">
-              <div class="label">月供</div>
+              <div class="label">aylık ödeme</div>
               <div class="big" id="monthlyPayment">¥0.00</div>
-              <div class="note" id="paymentNote">每月固定还款</div>
+              <div class="note" id="paymentNote">Sabit aylık geri ödeme</div>
             </div>
 
             <div class="card" style="margin-top: 20px">
-              <div class="card-title">还款汇总</div>
+              <div class="card-title">Geri Ödeme Özeti</div>
               <div class="result-row">
-                <span class="label">首付金额</span>
+                <span class="label">Peşinat tutarı</span>
                 <span class="value" id="downPayment">¥0.00</span>
               </div>
               <div class="result-row">
-                <span class="label">贷款总额</span>
+                <span class="label">toplam kredi tutarı</span>
                 <span class="value" id="loanAmount">¥0.00</span>
               </div>
               <div class="result-row">
-                <span class="label">还款总额</span>
+                <span class="label">Toplam geri ödeme</span>
                 <span class="value" id="totalPayment">¥0.00</span>
               </div>
               <div class="result-row">
-                <span class="label">支付利息</span>
+                <span class="label">Faiz öde</span>
                 <span class="value" id="totalInterest">¥0.00</span>
               </div>
               <div class="result-row">
-                <span class="label">利息占比</span>
+                <span class="label">Faiz oranı</span>
                 <span class="value" id="interestRatio">0%</span>
               </div>
 
@@ -760,11 +778,11 @@
                 <div class="pie-legend">
                   <div class="legend-item">
                     <div class="legend-dot" style="background: var(--accent-cyan)"></div>
-                    本金
+                    Müdür
                   </div>
                   <div class="legend-item">
                     <div class="legend-dot" style="background: var(--accent-magenta)"></div>
-                    利息
+                    faiz
                   </div>
                 </div>
               </div>
@@ -773,22 +791,22 @@
         </div>
 
         <div class="card">
-          <div class="card-title">还款明细表</div>
+          <div class="card-title">Geri Ödeme Planı</div>
           <div class="table-container" id="tableContainer">
             <table>
               <thead>
                 <tr>
-                  <th>期数</th>
-                  <th>月供</th>
-                  <th>本金</th>
-                  <th>利息</th>
-                  <th>剩余本金</th>
+                  <th>Dönem</th>
+                  <th>aylık ödeme</th>
+                  <th>Müdür</th>
+                  <th>faiz</th>
+                  <th>kalan anapara</th>
                 </tr>
               </thead>
               <tbody id="scheduleBody"></tbody>
             </table>
           </div>
-          <button class="show-more-btn" id="showMoreBtn">显示全部还款计划</button>
+          <button class="show-more-btn" id="showMoreBtn">Tüm geri ödeme planlarını göster</button>
         </div>
       </div>
     </div>

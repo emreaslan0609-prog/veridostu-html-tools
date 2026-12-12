@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>体感温度计算 - WebUtils</title>
+    <title>Somatosensoriyel sıcaklık hesaplaması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="考虑风寒和湿度的体感温度" />
-    <meta name="keywords" content="体感温度 weather temperature wind chill" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Rüzgârın soğuğu ve nemi dikkate alarak sıcaklık hissi" />
+    <meta name="keywords" content="vücut sıcaklığı weather temperature wind chill" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/weather/feels-like-temp" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/weather/feels-like-temp" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="体感温度计算 - WebUtils" />
-    <meta property="og:description" content="考虑风寒和湿度的体感温度" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Somatosensoriyel sıcaklık hesaplaması - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/weather/feels-like-temp"
+      property="og:description"
+      content="Rüzgârın soğuğu ve nemi dikkate alarak sıcaklık hissi"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/weather/feels-like-temp" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="体感温度计算 - WebUtils" />
-    <meta name="twitter:description" content="考虑风寒和湿度的体感温度" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="Somatosensoriyel sıcaklık hesaplaması - Veridostu Araçlar"
+    />
+    <meta
+      name="twitter:description"
+      content="Rüzgârın soğuğu ve nemi dikkate alarak sıcaklık hissi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "体感温度计算",
-            "item": "https://tools.realtime-ai.chat/tools/weather/feels-like-temp"
+            "name": "Somatosensoriyel sıcaklık hesaplaması",
+            "item": "https://tools.veridostu.com/tools/weather/feels-like-temp"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "体感温度计算 - WebUtils",
+        "name": "Somatosensoriyel sıcaklık hesaplaması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -596,29 +602,36 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">体感温度计算器</span>
+          <span class="breadcrumb-current">Hissedilen Sıcaklık Hesaplayıcısı</span>
         </nav>
 
-        <h1>体感温度计算器</h1>
-        <p class="subtitle">考虑风速和湿度的真实温度感受</p>
+        <h1>Somatosensoriyel sıcaklık hesaplaması</h1>
+        <p class="subtitle">Rüzgar hızı ve nem dikkate alındığında gerçek sıcaklık hissi</p>
 
         <div class="card">
-          <div class="card-title">🌡️ 输入参数</div>
+          <div class="card-title">🌡️ giriş parametreleri</div>
 
           <div class="input-group">
             <div class="input-label">
-              <span>气温</span>
+              <span>sıcaklık</span>
               <span class="input-value" id="tempValue">25°C</span>
             </div>
             <div class="slider-container">
@@ -639,7 +652,7 @@
 
           <div class="input-group">
             <div class="input-label">
-              <span>相对湿度</span>
+              <span>bağıl nem</span>
               <span class="input-value" id="humidityValue">60%</span>
             </div>
             <div class="slider-container">
@@ -660,7 +673,7 @@
 
           <div class="input-group">
             <div class="input-label">
-              <span>风速</span>
+              <span>rüzgar hızı</span>
               <span class="input-value" id="windValue">10 km/h</span>
             </div>
             <div class="slider-container">
@@ -676,31 +689,31 @@
         <div class="card result-card">
           <div class="result-icon" id="resultIcon">😊</div>
           <div class="result-temp" id="resultTemp">25°C</div>
-          <div class="result-label">体感温度</div>
-          <div class="result-diff" id="resultDiff">与实际温度相同</div>
+          <div class="result-label">vücut sıcaklığı</div>
+          <div class="result-diff" id="resultDiff">Gerçek sıcaklıkla aynı</div>
 
           <div class="details-grid">
             <div class="detail-item">
-              <div class="detail-label">风寒指数</div>
+              <div class="detail-label">rüzgar soğukluğu endeksi</div>
               <div class="detail-value" id="windChill">--</div>
             </div>
             <div class="detail-item">
-              <div class="detail-label">热指数</div>
+              <div class="detail-label">ısı indeksi</div>
               <div class="detail-value" id="heatIndex">--</div>
             </div>
           </div>
 
           <div class="comfort-meter">
-            <div class="comfort-label">舒适度指数</div>
+            <div class="comfort-label">konfor indeksi</div>
             <div class="comfort-track">
               <div class="comfort-marker" id="comfortMarker"></div>
             </div>
             <div class="comfort-labels">
-              <span>极冷</span>
-              <span>寒冷</span>
-              <span>舒适</span>
-              <span>炎热</span>
-              <span>极热</span>
+              <span>aşırı soğuk</span>
+              <span>soğuk</span>
+              <span>Rahat</span>
+              <span>sıcak</span>
+              <span>son derece sıcak</span>
             </div>
           </div>
         </div>
@@ -708,9 +721,9 @@
         <div class="tips-card">
           <div class="tips-title">
             💡
-            <span id="tipsTitle">穿衣建议</span>
+            <span id="tipsTitle">Giyinme önerileri</span>
           </div>
-          <div class="tips-content" id="tips">根据体感温度提供建议...</div>
+          <div class="tips-content" id="tips">Vücut sıcaklığına göre önerilerde bulunun...</div>
         </div>
 
         <footer>

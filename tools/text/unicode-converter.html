@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Unicode Converter - WebUtils</title>
+    <title>Unicode Dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Unicode Converter，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Unicode Converter, Çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta name="keywords" content="unicode converter" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/unicode-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/unicode-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Unicode Converter - WebUtils" />
+    <meta property="og:title" content="Unicode Converter - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Unicode Converter，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Unicode Converter, Çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/unicode-converter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/unicode-converter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Unicode Converter - WebUtils" />
+    <meta name="twitter:title" content="Unicode Converter - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Unicode Converter，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Unicode Converter, Çevrimiçi kullanım, metin aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Unicode Converter",
-            "item": "https://tools.realtime-ai.chat/tools/text/unicode-converter"
+            "item": "https://tools.veridostu.com/tools/text/unicode-converter"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Unicode Converter - WebUtils",
+        "name": "Unicode Converter - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -466,42 +466,45 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🔣 Unicode转换器</h1>
+        <h1>Unicode Dönüştürücü</h1>
         <div class="card">
           <div class="section">
-            <label>输入文本</label>
-            <textarea id="input" placeholder="输入文本或Unicode编码...">Hello 你好 🎉</textarea>
+            <label>Metni girin</label>
+            <textarea id="input" placeholder="Metni girin veyaUnicodekodlama...">
+Hello 你好 🎉</textarea>
           </div>
           <div class="section">
-            <div class="result-title">Unicode转义 (\uXXXX)</div>
+            <div class="result-title">Unicodekaçış (\uXXXX)</div>
             <div class="result" id="unicodeEscape">
-              <button class="copy-btn" onclick="copy('unicodeEscape')">复制</button>
+              <button class="copy-btn" onclick="copy('unicodeEscape')">Kopyala</button>
             </div>
           </div>
           <div class="section">
-            <div class="result-title">HTML实体 (&amp;#xXXXX;)</div>
+            <div class="result-title">HTMLVarlık (&amp;#xXXXX;)</div>
             <div class="result" id="htmlEntity">
-              <button class="copy-btn" onclick="copy('htmlEntity')">复制</button>
+              <button class="copy-btn" onclick="copy('htmlEntity')">Kopyala</button>
             </div>
           </div>
           <div class="section">
-            <div class="result-title">十六进制码点</div>
+            <div class="result-title">Onaltılık kod noktası</div>
             <div class="result" id="hexCodes">
-              <button class="copy-btn" onclick="copy('hexCodes')">复制</button>
+              <button class="copy-btn" onclick="copy('hexCodes')">Kopyala</button>
             </div>
           </div>
           <div class="section">
-            <div class="result-title">十进制码点</div>
+            <div class="result-title">Ondalık kod noktası</div>
             <div class="result" id="decCodes">
-              <button class="copy-btn" onclick="copy('decCodes')">复制</button>
+              <button class="copy-btn" onclick="copy('decCodes')">Kopyala</button>
             </div>
           </div>
           <div class="char-info">
-            <label>字符详情</label>
+            <label>Karakter ayrıntıları</label>
             <div class="char-grid" id="charGrid"></div>
           </div>
         </div>

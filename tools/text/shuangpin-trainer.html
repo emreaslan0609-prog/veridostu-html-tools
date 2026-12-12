@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>双拼练习器 - WebUtils</title>
+    <title>Çift yazım alıştırması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="双拼练习器，在线使用，文本工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="shuangpin trainer 双拼练习器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Shuangpin egzersizi, çevrimiçi kullanım, metin aracı, yüklemeden tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="shuangpin trainer Çift yazım alıştırması" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/shuangpin-trainer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/shuangpin-trainer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="双拼练习器 - WebUtils" />
+    <meta property="og:title" content="Çift yazım alıştırması - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="双拼练习器，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Shuangpin egzersizi, çevrimiçi kullanım, metin aracı, yüklemeden tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/shuangpin-trainer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/shuangpin-trainer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="双拼练习器 - WebUtils" />
+    <meta name="twitter:title" content="Çift yazım alıştırması - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="双拼练习器，在线使用，文本工具，浏览器本地运行无需上传"
+      content="Shuangpin egzersizi, çevrimiçi kullanım, metin aracı, yüklemeden tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "双拼练习器",
-            "item": "https://tools.realtime-ai.chat/tools/text/shuangpin-trainer"
+            "name": "Çift yazım alıştırması",
+            "item": "https://tools.veridostu.com/tools/text/shuangpin-trainer"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "双拼练习器 - WebUtils",
+        "name": "Çift yazım alıştırması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -533,78 +536,82 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>⌨️ 双拼练习器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" aria-label="切换主题">🌙</button>
+          <h1>Çift yazım alıştırması</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" aria-label="temayı değiştir">
+            🌙
+          </button>
         </header>
 
         <section class="controls">
           <label>
-            双拼方案：
+            Çifte mücadele planı:
             <select id="schemeSelect" onchange="changeScheme()">
-              <option value="xiaohe">小鹤双拼</option>
-              <option value="ziranma">自然码</option>
-              <option value="sogou">搜狗双拼</option>
-              <option value="microsoft">微软双拼</option>
+              <option value="xiaohe">Xiaohe'nin ikili kavgası</option>
+              <option value="ziranma">doğal kod</option>
+              <option value="sogou">Sogou Shuangpin</option>
+              <option value="microsoft">Microsoft Shuangpin</option>
             </select>
           </label>
           <label>
             <input type="checkbox" id="showHint" checked="" onchange="updateDisplay()" />
-            显示拼音提示
+            Pinyin istemlerini göster
           </label>
           <label>
             <input type="checkbox" id="showKeyboard" checked="" onchange="toggleKeyboard()" />
-            显示键位图
+            Tuş haritasını göster
           </label>
         </section>
 
         <section class="stats-bar">
           <div class="stat-item">
             <div class="stat-value" id="totalCount">0</div>
-            <div class="stat-label">练习次数</div>
+            <div class="stat-label">Pratik süreleri</div>
           </div>
           <div class="stat-item">
             <div class="stat-value" id="correctCount">0</div>
-            <div class="stat-label">正确次数</div>
+            <div class="stat-label">Doğru zamanlar</div>
           </div>
           <div class="stat-item">
             <div class="stat-value" id="accuracy">0%</div>
-            <div class="stat-label">正确率</div>
+            <div class="stat-label">Doğru oran</div>
           </div>
           <div class="stat-item">
             <div class="stat-value" id="streak">0</div>
-            <div class="stat-label">连续正确</div>
+            <div class="stat-label">Sürekli doğru</div>
           </div>
         </section>
 
         <section class="practice-area">
-          <div class="chinese-char" id="currentChar">汉</div>
+          <div class="chinese-char" id="currentChar">Han</div>
           <div class="pinyin-hint" id="pinyinHint">hàn</div>
           <div class="input-row">
             <input
               type="text"
               id="userInput"
-              placeholder="输入双拼"
+              placeholder="Shuangpin'e girin"
               maxlength="2"
               autocomplete="off"
               autofocus=""
             />
-            <button onclick="checkAnswer()">确认</button>
+            <button onclick="checkAnswer()">Onayla</button>
           </div>
           <div class="feedback" id="feedback"></div>
           <div class="btn-group">
-            <button class="secondary" onclick="nextChar()">下一个</button>
-            <button class="secondary" onclick="skipChar()">跳过</button>
-            <button class="outline" onclick="resetStats()">重置统计</button>
+            <button class="secondary" onclick="nextChar()">sonraki</button>
+            <button class="secondary" onclick="skipChar()">atla</button>
+            <button class="outline" onclick="resetStats()">istatistikleri sıfırla</button>
           </div>
         </section>
 
         <section class="keyboard-section" id="keyboardSection">
-          <h3>键位图</h3>
+          <h3>tuş haritası</h3>
           <div class="keyboard" id="keyboard">
             <!-- 动态生成 -->
           </div>
@@ -612,7 +619,7 @@
 
         <section class="scheme-table">
           <details>
-            <summary>方案对照表</summary>
+            <summary>Plan karşılaştırma tablosu</summary>
             <div style="overflow-x: auto" id="schemeTableContainer">
               <!-- 动态生成 -->
             </div>
@@ -621,10 +628,10 @@
 
         <section>
           <details>
-            <summary>练习历史</summary>
+            <summary>uygulama geçmişi</summary>
             <div class="history-list" id="historyList"></div>
             <button class="outline secondary" onclick="clearHistory()" style="margin-top: 0.5rem">
-              清空历史
+              Geçmişi temizle
             </button>
           </details>
         </section>

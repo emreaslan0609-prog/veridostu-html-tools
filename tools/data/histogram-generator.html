@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>直方图生成器 - WebUtils</title>
+    <title>Histogram oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="创建数据分布直方图，支持统计分析和PNG导出" />
-    <meta name="keywords" content="histogram 直方图 分布 统计 数据可视化 频率" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="İstatistiksel analizleri desteklemek için veri dağıtım histogramları oluşturun vePNGİhracat"
+    />
+    <meta
+      name="keywords"
+      content="histogram Histogram Dağıtım İstatistikleri Veri Görselleştirme Sıklığı"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/histogram-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/histogram-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="直方图生成器 - WebUtils" />
-    <meta property="og:description" content="创建数据分布直方图，支持统计分析和PNG导出" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Histogram oluşturucu - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/data/histogram-generator"
+      property="og:description"
+      content="İstatistiksel analizleri desteklemek için veri dağıtım histogramları oluşturun vePNGİhracat"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/histogram-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="直方图生成器 - WebUtils" />
-    <meta name="twitter:description" content="创建数据分布直方图，支持统计分析和PNG导出" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Histogram oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="İstatistiksel analizleri desteklemek için veri dağıtım histogramları oluşturun vePNGİhracat"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "直方图生成器",
-            "item": "https://tools.realtime-ai.chat/tools/data/histogram-generator"
+            "name": "Histogram oluşturucu",
+            "item": "https://tools.veridostu.com/tools/data/histogram-generator"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "直方图生成器 - WebUtils",
+        "name": "Histogram oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -513,22 +522,24 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">直方图生成器</span>
+            <span class="breadcrumb-current">Histogram oluşturucu</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">📊</span>
-              直方图生成器
-            </h1>
-            <p>创建数据分布直方图，支持统计分析和PNG导出</p>
+            <h1>Histogram oluşturucu</h1>
+            <p>
+              İstatistiksel analizleri desteklemek için veri dağıtım histogramları oluşturun
+              vePNGİhracat
+            </p>
           </div>
         </header>
 
@@ -537,9 +548,11 @@
             <!-- Left Panel: Input & Settings -->
             <div class="input-panel">
               <div class="tool-section">
-                <div class="section-title">数据输入</div>
+                <div class="section-title">Veri girişi</div>
                 <div class="input-group">
-                  <label class="input-label">数值数据 (每行一个或逗号分隔)</label>
+                  <label class="input-label">
+                    sayısal veriler (Her satıra bir tane veya virgülle ayrılmış)
+                  </label>
                   <textarea
                     id="dataInput"
                     placeholder="23
@@ -563,42 +576,48 @@
 23
 56"
                   ></textarea>
-                  <div class="example-data">支持每行一个数值，或逗号/空格/制表符分隔</div>
+                  <div class="example-data">
+                    Satır başına bir sayısal değeri veya virgülü destekler/uzay/sekme ayrılmış
+                  </div>
                 </div>
                 <div class="btn-row">
-                  <button class="btn btn-secondary" onclick="loadSampleData()">📋 示例数据</button>
-                  <button class="btn btn-secondary" onclick="pasteFromClipboard()">📥 粘贴</button>
+                  <button class="btn btn-secondary" onclick="loadSampleData()">
+                    📋 Örnek veriler
+                  </button>
+                  <button class="btn btn-secondary" onclick="pasteFromClipboard()">
+                    📥 Yapıştır
+                  </button>
                 </div>
               </div>
 
               <div class="tool-section">
-                <div class="section-title">图表设置</div>
+                <div class="section-title">Grafik ayarları</div>
                 <div class="input-group">
-                  <label class="input-label">图表标题</label>
+                  <label class="input-label">Grafik başlığı</label>
                   <input
                     type="text"
                     id="chartTitle"
-                    placeholder="直方图标题"
+                    placeholder="Histogram başlığı"
                     value="数据分布直方图"
                   />
                 </div>
                 <div class="inline-group">
                   <div class="input-group">
-                    <label class="input-label">X轴标签</label>
-                    <input type="text" id="xAxisLabel" placeholder="X轴" value="数值区间" />
+                    <label class="input-label">Xeksen etiketleri</label>
+                    <input type="text" id="xAxisLabel" placeholder="Xeksen" value="数值区间" />
                   </div>
                   <div class="input-group">
-                    <label class="input-label">Y轴标签</label>
-                    <input type="text" id="yAxisLabel" placeholder="Y轴" value="频数" />
+                    <label class="input-label">Yeksen etiketleri</label>
+                    <input type="text" id="yAxisLabel" placeholder="Yeksen" value="频数" />
                   </div>
                 </div>
                 <div class="inline-group" style="margin-top: 16px">
                   <div class="input-group">
-                    <label class="input-label">分组数量 (Bins)</label>
+                    <label class="input-label">Grup sayısı (Bins)</label>
                     <input type="number" id="binCount" value="10" min="2" max="100" />
                   </div>
                   <div class="input-group">
-                    <label class="input-label">柱状颜色</label>
+                    <label class="input-label">sütun rengi</label>
                     <div class="color-preview">
                       <input type="color" id="barColor" value="#00f5d4" />
                     </div>
@@ -607,56 +626,58 @@
               </div>
 
               <div class="btn-row">
-                <button class="btn btn-primary" onclick="generateHistogram()">📊 生成直方图</button>
-                <button class="btn btn-secondary" onclick="clearAll()">🔄 清空</button>
+                <button class="btn btn-primary" onclick="generateHistogram()">
+                  📊 Histogram oluştur
+                </button>
+                <button class="btn btn-secondary" onclick="clearAll()">🔄 Temizle</button>
               </div>
             </div>
 
             <!-- Right Panel: Chart Output -->
             <div class="output-panel">
               <div class="tool-section">
-                <div class="section-title">直方图预览</div>
+                <div class="section-title">Histogram önizlemesi</div>
                 <div class="chart-container" id="chartContainer">
                   <canvas id="chartCanvas"></canvas>
                   <div class="chart-placeholder" id="chartPlaceholder">
-                    输入数据后点击"生成直方图"
+                    Verileri girdikten sonra tıklayın"Histogram oluştur"
                   </div>
                 </div>
               </div>
 
               <div class="tool-section">
-                <div class="section-title">统计信息</div>
+                <div class="section-title">İstatistikler</div>
                 <div class="stats-grid" id="statsGrid">
                   <div class="stat-card">
-                    <div class="stat-label">样本数</div>
+                    <div class="stat-label">Örnek sayısı</div>
                     <div class="stat-value" id="statCount">-</div>
                   </div>
                   <div class="stat-card">
-                    <div class="stat-label">平均值</div>
+                    <div class="stat-label">ortalama</div>
                     <div class="stat-value" id="statMean">-</div>
                   </div>
                   <div class="stat-card">
-                    <div class="stat-label">中位数</div>
+                    <div class="stat-label">medyan</div>
                     <div class="stat-value" id="statMedian">-</div>
                   </div>
                   <div class="stat-card">
-                    <div class="stat-label">标准差</div>
+                    <div class="stat-label">standart sapma</div>
                     <div class="stat-value" id="statStd">-</div>
                   </div>
                   <div class="stat-card">
-                    <div class="stat-label">最小值</div>
+                    <div class="stat-label">minimum değer</div>
                     <div class="stat-value" id="statMin">-</div>
                   </div>
                   <div class="stat-card">
-                    <div class="stat-label">最大值</div>
+                    <div class="stat-label">maksimum değer</div>
                     <div class="stat-value" id="statMax">-</div>
                   </div>
                 </div>
               </div>
 
               <div class="btn-row" style="margin-top: 16px">
-                <button class="btn btn-primary" onclick="exportPNG()">📥 导出PNG</button>
-                <button class="btn btn-secondary" onclick="shareChart()">🔗 分享</button>
+                <button class="btn btn-primary" onclick="exportPNG()">📥 İhracatPNG</button>
+                <button class="btn btn-secondary" onclick="shareChart()">🔗 Paylaş</button>
               </div>
             </div>
           </div>
@@ -673,20 +694,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/#data"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/#data"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "直方图生成器",
-            "item": "https://tools.realtime-ai.chat/tools/data/histogram-generator"
+            "name": "Histogram oluşturucu",
+            "item": "https://tools.veridostu.com/tools/data/histogram-generator"
           }
         ]
       }

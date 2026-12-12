@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON Diff 对比 - WebUtils</title>
+    <title>JSON fark karşılaştırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="智能对比两个 JSON 的结构和值差异" />
-    <meta name="keywords" content="json diff 对比 比较 差异 compare" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="İkisinin akıllıca karşılaştırılması JSON Yapısal ve değer farklılıkları"
+    />
+    <meta name="keywords" content="json diff kontrast karşılaştırma farkı compare" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-diff" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-diff" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON Diff 对比 - WebUtils" />
-    <meta property="og:description" content="智能对比两个 JSON 的结构和值差异" />
+    <meta property="og:title" content="JSON Diff Kontrast - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="İkisinin akıllıca karşılaştırılması JSON Yapısal ve değer farklılıkları"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-diff" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-diff" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON Diff 对比 - WebUtils" />
-    <meta name="twitter:description" content="智能对比两个 JSON 的结构和值差异" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JSON Diff Kontrast - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="İkisinin akıllıca karşılaştırılması JSON Yapısal ve değer farklılıkları"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON Diff 对比",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-diff"
+            "name": "JSON Diff Kontrast",
+            "item": "https://tools.veridostu.com/tools/dev/json-diff"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON Diff 对比 - WebUtils",
+        "name": "JSON Diff Kontrast - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -587,52 +596,54 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>🔍 JSON 比较器</h1>
-          <p>比较两个 JSON 对象，高亮显示差异</p>
+          <h1>JSON fark karşılaştırıcı</h1>
+          <p>ikisini karşılaştır JSON Nesne, farklılıkları vurgulayın</p>
         </div>
 
         <div class="toolbar">
-          <button class="btn btn-primary" onclick="compare()">🔎 比较差异</button>
-          <button class="btn" onclick="formatBoth()">📐 格式化</button>
-          <button class="btn" onclick="swapInputs()">🔄 交换</button>
-          <button class="btn" onclick="loadExample()">📝 示例</button>
-          <button class="btn" onclick="clearAll()">🗑️ 清空</button>
+          <button class="btn btn-primary" onclick="compare()">🔎 farklılıkları karşılaştır</button>
+          <button class="btn" onclick="formatBoth()">📐 Biçim</button>
+          <button class="btn" onclick="swapInputs()">🔄 Değişim</button>
+          <button class="btn" onclick="loadExample()">📝 Örnek</button>
+          <button class="btn" onclick="clearAll()">🗑️ Temizle</button>
           <button class="btn" onclick="toggleTheme()">🌓</button>
         </div>
 
         <div class="editors">
           <div class="editor-panel">
             <div class="editor-header">
-              <h3>📄 原始 JSON (A)</h3>
+              <h3>📄 orijinal JSON (A)</h3>
               <div class="editor-actions">
-                <button onclick="formatJson('left')">格式化</button>
-                <button onclick="pasteJson('left')">粘贴</button>
+                <button onclick="formatJson('left')">Biçimlendir</button>
+                <button onclick="pasteJson('left')">Yapıştır</button>
               </div>
             </div>
             <textarea
               class="json-input"
               id="leftJson"
-              placeholder="输入或粘贴 JSON..."
+              placeholder="Yaz veya yapıştır JSON..."
               spellcheck="false"
             ></textarea>
           </div>
           <div class="editor-panel">
             <div class="editor-header">
-              <h3>📄 比较 JSON (B)</h3>
+              <h3>📄 karşılaştırmak JSON (B)</h3>
               <div class="editor-actions">
-                <button onclick="formatJson('right')">格式化</button>
-                <button onclick="pasteJson('right')">粘贴</button>
+                <button onclick="formatJson('right')">Biçimlendir</button>
+                <button onclick="pasteJson('right')">Yapıştır</button>
               </div>
             </div>
             <textarea
               class="json-input"
               id="rightJson"
-              placeholder="输入或粘贴 JSON..."
+              placeholder="Yaz veya yapıştır JSON..."
               spellcheck="false"
             ></textarea>
           </div>
@@ -640,26 +651,28 @@
 
         <div class="result-section">
           <div class="result-header">
-            <h3>📊 比较结果</h3>
+            <h3>📊 Sonuçları karşılaştır</h3>
             <div class="stats" id="stats"></div>
           </div>
           <div class="diff-container" id="diffContainer">
-            <div class="no-diff">输入两个 JSON 并点击"比较差异"查看结果</div>
+            <div class="no-diff">
+              İki tane girin JSON ve tıklayın"farklılıkları karşılaştır"Sonuçları görüntüle
+            </div>
           </div>
         </div>
 
         <div class="legend">
           <div class="legend-item">
             <span class="legend-dot added"></span>
-            新增 (B 中有)
+            Yeni (B var)
           </div>
           <div class="legend-item">
             <span class="legend-dot removed"></span>
-            删除 (A 中有)
+            Sil (A var)
           </div>
           <div class="legend-item">
             <span class="legend-dot changed"></span>
-            修改 (值不同)
+            Değiştir (Değerler farklı)
           </div>
         </div>
       </div>

@@ -12,6 +12,9 @@ export default defineConfig({
   reporter: process.env.CI ? [['github'], ['html', { open: 'never' }]] : 'list',
   use: {
     baseURL,
+    launchOptions: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH
+      ? { executablePath: process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH }
+      : {},
     permissions: ['clipboard-read', 'clipboard-write'],
     screenshot: 'only-on-failure',
     trace: 'retain-on-failure',
@@ -19,6 +22,7 @@ export default defineConfig({
   },
   webServer: {
     command: 'npm run dev',
+    env: { WATCH: '0' },
     url: baseURL,
     reuseExistingServer: !process.env.CI,
     timeout: 120_000

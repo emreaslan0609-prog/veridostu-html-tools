@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Org Chart - WebUtils</title>
+    <title>Organizasyon Şeması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Org Chart，在线使用，办公效率，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Org Chart, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="org chart" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/org-chart" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/org-chart" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Org Chart - WebUtils" />
+    <meta property="og:title" content="Org Chart - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Org Chart，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Org Chart, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/org-chart" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/org-chart" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Org Chart - WebUtils" />
+    <meta name="twitter:title" content="Org Chart - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Org Chart，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Org Chart, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Org Chart",
-            "item": "https://tools.realtime-ai.chat/tools/office/org-chart"
+            "item": "https://tools.veridostu.com/tools/office/org-chart"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Org Chart - WebUtils",
+        "name": "Org Chart - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -695,6 +698,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -703,33 +708,35 @@
           <div class="tool-header">
             <div class="tool-icon">👥</div>
             <div class="tool-info">
-              <h1>组织架构图</h1>
-              <p class="desc">创建公司组织架构图，可视化层级结构</p>
+              <h1>Organizasyon Şeması</h1>
+              <p class="desc">
+                Hiyerarşik yapıyı görselleştirmek için bir şirket organizasyon şeması oluşturun
+              </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPrint" class="btn btn-primary">打印</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnPrint" class="btn btn-primary">Yazdır</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
           <div class="panels">
             <div class="panel">
-              <div class="panel-header"><span class="panel-label">添加成员</span></div>
+              <div class="panel-header"><span class="panel-label">Üye ekle</span></div>
               <div class="form-section">
-                <div class="form-section-title">新增人员</div>
+                <div class="form-section-title">Yeni personel ekle</div>
                 <div class="form-group">
-                  <label>姓名</label>
-                  <input type="text" id="personName" placeholder="张三" />
+                  <label>isim</label>
+                  <input type="text" id="personName" placeholder="Zhang San" />
                 </div>
                 <div class="form-group">
-                  <label>职位</label>
-                  <input type="text" id="personTitle" placeholder="总经理" />
+                  <label>Pozisyon</label>
+                  <input type="text" id="personTitle" placeholder="genel müdür" />
                 </div>
                 <div class="form-group">
-                  <label>汇报对象</label>
+                  <label>Nesneleri raporlama</label>
                   <select id="reportsTo">
-                    <option value="">无（顶层）</option>
+                    <option value="">Yok (en üst düzey)</option>
                   </select>
                 </div>
                 <button
@@ -737,16 +744,18 @@
                   style="width: 100%; margin-top: 12px"
                   onclick="addPerson()"
                 >
-                  添加人员
+                  Kişi ekle
                 </button>
               </div>
               <div class="form-section">
-                <div class="form-section-title">人员列表</div>
+                <div class="form-section-title">Kişi listesi</div>
                 <div id="personList" class="person-list"></div>
               </div>
             </div>
             <div class="panel">
-              <div class="panel-header"><span class="panel-label">组织架构预览</span></div>
+              <div class="panel-header">
+                <span class="panel-label">Organizasyon yapısı önizlemesi</span>
+              </div>
               <div class="preview-container">
                 <div id="orgChart" class="org-chart"></div>
               </div>
@@ -755,13 +764,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>

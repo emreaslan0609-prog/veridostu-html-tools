@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>HTTP 头解析器 - WebUtils</title>
+    <title>HTTP başlık ayrıştırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="HTTP 请求头解析" />
-    <meta name="keywords" content="http 头解析器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="HTTP Başlık ayrıştırma isteği" />
+    <meta name="keywords" content="http başlık ayrıştırıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/network/http-header-parser" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/network/http-header-parser" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="HTTP 头解析器 - WebUtils" />
-    <meta property="og:description" content="HTTP 请求头解析" />
+    <meta property="og:title" content="HTTP başlık ayrıştırıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="HTTP Başlık ayrıştırma isteği" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/network/http-header-parser"
+      content="https://tools.veridostu.com/tools/network/http-header-parser"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="HTTP 头解析器 - WebUtils" />
-    <meta name="twitter:description" content="HTTP 请求头解析" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="HTTP başlık ayrıştırıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="HTTP Başlık ayrıştırma isteği" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "网络工具",
-            "item": "https://tools.realtime-ai.chat/tools/network/"
+            "name": "Ağ araçları",
+            "item": "https://tools.veridostu.com/tools/network/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "HTTP 头解析器",
-            "item": "https://tools.realtime-ai.chat/tools/network/http-header-parser"
+            "name": "HTTP başlık ayrıştırıcı",
+            "item": "https://tools.veridostu.com/tools/network/http-header-parser"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "HTTP 头解析器 - WebUtils",
+        "name": "HTTP başlık ayrıştırıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -730,41 +730,42 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">📨</span>
-              HTTP 头解析器
-            </h1>
-            <p class="desc">解析 HTTP 请求/响应头，显示说明和安全状态</p>
+            <h1>HTTP başlık ayrıştırıcı</h1>
+            <p class="desc">
+              ayrıştırmak HTTP Talep/Yanıt başlıkları, ekran açıklaması ve güvenlik durumu
+            </p>
           </div>
         </div>
 
         <div class="main-card">
           <div class="btn-row">
-            <button class="btn" id="btnPaste">粘贴</button>
-            <button class="btn primary" id="btnParse">解析</button>
-            <button class="btn" id="btnSample">示例</button>
-            <button class="btn" id="btnShare">分享</button>
-            <button class="btn" id="btnClear">清空</button>
+            <button class="btn" id="btnPaste">Yapıştır</button>
+            <button class="btn primary" id="btnParse">ayrıştırmak</button>
+            <button class="btn" id="btnSample">Örnek</button>
+            <button class="btn" id="btnShare">Paylaş</button>
+            <button class="btn" id="btnClear">Temizle</button>
           </div>
           <textarea
             id="input"
-            placeholder="粘贴原始 HTTP 头...
+            placeholder="Orijinali yapıştır HTTP kafa...
 
-示例请求头:
+Örnek istek başlığı:
 GET /api/data HTTP/1.1
 Host: example.com
 User-Agent: Mozilla/5.0
 Accept: application/json
 
-示例响应头:
+Örnek yanıt başlıkları:
 HTTP/1.1 200 OK
 Content-Type: application/json
 Cache-Control: max-age=3600"
@@ -775,7 +776,7 @@ Cache-Control: max-age=3600"
         <div id="securitySection" class="main-card" style="display: none">
           <div class="section-title">
             <span class="badge badge-security">SECURITY</span>
-            安全头状态
+            Güvenlik başlığı durumu
           </div>
           <div class="security-panel">
             <div class="security-grid" id="securityGrid"></div>
@@ -785,30 +786,34 @@ Cache-Control: max-age=3600"
         <div id="resultSection" class="main-card" style="display: none">
           <div class="section-title">
             <span class="badge">HEADERS</span>
-            解析结果
+            Sonuçları ayrıştır
             <span id="headerType" class="type-badge"></span>
           </div>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th style="width: 180px">名称</th>
-                  <th>值</th>
-                  <th style="width: 220px">说明</th>
+                  <th style="width: 180px">İsim</th>
+                  <th>değer</th>
+                  <th style="width: 220px">Açıklama</th>
                   <th style="width: 60px"></th>
                 </tr>
               </thead>
               <tbody id="tbody"></tbody>
             </table>
           </div>
-          <div id="noResults" class="no-results" style="display: none">未找到有效的 HTTP 头</div>
+          <div id="noResults" class="no-results" style="display: none">
+            Geçerli bir tane bulunamadı HTTP kafa
+          </div>
         </div>
 
         <footer>
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+            <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+              GitHub
+            </a>
             ·
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

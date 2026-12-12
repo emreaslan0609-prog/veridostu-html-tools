@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片对比滑块 - WebUtils</title>
+    <title>Resim karşılaştırma kaydırıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="图片对比滑块，在线使用，媒体工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="图片对比滑块" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Resim karşılaştırma kaydırıcısı, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="Resim karşılaştırma kaydırıcısı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/image-compare" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/image-compare" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片对比滑块 - WebUtils" />
+    <meta property="og:title" content="Resim karşılaştırma kaydırıcısı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="图片对比滑块，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Resim karşılaştırma kaydırıcısı, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/image-compare" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/image-compare" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片对比滑块 - WebUtils" />
+    <meta name="twitter:title" content="Resim karşılaştırma kaydırıcısı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="图片对比滑块，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Resim karşılaştırma kaydırıcısı, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片对比滑块",
-            "item": "https://tools.realtime-ai.chat/tools/media/image-compare"
+            "name": "Resim karşılaştırma kaydırıcısı",
+            "item": "https://tools.veridostu.com/tools/media/image-compare"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片对比滑块 - WebUtils",
+        "name": "Resim karşılaştırma kaydırıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -731,19 +734,21 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>图片对比滑块</h1>
+          <h1>Resim karşılaştırma kaydırıcısı</h1>
           <button
             class="theme-toggle"
             onclick="toggleTheme()"
-            title="切换主题"
-            aria-label="切换主题"
+            title="temayı değiştir"
+            aria-label="temayı değiştir"
           >
-            切换主题
+            temayı değiştir
           </button>
         </header>
 
@@ -751,7 +756,7 @@
           <div class="upload-section">
             <div class="upload-zone" id="beforeZone">
               <span class="label">Before</span>
-              <p>点击或拖拽上传"前"图片</p>
+              <p>Yüklemek için tıklayın veya sürükleyin"önce"resimler</p>
               <input type="file" id="beforeInput" accept="image/*" />
               <button class="remove-btn" onclick="removeImage('before', event)" aria-label="x">
                 x
@@ -760,7 +765,7 @@
 
             <div class="upload-zone" id="afterZone">
               <span class="label">After</span>
-              <p>点击或拖拽上传"后"图片</p>
+              <p>Yüklemek için tıklayın veya sürükleyin"sonra"resimler</p>
               <input type="file" id="afterInput" accept="image/*" />
               <button class="remove-btn" onclick="removeImage('after', event)" aria-label="x">
                 x
@@ -770,18 +775,20 @@
 
           <div class="controls">
             <div class="control-group">
-              <label>对比模式</label>
+              <label>kontrast modu</label>
               <div class="mode-buttons">
-                <button class="mode-btn active" data-mode="vertical">左右滑动</button>
-                <button class="mode-btn" data-mode="horizontal">上下滑动</button>
-                <button class="mode-btn" data-mode="blend">透明度混合</button>
-                <button class="mode-btn" data-mode="side-by-side">并排对比</button>
+                <button class="mode-btn active" data-mode="vertical">
+                  Sola veya sağa kaydırın
+                </button>
+                <button class="mode-btn" data-mode="horizontal">Yukarı ve aşağı kaydırın</button>
+                <button class="mode-btn" data-mode="blend">Şeffaflık harmanlama</button>
+                <button class="mode-btn" data-mode="side-by-side">yan yana karşılaştırma</button>
               </div>
             </div>
 
             <div class="control-group opacity-slider-container" id="opacityControl">
               <label for="opacitySlider">
-                透明度:
+                Şeffaflık:
                 <span id="opacityValue">50</span>
                 %
               </label>
@@ -789,7 +796,7 @@
             </div>
 
             <div class="control-group">
-              <label>缩放</label>
+              <label>Yakınlaştır</label>
               <div class="zoom-container">
                 <button class="outline" onclick="adjustZoom(-10)" aria-label="-">-</button>
                 <input type="range" id="zoomSlider" min="50" max="200" value="100" />
@@ -827,13 +834,13 @@
           </div>
 
           <div class="empty-state" id="emptyState">
-            <p>请上传两张图片进行对比</p>
+            <p>Karşılaştırma için lütfen iki resim yükleyin</p>
           </div>
 
           <div class="actions">
-            <button id="downloadBtn" disabled="">下载对比图</button>
-            <button id="swapBtn" class="secondary" disabled="">交换图片</button>
-            <button id="resetBtn" class="outline secondary">重置</button>
+            <button id="downloadBtn" disabled="">Karşılaştırma tablosunu indirin</button>
+            <button id="swapBtn" class="secondary" disabled="">resim alışverişi</button>
+            <button id="resetBtn" class="outline secondary">Sıfırla</button>
           </div>
         </main>
       </div>

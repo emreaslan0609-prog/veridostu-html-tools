@@ -3,7 +3,7 @@
 
 [build]
   command = "npm run build"
-  publish = "."
+  publish = "dist"
 
 # Headers for security and caching
 [[headers]]

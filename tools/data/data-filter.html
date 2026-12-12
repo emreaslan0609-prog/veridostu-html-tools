@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>数据筛选器 - WebUtils</title>
+    <title>Veri filtresi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="强大的数据筛选工具，支持CSV/文本筛选，多种匹配模式，多条件组合"
+      content="Güçlü veri filtreleme araçları desteğiCSV/Metin filtreleme, çoklu eşleştirme modları, çoklu koşul kombinasyonları"
     />
-    <meta name="keywords" content="data filter 筛选 过滤 CSV regex contains 正则 匹配" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="data filter filtre filtresi CSV regex contains Normal maç" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/data-filter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/data-filter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="数据筛选器 - WebUtils" />
+    <meta property="og:title" content="Veri filtresi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="强大的数据筛选工具，支持CSV/文本筛选，多种匹配模式，多条件组合"
+      content="Güçlü veri filtreleme araçları desteğiCSV/Metin filtreleme, çoklu eşleştirme modları, çoklu koşul kombinasyonları"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/data-filter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/data-filter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="数据筛选器 - WebUtils" />
+    <meta name="twitter:title" content="Veri filtresi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="强大的数据筛选工具，支持CSV/文本筛选，多种匹配模式，多条件组合"
+      content="Güçlü veri filtreleme araçları desteğiCSV/Metin filtreleme, çoklu eşleştirme modları, çoklu koşul kombinasyonları"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数据筛选器",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-filter"
+            "name": "Veri filtresi",
+            "item": "https://tools.veridostu.com/tools/data/data-filter"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "数据筛选器 - WebUtils",
+        "name": "Veri filtresi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -698,22 +698,24 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">数据筛选器</span>
+            <span class="breadcrumb-current">Veri filtresi</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">🔍</span>
-              数据筛选器
-            </h1>
-            <p>强大的数据筛选工具，支持CSV/文本筛选，多种匹配模式，多条件组合</p>
+            <h1>Veri filtresi</h1>
+            <p>
+              Güçlü veri filtreleme araçları desteğiCSV/Metin filtreleme, çoklu eşleştirme modları,
+              çoklu koşul kombinasyonları
+            </p>
           </div>
         </header>
 
@@ -721,56 +723,56 @@
           <!-- Input Section -->
           <div class="tool-section">
             <div class="section-title">
-              数据输入
-              <span id="modeIndicator" class="mode-indicator text-mode">文本模式</span>
+              Veri girişi
+              <span id="modeIndicator" class="mode-indicator text-mode">metin modu</span>
             </div>
             <div class="input-group">
-              <label class="input-label">输入数据（支持纯文本或 CSV 格式）</label>
+              <label class="input-label">Verileri girin (düz metin veya CSV Biçim)</label>
               <textarea
                 id="inputData"
-                placeholder="粘贴您的数据...
+                placeholder="Verilerinizi yapıştırın...
 
-文本模式: 每行一条数据
-CSV模式: 自动检测逗号/制表符分隔的数据"
+metin modu: Satır başına bir veri parçası
+CSVmod: Virgülleri otomatik olarak algıla/sekmeyle ayrılmış veriler"
               ></textarea>
             </div>
             <div class="row">
               <div class="input-group">
-                <label class="input-label">CSV 分隔符</label>
+                <label class="input-label">CSV sınırlayıcı</label>
                 <select id="delimiter">
-                  <option value="auto">自动检测</option>
-                  <option value=",">逗号 (,)</option>
-                  <option value="	">制表符 (Tab)</option>
-                  <option value=";">分号 (;)</option>
-                  <option value="|">竖线 (|)</option>
+                  <option value="auto">Otomatik algılama</option>
+                  <option value=",">virgül (,)</option>
+                  <option value="	">sekme karakteri (Tab)</option>
+                  <option value=";">noktalı virgül (;)</option>
+                  <option value="|">dikey çizgi (|)</option>
                 </select>
               </div>
               <div class="input-group">
-                <label class="input-label">首行是否为标题</label>
+                <label class="input-label">İlk satırın başlık olup olmadığı</label>
                 <select id="hasHeader">
-                  <option value="auto">自动检测</option>
-                  <option value="yes">是</option>
-                  <option value="no">否</option>
+                  <option value="auto">Otomatik algılama</option>
+                  <option value="yes">Evet</option>
+                  <option value="no">Hayır</option>
                 </select>
               </div>
             </div>
             <div class="btn-row">
-              <button class="btn btn-secondary" onclick="pasteFromClipboard()">📋 粘贴</button>
-              <button class="btn btn-secondary" onclick="parseData()">🔄 解析数据</button>
+              <button class="btn btn-secondary" onclick="pasteFromClipboard()">📋 Yapıştır</button>
+              <button class="btn btn-secondary" onclick="parseData()">🔄 Verileri ayrıştır</button>
             </div>
           </div>
 
           <!-- Filter Conditions Section -->
           <div class="tool-section">
-            <div class="section-title">筛选条件</div>
+            <div class="section-title">Filtre kriterleri</div>
 
             <div class="logic-operator">
-              <span class="input-label" style="margin-bottom: 0">条件组合方式:</span>
+              <span class="input-label" style="margin-bottom: 0">Koşul birleştirme yöntemi:</span>
               <button class="logic-btn active" data-logic="and" onclick="setLogic('and')">
-                AND (全部满足)
+                AND (Hepsini tatmin et)
               </button>
               <button class="logic-btn" data-logic="or" onclick="setLogic('or')">
-                OR (任一满足)
+                OR (Herhangi bir memnuniyet)
               </button>
             </div>
 
@@ -778,20 +780,22 @@ CSV模式: 自动检测逗号/制表符分隔的数据"
               <!-- Conditions will be added here -->
             </div>
 
-            <button class="btn btn-secondary btn-small" onclick="addCondition()">+ 添加条件</button>
+            <button class="btn btn-secondary btn-small" onclick="addCondition()">
+              + Koşul ekle
+            </button>
 
             <div class="options-row" style="margin-top: 16px">
               <div class="option-item">
                 <input type="checkbox" id="caseSensitive" />
-                <label for="caseSensitive">区分大小写</label>
+                <label for="caseSensitive">büyük/küçük harfe duyarlı</label>
               </div>
               <div class="option-item">
                 <input type="checkbox" id="trimWhitespace" checked="" />
-                <label for="trimWhitespace">忽略首尾空格</label>
+                <label for="trimWhitespace">Baştaki ve sondaki boşlukları yoksay</label>
               </div>
               <div class="option-item">
                 <input type="checkbox" id="skipEmpty" checked="" />
-                <label for="skipEmpty">跳过空行</label>
+                <label for="skipEmpty">Boş satırları atla</label>
               </div>
             </div>
           </div>
@@ -799,59 +803,61 @@ CSV模式: 自动检测逗号/制表符分隔的数据"
           <!-- Action Buttons -->
           <div class="tool-section">
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="applyFilter()">🔍 执行筛选</button>
-              <button class="btn btn-secondary" onclick="clearAll()">🔄 清空全部</button>
-              <button class="btn btn-secondary" onclick="shareState()">🔗 分享</button>
+              <button class="btn btn-primary" onclick="applyFilter()">
+                🔍 Filtreleme gerçekleştir
+              </button>
+              <button class="btn btn-secondary" onclick="clearAll()">🔄 Tümünü temizle</button>
+              <button class="btn btn-secondary" onclick="shareState()">🔗 Paylaş</button>
             </div>
           </div>
 
           <!-- Statistics -->
           <div class="tool-section">
-            <div class="section-title">筛选统计</div>
+            <div class="section-title">İstatistikleri filtrele</div>
             <div class="stats-bar">
               <div class="stat-item">
                 <span class="stat-value" id="statTotal">0</span>
-                <span class="stat-label">总行数</span>
+                <span class="stat-label">Toplam satır sayısı</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value matched" id="statMatched">0</span>
-                <span class="stat-label">匹配</span>
+                <span class="stat-label">maç</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value unmatched" id="statUnmatched">0</span>
-                <span class="stat-label">不匹配</span>
+                <span class="stat-label">eşleşme yok</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statPercent">0%</span>
-                <span class="stat-label">匹配率</span>
+                <span class="stat-label">Eşleşme oranı</span>
               </div>
             </div>
           </div>
 
           <!-- Results -->
           <div class="tool-section">
-            <div class="section-title">筛选结果</div>
+            <div class="section-title">Sonuçları filtrele</div>
             <div class="result-panels">
               <div class="result-panel">
                 <div class="result-header">
-                  <span class="result-title matched">✓ 匹配数据</span>
+                  <span class="result-title matched">✓ Verileri eşleştir</span>
                   <button class="btn btn-secondary btn-small" onclick="copyResult('matched')">
-                    复制
+                    Kopyala
                   </button>
                 </div>
                 <div class="result-box matched-box" id="matchedResult">
-                  匹配的数据将显示在这里...
+                  Eşleşen veriler burada görünecek...
                 </div>
               </div>
               <div class="result-panel">
                 <div class="result-header">
-                  <span class="result-title unmatched">✗ 不匹配数据</span>
+                  <span class="result-title unmatched">✗ verilerle eşleşmiyor</span>
                   <button class="btn btn-secondary btn-small" onclick="copyResult('unmatched')">
-                    复制
+                    Kopyala
                   </button>
                 </div>
                 <div class="result-box unmatched-box" id="unmatchedResult">
-                  不匹配的数据将显示在这里...
+                  Eşleşmeyen veriler burada görünecek...
                 </div>
               </div>
             </div>
@@ -868,20 +874,20 @@ CSV模式: 自动检测逗号/制表符分隔的数据"
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/#data"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/#data"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数据筛选器",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-filter"
+            "name": "Veri filtresi",
+            "item": "https://tools.veridostu.com/tools/data/data-filter"
           }
         ]
       }

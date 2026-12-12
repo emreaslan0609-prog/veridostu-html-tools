@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>金额大写转换 - WebUtils</title>
+    <title>Tutar sermaye dönüşümü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="人民币金额小写转大写，支持财务场景" />
-    <meta name="keywords" content="金额 大写 人民币 数字转大写 财务 发票 支票" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Finansal senaryoları desteklemek için RMB tutarlarını küçük harften büyük harfe dönüştürün"
+    />
+    <meta
+      name="keywords"
+      content="Tutar Büyük Harf RMB Sayıları büyük harfe dönüştürün Finans Fatura Kontrolü"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/money-uppercase" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/money-uppercase" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="金额大写转换 - WebUtils" />
-    <meta property="og:description" content="人民币金额小写转大写，支持财务场景" />
+    <meta property="og:title" content="Tutar sermaye dönüşümü - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Finansal senaryoları desteklemek için RMB tutarlarını küçük harften büyük harfe dönüştürün"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/money-uppercase" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/money-uppercase" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="金额大写转换 - WebUtils" />
-    <meta name="twitter:description" content="人民币金额小写转大写，支持财务场景" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Tutar sermaye dönüşümü - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Finansal senaryoları desteklemek için RMB tutarlarını küçük harften büyük harfe dönüştürün"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "金额大写转换",
-            "item": "https://tools.realtime-ai.chat/tools/life/money-uppercase"
+            "name": "Tutar sermaye dönüşümü",
+            "item": "https://tools.veridostu.com/tools/life/money-uppercase"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "金额大写转换 - WebUtils",
+        "name": "Tutar sermaye dönüşümü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -601,86 +613,88 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">金额大写转换</h1>
+    <h1 class="tool-page-heading">Tutar sermaye dönüşümü</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
           <div class="input-group">
-            <label>输入金额（支持小数点后两位）</label>
+            <label>Tutarı girin (iki ondalık basamağı destekler))</label>
             <div class="input-wrapper">
               <span class="prefix">¥</span>
               <input
                 type="text"
                 id="amountInput"
-                placeholder="请输入金额，如 12345.67"
+                placeholder="Lütfen tutarı girin (ör. 12345.67"
                 oninput="convert()"
               />
             </div>
           </div>
 
           <div class="result-box">
-            <div class="result-label">大写金额</div>
-            <div class="result-text" id="result">请输入金额</div>
+            <div class="result-label">Büyük harflerle yazılan tutar</div>
+            <div class="result-text" id="result">Lütfen tutarı girin</div>
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="copyResult()">📋 复制结果</button>
-            <button class="btn btn-secondary" onclick="clearInput()">🗑️ 清空</button>
-            <button class="btn btn-secondary" onclick="addPrefix()">📝 添加前缀</button>
+            <button class="btn btn-primary" onclick="copyResult()">📋 Sonuçları kopyala</button>
+            <button class="btn btn-secondary" onclick="clearInput()">🗑️ Temizle</button>
+            <button class="btn btn-secondary" onclick="addPrefix()">📝 önek ekle</button>
           </div>
         </div>
 
         <div class="card">
           <div class="examples">
-            <h3>💡 快速示例</h3>
+            <h3>💡 Hızlı örnek</h3>
             <div class="example-grid">
               <button class="example-btn" onclick="setExample('100')">
                 <div class="num">100</div>
-                <div>壹佰元整</div>
+                <div>Yüz yuan</div>
               </button>
               <button class="example-btn" onclick="setExample('1234.56')">
                 <div class="num">1,234.56</div>
-                <div>壹仟贰...</div>
+                <div>Bin iki...</div>
               </button>
               <button class="example-btn" onclick="setExample('10000')">
                 <div class="num">10,000</div>
-                <div>壹万元整</div>
+                <div>Bin yuan</div>
               </button>
               <button class="example-btn" onclick="setExample('100000000')">
-                <div class="num">1亿</div>
-                <div>壹亿元整</div>
+                <div class="num">1milyar</div>
+                <div>Yüz milyon yuan</div>
               </button>
               <button class="example-btn" onclick="setExample('0.50')">
                 <div class="num">0.50</div>
-                <div>伍角整</div>
+                <div>Wu Jiao Zheng</div>
               </button>
               <button class="example-btn" onclick="setExample('1001.01')">
                 <div class="num">1,001.01</div>
-                <div>零的处理</div>
+                <div>Sıfır kullanım</div>
               </button>
             </div>
           </div>
 
           <div class="rules">
-            <h3>📖 大写数字对照表</h3>
+            <h3>📖 Büyük harf sayıları karşılaştırma tablosu</h3>
             <ul>
               <li>
-                <strong>数字：</strong>
-                零、壹、贰、叁、肆、伍、陆、柒、捌、玖
+                <strong>sayılar:</strong>
+                Sıfır, bir, iki, üç, dört, beş, kara, yedi, sekiz, dokuz
               </li>
               <li>
-                <strong>单位：</strong>
-                拾、佰、仟、万、亿
+                <strong>birim:</strong>
+                Shi, yüzlerce, binlerce, on bin, milyarlarca
               </li>
               <li>
-                <strong>金额：</strong>
-                元（圆）、角、分、整（正）
+                <strong>Tutar:</strong>
+                Yuan (daire), açı, dakika, tam (pozitif))
               </li>
               <li>
-                <strong>规则：</strong>
-                金额数字前应标明"人民币"字样
+                <strong>kurallar:</strong>
+                Tutar rakamdan önce belirtilmelidir."RMB"kelimeler
               </li>
             </ul>
           </div>

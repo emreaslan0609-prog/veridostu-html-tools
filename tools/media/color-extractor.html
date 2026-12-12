@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片颜色提取器 - WebUtils</title>
+    <title>Görüntü rengi çıkarıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="图片颜色提取器，一键提取，媒体工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="图片颜色提取器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Görüntü rengi çıkarıcı, tek tıklamayla çıkarma, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="Görüntü rengi çıkarıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/color-extractor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/color-extractor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片颜色提取器 - WebUtils" />
+    <meta property="og:title" content="Görüntü rengi çıkarıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="图片颜色提取器，一键提取，媒体工具，浏览器本地运行无需上传"
+      content="Görüntü rengi çıkarıcı, tek tıklamayla çıkarma, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/color-extractor" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/color-extractor" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片颜色提取器 - WebUtils" />
+    <meta name="twitter:title" content="Görüntü rengi çıkarıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="图片颜色提取器，一键提取，媒体工具，浏览器本地运行无需上传"
+      content="Görüntü rengi çıkarıcı, tek tıklamayla çıkarma, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片颜色提取器",
-            "item": "https://tools.realtime-ai.chat/tools/media/color-extractor"
+            "name": "Görüntü rengi çıkarıcı",
+            "item": "https://tools.veridostu.com/tools/media/color-extractor"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片颜色提取器 - WebUtils",
+        "name": "Görüntü rengi çıkarıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -632,13 +635,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>🎨 图片颜色提取器</h1>
-          <p>从图片中提取主色调，生成配色方案</p>
+          <h1>Görüntü rengi çıkarıcı</h1>
+          <p>Görüntülerden ana renkleri çıkarın ve renk şemaları oluşturun</p>
         </div>
 
         <div
@@ -647,19 +652,19 @@
           onclick="document.getElementById('fileInput').click()"
         >
           <div class="upload-icon">🖼️</div>
-          <div class="upload-text">点击或拖拽图片到这里</div>
-          <div class="upload-hint">支持 JPG、PNG、GIF、WebP 格式</div>
+          <div class="upload-text">Resmi buraya tıklayın veya sürükleyin</div>
+          <div class="upload-hint">destek JPG, PNG, GIF, WebP Biçim</div>
           <input type="file" id="fileInput" accept="image/*" />
         </div>
 
         <div class="main-content" id="mainContent">
           <div class="image-section">
             <div class="section-title">
-              📷 图片预览
+              📷 Resim önizlemesi
               <span
                 style="font-weight: normal; font-size: 0.8rem; color: var(--color-text-secondary)"
               >
-                (点击图片取色)
+                (Rengi seçmek için resme tıklayın)
               </span>
             </div>
             <div class="image-preview" id="imagePreview">
@@ -681,29 +686,37 @@
           </div>
 
           <div class="colors-section">
-            <div class="section-title">🎯 提取的颜色</div>
+            <div class="section-title">🎯 çıkarılan renk</div>
             <div class="color-count-selector">
-              <button class="count-btn" onclick="setColorCount(4)" aria-label="4 色">4 色</button>
-              <button class="count-btn active" onclick="setColorCount(6)" aria-label="6 色">
-                6 色
+              <button class="count-btn" onclick="setColorCount(4)" aria-label="4 Renk">
+                4 Renk
               </button>
-              <button class="count-btn" onclick="setColorCount(8)" aria-label="8 色">8 色</button>
-              <button class="count-btn" onclick="setColorCount(10)" aria-label="10 色">
-                10 色
+              <button class="count-btn active" onclick="setColorCount(6)" aria-label="6 Renk">
+                6 Renk
+              </button>
+              <button class="count-btn" onclick="setColorCount(8)" aria-label="8 Renk">
+                8 Renk
+              </button>
+              <button class="count-btn" onclick="setColorCount(10)" aria-label="10 Renk">
+                10 Renk
               </button>
             </div>
             <div class="palette-grid" id="paletteGrid"></div>
 
             <div class="export-section">
               <div class="export-btns">
-                <button class="btn btn-primary" onclick="copyAllColors()" aria-label="📋 复制全部">
-                  📋 复制全部
+                <button
+                  class="btn btn-primary"
+                  onclick="copyAllColors()"
+                  aria-label="📋 tümünü kopyala"
+                >
+                  📋 tümünü kopyala
                 </button>
-                <button class="btn" onclick="exportCSS()" aria-label="🎨 导出 CSS">
-                  🎨 导出 CSS
+                <button class="btn" onclick="exportCSS()" aria-label="🎨 İhracat CSS">
+                  🎨 İhracat CSS
                 </button>
-                <button class="btn" onclick="exportJSON()" aria-label="📄 导出 JSON">
-                  📄 导出 JSON
+                <button class="btn" onclick="exportJSON()" aria-label="📄 İhracat JSON">
+                  📄 İhracat JSON
                 </button>
               </div>
             </div>

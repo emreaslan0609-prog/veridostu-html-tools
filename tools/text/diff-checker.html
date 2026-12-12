@@ -1,34 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文本对比工具 - WebUtils</title>
+    <title>Metin karşılaştırma aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="对比两段文本的差异" />
-    <meta name="keywords" content="diff compare 对比 比较 差异 文本" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="İki metin parçası arasındaki farkları karşılaştırın" />
+    <meta name="keywords" content="diff compare kontrast karşılaştırma farkı metni" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/diff-checker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/diff-checker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文本对比工具 - WebUtils" />
-    <meta property="og:description" content="对比两段文本的差异" />
+    <meta property="og:title" content="Metin karşılaştırma aracı - Veridostu Araçlar" />
+    <meta property="og:description" content="İki metin parçası arasındaki farkları karşılaştırın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/diff-checker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/diff-checker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文本对比工具 - WebUtils" />
-    <meta name="twitter:description" content="对比两段文本的差异" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Metin karşılaştırma aracı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="İki metin parçası arasındaki farkları karşılaştırın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文本对比工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/diff-checker"
+            "name": "Metin karşılaştırma aracı",
+            "item": "https://tools.veridostu.com/tools/text/diff-checker"
           }
         ]
       }
@@ -69,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文本对比工具 - WebUtils",
+        "name": "Metin karşılaştırma aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -595,23 +598,25 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">文本对比工具</h1>
+    <h1 class="tool-page-heading">Metin karşılaştırma aracı</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="input-grid">
           <div class="input-panel">
-            <div class="panel-header">原始文本</div>
-            <textarea id="text1" placeholder="输入原始文本...">
+            <div class="panel-header">orijinal metin</div>
+            <textarea id="text1" placeholder="Orijinal metni girin...">
 Hello World
 This is a test
 Line three
 Line four</textarea>
           </div>
           <div class="input-panel">
-            <div class="panel-header">对比文本</div>
-            <textarea id="text2" placeholder="输入对比文本...">
+            <div class="panel-header">Metni karşılaştır</div>
+            <textarea id="text2" placeholder="Kontrast metni girin...">
 Hello World!
 This is a test
 Line three modified
@@ -619,53 +624,67 @@ Line five</textarea>
           </div>
         </div>
 
-        <button class="btn-compare" onclick="compare()">🔍 对比文本</button>
+        <button class="btn-compare" onclick="compare()">🔍 Metni karşılaştır</button>
 
         <div class="stats" id="stats" style="display: none"></div>
 
         <div class="diff-output" id="diffOutput" style="display: none">
           <div class="diff-header">
-            <span>对比结果</span>
+            <span>Sonuçları karşılaştır</span>
             <div class="view-toggle">
-              <button class="view-btn active" onclick="setView('unified')">统一视图</button>
-              <button class="view-btn" onclick="setView('split')">分栏视图</button>
+              <button class="view-btn active" onclick="setView('unified')">birleşik görünüm</button>
+              <button class="view-btn" onclick="setView('split')">Sütun görünümü</button>
             </div>
           </div>
           <div class="diff-content" id="diffContent"></div>
         </div>
       </div>
       <section class="faq-section container">
-        <h2>常见问题</h2>
+        <h2>SSS</h2>
         <details class="faq-item">
-          <summary>文本对比工具安全吗？输入内容会上传服务器吗？</summary>
+          <summary>
+            Metin karşılaştırma araçları güvenli midir? Giriş içeriği sunucuya yüklenecek mi??
+          </summary>
           <p>
-            完全安全。所有文本对比都在你的浏览器本地完成，输入的任何内容不会上传到任何服务器，也不会被记录。
+            Tamamen güvenli. Tüm metin karşılaştırmaları tarayıcınızda yerel olarak yapılır ve
+            girilen hiçbir şey herhangi bir sunucuya yüklenmez veya kaydedilmez..
           </p>
         </details>
         <details class="faq-item">
-          <summary>如何使用统一视图和分栏视图？</summary>
+          <summary>Birleşik görünüm ve sütun görünümü nasıl kullanılır??</summary>
           <p>
-            统一视图把两段文本的差异混合展示在一列，绿色行（+）为新增，红色行（-）为删除；分栏视图左侧显示原始文本，右侧显示对比文本，便于同时查看两个版本的上下文。
+            Birleşik görünüm, iki metin parçası arasındaki farkları tek bir sütunda, yeşil satırda
+            görüntüler(+)Yeni eklemeler için kırmızı çizgiler(-)silmek için; Sütun görünümü,
+            orijinal metni solda ve karşılaştırma metnini sağda göstererek her iki versiyonun
+            içeriğini aynı anda görmeyi kolaylaştırır.
           </p>
         </details>
         <details class="faq-item">
-          <summary>对比结果中「行」的计算方式是什么？</summary>
+          <summary>Karşılaştırma sonuçlarında「行」Hesaplama yöntemi nedir??</summary>
           <p>
-            工具使用最长公共子序列（LCS）算法逐行比较，完全新增的行标记为 +，完全删除的行标记为
-            -，未变化的行用普通样式展示。结果统计会显示新增行数、删除行数和未变化行数。
+            Araç en uzun ortak alt diziyi kullanır(LCS)Algoritma satır satır karşılaştırır ve
+            tamamen yeni satırlar şu şekilde işaretlenir: +, Tamamen silinen satırlar şu şekilde
+            işaretlenir: -, Değiştirilmemiş satırlar normal tarzda görüntülenir. Sonuç
+            istatistikleri yeni satırların sayısını, silinen satırların sayısını ve değişmeyen
+            satırların sayısını gösterecektir..
           </p>
         </details>
         <details class="faq-item">
-          <summary>能对比代码文件吗？</summary>
+          <summary>Kod dosyalarını karşılaştırabilir misiniz??</summary>
           <p>
-            可以。本工具对纯文本进行逐行比较，代码、配置文件、日志等只要是文本格式都可以粘贴进来对比，对比结果使用等宽字体展示，便于阅读代码差异。
+            Evet. Bu araç, düz metnin satır satır karşılaştırmasını gerçekleştirir. Karşılaştırma
+            için metin formatında oldukları sürece kod, konfigürasyon dosyaları, günlükler vb.
+            yapıştırılabilir. Karşılaştırma sonuçları, kod farklılıklarının okunmasını
+            kolaylaştırmak için sabit genişlikte bir yazı tipinde görüntülenir..
           </p>
         </details>
         <details class="faq-item">
-          <summary>对比支持多大的文本？</summary>
+          <summary>Ne kadar metnin desteklendiğini karşılaştırın?</summary>
           <p>
-            没有固定上限，受限于浏览器内存。通常几千行以内的文本都能快速处理。文本过大时可能因 LCS
-            算法计算量大而稍慢，建议将大文件拆分为较小的片段分批对比。
+            Tarayıcı belleğiyle sınırlı, sabit bir üst sınır yoktur. Genellikle birkaç bin satırlık
+            metinler hızlı bir şekilde işlenebilir. Metin çok büyük olduğunda bunun nedeni şunlar
+            olabilir: LCS Algoritma hesaplama açısından yoğun ve biraz yavaştır. Büyük dosyaları
+            daha küçük parçalara bölmeniz ve bunları gruplar halinde karşılaştırmanız önerilir..
           </p>
         </details>
       </section>
@@ -678,42 +697,42 @@ Line five</textarea>
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "文本对比工具安全吗？输入内容会上传服务器吗？",
+            "name": "Metin karşılaştırma araçları güvenli midir? Giriş içeriği sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有文本对比都在你的浏览器本地完成，输入的任何内容不会上传到任何服务器，也不会被记录。"
+              "text": "Tamamen güvenli. Tüm metin karşılaştırmaları tarayıcınızda yerel olarak yapılır ve girilen hiçbir şey herhangi bir sunucuya yüklenmez veya kaydedilmez.。"
             }
           },
           {
             "@type": "Question",
-            "name": "如何使用统一视图和分栏视图？",
+            "name": "Birleşik görünüm ve sütun görünümü nasıl kullanılır?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "统一视图把两段文本的差异混合展示在一列，绿色行（+）为新增，红色行（-）为删除；分栏视图左侧显示原始文本，右侧显示对比文本，便于同时查看两个版本的上下文。"
+              "text": "Birleşik görünüm, iki metin parçası arasındaki farkları tek bir sütunda, yeşil satırda görüntüler（+）Yeni eklemeler için kırmızı çizgiler（-）silmek için; Sütun görünümü, orijinal metni solda ve karşılaştırma metnini sağda göstererek her iki versiyonun içeriğini aynı anda görmeyi kolaylaştırır。"
             }
           },
           {
             "@type": "Question",
-            "name": "对比结果中「行」的计算方式是什么？",
+            "name": "Karşılaştırma sonuçlarında「行」Hesaplama yöntemi nedir?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "工具使用最长公共子序列（LCS）算法逐行比较，完全新增的行标记为 +，完全删除的行标记为 -，未变化的行用普通样式展示。结果统计会显示新增行数、删除行数和未变化行数。"
+              "text": "Araç en uzun ortak alt diziyi kullanır（LCS）Algoritma satır satır karşılaştırır ve tamamen yeni satırlar şu şekilde işaretlenir: +，Tamamen silinen satırlar şu şekilde işaretlenir: -，Değiştirilmemiş satırlar normal tarzda görüntülenir. Sonuç istatistikleri yeni satırların sayısını, silinen satırların sayısını ve değişmeyen satırların sayısını gösterecektir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "能对比代码文件吗？",
+            "name": "Kod dosyalarını karşılaştırabilir misiniz?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。本工具对纯文本进行逐行比较，代码、配置文件、日志等只要是文本格式都可以粘贴进来对比，对比结果使用等宽字体展示，便于阅读代码差异。"
+              "text": "Evet. Bu araç, düz metnin satır satır karşılaştırmasını gerçekleştirir. Karşılaştırma için metin formatında oldukları sürece kod, konfigürasyon dosyaları, günlükler vb. yapıştırılabilir. Karşılaştırma sonuçları, kod farklılıklarının okunmasını kolaylaştırmak için sabit genişlikte bir yazı tipinde görüntülenir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "对比支持多大的文本？",
+            "name": "Ne kadar metnin desteklendiğini karşılaştırın？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "没有固定上限，受限于浏览器内存。通常几千行以内的文本都能快速处理。文本过大时可能因 LCS 算法计算量大而稍慢，建议将大文件拆分为较小的片段分批对比。"
+              "text": "Tarayıcı belleğiyle sınırlı, sabit bir üst sınır yoktur. Genellikle birkaç bin satırlık metinler hızlı bir şekilde işlenebilir. Metin çok büyük olduğunda bunun nedeni şunlar olabilir: LCS Algoritma hesaplama açısından yoğun ve biraz yavaştır. Büyük dosyaları daha küçük parçalara bölmeniz ve bunları gruplar halinde karşılaştırmanız önerilir.。"
             }
           }
         ]

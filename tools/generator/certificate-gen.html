@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>证书生成器 - WebUtils</title>
+    <title>sertifika oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="证书生成器，一键在线生成，生成器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="certificate gen 证书生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Sertifika oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="certificate gen sertifika oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/certificate-gen" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/certificate-gen" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="证书生成器 - WebUtils" />
+    <meta property="og:title" content="sertifika oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="证书生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Sertifika oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/certificate-gen"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/certificate-gen" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="证书生成器 - WebUtils" />
+    <meta name="twitter:title" content="sertifika oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="证书生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Sertifika oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "证书生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/certificate-gen"
+            "name": "sertifika oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/certificate-gen"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "证书生成器 - WebUtils",
+        "name": "sertifika oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -790,13 +790,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <div class="header no-print">
-          <h1>🏆 证书生成器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>sertifika oluşturucu</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </div>
 
         <div class="container-grid">
@@ -804,7 +806,7 @@
           <div class="no-print">
             <!-- 模板选择 -->
             <div class="card">
-              <h3>📄 选择模板</h3>
+              <h3>📄 Şablon seç</h3>
               <div class="template-grid" id="templateGrid">
                 <div
                   class="template-btn active"
@@ -812,7 +814,7 @@
                   onclick="selectTemplate('honor')"
                 >
                   <span class="icon">🏅</span>
-                  <span class="name">荣誉证书</span>
+                  <span class="name">Onur Belgesi</span>
                 </div>
                 <div
                   class="template-btn"
@@ -820,7 +822,7 @@
                   onclick="selectTemplate('completion')"
                 >
                   <span class="icon">📜</span>
-                  <span class="name">结业证书</span>
+                  <span class="name">tamamlama sertifikası</span>
                 </div>
                 <div
                   class="template-btn"
@@ -828,7 +830,7 @@
                   onclick="selectTemplate('training')"
                 >
                   <span class="icon">📚</span>
-                  <span class="name">培训证书</span>
+                  <span class="name">eğitim sertifikası</span>
                 </div>
                 <div
                   class="template-btn"
@@ -836,7 +838,7 @@
                   onclick="selectTemplate('employee')"
                 >
                   <span class="icon">⭐</span>
-                  <span class="name">优秀员工</span>
+                  <span class="name">Mükemmel personel</span>
                 </div>
                 <div
                   class="template-btn"
@@ -844,11 +846,11 @@
                   onclick="selectTemplate('volunteer')"
                 >
                   <span class="icon">❤️</span>
-                  <span class="name">志愿者证书</span>
+                  <span class="name">Gönüllü sertifikası</span>
                 </div>
                 <div class="template-btn" data-template="award" onclick="selectTemplate('award')">
                   <span class="icon">🏆</span>
-                  <span class="name">奖状</span>
+                  <span class="name">Takdir Belgesi</span>
                 </div>
                 <div
                   class="template-btn"
@@ -856,29 +858,29 @@
                   onclick="selectTemplate('appointment')"
                 >
                   <span class="icon">📋</span>
-                  <span class="name">聘书</span>
+                  <span class="name">randevu mektubu</span>
                 </div>
                 <div class="template-btn" data-template="thanks" onclick="selectTemplate('thanks')">
                   <span class="icon">🙏</span>
-                  <span class="name">感谢状</span>
+                  <span class="name">Teşekkür belgesi</span>
                 </div>
               </div>
             </div>
 
             <!-- 颁发机构 -->
             <div class="card">
-              <h3>🏢 颁发机构</h3>
+              <h3>🏢 veren makam</h3>
               <label>
-                机构名称
+                Kuruluş adı
                 <input
                   type="text"
                   id="orgName"
-                  placeholder="XX公司/学校/组织"
+                  placeholder="XXşirket/okul/organizasyon"
                   oninput="updatePreview()"
                 />
               </label>
               <label>
-                Logo（可选）
+                Logo(İsteğe bağlı)
                 <input
                   type="file"
                   id="logoFile"
@@ -890,41 +892,41 @@
 
             <!-- 证书内容 -->
             <div class="card">
-              <h3>✏️ 证书内容</h3>
+              <h3>✏️ Sertifika içeriği</h3>
               <label>
-                证书标题
+                Sertifika başlığı
                 <input
                   type="text"
                   id="certTitle"
-                  placeholder="荣誉证书"
+                  placeholder="Onur Belgesi"
                   oninput="updatePreview()"
                 />
               </label>
               <label>
-                获得者姓名
+                Alıcı adı
                 <input
                   type="text"
                   id="recipientName"
-                  placeholder="张三"
+                  placeholder="Zhang San"
                   oninput="updatePreview()"
                 />
               </label>
               <label>
-                证书正文
+                Sertifika metni
                 <textarea
                   id="certContent"
                   rows="4"
-                  placeholder="在XX活动中表现突出，特发此证，以资鼓励。"
+                  placeholder="içindeXXFaaliyetteki olağanüstü performansı teşvik etmek amacıyla bu sertifika özel olarak verilmektedir.."
                   oninput="updatePreview()"
                 ></textarea>
               </label>
               <div class="form-row">
                 <label>
-                  颁发日期
+                  Veriliş tarihi
                   <input type="date" id="issueDate" oninput="updatePreview()" />
                 </label>
                 <label>
-                  证书编号
+                  Sertifika numarası
                   <input
                     type="text"
                     id="certNumber"
@@ -937,13 +939,13 @@
 
             <!-- 操作按钮 -->
             <div class="action-buttons">
-              <button onclick="printCertificate()">🖨️ 打印</button>
-              <button onclick="exportPDF()" class="secondary">📥 导出PDF</button>
+              <button onclick="printCertificate()">🖨️ Yazdır</button>
+              <button onclick="exportPDF()" class="secondary">📥 İhracatPDF</button>
             </div>
 
             <div class="action-buttons" style="margin-top: 0.5rem">
-              <button onclick="saveData()" class="contrast">💾 保存</button>
-              <button onclick="loadData()" class="outline">📂 加载</button>
+              <button onclick="saveData()" class="contrast">💾 kaydet</button>
+              <button onclick="loadData()" class="outline">📂 Yük</button>
             </div>
           </div>
 
@@ -954,7 +956,7 @@
               <div class="corner-decoration corner-tr"></div>
               <div class="corner-decoration corner-bl"></div>
               <div class="corner-decoration corner-br"></div>
-              <div class="certificate-number" id="previewNumber">编号：CERT-001</div>
+              <div class="certificate-number" id="previewNumber">Hayır.:CERT-001</div>
               <div class="certificate-inner">
                 <div class="certificate-header">
                   <img
@@ -964,19 +966,20 @@
                     alt="Logo"
                     style="display: none"
                   />
-                  <div class="certificate-org" id="previewOrg">XX公司</div>
-                  <div class="certificate-title" id="previewTitle">荣誉证书</div>
+                  <div class="certificate-org" id="previewOrg">XXşirket</div>
+                  <div class="certificate-title" id="previewTitle">Onur Belgesi</div>
                 </div>
                 <div class="certificate-body">
-                  <div class="certificate-name" id="previewName">张三</div>
+                  <div class="certificate-name" id="previewName">Zhang San</div>
                   <div class="certificate-content" id="previewContent">
-                    在XX活动中表现突出，特发此证，以资鼓励。
+                    içindeXXFaaliyetteki olağanüstü performansı teşvik etmek amacıyla bu sertifika
+                    özel olarak verilmektedir..
                   </div>
                 </div>
                 <div class="certificate-footer">
-                  <div class="certificate-date" id="previewDate">颁发日期：2024年1月1日</div>
+                  <div class="certificate-date" id="previewDate">Veriliş tarihi:2024yıl1ay1gün</div>
                   <div class="certificate-seal">
-                    <div class="seal-placeholder">盖章处</div>
+                    <div class="seal-placeholder">Damgalama ofisi</div>
                   </div>
                 </div>
               </div>

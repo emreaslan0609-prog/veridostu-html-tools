@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Word Scramble - WebUtils</title>
+    <title>Kelime Karıştırma | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Word Scramble，在线使用，小游戏，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Word Scramble, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="word scramble" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/game/word-scramble" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/game/word-scramble" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Word Scramble - WebUtils" />
+    <meta property="og:title" content="Word Scramble - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Word Scramble，在线使用，小游戏，浏览器本地运行无需上传"
+      content="Word Scramble, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/game/word-scramble" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/game/word-scramble" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Word Scramble - WebUtils" />
+    <meta name="twitter:title" content="Word Scramble - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Word Scramble，在线使用，小游戏，浏览器本地运行无需上传"
+      content="Word Scramble, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "小游戏",
-            "item": "https://tools.realtime-ai.chat/tools/game/"
+            "name": "Oyunlar",
+            "item": "https://tools.veridostu.com/tools/game/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Word Scramble",
-            "item": "https://tools.realtime-ai.chat/tools/game/word-scramble"
+            "item": "https://tools.veridostu.com/tools/game/word-scramble"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Word Scramble - WebUtils",
+        "name": "Word Scramble - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -495,36 +498,38 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🔤 单词拼写游戏</h1>
+        <h1>Kelime Karıştırma</h1>
 
         <div class="level">
-          <button class="active" onclick="setLevel('easy', this)">简单</button>
-          <button onclick="setLevel('medium', this)">中等</button>
-          <button onclick="setLevel('hard', this)">困难</button>
+          <button class="active" onclick="setLevel('easy', this)">basit</button>
+          <button onclick="setLevel('medium', this)">orta</button>
+          <button onclick="setLevel('hard', this)">zor</button>
         </div>
 
         <div class="stats">
           <div>
             <div class="stat-value" id="score">0</div>
-            <div class="stat-label">得分</div>
+            <div class="stat-label">puan</div>
           </div>
           <div>
             <div class="stat-value" id="round">1</div>
-            <div class="stat-label">关卡</div>
+            <div class="stat-label">seviye</div>
           </div>
         </div>
 
         <div class="game-box">
-          <div class="hint" id="hint">提示: 水果</div>
+          <div class="hint" id="hint">İpuçları: meyve</div>
           <div class="scrambled" id="scrambled">PLPAE</div>
-          <input type="text" id="answer" placeholder="输入答案" autofocus="" />
+          <input type="text" id="answer" placeholder="Cevabı girin" autofocus="" />
           <br />
-          <button class="btn" onclick="checkAnswer()">提交</button>
-          <button class="btn btn-secondary" onclick="skipWord()">跳过</button>
+          <button class="btn" onclick="checkAnswer()">Gönder</button>
+          <button class="btn btn-secondary" onclick="skipWord()">atla</button>
           <div class="message" id="message"></div>
         </div>
       </div>

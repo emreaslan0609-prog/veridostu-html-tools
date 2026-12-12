@@ -1,49 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>电池续航估算器 - WebUtils</title>
+    <title>Pil ömrü tahmincisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="输入电池容量（mAh）和设备平均电流（mA），估算续航时间；支持效率系数与多节串并联。"
+      content="Pil kapasitesini girin(mAh)ve cihazın ortalama akımı(mA), Pil ömrünü tahmin edin; verimlilik katsayısını ve çok bölümlü seri ve paralel bağlantıyı destekler."
     />
-    <meta name="keywords" content="电池 mAh 续航 battery runtime 电流 容量 估算 IoT 设备用电" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="keywords"
+      content="pil mAh Pil ömrü battery runtime Mevcut kapasite tahmini IoT Ekipman güç tüketimi"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/battery-runtime-calculator"
+      href="https://tools.veridostu.com/tools/calculator/battery-runtime-calculator"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="电池续航估算器 - WebUtils" />
+    <meta property="og:title" content="Pil ömrü tahmincisi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="输入电池容量（mAh）和设备平均电流（mA），估算续航时间；支持效率系数与多节串并联。"
+      content="Pil kapasitesini girin(mAh)ve cihazın ortalama akımı(mA), Pil ömrünü tahmin edin; verimlilik katsayısını ve çok bölümlü seri ve paralel bağlantıyı destekler."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/battery-runtime-calculator"
+      content="https://tools.veridostu.com/tools/calculator/battery-runtime-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="电池续航估算器 - WebUtils" />
+    <meta name="twitter:title" content="Pil ömrü tahmincisi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="输入电池容量（mAh）和设备平均电流（mA），估算续航时间；支持效率系数与多节串并联。"
+      content="Pil kapasitesini girin(mAh)ve cihazın ortalama akımı(mA), Pil ömrünü tahmin edin; verimlilik katsayısını ve çok bölümlü seri ve paralel bağlantıyı destekler."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "电池续航估算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/battery-runtime-calculator"
+            "name": "Pil ömrü tahmincisi",
+            "item": "https://tools.veridostu.com/tools/calculator/battery-runtime-calculator"
           }
         ]
       }
@@ -84,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "电池续航估算器 - WebUtils",
+        "name": "Pil ömrü tahmincisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1063,6 +1066,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1071,28 +1076,31 @@
           <div class="tool-header">
             <div class="tool-icon">🔋</div>
             <div class="tool-info">
-              <h1>电池续航估算器</h1>
-              <p class="desc">输入容量与电流，支持效率系数和串并联拓扑，纯本地计算</p>
+              <h1>Pil ömrü tahmincisi</h1>
+              <p class="desc">
+                Giriş kapasitesi ve akım, destek verimlilik katsayısı ve seri-paralel topoloji,
+                tamamen yerel hesaplama
+              </p>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnCalc" class="btn btn-primary">立即计算</button>
-              <button id="btnReset" class="btn">重置</button>
+              <button id="btnCalc" class="btn btn-primary">Şimdi hesapla</button>
+              <button id="btnReset" class="btn">Sıfırla</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopy" class="btn">复制结果</button>
+              <button id="btnCopy" class="btn">Sonuçları kopyala</button>
             </div>
           </div>
 
           <div class="brc-grid">
             <!-- Left: Inputs -->
             <div class="brc-section">
-              <div class="brc-section-title">电池参数</div>
+              <div class="brc-section-title">Pil parametreleri</div>
 
               <div class="brc-field">
-                <label for="brcCapacity">单节电池容量</label>
+                <label for="brcCapacity">Tek pil kapasitesi</label>
                 <div class="brc-input-row">
                   <input
                     id="brcCapacity"
@@ -1100,14 +1108,14 @@
                     type="number"
                     min="1"
                     step="any"
-                    placeholder="例如：3000"
+                    placeholder="örneğin:3000"
                   />
                   <span class="brc-unit">mAh</span>
                 </div>
               </div>
 
               <div class="brc-field">
-                <label for="brcVoltage">单节标称电压</label>
+                <label for="brcVoltage">Tek hücreli nominal gerilim</label>
                 <div class="brc-input-row">
                   <input
                     id="brcVoltage"
@@ -1115,7 +1123,7 @@
                     type="number"
                     min="0.1"
                     step="any"
-                    placeholder="例如：3.7"
+                    placeholder="örneğin:3.7"
                     value="3.7"
                   />
                   <span class="brc-unit">V</span>
@@ -1124,7 +1132,7 @@
 
               <div class="brc-topology-row">
                 <div class="brc-field">
-                  <label for="brcSeries">串联节数 (S)</label>
+                  <label for="brcSeries">Seri bölüm sayısı (S)</label>
                   <div class="brc-input-row">
                     <input
                       id="brcSeries"
@@ -1134,11 +1142,11 @@
                       step="1"
                       value="1"
                     />
-                    <span class="brc-unit">节</span>
+                    <span class="brc-unit">Festival</span>
                   </div>
                 </div>
                 <div class="brc-field">
-                  <label for="brcParallel">并联组数 (P)</label>
+                  <label for="brcParallel">Paralel grup sayısı (P)</label>
                   <div class="brc-input-row">
                     <input
                       id="brcParallel"
@@ -1148,15 +1156,17 @@
                       step="1"
                       value="1"
                     />
-                    <span class="brc-unit">组</span>
+                    <span class="brc-unit">grup</span>
                   </div>
                 </div>
               </div>
 
-              <div class="brc-section-title" style="margin-top: var(--space-2)">设备参数</div>
+              <div class="brc-section-title" style="margin-top: var(--space-2)">
+                Ekipman parametreleri
+              </div>
 
               <div class="brc-field">
-                <label for="brcCurrent">平均工作电流</label>
+                <label for="brcCurrent">ortalama çalışma akımı</label>
                 <div class="brc-input-row">
                   <input
                     id="brcCurrent"
@@ -1164,7 +1174,7 @@
                     type="number"
                     min="0.001"
                     step="any"
-                    placeholder="例如：150"
+                    placeholder="örneğin:150"
                   />
                   <select id="brcCurrentUnit" class="brc-select" style="flex: 0 0 72px">
                     <option value="mA">mA</option>
@@ -1175,7 +1185,7 @@
               </div>
 
               <div class="brc-field">
-                <label for="brcEfficiency">转换效率 / 放电利用率</label>
+                <label for="brcEfficiency">Dönüşüm verimliliği / Deşarj kullanım oranı</label>
                 <div class="brc-input-row">
                   <input
                     id="brcEfficiency"
@@ -1188,11 +1198,14 @@
                   />
                   <span class="brc-unit">%</span>
                 </div>
-                <span class="hint">DC-DC 升降压损耗 + 不可用容量，通常 70%–90%</span>
+                <span class="hint">
+                  DC-DC Kayıpları artırın ve para kazanın + Kullanılamayan kapasite, genellikle
+                  70%–90%
+                </span>
               </div>
 
               <div class="brc-field">
-                <label for="brcDoD">放电深度 (DoD)</label>
+                <label for="brcDoD">Deşarj derinliği (DoD)</label>
                 <div class="brc-input-row">
                   <input
                     id="brcDoD"
@@ -1205,7 +1218,9 @@
                   />
                   <span class="brc-unit">%</span>
                 </div>
-                <span class="hint">使用到截止电压的比例，锂电池通常 80%–100%</span>
+                <span class="hint">
+                  Kesme voltajına olan oran kullanıldığında, lityum piller genellikle 80%–100%
+                </span>
               </div>
             </div>
 
@@ -1213,8 +1228,10 @@
             <div class="brc-result-panel" id="brcResultPanel">
               <div class="brc-empty-state" id="brcEmpty">
                 <div class="brc-empty-icon">🔋</div>
-                <p>填写左侧参数后点击「立即计算」</p>
-                <p style="font-size: 0.75rem">续航时间 = 电池容量 × 效率 × DoD ÷ 设备电流</p>
+                <p>Soldaki parametreleri doldurun ve tıklayın「Şimdi hesapla」</p>
+                <p style="font-size: 0.75rem">
+                  Pil ömrü = pil kapasitesi × verimlilik × DoD ÷ Cihaz akımı
+                </p>
               </div>
 
               <div
@@ -1223,39 +1240,39 @@
               >
                 <div class="brc-result-big">
                   <div class="brc-result-time" id="brcTimeDisplay">--</div>
-                  <div class="brc-result-label">预计续航时间</div>
+                  <div class="brc-result-label">Tahmini pil ömrü</div>
                 </div>
 
                 <div class="brc-result-breakdown" id="brcBreakdown">
                   <div class="brc-breakdown-item">
                     <div class="brc-breakdown-value" id="brcPackCap">--</div>
-                    <div class="brc-breakdown-label">电池组总容量</div>
+                    <div class="brc-breakdown-label">Toplam pil kapasitesi</div>
                   </div>
                   <div class="brc-breakdown-item">
                     <div class="brc-breakdown-value" id="brcPackVolt">--</div>
-                    <div class="brc-breakdown-label">电池组电压</div>
+                    <div class="brc-breakdown-label">Pil paketi voltajı</div>
                   </div>
                   <div class="brc-breakdown-item">
                     <div class="brc-breakdown-value" id="brcPackWh">--</div>
-                    <div class="brc-breakdown-label">电池组总能量</div>
+                    <div class="brc-breakdown-label">toplam pil enerjisi</div>
                   </div>
                   <div class="brc-breakdown-item">
                     <div class="brc-breakdown-value" id="brcUsableCap">--</div>
-                    <div class="brc-breakdown-label">有效可用容量</div>
+                    <div class="brc-breakdown-label">etkin kullanılabilir kapasite</div>
                   </div>
                   <div class="brc-breakdown-item">
                     <div class="brc-breakdown-value" id="brcPower">--</div>
-                    <div class="brc-breakdown-label">设备功耗（估算）</div>
+                    <div class="brc-breakdown-label">Cihazın güç tüketimi (tahmini)</div>
                   </div>
                   <div class="brc-breakdown-item">
                     <div class="brc-breakdown-value" id="brcHours">--</div>
-                    <div class="brc-breakdown-label">小时数（精确）</div>
+                    <div class="brc-breakdown-label">saat (tam)</div>
                   </div>
                 </div>
 
                 <div class="brc-progress-wrap">
                   <div class="brc-progress-label">
-                    <span>有效容量占比</span>
+                    <span>Etkin kapasite oranı</span>
                     <span id="brcProgressPct">--</span>
                   </div>
                   <div class="brc-progress-bar">
@@ -1271,28 +1288,32 @@
             <div id="brcStats" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="brcStatCells">--</span>
-                <span class="stat-label">电池总节数</span>
+                <span class="stat-label">Toplam pil sayısı</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="brcStatEnergy">--</span>
-                <span class="stat-label">总能量 (Wh)</span>
+                <span class="stat-label">toplam enerji (Wh)</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="brcStatRuntime">--</span>
-                <span class="stat-label">续航 (h)</span>
+                <span class="stat-label">Pil ömrü (h)</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1306,20 +1327,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/#calculator"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/#calculator"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "电池续航估算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/battery-runtime-calculator"
+            "name": "Pil ömrü tahmincisi",
+            "item": "https://tools.veridostu.com/tools/calculator/battery-runtime-calculator"
           }
         ]
       }

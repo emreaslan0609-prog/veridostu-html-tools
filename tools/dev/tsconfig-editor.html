@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>tsconfig编辑器 - WebUtils</title>
+    <title>tsconfigEditör | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="可视化编辑tsconfig.json" />
-    <meta name="keywords" content="typescript tsconfig 配置 编辑器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Görsel düzenlemetsconfig.json" />
+    <meta name="keywords" content="typescript tsconfig Yapılandırma Düzenleyici" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/tsconfig-editor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/tsconfig-editor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="tsconfig编辑器 - WebUtils" />
-    <meta property="og:description" content="可视化编辑tsconfig.json" />
+    <meta property="og:title" content="tsconfigEditör - Veridostu Araçlar" />
+    <meta property="og:description" content="Görsel düzenlemetsconfig.json" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/tsconfig-editor" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/tsconfig-editor" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="tsconfig编辑器 - WebUtils" />
-    <meta name="twitter:description" content="可视化编辑tsconfig.json" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="tsconfigEditör - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Görsel düzenlemetsconfig.json" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "tsconfig编辑器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/tsconfig-editor"
+            "name": "tsconfigEditör",
+            "item": "https://tools.veridostu.com/tools/dev/tsconfig-editor"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "tsconfig编辑器 - WebUtils",
+        "name": "tsconfigEditör - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -631,39 +631,45 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">tsconfig编辑器</h1>
+    <h1 class="tool-page-heading">tsconfigEditör</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="sidebar">
-          <h3>快速预设</h3>
+          <h3>Hızlı ön ayar</h3>
           <div class="preset-list">
             <button class="preset-btn" onclick="loadPreset('node')">
-              Node.js 项目
-              <div class="preset-desc">适用于Node.js后端开发</div>
+              Node.js Proje
+              <div class="preset-desc">UygulanabilirNode.jsarka uç geliştirme</div>
             </button>
             <button class="preset-btn" onclick="loadPreset('react')">
-              React 项目
-              <div class="preset-desc">适用于React前端开发</div>
+              React Proje
+              <div class="preset-desc">UygulanabilirReactÖn uç geliştirme</div>
             </button>
             <button class="preset-btn" onclick="loadPreset('vue')">
-              Vue 3 项目
-              <div class="preset-desc">适用于Vue 3前端开发</div>
+              Vue 3 Proje
+              <div class="preset-desc">UygulanabilirVue 3Ön uç geliştirme</div>
             </button>
             <button class="preset-btn" onclick="loadPreset('library')">
-              NPM 库
-              <div class="preset-desc">适用于发布npm包</div>
+              NPM Kütüphane
+              <div class="preset-desc">yayınlamaya uygunnpmpaket</div>
             </button>
             <button class="preset-btn" onclick="loadPreset('strict')">
-              严格模式
-              <div class="preset-desc">最严格的类型检查</div>
+              katı mod
+              <div class="preset-desc">En katı tip kontrolü</div>
             </button>
           </div>
-          <h3>导入/导出</h3>
+          <h3>ithalat/İhracat</h3>
           <div style="display: flex; gap: 0.5rem">
-            <button class="btn btn-secondary" style="flex: 1" onclick="importConfig()">导入</button>
-            <button class="btn btn-secondary" style="flex: 1" onclick="resetConfig()">重置</button>
+            <button class="btn btn-secondary" style="flex: 1" onclick="importConfig()">
+              ithalat
+            </button>
+            <button class="btn btn-secondary" style="flex: 1" onclick="resetConfig()">
+              Sıfırla
+            </button>
           </div>
           <input type="file" id="fileInput" style="display: none" accept=".json" />
         </div>
@@ -671,13 +677,13 @@
         <div class="main-content">
           <div class="option-group">
             <div class="option-group-header" onclick="toggleGroup(this)">
-              <span>📁 项目设置</span>
+              <span>📁 Proje ayarları</span>
               <span>▼</span>
             </div>
             <div class="option-group-content">
               <div class="option-item">
                 <label class="option-label"><code>target</code></label>
-                <div class="option-desc">指定ECMAScript目标版本</div>
+                <div class="option-desc">BelirtECMAScripthedef sürüm</div>
                 <select id="target" onchange="updateConfig()">
                   <option value="ES5">ES5</option>
                   <option value="ES6">ES6/ES2015</option>
@@ -693,7 +699,7 @@
               </div>
               <div class="option-item">
                 <label class="option-label"><code>module</code></label>
-                <div class="option-desc">指定模块系统</div>
+                <div class="option-desc">Modül sistemini belirtin</div>
                 <select id="module" onchange="updateConfig()">
                   <option value="CommonJS">CommonJS</option>
                   <option value="AMD">AMD</option>
@@ -709,7 +715,7 @@
               </div>
               <div class="option-item">
                 <label class="option-label"><code>moduleResolution</code></label>
-                <div class="option-desc">模块解析策略</div>
+                <div class="option-desc">Modül çözümleme stratejisi</div>
                 <select id="moduleResolution" onchange="updateConfig()">
                   <option value="node">node</option>
                   <option value="node16">node16</option>
@@ -720,17 +726,17 @@
               </div>
               <div class="option-item">
                 <label class="option-label"><code>outDir</code></label>
-                <div class="option-desc">输出目录</div>
+                <div class="option-desc">Çıkış dizini</div>
                 <input type="text" id="outDir" value="./dist" oninput="updateConfig()" />
               </div>
               <div class="option-item">
                 <label class="option-label"><code>rootDir</code></label>
-                <div class="option-desc">源文件根目录</div>
+                <div class="option-desc">Kaynak dosya kök dizini</div>
                 <input type="text" id="rootDir" value="./src" oninput="updateConfig()" />
               </div>
               <div class="option-item">
                 <label class="option-label"><code>baseUrl</code></label>
-                <div class="option-desc">基础路径</div>
+                <div class="option-desc">temel yol</div>
                 <input type="text" id="baseUrl" value="./" oninput="updateConfig()" />
               </div>
             </div>
@@ -738,7 +744,7 @@
 
           <div class="option-group">
             <div class="option-group-header" onclick="toggleGroup(this)">
-              <span>🔒 严格性检查</span>
+              <span>🔒 Sıkı denetim</span>
               <span>▼</span>
             </div>
             <div class="option-group-content">
@@ -747,14 +753,14 @@
                   <input type="checkbox" id="strict" checked="" onchange="updateConfig()" />
                   <label class="option-label" for="strict"><code>strict</code></label>
                 </div>
-                <div class="option-desc">启用所有严格类型检查选项</div>
+                <div class="option-desc">Tüm katı tür denetimi seçeneklerini etkinleştirin</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
                   <input type="checkbox" id="noImplicitAny" checked="" onchange="updateConfig()" />
                   <label class="option-label" for="noImplicitAny"><code>noImplicitAny</code></label>
                 </div>
-                <div class="option-desc">禁止隐式any类型</div>
+                <div class="option-desc">örtülü izin vermeanyTür</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
@@ -768,7 +774,7 @@
                     <code>strictNullChecks</code>
                   </label>
                 </div>
-                <div class="option-desc">严格的null检查</div>
+                <div class="option-desc">katınullKontrol et</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
@@ -782,7 +788,7 @@
                     <code>strictFunctionTypes</code>
                   </label>
                 </div>
-                <div class="option-desc">严格的函数类型检查</div>
+                <div class="option-desc">Sıkı fonksiyon tipi kontrolü</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
@@ -796,7 +802,7 @@
                     <code>strictBindCallApply</code>
                   </label>
                 </div>
-                <div class="option-desc">严格的bind/call/apply检查</div>
+                <div class="option-desc">katıbind/call/applyKontrol et</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
@@ -805,21 +811,21 @@
                     <code>noImplicitThis</code>
                   </label>
                 </div>
-                <div class="option-desc">禁止隐式this</div>
+                <div class="option-desc">örtülü izin vermethis</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
                   <input type="checkbox" id="alwaysStrict" checked="" onchange="updateConfig()" />
                   <label class="option-label" for="alwaysStrict"><code>alwaysStrict</code></label>
                 </div>
-                <div class="option-desc">在所有文件中启用严格模式</div>
+                <div class="option-desc">Tüm dosyalarda katı modu etkinleştir</div>
               </div>
             </div>
           </div>
 
           <div class="option-group">
             <div class="option-group-header" onclick="toggleGroup(this)">
-              <span>⚙️ 编译选项</span>
+              <span>⚙️ derleme seçenekleri</span>
               <span>▼</span>
             </div>
             <div class="option-group-content">
@@ -828,7 +834,7 @@
                   <input type="checkbox" id="declaration" checked="" onchange="updateConfig()" />
                   <label class="option-label" for="declaration"><code>declaration</code></label>
                 </div>
-                <div class="option-desc">生成.d.ts声明文件</div>
+                <div class="option-desc">Oluştur.d.tsbeyan dosyası</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
@@ -837,14 +843,14 @@
                     <code>declarationMap</code>
                   </label>
                 </div>
-                <div class="option-desc">生成声明文件的sourcemap</div>
+                <div class="option-desc">Beyanname dosyası oluştursourcemap</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
                   <input type="checkbox" id="sourceMap" checked="" onchange="updateConfig()" />
                   <label class="option-label" for="sourceMap"><code>sourceMap</code></label>
                 </div>
-                <div class="option-desc">生成sourcemap文件</div>
+                <div class="option-desc">OluştursourcemapDosya</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
@@ -858,14 +864,14 @@
                     <code>esModuleInterop</code>
                   </label>
                 </div>
-                <div class="option-desc">ES模块互操作性</div>
+                <div class="option-desc">ESModül birlikte çalışabilirliği</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
                   <input type="checkbox" id="skipLibCheck" checked="" onchange="updateConfig()" />
                   <label class="option-label" for="skipLibCheck"><code>skipLibCheck</code></label>
                 </div>
-                <div class="option-desc">跳过库文件类型检查</div>
+                <div class="option-desc">Kitaplık dosya türü denetimini atla</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
@@ -879,7 +885,7 @@
                     <code>forceConsistentCasingInFileNames</code>
                   </label>
                 </div>
-                <div class="option-desc">强制文件名大小写一致</div>
+                <div class="option-desc">Dosya adlarını büyük/küçük harf tutarlı olmaya zorla</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
@@ -893,7 +899,7 @@
                     <code>resolveJsonModule</code>
                   </label>
                 </div>
-                <div class="option-desc">允许导入JSON模块</div>
+                <div class="option-desc">İçe aktarmaya izin verJSONmodül</div>
               </div>
               <div class="option-item">
                 <div class="option-control">
@@ -902,22 +908,24 @@
                     <code>isolatedModules</code>
                   </label>
                 </div>
-                <div class="option-desc">确保每个文件可独立编译</div>
+                <div class="option-desc">
+                  Her dosyanın bağımsız olarak derlenebildiğinden emin olun
+                </div>
               </div>
             </div>
           </div>
 
           <div class="option-group">
             <div class="option-group-header" onclick="toggleGroup(this)">
-              <span>🎯 JSX 配置</span>
+              <span>🎯 JSX Yapılandırma</span>
               <span>▼</span>
             </div>
             <div class="option-group-content">
               <div class="option-item">
                 <label class="option-label"><code>jsx</code></label>
-                <div class="option-desc">JSX代码生成方式</div>
+                <div class="option-desc">JSXkod oluşturma yöntemi</div>
                 <select id="jsx" onchange="updateConfig()">
-                  <option value="">不使用</option>
+                  <option value="">Kullanılmıyor</option>
                   <option value="preserve">preserve</option>
                   <option value="react">react</option>
                   <option value="react-jsx">react-jsx</option>
@@ -927,7 +935,7 @@
               </div>
               <div class="option-item">
                 <label class="option-label"><code>lib</code></label>
-                <div class="option-desc">包含的库类型定义</div>
+                <div class="option-desc">Kütüphane türü tanımlarını içerir</div>
                 <select id="lib" multiple="" onchange="updateConfig()" style="height: 100px">
                   <option value="ES5">ES5</option>
                   <option value="ES6" selected="">ES6</option>
@@ -949,10 +957,10 @@
 
           <div class="output-section">
             <div class="output-header">
-              <h3>📄 生成的 tsconfig.json</h3>
+              <h3>📄 oluşturulan tsconfig.json</h3>
               <div style="display: flex; gap: 0.5rem">
-                <button class="btn btn-secondary" onclick="copyConfig()">复制</button>
-                <button class="btn" onclick="downloadConfig()">下载</button>
+                <button class="btn btn-secondary" onclick="copyConfig()">Kopyala</button>
+                <button class="btn" onclick="downloadConfig()">İndir</button>
               </div>
             </div>
             <div class="output-content">

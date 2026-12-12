@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>成本核算计算器 - WebUtils</title>
+    <title>maliyet hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="核算产品或项目成本" />
-    <meta name="keywords" content="成本核算 直接成本 间接成本" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Ürün veya proje maliyetlerini hesaplayın" />
+    <meta name="keywords" content="Maliyet muhasebesi doğrudan maliyetler dolaylı maliyetler" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/business/cost-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/business/cost-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="成本核算计算器 - WebUtils" />
-    <meta property="og:description" content="核算产品或项目成本" />
+    <meta property="og:title" content="maliyet hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Ürün veya proje maliyetlerini hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/business/cost-calc" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/business/cost-calc" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="成本核算计算器 - WebUtils" />
-    <meta name="twitter:description" content="核算产品或项目成本" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="maliyet hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Ürün veya proje maliyetlerini hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "商业工具",
-            "item": "https://tools.realtime-ai.chat/tools/business/"
+            "name": "İş araçları",
+            "item": "https://tools.veridostu.com/tools/business/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "成本核算计算器",
-            "item": "https://tools.realtime-ai.chat/tools/business/cost-calc"
+            "name": "maliyet hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/business/cost-calc"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "成本核算计算器 - WebUtils",
+        "name": "maliyet hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -524,204 +524,222 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌓"
+        >
           🌓
         </button>
-        <h1>🧮 成本核算计算器</h1>
-        <p class="subtitle">计算产品或服务的完整成本结构</p>
+        <h1>maliyet hesaplayıcı</h1>
+        <p class="subtitle">Bir ürün veya hizmetin tam maliyet yapısını hesaplayın</p>
 
         <div class="card">
-          <div class="card-title">📦 直接材料成本</div>
+          <div class="card-title">📦 doğrudan malzeme maliyeti</div>
           <div id="materialList">
             <div class="cost-item">
-              <input type="text" placeholder="材料名称" value="主要原料" aria-label="文本输入框" />
-              <input type="number" placeholder="单价" value="50" min="0" aria-label="数字输入框" />
+              <input
+                type="text"
+                placeholder="Malzeme adı"
+                value="主要原料"
+                aria-label="Metin giriş kutusu"
+              />
               <input
                 type="number"
-                placeholder="用量"
+                placeholder="birim fiyat"
+                value="50"
+                min="0"
+                aria-label="Numara giriş kutusu"
+              />
+              <input
+                type="number"
+                placeholder="Dozaj"
                 value="2"
                 min="0"
                 step="0.1"
-                aria-label="数字输入框"
+                aria-label="Numara giriş kutusu"
               />
               <button class="delete-btn" onclick="deleteItem(this)" aria-label="×">×</button>
             </div>
           </div>
-          <button class="btn btn-secondary" onclick="addMaterial()" aria-label="+ 添加材料">
-            + 添加材料
+          <button class="btn btn-secondary" onclick="addMaterial()" aria-label="+ Materyal ekle">
+            + Materyal ekle
           </button>
         </div>
 
         <div class="card">
-          <div class="card-title">👷 直接人工成本</div>
+          <div class="card-title">👷 doğrudan işçilik maliyeti</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----------">工时 (小时/件)</label>
+              <label for="input----------">çalışma saatleri (saat/adet)</label>
               <input
                 type="number"
                 id="laborHours"
                 value="2"
                 min="0"
                 step="0.1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">时薪 (元/小时)</label>
+              <label for="input----------">Saatlik ücret (yuan/saat)</label>
               <input
                 type="number"
                 id="laborRate"
                 value="30"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">🏭 制造费用</div>
+          <div class="card-title">🏭 üretim genel gideri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-----------">设备折旧 (元/件)</label>
+              <label for="input-----------">Ekipman amortismanı (yuan/adet)</label>
               <input
                 type="number"
                 id="depreciation"
                 value="5"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">水电费 (元/件)</label>
+              <label for="input----------">Faturalar (yuan/adet)</label>
               <input
                 type="number"
                 id="utilities"
                 value="3"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">租金分摊 (元/件)</label>
+              <label for="input-----------">kira paylaşımı (yuan/adet)</label>
               <input
                 type="number"
                 id="rent"
                 value="8"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">其他费用 (元/件)</label>
+              <label for="input-----------">Diğer masraflar (yuan/adet)</label>
               <input
                 type="number"
                 id="otherCost"
                 value="2"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📊 其他参数</div>
+          <div class="card-title">📊 Diğer parametreler</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-----------">管理费用分摊 (%)</label>
+              <label for="input-----------">Yönetim gideri tahsisi (%)</label>
               <input
                 type="number"
                 id="adminRate"
                 value="10"
                 min="0"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">销售费用分摊 (%)</label>
+              <label for="input-----------">Satış gideri tahsisi (%)</label>
               <input
                 type="number"
                 id="salesRate"
                 value="5"
                 min="0"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">预期利润率 (%)</label>
+              <label for="input----------">beklenen kar marjı (%)</label>
               <input
                 type="number"
                 id="profitRate"
                 value="20"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">生产数量 (件)</label>
+              <label for="input---------">Üretim miktarı (adet)</label>
               <input
                 type="number"
                 id="quantity"
                 value="100"
                 min="1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算成本">
-            计算成本
+          <button class="btn btn-primary" onclick="calculate()" aria-label="Maliyeti hesapla">
+            Maliyeti hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">单位总成本</div>
+            <div class="highlight-label">birim başına toplam maliyet</div>
             <div class="highlight-value" id="unitCost"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📈 成本结构</div>
+            <div class="card-title">📈 maliyet yapısı</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">材料成本</div>
+                <div class="result-label">Malzeme maliyeti</div>
                 <div class="result-value" id="materialCost"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">人工成本</div>
+                <div class="result-label">İşçilik maliyeti</div>
                 <div class="result-value" id="laborCost"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">制造费用</div>
+                <div class="result-label">üretim genel gideri</div>
                 <div class="result-value" id="overheadCost"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">管理费用</div>
+                <div class="result-label">genel gider</div>
                 <div class="result-value" id="adminCost"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">销售费用</div>
+                <div class="result-label">satış giderleri</div>
                 <div class="result-value" id="salesCost"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">建议售价</div>
+                <div class="result-label">Önerilen satış fiyatı</div>
                 <div class="result-value" id="suggestedPrice"></div>
               </div>
             </div>
@@ -730,18 +748,18 @@
           </div>
 
           <div class="card">
-            <div class="card-title">💰 总成本汇总</div>
+            <div class="card-title">💰 Toplam maliyet özeti</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">批次总成本</div>
+                <div class="result-label">toplam parti maliyeti</div>
                 <div class="result-value" id="totalCost"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">预期总收入</div>
+                <div class="result-label">beklenen toplam gelir</div>
                 <div class="result-value" id="totalRevenue"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">预期利润</div>
+                <div class="result-label">beklenen kar</div>
                 <div class="result-value" id="totalProfit"></div>
               </div>
             </div>

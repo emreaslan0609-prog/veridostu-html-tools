@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>咖啡冲泡比例 - WebUtils</title>
+    <title>kahve demleme oranı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="咖啡冲泡比例计算" />
-    <meta name="keywords" content="咖啡 冲泡 比例 水粉比" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kahve demleme oranı hesabı" />
+    <meta name="keywords" content="Kahve demleme oranı su/toz oranı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/food/coffee-ratio" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/food/coffee-ratio" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="咖啡冲泡比例 - WebUtils" />
-    <meta property="og:description" content="咖啡冲泡比例计算" />
+    <meta property="og:title" content="kahve demleme oranı - Veridostu Araçlar" />
+    <meta property="og:description" content="Kahve demleme oranı hesabı" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/food/coffee-ratio" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/food/coffee-ratio" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="咖啡冲泡比例 - WebUtils" />
-    <meta name="twitter:description" content="咖啡冲泡比例计算" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="kahve demleme oranı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Kahve demleme oranı hesabı" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "餐饮食品",
-            "item": "https://tools.realtime-ai.chat/tools/food/"
+            "name": "Yemek",
+            "item": "https://tools.veridostu.com/tools/food/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "咖啡冲泡比例",
-            "item": "https://tools.realtime-ai.chat/tools/food/coffee-ratio"
+            "name": "kahve demleme oranı",
+            "item": "https://tools.veridostu.com/tools/food/coffee-ratio"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "咖啡冲泡比例 - WebUtils",
+        "name": "kahve demleme oranı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -552,56 +552,58 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>咖啡冲泡比例</h1>
-        <p class="subtitle">精确计算咖啡粉水比例</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>kahve demleme oranı</h1>
+        <p class="subtitle">Kahve tozu/su oranını doğru bir şekilde hesaplayın</p>
 
         <div class="card">
-          <h3 style="margin-bottom: 16px">冲泡方式</h3>
+          <h3 style="margin-bottom: 16px">Demleme yöntemi</h3>
           <div class="method-grid">
             <button
               class="method-btn active"
               data-method="pourover"
               onclick="setMethod('pourover')"
             >
-              <div class="icon">手冲</div>
+              <div class="icon">el yıkama</div>
               <div class="name">Pour Over</div>
             </button>
             <button class="method-btn" data-method="espresso" onclick="setMethod('espresso')">
-              <div class="icon">浓缩</div>
+              <div class="icon">Konsantre</div>
               <div class="name">Espresso</div>
             </button>
             <button class="method-btn" data-method="french" onclick="setMethod('french')">
-              <div class="icon">法压</div>
+              <div class="icon">Fransız baskısı</div>
               <div class="name">French Press</div>
             </button>
             <button class="method-btn" data-method="aeropress" onclick="setMethod('aeropress')">
-              <div class="icon">爱乐压</div>
+              <div class="icon">AeroPress</div>
               <div class="name">AeroPress</div>
             </button>
             <button class="method-btn" data-method="cold" onclick="setMethod('cold')">
-              <div class="icon">冷萃</div>
+              <div class="icon">soğuk demleme</div>
               <div class="name">Cold Brew</div>
             </button>
             <button class="method-btn" data-method="moka" onclick="setMethod('moka')">
-              <div class="icon">摩卡</div>
+              <div class="icon">Mocha</div>
               <div class="name">Moka Pot</div>
             </button>
           </div>
 
           <div class="form-group">
-            <label for="input-----------">目标咖啡量 (毫升)</label>
+            <label for="input-----------">Hedef kahve miktarı (ml)</label>
             <input
               type="number"
               id="coffeeAmount"
               value="240"
               oninput="calculate()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
 
@@ -615,7 +617,7 @@
                 color: var(--text-secondary);
               "
             >
-              <span>粉水比例</span>
+              <span>Pembe/su oranı</span>
               <span id="ratioDisplay">1:15</span>
             </label>
             <input
@@ -628,8 +630,8 @@
               oninput="updateRatio()"
             />
             <div class="ratio-labels">
-              <span>浓 (1:8)</span>
-              <span>淡 (1:20)</span>
+              <span>kalın (1:8)</span>
+              <span>ışık (1:20)</span>
             </div>
           </div>
         </div>
@@ -638,37 +640,37 @@
           <div class="result-grid">
             <div class="result-item primary">
               <div class="value" id="coffeeGrams">16</div>
-              <div class="label">咖啡粉 (克)</div>
+              <div class="label">kahve tozu (gram)</div>
             </div>
             <div class="result-item primary">
               <div class="value" id="waterMl">240</div>
-              <div class="label">水量 (毫升)</div>
+              <div class="label">su hacmi (ml)</div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 16px">推荐参数</h3>
+          <h3 style="margin-bottom: 16px">Önerilen parametreler</h3>
           <div class="param-row">
-            <span class="label">研磨度</span>
-            <span class="value" id="grindSize">中细</span>
+            <span class="label">Taşlama derecesi</span>
+            <span class="value" id="grindSize">orta ince</span>
           </div>
           <div class="param-row">
-            <span class="label">水温</span>
+            <span class="label">su sıcaklığı</span>
             <span class="value" id="waterTemp">92-96°C</span>
           </div>
           <div class="param-row">
-            <span class="label">萃取时间</span>
+            <span class="label">Ekstraksiyon süresi</span>
             <span class="value" id="brewTime">2:30-3:00</span>
           </div>
           <div class="param-row">
-            <span class="label">推荐比例</span>
+            <span class="label">Önerilen oran</span>
             <span class="value" id="recommendRatio">1:15-1:17</span>
           </div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 12px">冲泡技巧</h3>
+          <h3 style="margin-bottom: 12px">Bira Yapma İpuçları</h3>
           <div class="tips-box" id="tips"></div>
         </div>
       </div>

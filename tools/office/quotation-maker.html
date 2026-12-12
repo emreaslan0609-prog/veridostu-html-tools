@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Quotation Maker - WebUtils</title>
+    <title>Teklif Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Quotation Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Quotation Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta name="keywords" content="quotation maker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/quotation-maker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/quotation-maker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Quotation Maker - WebUtils" />
+    <meta property="og:title" content="Quotation Maker - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Quotation Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Quotation Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/quotation-maker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/quotation-maker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Quotation Maker - WebUtils" />
+    <meta name="twitter:title" content="Quotation Maker - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Quotation Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Quotation Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Quotation Maker",
-            "item": "https://tools.realtime-ai.chat/tools/office/quotation-maker"
+            "item": "https://tools.veridostu.com/tools/office/quotation-maker"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Quotation Maker - WebUtils",
+        "name": "Quotation Maker - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -685,29 +685,31 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">报价单生成器</span>
+            <span class="breadcrumb-current">Teklif Oluşturucu</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">💵</span>
-              报价单生成器
-            </h1>
-            <p>创建专业报价单，支持明细项目、税率计算、有效期、条款</p>
+            <h1>Teklif Oluşturucu</h1>
+            <p>
+              Ayrıntılı öğeleri, vergi oranı hesaplamasını, geçerlilik süresini ve şartları
+              destekleyen profesyonel teklifler oluşturun
+            </p>
           </div>
         </header>
 
         <main class="main-content">
           <!-- Print Header -->
           <div class="quote-header-print">
-            <div class="print-title">报价单</div>
+            <div class="print-title">tırnak</div>
             <div class="print-info">
               <div id="printQuoteNo"></div>
               <div id="printQuoteDate"></div>
@@ -716,22 +718,22 @@
 
           <!-- Company Info -->
           <div class="tool-section">
-            <div class="section-title">公司信息</div>
+            <div class="section-title">Şirket bilgileri</div>
             <div class="form-grid">
               <div class="input-group">
-                <label class="input-label">公司名称</label>
-                <input type="text" id="companyName" placeholder="您的公司名称" />
+                <label class="input-label">Şirket adı</label>
+                <input type="text" id="companyName" placeholder="şirketinizin adı" />
               </div>
               <div class="input-group">
-                <label class="input-label">公司地址</label>
-                <input type="text" id="companyAddress" placeholder="公司地址" />
+                <label class="input-label">Şirket adresi</label>
+                <input type="text" id="companyAddress" placeholder="Şirket adresi" />
               </div>
               <div class="input-group">
-                <label class="input-label">联系电话</label>
-                <input type="tel" id="companyPhone" placeholder="联系电话" />
+                <label class="input-label">İletişim numarası</label>
+                <input type="tel" id="companyPhone" placeholder="İletişim numarası" />
               </div>
               <div class="input-group">
-                <label class="input-label">电子邮箱</label>
+                <label class="input-label">E-posta</label>
                 <input type="email" id="companyEmail" placeholder="company@example.com" />
               </div>
             </div>
@@ -739,22 +741,22 @@
 
           <!-- Client Info -->
           <div class="tool-section">
-            <div class="section-title">客户信息</div>
+            <div class="section-title">Müşteri bilgileri</div>
             <div class="form-grid">
               <div class="input-group">
-                <label class="input-label">客户名称</label>
-                <input type="text" id="clientName" placeholder="客户/公司名称" />
+                <label class="input-label">Müşteri adı</label>
+                <input type="text" id="clientName" placeholder="Müşteri/Şirket adı" />
               </div>
               <div class="input-group">
-                <label class="input-label">联系人</label>
-                <input type="text" id="clientContact" placeholder="联系人姓名" />
+                <label class="input-label">İrtibat kişisi</label>
+                <input type="text" id="clientContact" placeholder="Kişi adı" />
               </div>
               <div class="input-group">
-                <label class="input-label">联系电话</label>
-                <input type="tel" id="clientPhone" placeholder="客户电话" />
+                <label class="input-label">İletişim numarası</label>
+                <input type="tel" id="clientPhone" placeholder="Müşteri telefon numarası" />
               </div>
               <div class="input-group">
-                <label class="input-label">电子邮箱</label>
+                <label class="input-label">E-posta</label>
                 <input type="email" id="clientEmail" placeholder="client@example.com" />
               </div>
             </div>
@@ -762,38 +764,38 @@
 
           <!-- Quote Details -->
           <div class="tool-section">
-            <div class="section-title">报价单信息</div>
+            <div class="section-title">Teklif bilgileri</div>
             <div class="form-grid">
               <div class="input-group">
-                <label class="input-label">报价单编号</label>
+                <label class="input-label">Teklif numarası</label>
                 <input type="text" id="quoteNumber" readonly="" />
               </div>
               <div class="input-group">
-                <label class="input-label">报价日期</label>
+                <label class="input-label">teklif tarihi</label>
                 <input type="date" id="quoteDate" />
               </div>
               <div class="input-group">
-                <label class="input-label">有效期至</label>
+                <label class="input-label">Şu tarihe kadar geçerlidir:</label>
                 <input type="date" id="validUntil" />
               </div>
               <div class="input-group">
-                <label class="input-label">项目名称</label>
-                <input type="text" id="projectName" placeholder="项目/产品名称" />
+                <label class="input-label">Proje adı</label>
+                <input type="text" id="projectName" placeholder="Proje/Ürün adı" />
               </div>
             </div>
           </div>
 
           <!-- Line Items -->
           <div class="tool-section">
-            <div class="section-title">报价明细</div>
+            <div class="section-title">Teklif ayrıntıları</div>
             <div class="line-items-container">
               <table class="line-items-table">
                 <thead>
                   <tr>
-                    <th class="desc-col">项目描述</th>
-                    <th class="num-col">数量</th>
-                    <th class="num-col">单价</th>
-                    <th class="amount-col">金额</th>
+                    <th class="desc-col">Proje açıklaması</th>
+                    <th class="num-col">miktar</th>
+                    <th class="num-col">birim fiyat</th>
+                    <th class="amount-col">Tutar</th>
                     <th class="action-col no-print"></th>
                   </tr>
                 </thead>
@@ -803,18 +805,18 @@
               </table>
             </div>
             <div class="btn-row no-print">
-              <button class="btn btn-secondary btn-sm" onclick="addLineItem()">+ 添加项目</button>
+              <button class="btn btn-secondary btn-sm" onclick="addLineItem()">+ Öğe ekle</button>
             </div>
 
             <!-- Summary -->
             <div class="summary-section">
               <div class="summary-box">
                 <div class="summary-row">
-                  <span class="label">小计</span>
+                  <span class="label">Ara toplam</span>
                   <span class="value" id="subtotal">¥0.00</span>
                 </div>
                 <div class="summary-row">
-                  <span class="label">税率</span>
+                  <span class="label">vergi oranı</span>
                   <span class="tax-input no-print">
                     <input
                       type="number"
@@ -830,25 +832,30 @@
                   <span class="value print-only" id="taxRateDisplay" style="display: none"></span>
                 </div>
                 <div class="summary-row">
-                  <span class="label">税额</span>
+                  <span class="label">Vergi miktarı</span>
                   <span class="value" id="taxAmount">¥0.00</span>
                 </div>
                 <div class="summary-row total">
-                  <span class="label">总计</span>
+                  <span class="label">toplam</span>
                   <span class="value" id="total">¥0.00</span>
                 </div>
               </div>
             </div>
 
             <!-- Validity Notice -->
-            <div class="validity-box" id="validityNotice">报价有效期: 请设置有效期</div>
+            <div class="validity-box" id="validityNotice">
+              Teklif geçerlilik süresi: Lütfen geçerlilik süresini ayarlayın
+            </div>
           </div>
 
           <!-- Terms -->
           <div class="tool-section">
-            <div class="section-title">条款与条件</div>
+            <div class="section-title">Şartlar ve Koşullar</div>
             <div class="input-group">
-              <textarea id="terms" placeholder="付款条款、交货方式、保修说明等...">
+              <textarea
+                id="terms"
+                placeholder="Ödeme koşulları, teslimat yöntemleri, garanti talimatları vb...."
+              >
 1. 付款方式：预付款50%，交货后付清余款
 2. 交货周期：收到订单后7-14个工作日
 3. 报价有效期：自报价日起30天内有效
@@ -859,17 +866,17 @@
 
           <!-- Notes -->
           <div class="tool-section">
-            <div class="section-title">备注说明</div>
+            <div class="section-title">Açıklamalar</div>
             <div class="input-group">
-              <textarea id="notes" placeholder="其他补充说明..."></textarea>
+              <textarea id="notes" placeholder="Diğer ek talimatlar..."></textarea>
             </div>
           </div>
 
           <!-- Actions -->
           <div class="tool-section no-print">
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="printQuote()">🖨️ 打印报价单</button>
-              <button class="btn btn-secondary" onclick="clearAll()">🔄 清空重置</button>
+              <button class="btn btn-primary" onclick="printQuote()">🖨️ Teklifi yazdır</button>
+              <button class="btn btn-secondary" onclick="clearAll()">🔄 Sıfırlamayı temizle</button>
             </div>
           </div>
         </main>
@@ -884,20 +891,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "报价单生成器",
-            "item": "https://tools.realtime-ai.chat/tools/office/quotation-maker"
+            "name": "Teklif Oluşturucu",
+            "item": "https://tools.veridostu.com/tools/office/quotation-maker"
           }
         ]
       }

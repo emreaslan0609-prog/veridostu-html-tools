@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON-YAML 转换 - WebUtils</title>
+    <title>YAML ve JSON dönüşümü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="JSON 与 YAML 格式互转，支持格式化输出" />
-    <meta name="keywords" content="json yaml 转换 格式化 配置" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="JSON ile YAML Format dönüştürme, formatlanmış çıktıyı destekleme"
+    />
+    <meta name="keywords" content="json yaml Format yapılandırmasını dönüştür" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-yaml" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-yaml" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON-YAML 转换 - WebUtils" />
-    <meta property="og:description" content="JSON 与 YAML 格式互转，支持格式化输出" />
+    <meta property="og:title" content="JSON-YAML Dönüştür - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="JSON ile YAML Format dönüştürme, formatlanmış çıktıyı destekleme"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-yaml" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-yaml" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON-YAML 转换 - WebUtils" />
-    <meta name="twitter:description" content="JSON 与 YAML 格式互转，支持格式化输出" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JSON-YAML Dönüştür - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="JSON ile YAML Format dönüştürme, formatlanmış çıktıyı destekleme"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON-YAML 转换",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-yaml"
+            "name": "JSON-YAML Dönüştür",
+            "item": "https://tools.veridostu.com/tools/dev/json-yaml"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON-YAML 转换 - WebUtils",
+        "name": "JSON-YAML Dönüştür - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -810,38 +819,40 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">JSON-YAML 转换</h1>
+    <h1 class="tool-page-heading">YAML ve JSON dönüşümü</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- Format Conversion Card -->
           <div class="card">
-            <h2 class="card-title">格式转换</h2>
+            <h2 class="card-title">format dönüştürme</h2>
 
             <div class="input-group">
-              <label>操作</label>
+              <label>Operasyon</label>
               <div class="input-row">
-                <button id="btnPaste">粘贴</button>
+                <button id="btnPaste">Yapıştır</button>
                 <button id="btnJsonToYaml" class="primary">JSON → YAML</button>
                 <button id="btnYamlToJson" class="primary">YAML → JSON</button>
-                <button id="btnCopy">复制输出</button>
-                <button id="btnShare">分享链接</button>
-                <button id="btnClear">清空</button>
+                <button id="btnCopy">Çıktıyı kopyala</button>
+                <button id="btnShare">bağlantıyı paylaş</button>
+                <button id="btnClear">Temizle</button>
               </div>
             </div>
 
             <div class="options">
               <label>
                 <input type="checkbox" id="prettyPrint" checked="" />
-                格式化输出
+                Biçimlendirilmiş çıktı
               </label>
               <label>
-                JSON 缩进:
+                JSON girinti:
                 <select id="indent">
-                  <option value="2">2 空格</option>
-                  <option value="4">4 空格</option>
+                  <option value="2">2 uzay</option>
+                  <option value="4">4 uzay</option>
                   <option value="tab">Tab</option>
                 </select>
               </label>
@@ -849,12 +860,16 @@
 
             <div class="panels">
               <div class="panel">
-                <label for="input">输入 (JSON 或 YAML)</label>
-                <textarea id="input" placeholder="在此粘贴 JSON 或 YAML..."></textarea>
+                <label for="input">Girdi (JSON veya YAML)</label>
+                <textarea id="input" placeholder="buraya yapıştır JSON veya YAML..."></textarea>
               </div>
               <div class="panel">
-                <label for="output">输出</label>
-                <textarea id="output" readonly="" placeholder="转换结果将显示在这里..."></textarea>
+                <label for="output">Çıktı</label>
+                <textarea
+                  id="output"
+                  readonly=""
+                  placeholder="Dönüşüm sonuçları burada görüntülenecek..."
+                ></textarea>
               </div>
             </div>
 
@@ -862,41 +877,50 @@
           </div>
         </div>
         <section class="faq-section">
-          <h2>常见问题</h2>
+          <h2>SSS</h2>
           <details class="faq-item">
-            <summary>JSON-YAML 转换工具安全吗？数据会上传服务器吗？</summary>
+            <summary>
+              JSON-YAML Dönüştürme araçları güvenli midir? Veriler sunucuya yüklenecek mi??
+            </summary>
             <p>
-              完全安全。JSON 与 YAML
-              的互转完全在浏览器本地运行，你的数据不会上传到任何服务器，也不会被记录或缓存。
+              tamamen güvenli.JSON ile YAML Karşılıklı aktarım tamamen tarayıcıda yerel olarak
+              çalıştırılır. Verileriniz herhangi bir sunucuya yüklenmeyecek, kaydedilmeyecek veya
+              önbelleğe alınmayacak..
             </p>
           </details>
           <details class="faq-item">
-            <summary>工具如何自动检测输入是 JSON 还是 YAML？</summary>
+            <summary>Araç, girişin olduğunu otomatik olarak nasıl algılar? JSON Hala YAML?</summary>
             <p>
-              工具会检查输入是否以 { 或 [ 开头并且能被 JSON.parse 解析，符合则判定为 JSON；否则按
-              YAML 处理。如需确保方向正确，可手动点击「JSON → YAML」或「YAML → JSON」按钮。
+              Araç, girişin şununla başlayıp başlamadığını kontrol eder: { veya [ başlangıç ve
+              olabilir JSON.parse Analiz tutarlı ise şu şekilde değerlendirilecektir: JSON;Aksi
+              halde tuşuna basın YAML işleme. Doğru yönü sağlamanız gerekiyorsa manuel olarak
+              tıklayabilirsiniz.「JSON → YAML」veya「YAML → JSON」düğme.
             </p>
           </details>
           <details class="faq-item">
-            <summary>YAML 转 JSON 时为什么数字或布尔值的类型发生了变化？</summary>
+            <summary>YAML dönüş JSON Sayı türü veya boole değeri neden değişti??</summary>
             <p>
-              YAML 中 true/false/null/数字会被自动推断类型，转换为 JSON 后会反映其真实类型（如字符串
-              "true" 变为布尔 true）。若要保持原始字符串，需在 YAML 中用引号括起来。
+              YAML içinde true/false/null/Sayılar otomatik olarak çıkarılacak ve dönüştürülecek JSON
+              daha sonra gerçek türünü yansıtacaktır (string gibi) "true" boolean olur
+              true).Orijinal dizeyi korumak için şunları yapmanız gerekir: YAML tırnak işaretleri
+              içine alınmış.
             </p>
           </details>
           <details class="faq-item">
-            <summary>可以通过链接分享转换内容吗？</summary>
+            <summary>Dönüşüm içeriği bağlantı yoluyla paylaşılabilir mi??</summary>
             <p>
-              可以。点击「分享链接」按钮，工具会将输入内容编码到 URL Hash
-              中，复制链接后发给他人，对方打开即可看到相同的输入内容。
+              Evet. Tıklayın「bağlantıyı paylaş」düğmesine bastığınızda, araç girişi kodlayacaktır.
+              URL Hash , bağlantıyı kopyalayıp başkalarına gönderin; onlar da açtıklarında aynı
+              giriş içeriğini göreceklerdir..
             </p>
           </details>
           <details class="faq-item">
-            <summary>这个转换工具可以离线使用吗？</summary>
+            <summary>Bu dönüştürme aracı çevrimdışı olarak kullanılabilir mi??</summary>
             <p>
-              可以。本工具是单文件
-              HTML，将页面保存到本地后即使断网也能正常使用，无需安装或注册。js-yaml 库通过 CDN
-              加载，离线时需提前缓存。
+              Evet. Bu araç tek bir dosyadır HTML, Sayfayı yerel olarak kaydettikten sonra İnternet
+              bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli
+              değildir..js-yaml kütüphane geçti CDN Yükleniyor, çevrimdışıyken önceden önbelleğe
+              alınması gerekiyor.
             </p>
           </details>
         </section>
@@ -912,20 +936,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON-YAML 转换",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-yaml"
+            "name": "JSON-YAML Dönüştür",
+            "item": "https://tools.veridostu.com/tools/dev/json-yaml"
           }
         ]
       }
@@ -937,42 +961,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "JSON-YAML 转换工具安全吗？数据会上传服务器吗？",
+            "name": "JSON-YAML Dönüştürme araçları güvenli midir? Veriler sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。JSON 与 YAML 的互转完全在浏览器本地运行，你的数据不会上传到任何服务器，也不会被记录或缓存。"
+              "text": "tamamen güvenli。JSON ile YAML Karşılıklı aktarım tamamen tarayıcıda yerel olarak çalıştırılır. Verileriniz herhangi bir sunucuya yüklenmeyecek, kaydedilmeyecek veya önbelleğe alınmayacak.。"
             }
           },
           {
             "@type": "Question",
-            "name": "工具如何自动检测输入是 JSON 还是 YAML？",
+            "name": "Araç, girişin olduğunu otomatik olarak nasıl algılar? JSON Hala YAML？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "工具会检查输入是否以 { 或 [ 开头并且能被 JSON.parse 解析，符合则判定为 JSON；否则按 YAML 处理。如需确保方向正确，可手动点击「JSON → YAML」或「YAML → JSON」按钮。"
+              "text": "Araç, girişin şununla başlayıp başlamadığını kontrol eder: { veya [ başlangıç ve olabilir JSON.parse Analiz tutarlı ise şu şekilde değerlendirilecektir: JSON；Aksi halde tuşuna basın YAML işleme. Doğru yönü sağlamanız gerekiyorsa manuel olarak tıklayabilirsiniz.「JSON → YAML」veya「YAML → JSON」düğme。"
             }
           },
           {
             "@type": "Question",
-            "name": "YAML 转 JSON 时为什么数字或布尔值的类型发生了变化？",
+            "name": "YAML dönüş JSON Sayı türü veya boole değeri neden değişti?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "YAML 中 true/false/null/数字会被自动推断类型，转换为 JSON 后会反映其真实类型（如字符串 \"true\" 变为布尔 true）。若要保持原始字符串，需在 YAML 中用引号括起来。"
+              "text": "YAML içinde true/false/null/Sayılar otomatik olarak çıkarılacak ve dönüştürülecek JSON daha sonra gerçek türünü yansıtacaktır (string gibi) \"true\" boolean olur true）。Orijinal dizeyi korumak için şunları yapmanız gerekir: YAML tırnak işaretleri içine alınmış。"
             }
           },
           {
             "@type": "Question",
-            "name": "可以通过链接分享转换内容吗？",
+            "name": "Dönüşüm içeriği bağlantı yoluyla paylaşılabilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。点击「分享链接」按钮，工具会将输入内容编码到 URL Hash 中，复制链接后发给他人，对方打开即可看到相同的输入内容。"
+              "text": "Evet. Tıklayın「bağlantıyı paylaş」düğmesine bastığınızda, araç girişi kodlayacaktır. URL Hash , bağlantıyı kopyalayıp başkalarına gönderin; onlar da açtıklarında aynı giriş içeriğini göreceklerdir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "这个转换工具可以离线使用吗？",
+            "name": "Bu dönüştürme aracı çevrimdışı olarak kullanılabilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。本工具是单文件 HTML，将页面保存到本地后即使断网也能正常使用，无需安装或注册。js-yaml 库通过 CDN 加载，离线时需提前缓存。"
+              "text": "Evet. Bu araç tek bir dosyadır HTML，Sayfayı yerel olarak kaydettikten sonra İnternet bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli değildir.。js-yaml kütüphane geçti CDN Yükleniyor, çevrimdışıyken önceden önbelleğe alınması gerekiyor。"
             }
           }
         ]

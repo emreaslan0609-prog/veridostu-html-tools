@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>SVG 渲染器 - WebUtils</title>
+    <title>SVG Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="将 SVG 代码渲染为 PNG/JPEG 图片" />
-    <meta name="keywords" content="svg 渲染 png jpeg 转换" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="irade SVG Kod şu şekilde oluşturulur: PNG/JPEG resimler" />
+    <meta name="keywords" content="svg oluşturma png jpeg Dönüştür" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/svg-render" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/svg-render" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="SVG 渲染器 - WebUtils" />
-    <meta property="og:description" content="将 SVG 代码渲染为 PNG/JPEG 图片" />
+    <meta property="og:title" content="SVG Oluşturucu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="irade SVG Kod şu şekilde oluşturulur: PNG/JPEG resimler"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/svg-render" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/svg-render" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="SVG 渲染器 - WebUtils" />
-    <meta name="twitter:description" content="将 SVG 代码渲染为 PNG/JPEG 图片" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="SVG Oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="irade SVG Kod şu şekilde oluşturulur: PNG/JPEG resimler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SVG 渲染器",
-            "item": "https://tools.realtime-ai.chat/tools/media/svg-render"
+            "name": "SVG Oluşturucu",
+            "item": "https://tools.veridostu.com/tools/media/svg-render"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "SVG 渲染器 - WebUtils",
+        "name": "SVG Oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -915,22 +921,24 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">SVG 渲染器</h1>
+    <h1 class="tool-page-heading">SVG Oluşturucu</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <div class="card-grid">
             <!-- SVG Input Panel -->
             <div class="card">
-              <h2 class="card-title">SVG 代码</h2>
+              <h2 class="card-title">SVG kod</h2>
               <div class="input-group">
                 <textarea
                   id="svgInput"
-                  placeholder='在此粘贴 SVG 代码...
+                  placeholder='buraya yapıştır SVG kod...
 
-例如:
+örneğin:
 <svg width="100" height="100">
   <circle cx="50" cy="50" r="40" fill="#00d4aa"/>
 </svg>'
@@ -938,38 +946,38 @@
               </div>
 
               <div class="input-row">
-                <button class="btn" onclick="clearInput()">清空</button>
+                <button class="btn" onclick="clearInput()">Temizle</button>
               </div>
 
               <div class="examples">
                 <div class="card-title" style="margin-bottom: var(--space-3); font-size: 1rem">
-                  示例
+                  Örnek
                 </div>
                 <div class="example-chips">
-                  <span class="chip" onclick="loadExample('circle')">圆形</span>
-                  <span class="chip" onclick="loadExample('gradient')">渐变</span>
-                  <span class="chip" onclick="loadExample('star')">五角星</span>
-                  <span class="chip" onclick="loadExample('text')">文字</span>
-                  <span class="chip" onclick="loadExample('pattern')">图案</span>
+                  <span class="chip" onclick="loadExample('circle')">yuvarlak</span>
+                  <span class="chip" onclick="loadExample('gradient')">Gradyan</span>
+                  <span class="chip" onclick="loadExample('star')">beş köşeli yıldız</span>
+                  <span class="chip" onclick="loadExample('text')">metin</span>
+                  <span class="chip" onclick="loadExample('pattern')">desen</span>
                 </div>
               </div>
             </div>
 
             <!-- Preview Panel -->
             <div class="card">
-              <h2 class="card-title">预览</h2>
+              <h2 class="card-title">Önizleme</h2>
               <div class="preview-container" id="previewContainer">
                 <div id="preview"></div>
               </div>
 
               <div class="info" id="svgInfo" style="display: none">
                 <span>
-                  原始尺寸:
+                  orijinal boyut:
                   <strong id="originalSize">-</strong>
                 </span>
                 |
                 <span>
-                  导出尺寸:
+                  Boyutları dışa aktar:
                   <strong id="exportSize">-</strong>
                 </span>
               </div>
@@ -978,19 +986,19 @@
 
           <!-- Export Controls -->
           <div class="card">
-            <h2 class="card-title">导出设置</h2>
+            <h2 class="card-title">Ayarları dışa aktar</h2>
 
             <div class="control-row">
               <div class="control-group">
-                <label>导出宽度 (px)</label>
+                <label>ihracat genişliği (px)</label>
                 <input type="number" id="exportWidth" value="512" min="1" max="4096" />
               </div>
               <div class="control-group">
-                <label>导出高度 (px)</label>
+                <label>İhracat yüksekliği (px)</label>
                 <input type="number" id="exportHeight" value="512" min="1" max="4096" />
               </div>
               <div class="control-group">
-                <label>格式</label>
+                <label>Biçimlendir</label>
                 <select id="exportFormat">
                   <option value="png">PNG</option>
                   <option value="jpeg">JPEG</option>
@@ -1001,34 +1009,34 @@
 
             <div class="control-row">
               <div class="control-group">
-                <label>背景颜色</label>
+                <label>arka plan rengi</label>
                 <input type="color" id="bgColor" value="#ffffff" />
               </div>
               <div class="control-group" style="justify-content: flex-end">
                 <div class="checkbox-group">
                   <input type="checkbox" id="transparentBg" checked="" />
-                  <label for="transparentBg">透明背景</label>
+                  <label for="transparentBg">Şeffaf arka plan</label>
                 </div>
               </div>
               <div class="control-group" style="justify-content: flex-end">
                 <div class="checkbox-group">
                   <input type="checkbox" id="showCheckerboard" checked="" />
-                  <label for="showCheckerboard">显示棋盘格</label>
+                  <label for="showCheckerboard">Dama tahtasını göster</label>
                 </div>
               </div>
             </div>
 
             <div class="control-row">
               <div class="control-group">
-                <label>JPEG 质量</label>
+                <label>JPEG kalite</label>
                 <input type="number" id="jpegQuality" value="90" min="1" max="100" />
               </div>
             </div>
 
             <div class="btn-row">
-              <button class="btn primary" onclick="renderSVG()">渲染预览</button>
-              <button class="btn success" onclick="downloadImage()">下载图片</button>
-              <button class="btn" onclick="copyToClipboard()">复制到剪贴板</button>
+              <button class="btn primary" onclick="renderSVG()">Önizlemeyi oluştur</button>
+              <button class="btn success" onclick="downloadImage()">Resimleri indir</button>
+              <button class="btn" onclick="copyToClipboard()">panoya kopyala</button>
             </div>
           </div>
         </div>
@@ -1044,20 +1052,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/#media"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/#media"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SVG 渲染器",
-            "item": "https://tools.realtime-ai.chat/tools/media/svg-render"
+            "name": "SVG Oluşturucu",
+            "item": "https://tools.veridostu.com/tools/media/svg-render"
           }
         ]
       }

@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>协议对比工具 - WebUtils</title>
+    <title>Protokol Karşılaştırma Aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="对比两份协议或合同的差异" />
-    <meta name="keywords" content="协议对比 合同比较 差异对比 版本比较" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="İki anlaşma veya sözleşme arasındaki farkları karşılaştırın"
+    />
+    <meta
+      name="keywords"
+      content="Anlaşma Karşılaştırması Sözleşme Karşılaştırması Fark Karşılaştırması Versiyon Karşılaştırması"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/legal/agreement-compare" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/legal/agreement-compare" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="协议对比工具 - WebUtils" />
-    <meta property="og:description" content="对比两份协议或合同的差异" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Protokol Karşılaştırma Aracı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/legal/agreement-compare"
+      property="og:description"
+      content="İki anlaşma veya sözleşme arasındaki farkları karşılaştırın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/legal/agreement-compare" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="协议对比工具 - WebUtils" />
-    <meta name="twitter:description" content="对比两份协议或合同的差异" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Protokol Karşılaştırma Aracı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="İki anlaşma veya sözleşme arasındaki farkları karşılaştırın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "法律合规",
-            "item": "https://tools.realtime-ai.chat/tools/legal/"
+            "name": "Hukuk ve uyum",
+            "item": "https://tools.veridostu.com/tools/legal/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "协议对比工具",
-            "item": "https://tools.realtime-ai.chat/tools/legal/agreement-compare"
+            "name": "Protokol Karşılaştırma Aracı",
+            "item": "https://tools.veridostu.com/tools/legal/agreement-compare"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "协议对比工具 - WebUtils",
+        "name": "Protokol Karşılaştırma Aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -657,89 +666,100 @@
         text-decoration: underline;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
-        <h1>协议对比工具</h1>
-        <p class="desc">对比两份协议或合同的差异，高亮显示新增、删除和修改的内容</p>
+        <h1>Protokol Karşılaştırma Aracı</h1>
+        <p class="desc">
+          İki anlaşma veya sözleşme arasındaki farkları karşılaştırın ve eklemeleri, silmeleri ve
+          değişiklikleri vurgulayın
+        </p>
 
         <div class="card">
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">原始协议（旧版本）</span>
+                <span class="panel-label">Orijinal protokol (eski sürüm))</span>
                 <div class="panel-actions">
-                  <button type="button" onclick="pasteOriginal()">粘贴</button>
-                  <button type="button" onclick="clearOriginal()">清空</button>
+                  <button type="button" onclick="pasteOriginal()">Yapıştır</button>
+                  <button type="button" onclick="clearOriginal()">Temizle</button>
                 </div>
               </div>
-              <textarea id="originalText" placeholder="粘贴原始协议内容..."></textarea>
+              <textarea
+                id="originalText"
+                placeholder="Orijinal sözleşme içeriğini yapıştırın..."
+              ></textarea>
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">修改后协议（新版本）</span>
+                <span class="panel-label">Değiştirilmiş Sözleşme (Yeni Versiyon))</span>
                 <div class="panel-actions">
-                  <button type="button" onclick="pasteModified()">粘贴</button>
-                  <button type="button" onclick="clearModified()">清空</button>
+                  <button type="button" onclick="pasteModified()">Yapıştır</button>
+                  <button type="button" onclick="clearModified()">Temizle</button>
                 </div>
               </div>
-              <textarea id="modifiedText" placeholder="粘贴修改后的协议内容..."></textarea>
+              <textarea
+                id="modifiedText"
+                placeholder="Değiştirilen sözleşme içeriğini yapıştırın..."
+              ></textarea>
             </div>
           </div>
 
           <div class="options">
             <label>
               <input type="checkbox" id="ignoreWhitespace" />
-              忽略空白差异
+              Boşluk farklılıklarını göz ardı edin
             </label>
             <label>
               <input type="checkbox" id="ignoreCase" />
-              忽略大小写
+              Büyük/küçük harf durumunu yoksay
             </label>
             <label>
               <input type="checkbox" id="showLineNumbers" checked="" />
-              显示行号
+              Satır numarasını göster
             </label>
             <label>
               <input type="checkbox" id="sideBySide" />
-              并排视图
+              yan yana görünüm
             </label>
           </div>
 
           <div class="btn-row">
-            <button class="primary" onclick="compareDocuments()">开始对比</button>
-            <button onclick="swapDocuments()">交换文档</button>
-            <button onclick="copyDiff()">复制差异报告</button>
-            <button onclick="clearAll()">清空全部</button>
+            <button class="primary" onclick="compareDocuments()">Karşılaştırmaya başla</button>
+            <button onclick="swapDocuments()">belge alışverişi</button>
+            <button onclick="copyDiff()">Fark raporunu kopyalama</button>
+            <button onclick="clearAll()">Tümünü temizle</button>
           </div>
 
           <div id="status" class="status"></div>
 
           <div id="statsSection" class="stats" style="display: none">
             <div class="stat-item">
-              <span class="stat-badge added" id="addedCount">+0 行新增</span>
+              <span class="stat-badge added" id="addedCount">+0 satır yeni</span>
             </div>
             <div class="stat-item">
-              <span class="stat-badge removed" id="removedCount">-0 行删除</span>
+              <span class="stat-badge removed" id="removedCount">-0 satır silme</span>
             </div>
             <div class="stat-item">
-              <span class="stat-badge changed" id="changedCount">~0 行可能修改</span>
+              <span class="stat-badge changed" id="changedCount">~0 Satırlar değiştirilebilir</span>
             </div>
           </div>
 
           <div id="resultSection" class="result-section" style="display: none">
-            <h3>对比结果</h3>
+            <h3>Sonuçları karşılaştır</h3>
             <div id="diffOutput"></div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

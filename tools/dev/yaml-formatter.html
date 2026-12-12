@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Yaml Formatter - WebUtils</title>
+    <title>Yaml Biçimlendirici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Yaml Formatter，在线使用，开发工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Yaml Formatter, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="yaml formatter" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/yaml-formatter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/yaml-formatter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Yaml Formatter - WebUtils" />
+    <meta property="og:title" content="Yaml Formatter - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Yaml Formatter，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Yaml Formatter, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/yaml-formatter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/yaml-formatter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Yaml Formatter - WebUtils" />
+    <meta name="twitter:title" content="Yaml Formatter - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Yaml Formatter，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Yaml Formatter, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Yaml Formatter",
-            "item": "https://tools.realtime-ai.chat/tools/dev/yaml-formatter"
+            "item": "https://tools.veridostu.com/tools/dev/yaml-formatter"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Yaml Formatter - WebUtils",
+        "name": "Yaml Formatter - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -474,23 +477,25 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()">☀️</button>
-        <h1>YAML 格式化</h1>
-        <p class="desc">格式化和验证 YAML 数据，支持与 JSON 互转</p>
+        <h1>Yaml Biçimlendirici</h1>
+        <p class="desc">Biçimlendirme ve doğrulama YAML veri, destek ve JSON aktarma</p>
 
         <div class="card">
           <div class="btn-row">
-            <button class="btn primary" onclick="formatYaml()">格式化 YAML</button>
+            <button class="btn primary" onclick="formatYaml()">Biçim YAML</button>
             <button class="btn" onclick="yamlToJson()">YAML → JSON</button>
             <button class="btn" onclick="jsonToYaml()">JSON → YAML</button>
-            <button class="btn" onclick="minifyYaml()">压缩 YAML</button>
-            <button class="btn" onclick="loadSample()">示例</button>
-            <button class="btn" onclick="clearAll()">清空</button>
+            <button class="btn" onclick="minifyYaml()">Sıkıştırma YAML</button>
+            <button class="btn" onclick="loadSample()">Örnek</button>
+            <button class="btn" onclick="clearAll()">Temizle</button>
           </div>
 
           <div class="status" id="status" style="display: none"></div>
@@ -498,8 +503,8 @@
           <div class="grid">
             <div class="form-group">
               <label>
-                输入 YAML
-                <button class="copy-btn" onclick="copyInput()">复制</button>
+                Girdi YAML
+                <button class="copy-btn" onclick="copyInput()">Kopyala</button>
               </label>
               <textarea
                 id="input"
@@ -513,8 +518,8 @@ skills:
             </div>
             <div class="form-group">
               <label>
-                输出
-                <button class="copy-btn" onclick="copyOutput()">复制</button>
+                Çıktı
+                <button class="copy-btn" onclick="copyOutput()">Kopyala</button>
               </label>
               <textarea id="output" readonly=""></textarea>
             </div>
@@ -522,8 +527,8 @@ skills:
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

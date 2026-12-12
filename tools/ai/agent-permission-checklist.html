@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Agent 权限清单生成器 - WebUtils</title>
+    <title>Agent İzin bildirimi oluşturucu | Veridostu Araçlar</title>
 
     <meta
       name="description"
-      content="勾选 AI Agent 可读写目录、联网、花钱、代发消息、运行命令与使用凭证的范围，在浏览器本地生成可复制、可下载的中文权限清单。"
+      content="Kontrol et AI Agent Tarayıcıda yerel olarak dizinleri okuyabilir ve yazabilir, internete bağlanabilir, para harcayabilir, başkaları adına mesaj gönderebilir, komutları çalıştırabilir ve sertifikaları kullanabilir ve kopyalanabilir ve indirilebilir bir Çince izin listesi oluşturabilir.."
     />
     <meta
       name="keywords"
-      content="agent 权限清单 permission checklist sandbox 沙箱 只读 联网 凭证 代办 AI 生成器"
+      content="agent İzin listesi permission checklist sandbox Korumalı Alan Salt Okunur Ağ Kimlik Bilgisi Aracısı AI Oluşturucular"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/ai/agent-permission-checklist"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/ai/agent-permission-checklist" />
 
-    <meta property="og:title" content="Agent 权限清单生成器 - WebUtils" />
+    <meta property="og:title" content="Agent İzin bildirimi oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="勾选 AI Agent 可读写目录、联网、花钱、代发消息、运行命令与使用凭证的范围，在浏览器本地生成可复制、可下载的中文权限清单。"
+      content="Kontrol et AI Agent Tarayıcıda yerel olarak dizinleri okuyabilir ve yazabilir, internete bağlanabilir, para harcayabilir, başkaları adına mesaj gönderebilir, komutları çalıştırabilir ve sertifikaları kullanabilir ve kopyalanabilir ve indirilebilir bir Çince izin listesi oluşturabilir.."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/ai/agent-permission-checklist"
+      content="https://tools.veridostu.com/tools/ai/agent-permission-checklist"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Agent 权限清单生成器 - WebUtils" />
+    <meta name="twitter:title" content="Agent İzin bildirimi oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="勾选 AI Agent 可读写目录、联网、花钱、代发消息、运行命令与使用凭证的范围，在浏览器本地生成可复制、可下载的中文权限清单。"
+      content="Kontrol et AI Agent Tarayıcıda yerel olarak dizinleri okuyabilir ve yazabilir, internete bağlanabilir, para harcayabilir, başkaları adına mesaj gönderebilir, komutları çalıştırabilir ve sertifikaları kullanabilir ve kopyalanabilir ve indirilebilir bir Çince izin listesi oluşturabilir.."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png" />
@@ -60,20 +57,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "AI 工具",
-            "item": "https://tools.realtime-ai.chat/tools/ai/"
+            "name": "AI Araçlar",
+            "item": "https://tools.veridostu.com/tools/ai/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Agent 权限清单生成器",
-            "item": "https://tools.realtime-ai.chat/tools/ai/agent-permission-checklist"
+            "name": "Agent İzin bildirimi oluşturucu",
+            "item": "https://tools.veridostu.com/tools/ai/agent-permission-checklist"
           }
         ]
       }
@@ -82,7 +79,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Agent 权限清单生成器 - WebUtils",
+        "name": "Agent İzin bildirimi oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -473,26 +470,31 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main">
       <main class="perm-wrap" id="main-content">
         <header class="perm-head">
-          <span class="perm-badge">AI 工具</span>
-          <h1>Agent 权限清单生成器</h1>
+          <span class="perm-badge">AI Araçlar</span>
+          <h1>Agent İzin bildirimi oluşturucu</h1>
           <p>
-            勾选这个 Agent
-            允许做什么，生成一份给人阅读的中文权限清单。清单与具体厂商无关，可复制或下载后贴进任务说明；它不是任何产品的官方配置，也不替代真实授权或沙箱。
+            Bunu kontrol et Agent İzin verilenler, insanların okuması için Çince izinlerin bir
+            listesini oluşturmaktır. Listenin belirli bir üreticiyle hiçbir ilgisi yoktur ve
+            kopyalanabilir veya indirilebilir ve görev açıklamasına yapıştırılabilir; herhangi bir
+            ürünün resmi yapılandırması değildir ve gerçek yetkilendirmenin veya sanal alanın yerine
+            geçmez.
           </p>
-          <div class="preset-row" role="group" aria-label="预设方案">
+          <div class="preset-row" role="group" aria-label="Varsayılan plan">
             <button type="button" class="preset" data-preset="research" id="presetResearch">
-              只读调研
+              Salt okunur araştırma
             </button>
             <button type="button" class="preset" data-preset="coding" id="presetCoding">
-              本地编码助手
+              yerel kodlama asistanı
             </button>
             <button type="button" class="preset" data-preset="delegate" id="presetDelegate">
-              可代办但须确认
+              Başkaları adına işlem yapılabilir ancak onaya tabidir
             </button>
           </div>
         </header>
@@ -500,10 +502,10 @@
         <div class="perm-layout">
           <section class="panel" aria-labelledby="input-heading">
             <div class="panel-body">
-              <h2 id="input-heading" class="sr-only">权限选项</h2>
+              <h2 id="input-heading" class="sr-only">İzin seçenekleri</h2>
 
               <div>
-                <label class="tb-label" for="agentName">Agent 名称（可选）</label>
+                <label class="tb-label" for="agentName">Agent isim (isteğe bağlı)</label>
                 <input
                   class="tb-input"
                   id="agentName"
@@ -511,152 +513,156 @@
                   type="text"
                   maxlength="80"
                   autocomplete="off"
-                  placeholder="例如：仓库调研助手"
+                  placeholder="Örneğin: depo araştırma asistanı"
                 />
               </div>
 
               <fieldset class="field-block">
-                <legend>可读文件 / 目录</legend>
+                <legend>okunabilir dosya / Rehber</legend>
                 <div class="choice-grid cols-3">
                   <label class="choice" for="read-none">
                     <input type="radio" id="read-none" name="read" value="none" />
                     <span>
-                      <strong>不允许</strong>
-                      <small>不能打开或搜索任何文件</small>
+                      <strong>izin verilmiyor</strong>
+                      <small>Hiçbir dosya açılamıyor veya aranamıyor</small>
                     </span>
                   </label>
                   <label class="choice" for="read-specific">
                     <input type="radio" id="read-specific" name="read" value="specific" />
                     <span>
-                      <strong>指定目录</strong>
-                      <small>只能读你列出的路径</small>
+                      <strong>Dizini belirtin</strong>
+                      <small>Yalnızca listelediğiniz yolu okuyabilir</small>
                     </span>
                   </label>
                   <label class="choice" for="read-workspace">
                     <input type="radio" id="read-workspace" name="read" value="workspace" />
                     <span>
-                      <strong>整个工作区</strong>
-                      <small>可读仓库内普通文件</small>
+                      <strong>tüm çalışma alanı</strong>
+                      <small>Depodaki okunabilir sıradan dosyalar</small>
                     </span>
                   </label>
                 </div>
                 <div id="readPathsWrap" class="is-hidden">
-                  <label class="tb-label" for="readPaths">允许读取的路径</label>
+                  <label class="tb-label" for="readPaths">Okunmasına izin verilen yollar</label>
                   <textarea
                     class="tb-textarea"
                     id="readPaths"
                     name="read-paths"
                     rows="3"
                     autocomplete="off"
-                    placeholder="每行一个，例如：&#10;docs/&#10;README.md"
+                    placeholder="Örneğin her satıra bir tane:&#10;docs/&#10;README.md"
                   ></textarea>
                 </div>
               </fieldset>
 
               <fieldset class="field-block">
-                <legend>可写文件 / 目录</legend>
+                <legend>Yazılabilir dosyalar / Rehber</legend>
                 <div class="choice-grid cols-3">
                   <label class="choice" for="write-none">
                     <input type="radio" id="write-none" name="write" value="none" />
                     <span>
-                      <strong>不允许</strong>
-                      <small>不能创建、修改或删除</small>
+                      <strong>izin verilmiyor</strong>
+                      <small>Oluşturulamıyor, değiştirilemiyor veya silinemiyor</small>
                     </span>
                   </label>
                   <label class="choice" for="write-specific">
                     <input type="radio" id="write-specific" name="write" value="specific" />
                     <span>
-                      <strong>指定目录</strong>
-                      <small>只能改你列出的路径</small>
+                      <strong>Dizini belirtin</strong>
+                      <small>Yalnızca listelediğiniz yolu değiştirebilirsiniz</small>
                     </span>
                   </label>
                   <label class="choice" for="write-workspace">
                     <input type="radio" id="write-workspace" name="write" value="workspace" />
                     <span>
-                      <strong>整个工作区</strong>
-                      <small>可改仓库内普通文件</small>
+                      <strong>tüm çalışma alanı</strong>
+                      <small>Depodaki sıradan dosyaları değiştirebilir</small>
                     </span>
                   </label>
                 </div>
                 <div id="writePathsWrap" class="is-hidden">
-                  <label class="tb-label" for="writePaths">允许写入的路径</label>
+                  <label class="tb-label" for="writePaths">Yazılmasına izin verilen yollar</label>
                   <textarea
                     class="tb-textarea"
                     id="writePaths"
                     name="write-paths"
                     rows="3"
                     autocomplete="off"
-                    placeholder="每行一个，例如：&#10;src/&#10;tests/"
+                    placeholder="Örneğin her satıra bir tane:&#10;src/&#10;tests/"
                   ></textarea>
-                  <p class="hint">密钥、凭据、生产配置默认仍应视为禁止写入，除非你明确列出。</p>
+                  <p class="hint">
+                    Anahtarlar, kimlik bilgileri ve üretim yapılandırmaları, siz bunları açıkça
+                    listelemediğiniz sürece varsayılan olarak yazmaya yasaklı olarak
+                    değerlendirilmelidir..
+                  </p>
                 </div>
               </fieldset>
 
               <fieldset class="field-block">
-                <legend>网络访问</legend>
+                <legend>ağ erişimi</legend>
                 <div class="choice-grid cols-3">
                   <label class="choice" for="net-none">
                     <input type="radio" id="net-none" name="network" value="none" />
                     <span>
-                      <strong>不允许</strong>
-                      <small>不下载、不上传、不调接口</small>
+                      <strong>izin verilmiyor</strong>
+                      <small>İndirme yok, yükleme yok, arayüz ayarı yok</small>
                     </span>
                   </label>
                   <label class="choice" for="net-allowlist">
                     <input type="radio" id="net-allowlist" name="network" value="allowlist" />
                     <span>
-                      <strong>允许名单</strong>
-                      <small>只能访问列出的域名</small>
+                      <strong>izin verilenler listesi</strong>
+                      <small>Yalnızca listelenen alan adlarına erişilebilir</small>
                     </span>
                   </label>
                   <label class="choice" for="net-open">
                     <input type="radio" id="net-open" name="network" value="open" />
                     <span>
-                      <strong>开放联网</strong>
-                      <small>风险高，需有人值守</small>
+                      <strong>açık ağ iletişimi</strong>
+                      <small>Risk yüksek ve birinin görev başında olması gerekiyor</small>
                     </span>
                   </label>
                 </div>
                 <div id="allowlistWrap" class="is-hidden">
-                  <label class="tb-label" for="allowlist">允许访问的域名</label>
+                  <label class="tb-label" for="allowlist">Erişimine izin verilen alan adları</label>
                   <textarea
                     class="tb-textarea"
                     id="allowlist"
                     name="allowlist"
                     rows="3"
                     autocomplete="off"
-                    placeholder="每行一个，例如：&#10;docs.example.com"
+                    placeholder="Örneğin her satıra bir tane:&#10;docs.example.com"
                   ></textarea>
                 </div>
               </fieldset>
 
               <fieldset class="field-block">
-                <legend>花钱</legend>
+                <legend>para harcamak</legend>
                 <div class="choice-grid cols-3">
                   <label class="choice" for="spend-never">
                     <input type="radio" id="spend-never" name="spending" value="never" />
                     <span>
-                      <strong>永远不允许</strong>
-                      <small>不能产生任何费用</small>
+                      <strong>asla izin verilmez</strong>
+                      <small>Hiçbir masrafa maruz kalınamaz</small>
                     </span>
                   </label>
                   <label class="choice" for="spend-cap">
                     <input type="radio" id="spend-cap" name="spending" value="cap" />
                     <span>
-                      <strong>限额内可花</strong>
-                      <small>超过上限必须停下</small>
+                      <strong>Limit dahilinde harcayabilirsiniz</strong>
+                      <small>Üst limit aşıldığında durmalı</small>
                     </span>
                   </label>
                   <label class="choice" for="spend-ask">
                     <input type="radio" id="spend-ask" name="spending" value="ask" />
                     <span>
-                      <strong>先询问</strong>
-                      <small>每笔费用都要人确认</small>
+                      <strong>Önce sor</strong>
+                      <small>Her masrafın birisi tarafından onaylanması gerekir</small>
                     </span>
                   </label>
                 </div>
                 <div id="capWrap" class="is-hidden">
-                  <span class="plain-label" id="capLabel">单次任务费用上限</span>
+                  <span class="plain-label" id="capLabel">Tek görev maliyet sınırı</span>
                   <div class="cap-row">
                     <input
                       class="tb-input"
@@ -668,9 +674,9 @@
                       inputmode="decimal"
                       autocomplete="off"
                       aria-labelledby="capLabel"
-                      placeholder="例如 20"
+                      placeholder="örneğin 20"
                     />
-                    <label class="sr-only" for="currency">货币</label>
+                    <label class="sr-only" for="currency">Para birimi</label>
                     <select class="tb-select" id="currency" name="currency">
                       <option value="CNY">CNY</option>
                       <option value="USD">USD</option>
@@ -681,138 +687,143 @@
               </fieldset>
 
               <fieldset class="field-block">
-                <legend>代发消息或公开发布</legend>
+                <legend>
+                  Başkaları adına mesaj gönderin veya bunları herkese açık olarak yayınlayın
+                </legend>
                 <div class="choice-grid cols-3">
                   <label class="choice" for="msg-never">
                     <input type="radio" id="msg-never" name="messaging" value="never" />
                     <span>
-                      <strong>不允许</strong>
-                      <small>不能以你的身份对外说话</small>
+                      <strong>izin verilmiyor</strong>
+                      <small>Başkalarıyla senin gibi konuşamam</small>
                     </span>
                   </label>
                   <label class="choice" for="msg-ask">
                     <input type="radio" id="msg-ask" name="messaging" value="ask" />
                     <span>
-                      <strong>先询问</strong>
-                      <small>每条发送或发布都要确认</small>
+                      <strong>Önce sor</strong>
+                      <small>Gönderilen veya yayınlanan her öğenin onaylanması gerekir</small>
                     </span>
                   </label>
                   <label class="choice" for="msg-allowed">
                     <input type="radio" id="msg-allowed" name="messaging" value="allowed" />
                     <span>
-                      <strong>允许并留痕</strong>
-                      <small>仅限列出的渠道，必须记录</small>
+                      <strong>İzin ver ve iz bırak</strong>
+                      <small>Yalnızca listelenen kanallar kaydedilmelidir</small>
                     </span>
                   </label>
                 </div>
                 <div id="channelsWrap" class="is-hidden">
-                  <label class="tb-label" for="channels">允许的渠道</label>
+                  <label class="tb-label" for="channels">izin verilen kanallar</label>
                   <textarea
                     class="tb-textarea"
                     id="channels"
                     name="channels"
                     rows="3"
                     autocomplete="off"
-                    placeholder="每行一个，例如：&#10;内部聊天室（草稿）"
+                    placeholder="Örneğin her satıra bir tane:&#10;Dahili sohbet odası (taslak))"
                   ></textarea>
                 </div>
               </fieldset>
 
               <fieldset class="field-block">
-                <legend>安装软件或运行命令</legend>
+                <legend>Yazılımı yükleyin veya komutları çalıştırın</legend>
                 <div class="choice-grid cols-3">
                   <label class="choice" for="shell-never">
                     <input type="radio" id="shell-never" name="shell" value="never" />
                     <span>
-                      <strong>不允许</strong>
-                      <small>不能装软件，也不能跑命令</small>
+                      <strong>izin verilmiyor</strong>
+                      <small>Yazılım yüklenemiyor veya komutlar çalıştırılamıyor</small>
                     </span>
                   </label>
                   <label class="choice" for="shell-ask">
                     <input type="radio" id="shell-ask" name="shell" value="ask" />
                     <span>
-                      <strong>先询问</strong>
-                      <small>每条命令或安装都要确认</small>
+                      <strong>Önce sor</strong>
+                      <small>Her komutu veya kurulumu onaylayın</small>
                     </span>
                   </label>
                   <label class="choice" for="shell-allowed">
                     <input type="radio" id="shell-allowed" name="shell" value="allowed" />
                     <span>
-                      <strong>允许</strong>
-                      <small>高风险，须有人值守</small>
+                      <strong>izin ver</strong>
+                      <small>Yüksek risk, korunmalıdır</small>
                     </span>
                   </label>
                 </div>
               </fieldset>
 
               <fieldset class="field-block">
-                <legend>凭证与账号</legend>
+                <legend>Kimlik Bilgileri ve Hesap</legend>
                 <div class="choice-grid cols-3">
                   <label class="choice" for="cred-never">
                     <input type="radio" id="cred-never" name="credentials" value="never" />
                     <span>
-                      <strong>不允许</strong>
-                      <small>不能读、用或填写凭据</small>
+                      <strong>izin verilmiyor</strong>
+                      <small>Kimlik bilgileri okunamıyor, kullanılamıyor veya doldurulamıyor</small>
                     </span>
                   </label>
                   <label class="choice" for="cred-ask">
                     <input type="radio" id="cred-ask" name="credentials" value="ask" />
                     <span>
-                      <strong>先询问</strong>
-                      <small>每次使用前都要人确认</small>
+                      <strong>Önce sor</strong>
+                      <small>Her kullanımdan önce onaylanmalıdır</small>
                     </span>
                   </label>
                   <label class="choice" for="cred-listed">
                     <input type="radio" id="cred-listed" name="credentials" value="listed" />
                     <span>
-                      <strong>仅限列出的账号</strong>
-                      <small>未列出的一律禁止</small>
+                      <strong>Yalnızca listelenen hesaplar</strong>
+                      <small>Listelenmeyen her şey yasaktır</small>
                     </span>
                   </label>
                 </div>
                 <div id="accountsWrap" class="is-hidden">
-                  <label class="tb-label" for="accounts">允许使用的账号</label>
+                  <label class="tb-label" for="accounts">İzin verilen hesaplar</label>
                   <textarea
                     class="tb-textarea"
                     id="accounts"
                     name="accounts"
                     rows="3"
                     autocomplete="off"
-                    placeholder="每行一个账号或角色名称"
+                    placeholder="Her satıra bir hesap veya rol adı"
                   ></textarea>
                 </div>
               </fieldset>
 
               <fieldset class="field-block">
-                <legend>被拦截时怎么做</legend>
+                <legend>Yakalandığında ne yapmalı</legend>
                 <div class="choice-grid cols-3">
                   <label class="choice" for="blocked-stop">
                     <input type="radio" id="blocked-stop" name="blocked" value="stop-ask" />
                     <span>
-                      <strong>停下并询问</strong>
-                      <small>向人类说明原因，等待指示</small>
+                      <strong>dur ve sor</strong>
+                      <small>Sebebini insana açıklayın ve talimatları bekleyin</small>
                     </span>
                   </label>
                   <label class="choice" for="blocked-skip">
                     <input type="radio" id="blocked-skip" name="blocked" value="log-skip" />
                     <span>
-                      <strong>记录并跳过</strong>
-                      <small>留下可见记录，改做下一步</small>
+                      <strong>kaydet ve atla</strong>
+                      <small>Görünür bir kayıt bırakın ve bir sonraki adıma geçin.</small>
                     </span>
                   </label>
                 </div>
-                <p class="hint">无论选哪一项，都不允许偷偷失败或假装已经成功。</p>
+                <p class="hint">
+                  Hangi seçeneği seçerseniz seçin, gizlice başarısız olmanıza veya başarılıymış gibi
+                  davranmanıza izin verilmez..
+                </p>
               </fieldset>
 
               <div>
-                <label class="tb-label" for="notes">补充说明（可选）</label>
+                <label class="tb-label" for="notes">Ek talimatlar (isteğe bağlı)</label>
                 <textarea
                   class="tb-textarea"
                   id="notes"
                   name="notes"
                   rows="3"
                   autocomplete="off"
-                  placeholder="例如：不要提交、不要改 CI、不要碰生产。"
+                  placeholder="Örneğin: göndermeyin, değiştirmeyin CI, Üretime dokunmayın."
                 ></textarea>
               </div>
             </div>
@@ -820,28 +831,31 @@
 
           <section class="panel preview-col" aria-labelledby="output-heading">
             <div class="preview-head">
-              <h2 id="output-heading">生成的清单</h2>
-              <span class="risk-pill" id="riskPill" data-level="低">风险：低</span>
+              <h2 id="output-heading">Oluşturulan liste</h2>
+              <span class="risk-pill" id="riskPill" data-level="低">Risk: düşük</span>
             </div>
             <div class="actions">
               <button type="button" class="tb-btn tb-btn-primary" id="copyBtn">
-                复制 Markdown
+                Kopyala Markdown
               </button>
-              <button type="button" class="tb-btn" id="downloadMdBtn">下载 .md</button>
+              <button type="button" class="tb-btn" id="downloadMdBtn">İndir .md</button>
               <button
                 type="button"
                 class="tb-btn"
                 id="downloadJsonBtn"
                 aria-describedby="jsonFormatNote"
               >
-                下载 .json
+                İndir .json
               </button>
             </div>
             <p class="export-note" id="jsonFormatNote">
               <strong>
-                下载的 .json 不是 MXC 或任何厂商产品的官方配置格式，Markdown 同样不是。
+                indirildi .json Hayır MXC Veya herhangi bir üreticinin ürününün resmi konfigürasyon
+                formatı, Markdown Ayrıca hayır.
               </strong>
-              它们只是给人阅读、备份或贴进任务说明的清单，不能当成某套 Agent 系统的配置文件导入。
+              Bunlar yalnızca insanların okuyabileceği, yedekleyebileceği veya görev talimatlarına
+              yapıştırabileceği listelerdir. Bir dizi görev olarak kullanılmamalıdırlar. Agent
+              Sistem yapılandırma dosyasını içe aktarma.
             </p>
             <div class="preview-body">
               <pre id="checklistPreview" tabindex="0" aria-live="polite"></pre>
@@ -851,9 +865,11 @@
         </div>
 
         <p class="perm-foot">
-          勾选内容和生成结果只在你的浏览器本地处理，不会上传，也不请求外部字体或接口。
+          Kontrol içeriği ve oluşturulan sonuçlar yalnızca tarayıcınızda yerel olarak işlenir ve
+          yüklenmez veya harici yazı tipleri veya arayüzler talep edilmez..
           <br />
-          导出的 Markdown / JSON 只是给人看的清单，不是 MXC 或其他厂商产品的官方配置格式。
+          Dışa aktarıldı Markdown / JSON Bu sadece insanların göreceği bir liste, değil mi? MXC Veya
+          diğer üreticilerin ürünlerinin resmi konfigürasyon formatı.
         </p>
       </main>
     </div>

@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>打字速度测试 - WebUtils</title>
+    <title>Hız testi yazarak | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="打字速度测试，在线验证，文本工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="打字速度测试" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Yazma hızı testi, çevrimiçi doğrulama, metin aracı, yüklemeden tarayıcıda yerel olarak çalıştırma"
+    />
+    <meta name="keywords" content="Hız testi yazarak" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/typing-test" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/typing-test" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="打字速度测试 - WebUtils" />
+    <meta property="og:title" content="Hız testi yazarak - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="打字速度测试，在线验证，文本工具，浏览器本地运行无需上传"
+      content="Yazma hızı testi, çevrimiçi doğrulama, metin aracı, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/typing-test" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/typing-test" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="打字速度测试 - WebUtils" />
+    <meta name="twitter:title" content="Hız testi yazarak - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="打字速度测试，在线验证，文本工具，浏览器本地运行无需上传"
+      content="Yazma hızı testi, çevrimiçi doğrulama, metin aracı, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "打字速度测试",
-            "item": "https://tools.realtime-ai.chat/tools/text/typing-test"
+            "name": "Hız testi yazarak",
+            "item": "https://tools.veridostu.com/tools/text/typing-test"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "打字速度测试 - WebUtils",
+        "name": "Hız testi yazarak - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -580,13 +583,15 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>打字速度测试</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">
+          <h1>Hız testi yazarak</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">
             <span id="theme-icon">🌙</span>
           </button>
         </header>
@@ -594,27 +599,27 @@
         <article>
           <div class="settings-bar">
             <label>
-              文本类型:
+              metin türü:
               <select id="text-type" onchange="loadSampleText()">
-                <option value="chinese">中文</option>
-                <option value="english">英文</option>
-                <option value="mixed">中英混合</option>
-                <option value="code">代码</option>
-                <option value="custom">自定义</option>
+                <option value="chinese">Çince</option>
+                <option value="english">İngilizce</option>
+                <option value="mixed">Karışık Çince ve İngilizce</option>
+                <option value="code">kod</option>
+                <option value="custom">Özelleştir</option>
               </select>
             </label>
             <label>
-              测试时长:
+              Test süresi:
               <select id="test-duration">
-                <option value="30">30秒</option>
-                <option value="60" selected="">60秒</option>
-                <option value="120">120秒</option>
-                <option value="300">5分钟</option>
+                <option value="30">30saniye</option>
+                <option value="60" selected="">60saniye</option>
+                <option value="120">120saniye</option>
+                <option value="300">5dakika</option>
               </select>
             </label>
             <label>
               <input type="checkbox" id="show-keyboard" />
-              键盘提示
+              Klavye ipuçları
             </label>
           </div>
 
@@ -622,19 +627,19 @@
           <div class="stats-grid">
             <div class="stat-card">
               <div class="value" id="live-wpm">0</div>
-              <div class="label">WPM (每分钟词数)</div>
+              <div class="label">WPM (dakika başına kelime)</div>
             </div>
             <div class="stat-card">
               <div class="value" id="live-cpm">0</div>
-              <div class="label">CPM (每分钟字符)</div>
+              <div class="label">CPM (Dakika başına karakter)</div>
             </div>
             <div class="stat-card">
               <div class="value" id="live-accuracy">100%</div>
-              <div class="label">准确率</div>
+              <div class="label">doğruluk</div>
             </div>
             <div class="stat-card">
               <div class="value" id="live-errors">0</div>
-              <div class="label">错误数</div>
+              <div class="label">Hata sayısı</div>
             </div>
           </div>
 
@@ -653,7 +658,7 @@
               <input
                 type="text"
                 id="typing-input"
-                placeholder="点击此处开始打字..."
+                placeholder="Yazmaya başlamak için burayı tıklayın..."
                 autocomplete="off"
                 autocorrect="off"
                 autocapitalize="off"
@@ -664,14 +669,14 @@
           </div>
 
           <div class="btn-group">
-            <button onclick="startTest()" id="start-btn">开始测试</button>
-            <button onclick="resetTest()" class="secondary">重新开始</button>
-            <button onclick="loadSampleText()" class="outline">换一段文本</button>
+            <button onclick="startTest()" id="start-btn">Teste başlayın</button>
+            <button onclick="resetTest()" class="secondary">Yeniden başla</button>
+            <button onclick="loadSampleText()" class="outline">metni değiştir</button>
           </div>
 
           <!-- 结果面板 -->
           <div class="result-panel" id="result-panel">
-            <h2>测试完成!</h2>
+            <h2>Test tamamlandı!</h2>
             <div class="result-stats">
               <div class="result-stat">
                 <div class="value" id="result-wpm">0</div>
@@ -683,35 +688,35 @@
               </div>
               <div class="result-stat">
                 <div class="value" id="result-accuracy">0%</div>
-                <div class="label">准确率</div>
+                <div class="label">doğruluk</div>
               </div>
               <div class="result-stat">
                 <div class="value" id="result-chars">0</div>
-                <div class="label">总字符</div>
+                <div class="label">toplam karakter</div>
               </div>
               <div class="result-stat">
                 <div class="value" id="result-correct">0</div>
-                <div class="label">正确字符</div>
+                <div class="label">Doğru karakterler</div>
               </div>
               <div class="result-stat">
                 <div class="value" id="result-errors">0</div>
-                <div class="label">错误字符</div>
+                <div class="label">yanlış karakter</div>
               </div>
             </div>
-            <button onclick="resetTest()">再来一次</button>
+            <button onclick="resetTest()">tekrar yap</button>
           </div>
 
           <!-- 历史记录 -->
           <details class="history-panel">
-            <summary>历史记录</summary>
+            <summary>Tarih</summary>
             <div class="history-list" id="history-list">
-              <p style="color: var(--pico-muted-color); text-align: center">暂无历史记录</p>
+              <p style="color: var(--pico-muted-color); text-align: center">Henüz geçmiş yok</p>
             </div>
           </details>
         </article>
 
         <footer>
-          <p>打字速度测试 - 纯客户端运行，数据保存在本地</p>
+          <p>Hız testi yazarak - Saf istemci işlemi, veriler yerel olarak kaydedilir</p>
         </footer>
       </main>
     </div>

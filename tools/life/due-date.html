@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>预产期计算器 - WebUtils</title>
+    <title>Son tarih hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="预产期计算器，快速计算结果，生活工具，浏览器本地运行无需上传"
+      content="Son tarih hesaplayıcı, hızlı hesaplama sonuçları, yaşam aracı, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="预产期计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="Son tarih hesaplayıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/due-date" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/due-date" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="预产期计算器 - WebUtils" />
+    <meta property="og:title" content="Son tarih hesaplayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="预产期计算器，快速计算结果，生活工具，浏览器本地运行无需上传"
+      content="Son tarih hesaplayıcı, hızlı hesaplama sonuçları, yaşam aracı, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/due-date" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/due-date" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="预产期计算器 - WebUtils" />
+    <meta name="twitter:title" content="Son tarih hesaplayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="预产期计算器，快速计算结果，生活工具，浏览器本地运行无需上传"
+      content="Son tarih hesaplayıcı, hızlı hesaplama sonuçları, yaşam aracı, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "预产期计算器",
-            "item": "https://tools.realtime-ai.chat/tools/life/due-date"
+            "name": "Son tarih hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/life/due-date"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "预产期计算器 - WebUtils",
+        "name": "Son tarih hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -782,32 +782,34 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🤰 预产期计算器</h1>
-        <p class="subtitle">计算预产期，了解孕周和胎儿发育情况</p>
+        <h1>Son tarih hesaplayıcı</h1>
+        <p class="subtitle">Doğum tarihini hesaplayın, gebelik yaşını ve fetal gelişimi anlayın</p>
 
         <!-- 计算方式选择 -->
         <div class="card">
           <div class="card-title">
             <span>📅</span>
-            选择计算方式
+            Hesaplama yöntemini seçin
           </div>
           <div class="method-tabs">
             <button class="method-tab active" data-method="lmp" onclick="switchMethod('lmp')">
-              🩸 末次月经日期
+              🩸 son adet tarihi
             </button>
             <button
               class="method-tab"
               data-method="ultrasound"
               onclick="switchMethod('ultrasound')"
             >
-              🔬 B超孕周推算
+              🔬 BEkstra gebelik yaşı tahmini
             </button>
             <button class="method-tab" data-method="ivf" onclick="switchMethod('ivf')">
-              🧬 试管婴儿
+              🧬 tüp bebek
             </button>
           </div>
 
@@ -815,21 +817,21 @@
           <div class="method-section show" id="lmpSection">
             <div class="form-row">
               <div class="form-group">
-                <label for="input--------">末次月经第一天</label>
-                <input type="date" id="lmpDate" aria-label="日期选择器" />
+                <label for="input--------">son adet döneminin ilk günü</label>
+                <input type="date" id="lmpDate" aria-label="tarih seçici" />
               </div>
               <div class="form-group">
-                <label>月经周期（天）</label>
+                <label>Adet döngüsü (günler)</label>
                 <select id="cycleLength">
-                  <option value="25">25天</option>
-                  <option value="26">26天</option>
-                  <option value="27">27天</option>
-                  <option value="28" selected="">28天（标准周期）</option>
-                  <option value="29">29天</option>
-                  <option value="30">30天</option>
-                  <option value="31">31天</option>
-                  <option value="32">32天</option>
-                  <option value="35">35天</option>
+                  <option value="25">25gün</option>
+                  <option value="26">26gün</option>
+                  <option value="27">27gün</option>
+                  <option value="28" selected="">28gün (standart süre))</option>
+                  <option value="29">29gün</option>
+                  <option value="30">30gün</option>
+                  <option value="31">31gün</option>
+                  <option value="32">32gün</option>
+                  <option value="35">35gün</option>
                 </select>
               </div>
             </div>
@@ -839,31 +841,31 @@
           <div class="method-section" id="ultrasoundSection">
             <div class="form-row">
               <div class="form-group">
-                <label for="input-b-----">B超检查日期</label>
-                <input type="date" id="ultrasoundDate" aria-label="日期选择器" />
+                <label for="input-b-----">BSüper muayene tarihi</label>
+                <input type="date" id="ultrasoundDate" aria-label="tarih seçici" />
               </div>
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label for="input-b-----">B超显示孕周</label>
+                <label for="input-b-----">BUltrason gebelik yaşını gösterir</label>
                 <input
                   type="number"
                   id="ultrasoundWeeks"
-                  placeholder="周"
+                  placeholder="hafta"
                   min="4"
                   max="40"
-                  aria-label="数字输入框"
+                  aria-label="Numara giriş kutusu"
                 />
               </div>
               <div class="form-group">
-                <label for="input-b-----">B超显示天数</label>
+                <label for="input-b-----">BGörüntülenmeyen gün sayısı</label>
                 <input
                   type="number"
                   id="ultrasoundDays"
-                  placeholder="天"
+                  placeholder="gün"
                   min="0"
                   max="6"
-                  aria-label="数字输入框"
+                  aria-label="Numara giriş kutusu"
                 />
               </div>
             </div>
@@ -873,22 +875,22 @@
           <div class="method-section" id="ivfSection">
             <div class="form-row">
               <div class="form-group">
-                <label for="input-----">移植日期</label>
-                <input type="date" id="ivfDate" aria-label="日期选择器" />
+                <label for="input-----">Nakil tarihi</label>
+                <input type="date" id="ivfDate" aria-label="tarih seçici" />
               </div>
               <div class="form-group">
-                <label>胚胎类型</label>
+                <label>embriyo tipi</label>
                 <select id="embryoType">
-                  <option value="3">D3鲜胚（3天）</option>
-                  <option value="5" selected="">囊胚（5天）</option>
-                  <option value="6">囊胚（6天）</option>
+                  <option value="3">D3taze embriyo(3gün)</option>
+                  <option value="5" selected="">blastosist(5gün)</option>
+                  <option value="6">blastosist(6gün)</option>
                 </select>
               </div>
             </div>
           </div>
 
-          <button class="btn btn-primary" onclick="calculate()" aria-label="✨ 计算预产期">
-            ✨ 计算预产期
+          <button class="btn btn-primary" onclick="calculate()" aria-label="✨ Son tarihi hesapla">
+            ✨ Son tarihi hesapla
           </button>
         </div>
 
@@ -897,22 +899,22 @@
           <!-- 主要结果 -->
           <div class="card">
             <div class="result-main">
-              <div class="due-date-label">预产期</div>
-              <div class="due-date" id="dueDateResult">2025年8月15日</div>
-              <div id="trimesterBadge" class="trimester-badge trimester-1">孕早期</div>
+              <div class="due-date-label">vade tarihi</div>
+              <div class="due-date" id="dueDateResult">2025yıl8ay15gün</div>
+              <div id="trimesterBadge" class="trimester-badge trimester-1">ilk üç aylık dönem</div>
 
               <div class="pregnancy-stats">
                 <div class="stat-box">
                   <div class="stat-value" id="weeksResult">0</div>
-                  <div class="stat-label">当前孕周</div>
+                  <div class="stat-label">Mevcut gebelik yaşı</div>
                 </div>
                 <div class="stat-box">
                   <div class="stat-value" id="daysLeftResult">0</div>
-                  <div class="stat-label">距离预产期</div>
+                  <div class="stat-label">Vade tarihine olan mesafe</div>
                 </div>
                 <div class="stat-box">
                   <div class="stat-value" id="progressResult">0%</div>
-                  <div class="stat-label">孕程进度</div>
+                  <div class="stat-label">hamilelik ilerlemesi</div>
                 </div>
               </div>
             </div>
@@ -920,16 +922,16 @@
             <!-- 进度条 -->
             <div class="progress-section">
               <div class="progress-header">
-                <span>孕期进度</span>
-                <span id="progressText">0/40周</span>
+                <span>hamilelik ilerlemesi</span>
+                <span id="progressText">0/40hafta</span>
               </div>
               <div class="progress-bar">
                 <div class="progress-fill" id="progressBar" style="width: 0%"></div>
               </div>
               <div class="trimester-markers">
-                <span>孕早期 (1-12周)</span>
-                <span>孕中期 (13-27周)</span>
-                <span>孕晚期 (28-40周)</span>
+                <span>ilk üç aylık dönem (1-12hafta)</span>
+                <span>ikinci üç aylık dönem (13-27hafta)</span>
+                <span>geç hamilelik (28-40hafta)</span>
               </div>
             </div>
           </div>
@@ -938,16 +940,16 @@
           <div class="card">
             <div class="card-title">
               <span>👶</span>
-              胎儿发育情况
+              fetal gelişim
             </div>
             <div class="fetal-info">
               <div class="fetal-icon" id="fetalIcon">🫛</div>
               <div class="fetal-details">
-                <h3 id="fetalTitle">第8周</h3>
-                <p id="fetalDesc">胎儿正在快速发育中...</p>
+                <h3 id="fetalTitle">Hayır.8hafta</h3>
+                <p id="fetalDesc">Fetüs hızla gelişiyor...</p>
                 <div class="fetal-size" id="fetalSize">
-                  <div class="size-item">📏 约 1.6 cm</div>
-                  <div class="size-item">⚖️ 约 1 g</div>
+                  <div class="size-item">📏 yaklaşık. 1.6 cm</div>
+                  <div class="size-item">⚖️ yaklaşık. 1 g</div>
                 </div>
               </div>
             </div>
@@ -957,16 +959,18 @@
           <div class="card">
             <div class="card-title">
               <span>📋</span>
-              重要产检时间
+              Önemli doğum öncesi kontrol zamanı
             </div>
             <div class="timeline" id="timeline">
               <!-- 动态生成 -->
             </div>
 
             <div class="tip-box">
-              <strong>💡 温馨提示：</strong>
+              <strong>💡 Sıcak hatırlatma:</strong>
               <br />
-              预产期只是一个估计值，实际分娩日期可能提前或推后1-2周都属于正常范围。只有约5%的宝宝会在预产期当天出生。如有任何不适，请及时就医。
+              Vade tarihi yalnızca bir tahmindir ve fiili teslimat tarihi daha erken veya daha geç
+              olabilir.1-2Haftalık normal aralıktadır. sadece hakkında5%Bebek beklenen tarihte
+              doğacak. Herhangi bir rahatsızlık hissederseniz lütfen derhal tıbbi tedaviye başvurun.
             </div>
           </div>
         </div>

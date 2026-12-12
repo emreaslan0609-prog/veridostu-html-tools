@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS Filter 生成器 - WebUtils</title>
+    <title>CSS filtre oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="可视化调整 CSS filter 属性，支持预设效果和对比预览" />
-    <meta name="keywords" content="css filter 滤镜 亮度 对比度 模糊 色相 饱和度" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Görsel ayarlamalar CSS filter Özellikler, önceden ayarlanmış efektleri ve karşılaştırma önizlemesini destekler"
+    />
+    <meta
+      name="keywords"
+      content="css filter Filtre Parlaklık Kontrast Bulanıklaştırma Ton Doygunluğu"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-filter-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-filter-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS Filter 生成器 - WebUtils" />
-    <meta property="og:description" content="可视化调整 CSS filter 属性，支持预设效果和对比预览" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CSS Filter Oluşturucular - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/css-filter-generator"
+      property="og:description"
+      content="Görsel ayarlamalar CSS filter Özellikler, önceden ayarlanmış efektleri ve karşılaştırma önizlemesini destekler"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-filter-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS Filter 生成器 - WebUtils" />
-    <meta name="twitter:description" content="可视化调整 CSS filter 属性，支持预设效果和对比预览" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="CSS Filter Oluşturucular - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Görsel ayarlamalar CSS filter Özellikler, önceden ayarlanmış efektleri ve karşılaştırma önizlemesini destekler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS Filter 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-filter-generator"
+            "name": "CSS Filter Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/css-filter-generator"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS Filter 生成器 - WebUtils",
+        "name": "CSS Filter Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -505,36 +514,38 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>🎨 CSS Filter 生成器</h1>
+          <h1>CSS filtre oluşturucu</h1>
           <button id="themeToggle" class="outline" style="padding: 0.5rem">🌓</button>
         </header>
 
         <div class="preset-buttons">
-          <span style="line-height: 2; margin-right: 0.5rem">预设效果：</span>
-          <button class="outline" onclick="applyPreset('none')">原图</button>
-          <button class="outline" onclick="applyPreset('grayscale')">黑白</button>
-          <button class="outline" onclick="applyPreset('sepia')">复古</button>
-          <button class="outline" onclick="applyPreset('vintage')">怀旧</button>
-          <button class="outline" onclick="applyPreset('cold')">冷色调</button>
-          <button class="outline" onclick="applyPreset('warm')">暖色调</button>
-          <button class="outline" onclick="applyPreset('dramatic')">戏剧</button>
-          <button class="outline" onclick="applyPreset('blur')">模糊</button>
-          <button class="outline" onclick="applyPreset('sharp')">锐化</button>
-          <button class="outline" onclick="applyPreset('invert')">反色</button>
+          <span style="line-height: 2; margin-right: 0.5rem">Önceden ayarlanmış efektler:</span>
+          <button class="outline" onclick="applyPreset('none')">Orijinal resim</button>
+          <button class="outline" onclick="applyPreset('grayscale')">siyah ve beyaz</button>
+          <button class="outline" onclick="applyPreset('sepia')">retro</button>
+          <button class="outline" onclick="applyPreset('vintage')">nostalji</button>
+          <button class="outline" onclick="applyPreset('cold')">serin renkler</button>
+          <button class="outline" onclick="applyPreset('warm')">Sıcak renkler</button>
+          <button class="outline" onclick="applyPreset('dramatic')">dram</button>
+          <button class="outline" onclick="applyPreset('blur')">bulanık</button>
+          <button class="outline" onclick="applyPreset('sharp')">keskinleştirmek</button>
+          <button class="outline" onclick="applyPreset('invert')">ters renk</button>
         </div>
 
         <div class="main-grid">
           <div class="controls-section">
-            <h3>滤镜控制</h3>
+            <h3>Filtre kontrolü</h3>
 
             <div class="filter-control">
               <div class="filter-header">
-                <span class="filter-name">亮度 (brightness)</span>
+                <span class="filter-name">parlaklık (brightness)</span>
                 <span class="filter-value" id="brightnessValue">100%</span>
               </div>
               <input
@@ -549,7 +560,7 @@
 
             <div class="filter-control">
               <div class="filter-header">
-                <span class="filter-name">对比度 (contrast)</span>
+                <span class="filter-name">Kontrast (contrast)</span>
                 <span class="filter-value" id="contrastValue">100%</span>
               </div>
               <input
@@ -564,7 +575,7 @@
 
             <div class="filter-control">
               <div class="filter-header">
-                <span class="filter-name">饱和度 (saturate)</span>
+                <span class="filter-name">doygunluk (saturate)</span>
                 <span class="filter-value" id="saturateValue">100%</span>
               </div>
               <input
@@ -579,7 +590,7 @@
 
             <div class="filter-control">
               <div class="filter-header">
-                <span class="filter-name">灰度 (grayscale)</span>
+                <span class="filter-name">Gri tonlamalı (grayscale)</span>
                 <span class="filter-value" id="grayscaleValue">0%</span>
               </div>
               <input
@@ -594,7 +605,7 @@
 
             <div class="filter-control">
               <div class="filter-header">
-                <span class="filter-name">复古 (sepia)</span>
+                <span class="filter-name">retro (sepia)</span>
                 <span class="filter-value" id="sepiaValue">0%</span>
               </div>
               <input type="range" id="sepia" min="0" max="100" value="0" oninput="updateFilter()" />
@@ -602,7 +613,7 @@
 
             <div class="filter-control">
               <div class="filter-header">
-                <span class="filter-name">色相旋转 (hue-rotate)</span>
+                <span class="filter-name">Ton döndürme (hue-rotate)</span>
                 <span class="filter-value" id="hueRotateValue">0deg</span>
               </div>
               <input
@@ -617,7 +628,7 @@
 
             <div class="filter-control">
               <div class="filter-header">
-                <span class="filter-name">反色 (invert)</span>
+                <span class="filter-name">ters renk (invert)</span>
                 <span class="filter-value" id="invertValue">0%</span>
               </div>
               <input
@@ -632,7 +643,7 @@
 
             <div class="filter-control">
               <div class="filter-header">
-                <span class="filter-name">模糊 (blur)</span>
+                <span class="filter-name">bulanık (blur)</span>
                 <span class="filter-value" id="blurValue">0px</span>
               </div>
               <input
@@ -648,7 +659,7 @@
 
             <div class="filter-control">
               <div class="filter-header">
-                <span class="filter-name">透明度 (opacity)</span>
+                <span class="filter-name">Şeffaflık (opacity)</span>
                 <span class="filter-value" id="opacityValue">100%</span>
               </div>
               <input
@@ -663,13 +674,13 @@
 
             <div class="filter-control">
               <div class="filter-header">
-                <span class="filter-name">阴影 (drop-shadow)</span>
+                <span class="filter-name">gölge (drop-shadow)</span>
                 <span class="filter-value" id="shadowValue">off</span>
               </div>
               <div style="display: flex; gap: 0.5rem; align-items: center; margin-top: 0.5rem">
                 <label style="margin: 0; display: flex; align-items: center; gap: 0.25rem">
                   <input type="checkbox" id="shadowEnabled" onchange="updateFilter()" />
-                  启用
+                  etkinleştir
                 </label>
                 <input type="color" id="shadowColor" value="#000000" onchange="updateFilter()" />
                 <input
@@ -693,15 +704,15 @@
                   id="shadowBlur"
                   value="8"
                   style="width: 60px"
-                  placeholder="模糊"
+                  placeholder="bulanık"
                   onchange="updateFilter()"
                 />
               </div>
             </div>
 
             <div class="btn-group">
-              <button class="outline" onclick="resetFilters()">重置</button>
-              <button class="outline" onclick="randomFilters()">随机</button>
+              <button class="outline" onclick="resetFilters()">Sıfırla</button>
+              <button class="outline" onclick="randomFilters()">rastgele</button>
             </div>
           </div>
 
@@ -712,7 +723,7 @@
                   id="previewImage"
                   class="preview-image"
                   src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='300' viewBox='0 0 400 300'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0%25' y1='0%25' x2='0%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%234facfe'/%3E%3Cstop offset='100%25' style='stop-color:%2300f2fe'/%3E%3C/linearGradient%3E%3ClinearGradient id='sun' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23ffecd2'/%3E%3Cstop offset='100%25' style='stop-color:%23fcb69f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='400' height='300' fill='url(%23sky)'/%3E%3Ccircle cx='320' cy='80' r='50' fill='url(%23sun)'/%3E%3Cpath d='M0 200 Q100 150 200 200 T400 200 L400 300 L0 300 Z' fill='%2343e97b'/%3E%3Cpath d='M0 220 Q100 180 200 220 T400 220 L400 300 L0 300 Z' fill='%2338f9d7'/%3E%3Crect x='150' y='150' width='80' height='100' fill='%23ff6b6b' rx='5'/%3E%3Crect x='160' y='170' width='25' height='30' fill='%23ffe66d'/%3E%3Crect x='195' y='170' width='25' height='30' fill='%23ffe66d'/%3E%3Crect x='175' y='210' width='30' height='40' fill='%238b4513'/%3E%3Cpolygon points='145,155 190,100 235,155' fill='%23c0392b'/%3E%3C/svg%3E"
-                  alt="预览图片"
+                  alt="Resmin önizlemesi"
                 />
               </div>
             </div>
@@ -720,7 +731,7 @@
             <div class="compare-toggle">
               <label style="margin: 0; display: flex; align-items: center; gap: 0.5rem">
                 <input type="checkbox" id="compareMode" onchange="toggleCompare()" />
-                对比模式
+                kontrast modu
               </label>
             </div>
 
@@ -728,7 +739,7 @@
               <input
                 type="text"
                 id="imageUrl"
-                placeholder="输入图片 URL 或拖放图片到此处"
+                placeholder="Resim girin URL Veya resmi buraya sürükleyip bırakın"
                 onchange="loadImage(this.value)"
               />
               <input
@@ -741,10 +752,10 @@
             </div>
 
             <div class="output-section">
-              <h3>CSS 代码</h3>
+              <h3>CSS kod</h3>
               <div class="code-output">
                 <code id="cssOutput">filter: none;</code>
-                <button class="outline copy-btn" onclick="copyCSS()">复制</button>
+                <button class="outline copy-btn" onclick="copyCSS()">Kopyala</button>
               </div>
             </div>
           </div>

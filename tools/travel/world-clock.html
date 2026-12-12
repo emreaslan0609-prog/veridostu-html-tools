@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>旅行世界时钟 - WebUtils</title>
+    <title>seyahat dünya saati | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="旅行世界时钟，在线使用，旅行工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="world clock 旅行世界时钟" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Seyahat Dünya Saati, çevrimiçi kullanım, seyahat aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="world clock seyahat dünya saati" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/world-clock" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/world-clock" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="旅行世界时钟 - WebUtils" />
+    <meta property="og:title" content="seyahat dünya saati - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="旅行世界时钟，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Seyahat Dünya Saati, çevrimiçi kullanım, seyahat aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/world-clock" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/world-clock" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="旅行世界时钟 - WebUtils" />
+    <meta name="twitter:title" content="seyahat dünya saati - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="旅行世界时钟，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Seyahat Dünya Saati, çevrimiçi kullanım, seyahat aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "旅行世界时钟",
-            "item": "https://tools.realtime-ai.chat/tools/travel/world-clock"
+            "name": "seyahat dünya saati",
+            "item": "https://tools.veridostu.com/tools/travel/world-clock"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "旅行世界时钟 - WebUtils",
+        "name": "seyahat dünya saati - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -576,36 +579,38 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">旅行世界时钟</h1>
+    <h1 class="tool-page-heading">seyahat dünya saati</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- Add City Card -->
           <div class="card">
-            <h2 class="card-title">添加城市</h2>
+            <h2 class="card-title">Şehir ekle</h2>
             <div class="add-city">
               <select id="timezoneSelect">
-                <option value="">选择时区...</option>
+                <option value="">Saat dilimini seçin...</option>
               </select>
-              <button class="primary" onclick="addSelectedCity()">添加</button>
+              <button class="primary" onclick="addSelectedCity()">Ekle</button>
             </div>
             <div class="presets">
-              <button class="preset-btn" onclick="addPreset('local')">本地</button>
+              <button class="preset-btn" onclick="addPreset('local')">yerel</button>
               <button class="preset-btn" onclick="addPreset('utc')">UTC</button>
-              <button class="preset-btn" onclick="addPreset('newyork')">纽约</button>
-              <button class="preset-btn" onclick="addPreset('london')">伦敦</button>
-              <button class="preset-btn" onclick="addPreset('tokyo')">东京</button>
-              <button class="preset-btn" onclick="addPreset('sydney')">悉尼</button>
-              <button class="preset-btn" onclick="addPreset('dubai')">迪拜</button>
-              <button class="preset-btn" onclick="addPreset('singapore')">新加坡</button>
+              <button class="preset-btn" onclick="addPreset('newyork')">New York</button>
+              <button class="preset-btn" onclick="addPreset('london')">Londra</button>
+              <button class="preset-btn" onclick="addPreset('tokyo')">Tokyo</button>
+              <button class="preset-btn" onclick="addPreset('sydney')">Sidney</button>
+              <button class="preset-btn" onclick="addPreset('dubai')">Dubai</button>
+              <button class="preset-btn" onclick="addPreset('singapore')">Singapur</button>
             </div>
           </div>
 
           <!-- Clocks Display -->
           <div class="card">
-            <h2 class="card-title">时钟列表</h2>
+            <h2 class="card-title">saat listesi</h2>
             <div id="clockGrid" class="clock-grid"></div>
           </div>
         </div>

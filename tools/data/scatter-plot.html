@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Scatter Plot - WebUtils</title>
+    <title>Dağılım Grafiği | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Scatter Plot，在线使用，数据工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Scatter Plot, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
     <meta name="keywords" content="scatter plot" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/scatter-plot" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/scatter-plot" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Scatter Plot - WebUtils" />
+    <meta property="og:title" content="Scatter Plot - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Scatter Plot，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Scatter Plot, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/scatter-plot" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/scatter-plot" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Scatter Plot - WebUtils" />
+    <meta name="twitter:title" content="Scatter Plot - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Scatter Plot，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Scatter Plot, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Scatter Plot",
-            "item": "https://tools.realtime-ai.chat/tools/data/scatter-plot"
+            "item": "https://tools.veridostu.com/tools/data/scatter-plot"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Scatter Plot - WebUtils",
+        "name": "Scatter Plot - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -525,22 +528,24 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">散点图生成器</span>
+            <span class="breadcrumb-current">Dağılım grafiği oluşturucu</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">⚫</span>
-              散点图生成器
-            </h1>
-            <p>创建散点图，支持多数据系列、自定义样式和图片导出</p>
+            <h1>Dağılım Grafiği</h1>
+            <p>
+              Birden fazla veri serisi, özel stil ve görüntü dışa aktarımı desteğiyle dağılım
+              grafikleri oluşturun
+            </p>
           </div>
         </header>
 
@@ -549,13 +554,18 @@
             <!-- Left Panel: Input & Config -->
             <div class="left-panel">
               <div class="tool-section">
-                <div class="section-title">数据输入</div>
+                <div class="section-title">Veri girişi</div>
                 <div class="input-group">
-                  <label class="input-label">系列名称</label>
-                  <input type="text" id="seriesName" placeholder="数据系列 1" value="数据系列 1" />
+                  <label class="input-label">Seri adı</label>
+                  <input
+                    type="text"
+                    id="seriesName"
+                    placeholder="veri serisi 1"
+                    value="数据系列 1"
+                  />
                 </div>
                 <div class="input-group">
-                  <label class="input-label">数据点 (每行一个: X,Y)</label>
+                  <label class="input-label">veri noktaları (her satıra bir tane: X,Y)</label>
                   <textarea
                     id="dataInput"
                     placeholder="1,2
@@ -564,52 +574,58 @@
 6,3
 8,10"
                   ></textarea>
-                  <div class="help-text">格式: X,Y (每行一个数据点，用逗号分隔)</div>
+                  <div class="help-text">
+                    Biçim: X,Y (Her satıra virgülle ayrılmış bir veri noktası)
+                  </div>
                 </div>
                 <div class="config-grid">
                   <div class="input-group">
-                    <label class="input-label">点颜色</label>
+                    <label class="input-label">nokta rengi</label>
                     <input type="color" id="pointColor" value="#00f5d4" />
                   </div>
                   <div class="input-group">
-                    <label class="input-label">点大小</label>
+                    <label class="input-label">nokta boyutu</label>
                     <input type="number" id="pointSize" value="8" min="2" max="30" />
                   </div>
                 </div>
                 <div class="btn-row">
-                  <button class="btn btn-primary" onclick="addSeries()">➕ 添加系列</button>
-                  <button class="btn btn-secondary" onclick="pasteData()">📋 粘贴</button>
+                  <button class="btn btn-primary" onclick="addSeries()">➕ Seri ekle</button>
+                  <button class="btn btn-secondary" onclick="pasteData()">📋 Yapıştır</button>
                 </div>
               </div>
 
               <div class="tool-section">
-                <div class="section-title">数据系列</div>
+                <div class="section-title">veri serisi</div>
                 <div class="series-list" id="seriesList">
-                  <div class="chart-placeholder">暂无数据系列，请添加数据</div>
+                  <div class="chart-placeholder">Henüz veri serisi yok, lütfen veri ekleyin</div>
                 </div>
                 <div class="btn-row">
-                  <button class="btn btn-secondary" onclick="clearAllSeries()">🗑️ 清空所有</button>
+                  <button class="btn btn-secondary" onclick="clearAllSeries()">
+                    🗑️ Tümünü temizle
+                  </button>
                 </div>
               </div>
 
               <div class="tool-section">
-                <div class="section-title">图表设置</div>
+                <div class="section-title">Grafik ayarları</div>
                 <div class="input-group">
-                  <label class="input-label">图表标题</label>
-                  <input type="text" id="chartTitle" placeholder="散点图" value="散点图" />
+                  <label class="input-label">Grafik başlığı</label>
+                  <input type="text" id="chartTitle" placeholder="Dağılım grafiği" value="散点图" />
                 </div>
                 <div class="config-grid">
                   <div class="input-group">
-                    <label class="input-label">X轴标签</label>
-                    <input type="text" id="xAxisLabel" placeholder="X 轴" value="X 轴" />
+                    <label class="input-label">Xeksen etiketleri</label>
+                    <input type="text" id="xAxisLabel" placeholder="X eksen" value="X 轴" />
                   </div>
                   <div class="input-group">
-                    <label class="input-label">Y轴标签</label>
-                    <input type="text" id="yAxisLabel" placeholder="Y 轴" value="Y 轴" />
+                    <label class="input-label">Yeksen etiketleri</label>
+                    <input type="text" id="yAxisLabel" placeholder="Y eksen" value="Y 轴" />
                   </div>
                 </div>
                 <div class="btn-row" style="margin-top: 16px">
-                  <button class="btn btn-primary" onclick="generateChart()">📊 生成图表</button>
+                  <button class="btn btn-primary" onclick="generateChart()">
+                    📊 Grafik oluştur
+                  </button>
                 </div>
               </div>
             </div>
@@ -617,16 +633,16 @@
             <!-- Right Panel: Chart -->
             <div class="right-panel">
               <div class="tool-section" style="height: 100%">
-                <div class="section-title">图表预览</div>
+                <div class="section-title">Grafik önizlemesi</div>
                 <div class="chart-container" id="chartContainer">
                   <canvas id="chartCanvas"></canvas>
                   <div class="chart-placeholder" id="chartPlaceholder">
-                    添加数据并点击"生成图表"预览
+                    Veri ekleyin ve tıklayın"Grafik oluştur"Önizleme
                   </div>
                 </div>
                 <div class="btn-row" style="margin-top: 16px">
-                  <button class="btn btn-success" onclick="exportPNG()">💾 导出 PNG</button>
-                  <button class="btn btn-secondary" onclick="shareChart()">🔗 分享</button>
+                  <button class="btn btn-success" onclick="exportPNG()">💾 İhracat PNG</button>
+                  <button class="btn btn-secondary" onclick="shareChart()">🔗 Paylaş</button>
                 </div>
               </div>
             </div>
@@ -644,20 +660,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/#data"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/#data"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "散点图生成器",
-            "item": "https://tools.realtime-ai.chat/tools/data/scatter-plot"
+            "name": "Dağılım grafiği oluşturucu",
+            "item": "https://tools.veridostu.com/tools/data/scatter-plot"
           }
         ]
       }

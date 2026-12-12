@@ -1,43 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>浏览器存储查看器 - WebUtils</title>
+    <title>Tarayıcı depolama görüntüleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="查看和管理浏览器 LocalStorage、SessionStorage 和 Cookies" />
-    <meta name="keywords" content="localstorage sessionstorage cookie 存储 浏览器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Tarayıcıları görüntüleyin ve yönetin LocalStorage, SessionStorage ve Cookies"
+    />
+    <meta name="keywords" content="localstorage sessionstorage cookie depolama tarayıcısı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/browser-storage-viewer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/browser-storage-viewer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="浏览器存储查看器 - WebUtils" />
+    <meta
+      property="og:title"
+      content="tarayıcı depolama alanı görüntüleyicisi - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="查看和管理浏览器 LocalStorage、SessionStorage 和 Cookies"
+      content="Tarayıcıları görüntüleyin ve yönetin LocalStorage, SessionStorage ve Cookies"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/browser-storage-viewer"
+      content="https://tools.veridostu.com/tools/dev/browser-storage-viewer"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="浏览器存储查看器 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="tarayıcı depolama alanı görüntüleyicisi - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="查看和管理浏览器 LocalStorage、SessionStorage 和 Cookies"
+      content="Tarayıcıları görüntüleyin ve yönetin LocalStorage, SessionStorage ve Cookies"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "浏览器存储查看器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/browser-storage-viewer"
+            "name": "tarayıcı depolama alanı görüntüleyicisi",
+            "item": "https://tools.veridostu.com/tools/dev/browser-storage-viewer"
           }
         ]
       }
@@ -78,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "浏览器存储查看器 - WebUtils",
+        "name": "tarayıcı depolama alanı görüntüleyicisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -823,14 +832,16 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>🗄️ 浏览器存储查看器</h1>
-          <p>查看和管理 LocalStorage、SessionStorage 和 Cookies</p>
-          <button class="theme-toggle" onclick="toggleTheme()">🌓 切换主题</button>
+          <h1>Tarayıcı depolama görüntüleyici</h1>
+          <p>Görüntüleyin ve yönetin LocalStorage, SessionStorage ve Cookies</p>
+          <button class="theme-toggle" onclick="toggleTheme()">🌓 temayı değiştir</button>
         </div>
 
         <div class="tabs">
@@ -853,24 +864,29 @@
             <div class="stat-item">
               <div>
                 <div class="stat-value" id="totalItems">0</div>
-                <div class="stat-label">总项目数</div>
+                <div class="stat-label">Toplam öğe sayısı</div>
               </div>
             </div>
             <div class="stat-item">
               <div>
                 <div class="stat-value" id="totalSize">0 B</div>
-                <div class="stat-label">总大小</div>
+                <div class="stat-label">toplam boyut</div>
               </div>
             </div>
           </div>
 
           <div class="toolbar">
-            <input type="search" class="search-box" id="searchBox" placeholder="搜索键名或值..." />
-            <button class="btn btn-primary" onclick="openAddModal()">➕ 添加项目</button>
-            <button class="btn btn-secondary" onclick="refreshStorage()">🔄 刷新</button>
-            <button class="btn btn-secondary" onclick="exportStorage()">📤 导出</button>
-            <button class="btn btn-secondary" onclick="importStorage()">📥 导入</button>
-            <button class="btn btn-danger" onclick="clearAllStorage()">🗑️ 清空全部</button>
+            <input
+              type="search"
+              class="search-box"
+              id="searchBox"
+              placeholder="Anahtar adını veya değerini arayın..."
+            />
+            <button class="btn btn-primary" onclick="openAddModal()">➕ Öğe ekle</button>
+            <button class="btn btn-secondary" onclick="refreshStorage()">🔄 Yenile</button>
+            <button class="btn btn-secondary" onclick="exportStorage()">📤 İhracat</button>
+            <button class="btn btn-secondary" onclick="importStorage()">📥 ithalat</button>
+            <button class="btn btn-danger" onclick="clearAllStorage()">🗑️ Tümünü temizle</button>
           </div>
 
           <!-- LocalStorage Tab -->
@@ -879,10 +895,10 @@
               <table class="storage-table">
                 <thead>
                   <tr>
-                    <th>键名</th>
-                    <th>值</th>
-                    <th>大小</th>
-                    <th>操作</th>
+                    <th>Anahtar adı</th>
+                    <th>değer</th>
+                    <th>boyut</th>
+                    <th>Operasyon</th>
                   </tr>
                 </thead>
                 <tbody id="localStorageBody"></tbody>
@@ -896,10 +912,10 @@
               <table class="storage-table">
                 <thead>
                   <tr>
-                    <th>键名</th>
-                    <th>值</th>
-                    <th>大小</th>
-                    <th>操作</th>
+                    <th>Anahtar adı</th>
+                    <th>değer</th>
+                    <th>boyut</th>
+                    <th>Operasyon</th>
                   </tr>
                 </thead>
                 <tbody id="sessionStorageBody"></tbody>
@@ -910,16 +926,17 @@
           <!-- Cookies Tab -->
           <div class="tab-content" id="content-cookie">
             <p class="info-text">
-              注意: 由于浏览器安全限制，只能显示当前页面可访问的 Cookies。HttpOnly Cookies 无法通过
-              JavaScript 访问。
+              Not: Tarayıcının güvenlik kısıtlamaları nedeniyle yalnızca geçerli sayfada
+              erişilebilen sayfalar görüntülenebilir. Cookies.HttpOnly Cookies Geçilemiyor
+              JavaScript ziyaret.
             </p>
             <div class="table-wrapper">
               <table class="storage-table">
                 <thead>
                   <tr>
-                    <th>名称</th>
-                    <th>值</th>
-                    <th>操作</th>
+                    <th>İsim</th>
+                    <th>değer</th>
+                    <th>Operasyon</th>
                   </tr>
                 </thead>
                 <tbody id="cookiesBody"></tbody>

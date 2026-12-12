@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Visa Checker - WebUtils</title>
+    <title>Vize Denetleyicisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Visa Checker，在线使用，旅行工具，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Visa Checker, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="visa checker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/visa-checker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/visa-checker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Visa Checker - WebUtils" />
+    <meta property="og:title" content="Visa Checker - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Visa Checker，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Visa Checker, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/visa-checker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/visa-checker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Visa Checker - WebUtils" />
+    <meta name="twitter:title" content="Visa Checker - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Visa Checker，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Visa Checker, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Visa Checker",
-            "item": "https://tools.realtime-ai.chat/tools/travel/visa-checker"
+            "item": "https://tools.veridostu.com/tools/travel/visa-checker"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Visa Checker - WebUtils",
+        "name": "Visa Checker - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -670,22 +673,24 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">签证查询</span>
+            <span class="breadcrumb-current">Vize sorgulama</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">🛂</span>
-              签证查询
-            </h1>
-            <p>查询中国护照前往各国的签证要求</p>
+            <h1>Vize Denetleyicisi</h1>
+            <p>
+              Çin pasaportuyla çeşitli ülkelere seyahat etmek için vize gerekliliklerini kontrol
+              edin
+            </p>
           </div>
         </header>
 
@@ -694,37 +699,39 @@
           <div class="tool-section">
             <div class="section-title">
               <span>📋</span>
-              选择护照和目的地
+              Pasaport ve varış noktasını seçin
             </div>
             <div class="row">
               <div class="input-group">
-                <label class="input-label">护照签发国</label>
+                <label class="input-label">Pasaport veren ülke</label>
                 <select id="passportCountry">
-                  <option value="CN">🇨🇳 中国 (China)</option>
-                  <option value="HK">🇭🇰 中国香港 (Hong Kong SAR)</option>
-                  <option value="MO">🇲🇴 中国澳门 (Macau SAR)</option>
-                  <option value="TW">🇹🇼 中国台湾 (Taiwan)</option>
+                  <option value="CN">🇨🇳 Çin (China)</option>
+                  <option value="HK">🇭🇰 Hong Kong, Çin (Hong Kong SAR)</option>
+                  <option value="MO">🇲🇴 Makao, Çin (Macau SAR)</option>
+                  <option value="TW">🇹🇼 Tayvan, Çin (Taiwan)</option>
                 </select>
               </div>
               <div class="input-group">
-                <label class="input-label">目的地国家/地区</label>
+                <label class="input-label">hedef ülke/alan</label>
                 <select id="destinationCountry">
-                  <option value="">-- 请选择目的地 --</option>
+                  <option value="">-- Lütfen bir varış noktası seçin --</option>
                 </select>
               </div>
             </div>
 
             <div class="input-group">
-              <label class="input-label">热门目的地</label>
+              <label class="input-label">Popüler destinasyonlar</label>
               <div class="popular-destinations" id="popularDestinations">
                 <!-- Popular destinations will be added by JS -->
               </div>
             </div>
 
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="checkVisa()">🔍 查询签证要求</button>
-              <button class="btn btn-secondary" onclick="clearSelection()">🔄 清空</button>
-              <button class="btn btn-secondary" onclick="shareResult()">🔗 分享</button>
+              <button class="btn btn-primary" onclick="checkVisa()">
+                🔍 Vize gerekliliklerini kontrol edin
+              </button>
+              <button class="btn btn-secondary" onclick="clearSelection()">🔄 Temizle</button>
+              <button class="btn btn-secondary" onclick="shareResult()">🔗 Paylaş</button>
             </div>
           </div>
 
@@ -732,16 +739,16 @@
           <div class="tool-section">
             <div class="section-title">
               <span>📄</span>
-              签证要求
+              Vize gereksinimleri
             </div>
             <div class="result-card" id="resultCard">
               <div class="result-header">
                 <div class="result-route">
-                  <span class="country" id="fromCountry">🇨🇳 中国</span>
+                  <span class="country" id="fromCountry">🇨🇳 Çin</span>
                   <span class="arrow">→</span>
-                  <span class="country" id="toCountry">🇯🇵 日本</span>
+                  <span class="country" id="toCountry">🇯🇵 Japonya</span>
                 </div>
-                <span class="visa-badge" id="visaBadge">签证要求</span>
+                <span class="visa-badge" id="visaBadge">Vize gereksinimleri</span>
               </div>
 
               <div class="result-details" id="resultDetails">
@@ -749,7 +756,7 @@
               </div>
 
               <div class="notes-section" id="notesSection">
-                <h4>⚠️ 注意事项</h4>
+                <h4>⚠️ Dikkat edilmesi gerekenler</h4>
                 <ul id="notesList">
                   <!-- Notes will be populated by JS -->
                 </ul>
@@ -757,10 +764,12 @@
             </div>
 
             <div class="disclaimer">
-              <h4>⚠️ 免责声明</h4>
+              <h4>⚠️ Sorumluluk reddi beyanı</h4>
               <p>
-                本工具提供的签证信息仅供参考，可能不是最新数据。签证政策随时可能变化，
-                出行前请务必通过以下渠道核实最新要求：
+                Bu araçta sağlanan vize bilgileri yalnızca referans amaçlıdır ve en güncel veriler
+                olmayabilir. Vize politikaları herhangi bir zamanda değiştirilebilir, Lütfen
+                seyahate çıkmadan önce aşağıdaki kanallardan en son gereksinimleri kontrol
+                ettiğinizden emin olun.:
               </p>
               <ul
                 style="
@@ -770,9 +779,9 @@
                   font-size: 0.85rem;
                 "
               >
-                <li>目的地国家/地区的官方大使馆或领事馆网站</li>
-                <li>中国外交部领事服务网 (cs.mfa.gov.cn)</li>
-                <li>专业签证服务机构</li>
+                <li>hedef ülke/Bölgesel resmi elçilik veya konsolosluğun web sitesi</li>
+                <li>Çin Dışişleri Bakanlığı Konsolosluk Hizmet Ağı (cs.mfa.gov.cn)</li>
+                <li>Profesyonel vize hizmetleri ajansı</li>
               </ul>
             </div>
           </div>
@@ -781,24 +790,24 @@
           <div class="tool-section">
             <div class="section-title">
               <span>📊</span>
-              中国护照免签/落地签统计
+              Çin pasaportu vizesiz/Varışta vize istatistikleri
             </div>
             <div class="stats-summary">
               <div class="stat-item">
                 <span class="stat-value green" id="statVisaFree">0</span>
-                <span class="stat-label">免签国家</span>
+                <span class="stat-label">vizesiz ülkeler</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value yellow" id="statVisaOnArrival">0</span>
-                <span class="stat-label">落地签国家</span>
+                <span class="stat-label">Varış ülkesinde vize</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value blue" id="statEVisa">0</span>
-                <span class="stat-label">电子签国家</span>
+                <span class="stat-label">Elektronik imza ülkesi</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value red" id="statVisaRequired">0</span>
-                <span class="stat-label">需要签证</span>
+                <span class="stat-label">Vize gerekli</span>
               </div>
             </div>
           </div>
@@ -814,20 +823,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "签证查询",
-            "item": "https://tools.realtime-ai.chat/tools/travel/visa-checker"
+            "name": "Vize sorgulama",
+            "item": "https://tools.veridostu.com/tools/travel/visa-checker"
           }
         ]
       }

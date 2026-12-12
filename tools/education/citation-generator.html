@@ -1,40 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>论文引用格式生成器 - WebUtils</title>
+    <title>Makale alıntı formatı oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成APA/MLA/Chicago格式引用" />
-    <meta name="keywords" content="引用 论文 参考文献 APA MLA" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="OluşturAPA/MLA/ChicagoReferansı biçimlendir" />
+    <meta name="keywords" content="Alıntılar Makale Referansları APA MLA" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/education/citation-generator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/education/citation-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="论文引用格式生成器 - WebUtils" />
-    <meta property="og:description" content="生成APA/MLA/Chicago格式引用" />
+    <meta property="og:title" content="Makale alıntı formatı oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="OluşturAPA/MLA/ChicagoReferansı biçimlendir" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/education/citation-generator"
+      content="https://tools.veridostu.com/tools/education/citation-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="论文引用格式生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成APA/MLA/Chicago格式引用" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Makale alıntı formatı oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="OluşturAPA/MLA/ChicagoReferansı biçimlendir" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "论文引用格式生成器",
-            "item": "https://tools.realtime-ai.chat/tools/education/citation-generator"
+            "name": "Makale alıntı formatı oluşturucu",
+            "item": "https://tools.veridostu.com/tools/education/citation-generator"
           }
         ]
       }
@@ -75,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "论文引用格式生成器 - WebUtils",
+        "name": "Makale alıntı formatı oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -572,60 +569,72 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📚 论文引用生成器</h1>
-        <p class="subtitle">支持 APA、MLA、Chicago 等格式</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Makale alıntı formatı oluşturucu</h1>
+        <p class="subtitle">destek APA, MLA, Chicago vb formatı</p>
 
         <div class="card">
-          <div class="card-title">选择文献类型</div>
+          <div class="card-title">Belge türünü seçin</div>
           <div class="source-type">
-            <button class="source-btn active" data-type="book">书籍</button>
-            <button class="source-btn" data-type="journal">期刊文章</button>
-            <button class="source-btn" data-type="website">网页</button>
-            <button class="source-btn" data-type="newspaper">报纸</button>
-            <button class="source-btn" data-type="thesis">学位论文</button>
+            <button class="source-btn active" data-type="book">kitaplar</button>
+            <button class="source-btn" data-type="journal">dergi makalesi</button>
+            <button class="source-btn" data-type="website">web sayfası</button>
+            <button class="source-btn" data-type="newspaper">gazete</button>
+            <button class="source-btn" data-type="thesis">Tez</button>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">填写文献信息</div>
+          <div class="card-title">Literatür bilgilerini doldurun</div>
 
           <div id="bookForm">
             <div class="grid">
               <div class="form-group">
-                <label>作者（姓, 名）</label>
-                <input type="text" id="author" placeholder="王, 小明" oninput="generate()" />
+                <label>Yazar (soyadı, isim)</label>
+                <input type="text" id="author" placeholder="kral, Xiao Ming" oninput="generate()" />
               </div>
               <div class="form-group">
-                <label>出版年份</label>
+                <label>Yayın yılı</label>
                 <input type="text" id="year" placeholder="2023" oninput="generate()" />
               </div>
             </div>
             <div class="form-group">
-              <label>书名</label>
-              <input type="text" id="title" placeholder="书籍标题" oninput="generate()" />
+              <label>kitap başlığı</label>
+              <input type="text" id="title" placeholder="kitap başlığı" oninput="generate()" />
             </div>
             <div class="grid">
               <div class="form-group">
-                <label>出版社</label>
-                <input type="text" id="publisher" placeholder="人民出版社" oninput="generate()" />
+                <label>yayınevi</label>
+                <input
+                  type="text"
+                  id="publisher"
+                  placeholder="Halk Yayınevi"
+                  oninput="generate()"
+                />
               </div>
               <div class="form-group">
-                <label>出版地（可选）</label>
-                <input type="text" id="location" placeholder="北京" oninput="generate()" />
+                <label>Basım yeri (isteğe bağlı))</label>
+                <input type="text" id="location" placeholder="Pekin" oninput="generate()" />
               </div>
             </div>
             <div class="grid">
               <div class="form-group">
-                <label>版次（可选）</label>
-                <input type="text" id="edition" placeholder="第2版" oninput="generate()" />
+                <label>Sürüm (isteğe bağlı))</label>
+                <input
+                  type="text"
+                  id="edition"
+                  placeholder="Hayır.2versiyon"
+                  oninput="generate()"
+                />
               </div>
               <div class="form-group">
-                <label>ISBN（可选）</label>
+                <label>ISBN(İsteğe bağlı)</label>
                 <input type="text" id="isbn" placeholder="978-7-xxx" oninput="generate()" />
               </div>
             </div>
@@ -634,39 +643,44 @@
           <div id="journalForm" style="display: none">
             <div class="grid">
               <div class="form-group">
-                <label>作者（姓, 名）</label>
-                <input type="text" id="jAuthor" placeholder="王, 小明" oninput="generate()" />
+                <label>Yazar (soyadı, isim)</label>
+                <input
+                  type="text"
+                  id="jAuthor"
+                  placeholder="kral, Xiao Ming"
+                  oninput="generate()"
+                />
               </div>
               <div class="form-group">
-                <label>发表年份</label>
+                <label>yayın yılı</label>
                 <input type="text" id="jYear" placeholder="2023" oninput="generate()" />
               </div>
             </div>
             <div class="form-group">
-              <label>文章标题</label>
-              <input type="text" id="jTitle" placeholder="文章标题" oninput="generate()" />
+              <label>Makale başlığı</label>
+              <input type="text" id="jTitle" placeholder="Makale başlığı" oninput="generate()" />
             </div>
             <div class="form-group">
-              <label>期刊名称</label>
-              <input type="text" id="jJournal" placeholder="中国科学" oninput="generate()" />
+              <label>Dergi adı</label>
+              <input type="text" id="jJournal" placeholder="Çin bilimi" oninput="generate()" />
             </div>
             <div class="grid">
               <div class="form-group">
-                <label>卷号</label>
+                <label>rulo numarası</label>
                 <input type="text" id="jVolume" placeholder="12" oninput="generate()" />
               </div>
               <div class="form-group">
-                <label>期号</label>
+                <label>Sayı numarası</label>
                 <input type="text" id="jIssue" placeholder="3" oninput="generate()" />
               </div>
             </div>
             <div class="grid">
               <div class="form-group">
-                <label>页码</label>
+                <label>Sayfa numarası</label>
                 <input type="text" id="jPages" placeholder="45-67" oninput="generate()" />
               </div>
               <div class="form-group">
-                <label>DOI（可选）</label>
+                <label>DOI(İsteğe bağlı)</label>
                 <input type="text" id="jDoi" placeholder="10.xxxx/xxxxx" oninput="generate()" />
               </div>
             </div>
@@ -675,21 +689,31 @@
           <div id="websiteForm" style="display: none">
             <div class="grid">
               <div class="form-group">
-                <label>作者/机构</label>
-                <input type="text" id="wAuthor" placeholder="作者或机构名称" oninput="generate()" />
+                <label>Yazar/kurum</label>
+                <input
+                  type="text"
+                  id="wAuthor"
+                  placeholder="Yazar veya kurum adı"
+                  oninput="generate()"
+                />
               </div>
               <div class="form-group">
-                <label>发布日期</label>
+                <label>Çıkış tarihi</label>
                 <input type="text" id="wDate" placeholder="2023-01-15" oninput="generate()" />
               </div>
             </div>
             <div class="form-group">
-              <label>网页标题</label>
-              <input type="text" id="wTitle" placeholder="网页标题" oninput="generate()" />
+              <label>Web sayfası başlığı</label>
+              <input
+                type="text"
+                id="wTitle"
+                placeholder="Web sayfası başlığı"
+                oninput="generate()"
+              />
             </div>
             <div class="form-group">
-              <label>网站名称</label>
-              <input type="text" id="wSite" placeholder="网站名称" oninput="generate()" />
+              <label>Web sitesi adı</label>
+              <input type="text" id="wSite" placeholder="Web sitesi adı" oninput="generate()" />
             </div>
             <div class="form-group">
               <label>URL</label>
@@ -701,7 +725,7 @@
               />
             </div>
             <div class="form-group">
-              <label>访问日期</label>
+              <label>Ziyaret tarihi</label>
               <input type="text" id="wAccess" placeholder="2023-12-01" oninput="generate()" />
             </div>
           </div>
@@ -709,25 +733,35 @@
           <div id="newspaperForm" style="display: none">
             <div class="grid">
               <div class="form-group">
-                <label>作者</label>
-                <input type="text" id="nAuthor" placeholder="王, 小明" oninput="generate()" />
+                <label>Yazar</label>
+                <input
+                  type="text"
+                  id="nAuthor"
+                  placeholder="kral, Xiao Ming"
+                  oninput="generate()"
+                />
               </div>
               <div class="form-group">
-                <label>发表日期</label>
+                <label>Yayınlanma tarihi</label>
                 <input type="text" id="nDate" placeholder="2023-01-15" oninput="generate()" />
               </div>
             </div>
             <div class="form-group">
-              <label>文章标题</label>
-              <input type="text" id="nTitle" placeholder="文章标题" oninput="generate()" />
+              <label>Makale başlığı</label>
+              <input type="text" id="nTitle" placeholder="Makale başlığı" oninput="generate()" />
             </div>
             <div class="grid">
               <div class="form-group">
-                <label>报纸名称</label>
-                <input type="text" id="nNewspaper" placeholder="人民日报" oninput="generate()" />
+                <label>Gazete adı</label>
+                <input
+                  type="text"
+                  id="nNewspaper"
+                  placeholder="Halkın Günlüğü"
+                  oninput="generate()"
+                />
               </div>
               <div class="form-group">
-                <label>版面/页码</label>
+                <label>Düzen/Sayfa numarası</label>
                 <input type="text" id="nPage" placeholder="A1" oninput="generate()" />
               </div>
             </div>
@@ -736,36 +770,46 @@
           <div id="thesisForm" style="display: none">
             <div class="grid">
               <div class="form-group">
-                <label>作者</label>
-                <input type="text" id="tAuthor" placeholder="王, 小明" oninput="generate()" />
+                <label>Yazar</label>
+                <input
+                  type="text"
+                  id="tAuthor"
+                  placeholder="kral, Xiao Ming"
+                  oninput="generate()"
+                />
               </div>
               <div class="form-group">
-                <label>年份</label>
+                <label>Yıl</label>
                 <input type="text" id="tYear" placeholder="2023" oninput="generate()" />
               </div>
             </div>
             <div class="form-group">
-              <label>论文标题</label>
-              <input type="text" id="tTitle" placeholder="论文标题" oninput="generate()" />
+              <label>Makale başlığı</label>
+              <input type="text" id="tTitle" placeholder="Makale başlığı" oninput="generate()" />
             </div>
             <div class="grid">
               <div class="form-group">
-                <label>学位类型</label>
+                <label>Derece Türü</label>
                 <select id="tDegree" onchange="generate()">
-                  <option value="硕士学位论文">硕士</option>
-                  <option value="博士学位论文">博士</option>
+                  <option value="硕士学位论文">Usta</option>
+                  <option value="博士学位论文">Doktora</option>
                 </select>
               </div>
               <div class="form-group">
-                <label>学校名称</label>
-                <input type="text" id="tUniversity" placeholder="北京大学" oninput="generate()" />
+                <label>Okul adı</label>
+                <input
+                  type="text"
+                  id="tUniversity"
+                  placeholder="Pekin Üniversitesi"
+                  oninput="generate()"
+                />
               </div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">引用格式</div>
+          <div class="card-title">Alıntı formatı</div>
           <div class="format-tabs">
             <button class="format-tab active" data-format="apa">APA (7th)</button>
             <button class="format-tab" data-format="mla">MLA (9th)</button>
@@ -773,14 +817,17 @@
             <button class="format-tab" data-format="gb">GB/T 7714</button>
           </div>
 
-          <div class="result-box" id="result">请填写文献信息...</div>
+          <div class="result-box" id="result">Lütfen literatür bilgilerini doldurun...</div>
 
           <div class="btn-group" style="margin-top: 16px">
-            <button class="btn btn-primary" onclick="copyResult()">复制引用</button>
-            <button class="btn btn-outline" onclick="clearForm()">清空</button>
+            <button class="btn btn-primary" onclick="copyResult()">Referansı kopyala</button>
+            <button class="btn btn-outline" onclick="clearForm()">Temizle</button>
           </div>
 
-          <p class="note">提示：生成的引用格式仅供参考，请根据具体要求核对格式细节。</p>
+          <p class="note">
+            İpucu: Oluşturulan alıntı formatı yalnızca referans amaçlıdır; lütfen format
+            ayrıntılarını özel gereksinimlere göre kontrol edin..
+          </p>
         </div>
       </div>
     </div>

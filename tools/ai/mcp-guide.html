@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>MCP 配置指南 - WebUtils</title>
+    <title>MCP Yapılandırma Kılavuzu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Model Context Protocol 配置教程与热门服务器" />
-    <meta name="keywords" content="mcp model context protocol 配置 服务器 claude desktop code" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Model Context Protocol Yapılandırma eğitimleri ve popüler sunucular"
+    />
+    <meta
+      name="keywords"
+      content="mcp model context protocol Sunucuyu yapılandır claude desktop code"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/ai/mcp-guide" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/ai/mcp-guide" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="MCP 配置指南 - WebUtils" />
-    <meta property="og:description" content="Model Context Protocol 配置教程与热门服务器" />
+    <meta property="og:title" content="MCP Yapılandırma Kılavuzu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Model Context Protocol Yapılandırma eğitimleri ve popüler sunucular"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/ai/mcp-guide" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/ai/mcp-guide" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="MCP 配置指南 - WebUtils" />
-    <meta name="twitter:description" content="Model Context Protocol 配置教程与热门服务器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="MCP Yapılandırma Kılavuzu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Model Context Protocol Yapılandırma eğitimleri ve popüler sunucular"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "AI 工具",
-            "item": "https://tools.realtime-ai.chat/tools/ai/"
+            "name": "AI Araçlar",
+            "item": "https://tools.veridostu.com/tools/ai/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "MCP 配置指南",
-            "item": "https://tools.realtime-ai.chat/tools/ai/mcp-guide"
+            "name": "MCP Yapılandırma Kılavuzu",
+            "item": "https://tools.veridostu.com/tools/ai/mcp-guide"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "MCP 配置指南 - WebUtils",
+        "name": "MCP Yapılandırma Kılavuzu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -90,45 +102,45 @@
     <link rel="stylesheet" href="../../assets/css/tool-base.css" />
     <link rel="stylesheet" href="../../assets/css/article-base.css" />
     <link rel="stylesheet" href="../../assets/css/mcp-guide.css" />
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <a class="skip-link" href="#main-content">Ana içeriğe atla</a>
     <div id="copy-status" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
     <main class="tool-main" id="main-content" tabindex="-1">
       <div class="container">
         <header class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
+          <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
           <button
             class="theme-toggle"
             type="button"
             onclick="toggleTheme()"
-            title="切换主题"
-            aria-label="切换明暗主题"
+            title="temayı değiştir"
+            aria-label="Açık ve koyu temalar arasında geçiş yapın"
           >
             ☀️
           </button>
           <div class="title-area">
-            <h1>
-              <span class="icon">🔌</span>
-              MCP 配置指南
-            </h1>
-            <p>Model Context Protocol 配置教程与热门服务器</p>
+            <h1>MCP Yapılandırma Kılavuzu</h1>
+            <p>Model Context Protocol Yapılandırma eğitimleri ve popüler sunucular</p>
           </div>
         </header>
 
         <div class="info-banner">
-          <h2>💡 什么是 MCP？</h2>
+          <h2>💡 nedir MCP?</h2>
           <p>
-            MCP (Model Context Protocol) 是 Anthropic 开发的开源标准协议，用于连接 AI
-            应用与外部系统。通过 MCP，Claude 可以访问文件系统、数据库、API
-            等外部资源，大幅扩展其能力边界。
+            MCP (Model Context Protocol) Evet Anthropic Bağlantı için geliştirilen açık kaynaklı
+            standart protokol AI Uygulamalar ve harici sistemler. Geçmek MCP, Claude Dosya
+            sistemlerine ve veritabanlarına erişebilir, API ve yeteneklerinin sınırlarını önemli
+            ölçüde genişletmek için diğer dış kaynaklar..
           </p>
           <p>
-            官方文档：
+            Resmi belgeler:
             <a href="https://modelcontextprotocol.io" target="_blank" rel="noopener">
               modelcontextprotocol.io
             </a>
-            · GitHub：
+            · GitHub:
             <a href="https://github.com/modelcontextprotocol" target="_blank" rel="noopener">
               github.com/modelcontextprotocol
             </a>
@@ -137,8 +149,8 @@
 
         <!-- Claude Desktop 配置 -->
         <div class="section">
-          <h3>🖥️ Claude Desktop 配置</h3>
-          <p>配置文件位置：</p>
+          <h3>🖥️ Claude Desktop Yapılandırma</h3>
+          <p>Yapılandırma dosyası konumu:</p>
           <div class="code-block">
             <div class="code-header">
               <span>macOS</span>
@@ -155,11 +167,11 @@
               <pre>%APPDATA%\Claude\claude_desktop_config.json</pre>
             </div>
           </div>
-          <p>配置示例：</p>
+          <p>Yapılandırma örneği:</p>
           <div class="code-block">
             <div class="code-header">
               <span>claude_desktop_config.json</span>
-              <button type="button" onclick="copyCode(this)">复制</button>
+              <button type="button" onclick="copyCode(this)">Kopyala</button>
             </div>
             <div class="code-content">
               <pre>{
@@ -180,23 +192,25 @@
             </div>
           </div>
           <div class="tip">
-            <strong>💡 提示：</strong>
-            修改配置后需要重启 Claude Desktop 才能生效。
+            <strong>💡 İpuçları:</strong>
+            Yapılandırmayı değiştirdikten sonra yeniden başlatmanız gerekiyor Claude Desktop etkili
+            olmak.
           </div>
         </div>
 
         <!-- Claude Code 配置 -->
         <div class="section">
-          <h3>⌨️ Claude Code 配置</h3>
+          <h3>⌨️ Claude Code Yapılandırma</h3>
           <p>
-            Claude Code 使用
+            Claude Code Kullanım
             <code>.mcp.json</code>
-            文件配置 MCP 服务器，可以放在项目根目录或用户目录。
+            Dosya yapılandırması MCP Sunucu, proje kök dizinine veya kullanıcı dizinine
+            yerleştirilebilir.
           </p>
           <div class="code-block">
             <div class="code-header">
-              <span>项目级配置：.mcp.json</span>
-              <button type="button" onclick="copyCode(this)">复制</button>
+              <span>Proje düzeyinde yapılandırma:.mcp.json</span>
+              <button type="button" onclick="copyCode(this)">Kopyala</button>
             </div>
             <div class="code-content">
               <pre>{
@@ -213,20 +227,20 @@
 }</pre>
             </div>
           </div>
-          <p>也可以通过命令行添加：</p>
+          <p>Komut satırı aracılığıyla da eklenebilir:</p>
           <div class="code-block">
             <div class="code-header">
-              <span>命令行</span>
-              <button type="button" onclick="copyCode(this)">复制</button>
+              <span>komut satırı</span>
+              <button type="button" onclick="copyCode(this)">Kopyala</button>
             </div>
             <div class="code-content">
-              <pre><span class="comment"># 添加 MCP 服务器</span>
+              <pre><span class="comment"># Ekle MCP sunucu</span>
 claude mcp add memory -- npx -y @modelcontextprotocol/server-memory
 
-<span class="comment"># 查看已配置的服务器</span>
+<span class="comment"># Yapılandırılmış sunucuları görüntüle</span>
 claude mcp list
 
-<span class="comment"># 移除服务器</span>
+<span class="comment"># Sunucuyu kaldır</span>
 claude mcp remove memory</pre>
             </div>
           </div>
@@ -234,8 +248,10 @@ claude mcp remove memory</pre>
 
         <!-- 热门 MCP 服务器 -->
         <div class="section">
-          <h3>🌟 热门 MCP 服务器</h3>
-          <p>官方和社区提供的常用 MCP 服务器：</p>
+          <h3>🌟 Popüler MCP sunucu</h3>
+          <p>
+            Resmi makamlar ve topluluk tarafından sağlanan yaygın olarak kullanılanlar MCP sunucu:
+          </p>
 
           <div class="server-grid">
             <div class="server-card">
@@ -244,12 +260,13 @@ claude mcp remove memory</pre>
                 <div class="server-name">Filesystem</div>
               </div>
               <div class="server-desc">
-                安全的文件系统访问，支持读写文件、创建目录、搜索文件等操作。
+                Güvenli dosya sistemi erişimi, dosyaları okuma ve yazma, dizin oluşturma, dosya
+                arama vb. işlemleri destekleme..
               </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">
                   npx -y @modelcontextprotocol/server-filesystem /path/to/dir
@@ -263,7 +280,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-filesystem"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-filesystem" hidden>
                   <pre><span class="key">"filesystem"</span>: {
@@ -273,8 +290,8 @@ claude mcp remove memory</pre>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">文件操作</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">Dosya işlemleri</span>
               </div>
               <div class="server-links">
                 <a
@@ -293,12 +310,13 @@ claude mcp remove memory</pre>
                 <div class="server-name">GitHub</div>
               </div>
               <div class="server-desc">
-                GitHub API 集成，支持仓库管理、Issue、PR、代码搜索等功能。
+                GitHub API Depo yönetimini destekleyecek entegrasyon, Issue, PR, Kod arama ve diğer
+                işlevler.
               </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">npx -y @modelcontextprotocol/server-github</div>
               </div>
@@ -310,7 +328,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-github"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-github" hidden>
                   <pre><span class="key">"github"</span>: {
@@ -320,11 +338,11 @@ claude mcp remove memory</pre>
     <span class="key">"GITHUB_PERSONAL_ACCESS_TOKEN"</span>: <span class="string">"ghp_xxxx"</span>
   }
 }</pre>
-                  <div class="env-note">⚠️ 需要设置 GITHUB_PERSONAL_ACCESS_TOKEN</div>
+                  <div class="env-note">⚠️ Ayarlamanız gerekiyor GITHUB_PERSONAL_ACCESS_TOKEN</div>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
+                <span class="server-tag">resmi</span>
                 <span class="server-tag">API</span>
               </div>
               <div class="server-links">
@@ -343,11 +361,14 @@ claude mcp remove memory</pre>
                 <div class="server-icon">🔀</div>
                 <div class="server-name">Git</div>
               </div>
-              <div class="server-desc">Git 仓库操作，支持克隆、提交、分支管理、查看历史等。</div>
+              <div class="server-desc">
+                Git Depo işlemleri, klonlamanın desteklenmesi, gönderim, şube yönetimi, geçmişi
+                görüntüleme vb..
+              </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">uvx mcp-server-git --repository /path/to/repo</div>
               </div>
@@ -359,7 +380,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-git"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-git" hidden>
                   <pre><span class="key">"git"</span>: {
@@ -369,8 +390,8 @@ claude mcp remove memory</pre>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">版本控制</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">sürüm kontrolü</span>
               </div>
               <div class="server-links">
                 <a
@@ -388,11 +409,14 @@ claude mcp remove memory</pre>
                 <div class="server-icon">🌐</div>
                 <div class="server-name">Fetch</div>
               </div>
-              <div class="server-desc">网页内容抓取，支持获取网页内容并转换为 Markdown 格式。</div>
+              <div class="server-desc">
+                Web içeriği yakalama, web içeriğinin elde edilmesini ve dönüştürülmesini destekler
+                Markdown Biçim.
+              </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">uvx mcp-server-fetch</div>
               </div>
@@ -404,7 +428,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-fetch"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-fetch" hidden>
                   <pre><span class="key">"fetch"</span>: {
@@ -414,8 +438,8 @@ claude mcp remove memory</pre>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">网络</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">ağ</span>
               </div>
               <div class="server-links">
                 <a
@@ -433,11 +457,14 @@ claude mcp remove memory</pre>
                 <div class="server-icon">🧠</div>
                 <div class="server-name">Memory</div>
               </div>
-              <div class="server-desc">知识图谱记忆系统，让 Claude 能够持久化存储和检索信息。</div>
+              <div class="server-desc">
+                Bilgi grafiği hafıza sistemi şunları sağlar: Claude Bilgileri kalıcı olarak saklama
+                ve alma yeteneği.
+              </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">npx -y @modelcontextprotocol/server-memory</div>
               </div>
@@ -449,7 +476,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-memory"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-memory" hidden>
                   <pre><span class="key">"memory"</span>: {
@@ -459,8 +486,8 @@ claude mcp remove memory</pre>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">存储</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">depolama</span>
               </div>
               <div class="server-links">
                 <a
@@ -478,11 +505,14 @@ claude mcp remove memory</pre>
                 <div class="server-icon">🕐</div>
                 <div class="server-name">Time</div>
               </div>
-              <div class="server-desc">时间和时区工具，获取当前时间、时区转换等功能。</div>
+              <div class="server-desc">
+                Saat ve saat dilimi araçları, geçerli saati, saat dilimi dönüştürmeyi ve diğer
+                işlevleri edinin.
+              </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">uvx mcp-server-time</div>
               </div>
@@ -494,7 +524,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-time"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-time" hidden>
                   <pre><span class="key">"time"</span>: {
@@ -504,8 +534,8 @@ claude mcp remove memory</pre>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">工具</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">Araçlar</span>
               </div>
               <div class="server-links">
                 <a
@@ -523,11 +553,14 @@ claude mcp remove memory</pre>
                 <div class="server-icon">🗄️</div>
                 <div class="server-name">SQLite</div>
               </div>
-              <div class="server-desc">SQLite 数据库操作，支持查询、分析本地数据库文件。</div>
+              <div class="server-desc">
+                SQLite Yerel veritabanı dosyalarının sorgulanmasını ve analizini destekleyen
+                veritabanı işlemleri.
+              </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">uvx mcp-server-sqlite --db-path /path/to/db.sqlite</div>
               </div>
@@ -539,7 +572,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-sqlite"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-sqlite" hidden>
                   <pre><span class="key">"sqlite"</span>: {
@@ -549,8 +582,8 @@ claude mcp remove memory</pre>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">数据库</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">veritabanı</span>
               </div>
               <div class="server-links">
                 <a
@@ -568,11 +601,13 @@ claude mcp remove memory</pre>
                 <div class="server-icon">🐘</div>
                 <div class="server-name">PostgreSQL</div>
               </div>
-              <div class="server-desc">PostgreSQL 数据库连接，支持查询和数据分析。</div>
+              <div class="server-desc">
+                PostgreSQL Sorgu ve veri analizini desteklemek için veritabanı bağlantısı.
+              </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">
                   npx -y @modelcontextprotocol/server-postgres postgres://...
@@ -586,7 +621,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-postgres"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-postgres" hidden>
                   <pre><span class="key">"postgres"</span>: {
@@ -594,13 +629,13 @@ claude mcp remove memory</pre>
   <span class="key">"args"</span>: [<span class="string">"-y"</span>, <span class="string">"@modelcontextprotocol/server-postgres"</span>, <span class="string">"postgres://user:pass@localhost/db"</span>]
 }</pre>
                   <div class="env-note">
-                    ⚠️ 连接字符串格式: postgres://user:password@host:port/database
+                    ⚠️ Bağlantı dizesi biçimi: postgres://user:password@host:port/database
                   </div>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">数据库</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">veritabanı</span>
               </div>
               <div class="server-links">
                 <a
@@ -618,11 +653,14 @@ claude mcp remove memory</pre>
                 <div class="server-icon">🎭</div>
                 <div class="server-name">Puppeteer</div>
               </div>
-              <div class="server-desc">浏览器自动化，支持网页截图、PDF 生成、页面交互等。</div>
+              <div class="server-desc">
+                Tarayıcı otomasyonu, web sayfası ekran görüntülerini destekler, PDF Oluşturma, sayfa
+                etkileşimi vb..
+              </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">npx -y @modelcontextprotocol/server-puppeteer</div>
               </div>
@@ -634,7 +672,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-puppeteer"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-puppeteer" hidden>
                   <pre><span class="key">"puppeteer"</span>: {
@@ -644,8 +682,8 @@ claude mcp remove memory</pre>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">浏览器</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">Tarayıcı</span>
               </div>
               <div class="server-links">
                 <a
@@ -663,11 +701,13 @@ claude mcp remove memory</pre>
                 <div class="server-icon">🔍</div>
                 <div class="server-name">Brave Search</div>
               </div>
-              <div class="server-desc">Brave 搜索 API 集成，支持网页搜索和本地搜索。</div>
+              <div class="server-desc">
+                Brave Ara API Web aramasını ve yerel aramayı desteklemek için entegre edilmiştir.
+              </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">npx -y @modelcontextprotocol/server-brave-search</div>
               </div>
@@ -679,7 +719,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-brave-search"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-brave-search" hidden>
                   <pre><span class="key">"brave-search"</span>: {
@@ -689,12 +729,12 @@ claude mcp remove memory</pre>
     <span class="key">"BRAVE_API_KEY"</span>: <span class="string">"your_api_key"</span>
   }
 }</pre>
-                  <div class="env-note">⚠️ 需要申请 Brave Search API Key</div>
+                  <div class="env-note">⚠️ Başvurulması gerekiyor Brave Search API Key</div>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">搜索</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">Ara</span>
               </div>
               <div class="server-links">
                 <a
@@ -712,11 +752,14 @@ claude mcp remove memory</pre>
                 <div class="server-icon">💬</div>
                 <div class="server-name">Slack</div>
               </div>
-              <div class="server-desc">Slack 工作区集成，支持发送消息、管理频道等。</div>
+              <div class="server-desc">
+                Slack Çalışma alanı entegrasyonu mesaj göndermeyi, kanalları yönetmeyi vb.
+                destekler..
+              </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">npx -y @modelcontextprotocol/server-slack</div>
               </div>
@@ -728,7 +771,7 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-slack"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-slack" hidden>
                   <pre><span class="key">"slack"</span>: {
@@ -739,12 +782,12 @@ claude mcp remove memory</pre>
     <span class="key">"SLACK_TEAM_ID"</span>: <span class="string">"T0xxxx"</span>
   }
 }</pre>
-                  <div class="env-note">⚠️ 需要创建 Slack App 并获取 Bot Token</div>
+                  <div class="env-note">⚠️ yaratman gerekiyor Slack App ve al Bot Token</div>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">通讯</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">İletişim</span>
               </div>
               <div class="server-links">
                 <a
@@ -762,11 +805,13 @@ claude mcp remove memory</pre>
                 <div class="server-icon">📁</div>
                 <div class="server-name">Google Drive</div>
               </div>
-              <div class="server-desc">Google Drive 文件访问，支持搜索和读取文档内容。</div>
+              <div class="server-desc">
+                Google Drive Dosya erişimi, belge içeriğini aramayı ve okumayı destekler.
+              </div>
               <div class="server-install">
                 <div class="install-header">
-                  <span>安装命令</span>
-                  <button type="button" onclick="copyInstall(this)">复制</button>
+                  <span>Kurulum komutu</span>
+                  <button type="button" onclick="copyInstall(this)">Kopyala</button>
                 </div>
                 <div class="install-cmd">npx -y @modelcontextprotocol/server-gdrive</div>
               </div>
@@ -778,19 +823,19 @@ claude mcp remove memory</pre>
                   aria-expanded="false"
                   aria-controls="config-gdrive"
                 >
-                  ▶ 查看配置示例
+                  ▶ Yapılandırma örneklerini görüntüleyin
                 </button>
                 <div class="config-content" id="config-gdrive" hidden>
                   <pre><span class="key">"gdrive"</span>: {
   <span class="key">"command"</span>: <span class="string">"npx"</span>,
   <span class="key">"args"</span>: [<span class="string">"-y"</span>, <span class="string">"@modelcontextprotocol/server-gdrive"</span>]
 }</pre>
-                  <div class="env-note">⚠️ 首次使用需要 OAuth 授权</div>
+                  <div class="env-note">⚠️ İlk kullanım için gerekli OAuth Yetkilendir</div>
                 </div>
               </div>
               <div class="server-tags">
-                <span class="server-tag">官方</span>
-                <span class="server-tag">云存储</span>
+                <span class="server-tag">resmi</span>
+                <span class="server-tag">bulut depolama</span>
               </div>
               <div class="server-links">
                 <a
@@ -807,12 +852,12 @@ claude mcp remove memory</pre>
 
         <!-- 更多资源 -->
         <div class="section">
-          <h3>📚 更多资源</h3>
+          <h3>📚 Daha fazla kaynak</h3>
           <p>
             <a href="mcp-clients" data-file-href="mcp-clients.html" class="resource-link alt">
-              MCP 客户端大全
+              MCP Müşteri ansiklopedisi
             </a>
-            - 支持 MCP 的 AI 客户端和开发工具
+            - destek MCP arasında AI Müşteriler ve geliştirme araçları
             <br />
             <a
               href="https://github.com/modelcontextprotocol/servers"
@@ -820,9 +865,9 @@ claude mcp remove memory</pre>
               rel="noopener"
               class="resource-link"
             >
-              官方服务器仓库
+              Resmi sunucu deposu
             </a>
-            - 所有官方 MCP 服务器源码
+            - Hepsi resmi MCP Sunucu kaynak kodu
             <br />
             <a
               href="https://github.com/punkpeye/awesome-mcp-servers"
@@ -832,15 +877,15 @@ claude mcp remove memory</pre>
             >
               Awesome MCP Servers
             </a>
-            - 社区维护的 MCP 服务器列表
+            - topluluk tarafından sürdürülen MCP Sunucu listesi
             <br />
             <a href="https://mcp.so" target="_blank" rel="noopener" class="resource-link">mcp.so</a>
-            - MCP 服务器搜索和发现平台
+            - MCP Sunucu arama ve keşif platformu
             <br />
             <a href="https://mcp.aibase.cn" target="_blank" rel="noopener" class="resource-link">
               AIbase MCP
             </a>
-            - 收录 12 万+ MCP 服务器的中文平台
+            - dahil 12 milyon+ MCP Sunucunun Çin platformu
             <br />
             <a
               href="https://modelcontextprotocol.io/docs"
@@ -848,21 +893,27 @@ claude mcp remove memory</pre>
               rel="noopener"
               class="resource-link"
             >
-              MCP 官方文档
+              MCP Resmi belgeler
             </a>
-            - 协议规范和开发指南
+            - Protokol Özellikleri ve Geliştirme Yönergeleri
           </p>
         </div>
 
         <footer>
           <p>
-            <a href="https://modelcontextprotocol.io" target="_blank" rel="noopener">MCP 官网</a>
+            <a href="https://modelcontextprotocol.io" target="_blank" rel="noopener">
+              MCP Resmi web sitesi
+            </a>
             <span style="margin: 0 8px">·</span>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noopener">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noopener"
+            >
               GitHub
             </a>
             <span style="margin: 0 8px">·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

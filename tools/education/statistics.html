@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>统计学计算器 - WebUtils</title>
+    <title>istatistik hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="统计学基础计算" />
-    <meta name="keywords" content="统计 均值 方差 标准差" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="İstatistiklerin temel hesaplamaları" />
+    <meta name="keywords" content="İstatistik Ortalama Varyans Standart Sapma" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/education/statistics" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/education/statistics" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="统计学计算器 - WebUtils" />
-    <meta property="og:description" content="统计学基础计算" />
+    <meta property="og:title" content="istatistik hesaplayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="İstatistiklerin temel hesaplamaları" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/education/statistics" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/education/statistics" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="统计学计算器 - WebUtils" />
-    <meta name="twitter:description" content="统计学基础计算" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="istatistik hesaplayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="İstatistiklerin temel hesaplamaları" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "统计学计算器",
-            "item": "https://tools.realtime-ai.chat/tools/education/statistics"
+            "name": "istatistik hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/education/statistics"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "统计学计算器 - WebUtils",
+        "name": "istatistik hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -564,112 +564,115 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📊 统计学计算器</h1>
-        <p class="subtitle">计算均值、方差、标准差等统计量</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>istatistik hesaplayıcısı</h1>
+        <p class="subtitle">Ortalama, varyans, standart sapma vb. istatistikleri hesaplayın.</p>
 
         <div class="card">
-          <div class="card-title">输入数据</div>
+          <div class="card-title">Verileri girin</div>
           <div class="form-group">
-            <label>数据（用逗号、空格或换行分隔）</label>
+            <label>Veriler (virgül, boşluk veya yeni satırlarla ayrılmış)</label>
             <textarea
               id="dataInput"
               rows="4"
-              placeholder="例如: 85, 90, 78, 92, 88, 95, 72, 80, 85, 91"
+              placeholder="örneğin: 85, 90, 78, 92, 88, 95, 72, 80, 85, 91"
               oninput="calculate()"
             >
 85, 90, 78, 92, 88, 95, 72, 80, 85, 91</textarea>
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="calculate()">计算</button>
-            <button class="btn btn-outline" onclick="loadSample()">加载示例</button>
-            <button class="btn btn-outline" onclick="clearData()">清空</button>
+            <button class="btn btn-primary" onclick="calculate()">Hesapla</button>
+            <button class="btn btn-outline" onclick="loadSample()">Örnekler yükleniyor</button>
+            <button class="btn btn-outline" onclick="clearData()">Temizle</button>
           </div>
 
           <div class="data-preview" id="dataPreview"></div>
         </div>
 
         <div class="result-hero" id="resultHero" style="display: none">
-          <div class="label">数据个数 n</div>
+          <div class="label">Veri sayısı n</div>
           <div class="big" id="countValue">0</div>
         </div>
 
         <div class="card" id="statsCard" style="display: none">
-          <div class="card-title">描述统计</div>
+          <div class="card-title">Tanımlayıcı İstatistikler</div>
 
           <div class="stats-grid">
             <div class="stat-item">
               <div class="value" id="meanValue">-</div>
-              <div class="label">均值 (Mean)</div>
+              <div class="label">demek (Mean)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="medianValue">-</div>
-              <div class="label">中位数 (Median)</div>
+              <div class="label">medyan (Median)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="modeValue">-</div>
-              <div class="label">众数 (Mode)</div>
+              <div class="label">mod (Mode)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="rangeValue">-</div>
-              <div class="label">极差 (Range)</div>
+              <div class="label">Çok fakir (Range)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="varianceValue">-</div>
-              <div class="label">方差 (Variance)</div>
+              <div class="label">varyans (Variance)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="stdValue">-</div>
-              <div class="label">标准差 (Std Dev)</div>
+              <div class="label">standart sapma (Std Dev)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="minValue">-</div>
-              <div class="label">最小值 (Min)</div>
+              <div class="label">minimum değer (Min)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="maxValue">-</div>
-              <div class="label">最大值 (Max)</div>
+              <div class="label">maksimum değer (Max)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="sumValue">-</div>
-              <div class="label">总和 (Sum)</div>
+              <div class="label">toplam (Sum)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="q1Value">-</div>
-              <div class="label">下四分位 (Q1)</div>
+              <div class="label">alt çeyrek (Q1)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="q3Value">-</div>
-              <div class="label">上四分位 (Q3)</div>
+              <div class="label">üst çeyrek (Q3)</div>
             </div>
             <div class="stat-item">
               <div class="value" id="iqrValue">-</div>
-              <div class="label">四分位距 (IQR)</div>
+              <div class="label">çeyrekler arası aralık (IQR)</div>
             </div>
           </div>
 
           <div class="formula">
-            均值: x̄ = Σxᵢ/n &nbsp;&nbsp; 方差: σ² = Σ(xᵢ-x̄)²/n &nbsp;&nbsp; 标准差: σ = √σ²
+            demek: x̄ = Σxᵢ/n &nbsp;&nbsp; varyans: σ² = Σ(xᵢ-x̄)²/n &nbsp;&nbsp; standart sapma: σ =
+            √σ²
           </div>
         </div>
 
         <div class="card" id="freqCard" style="display: none">
-          <div class="card-title">频率分布</div>
+          <div class="card-title">frekans dağılımı</div>
           <div class="chart-container">
             <canvas id="histChart"></canvas>
           </div>
           <table class="frequency-table" id="freqTable">
             <thead>
               <tr>
-                <th>区间</th>
-                <th>频数</th>
-                <th>频率</th>
-                <th>累积频率</th>
+                <th>aralık</th>
+                <th>Frekans</th>
+                <th>Frekans</th>
+                <th>kümülatif frekans</th>
               </tr>
             </thead>
             <tbody id="freqBody"></tbody>
@@ -677,35 +680,35 @@
         </div>
 
         <div class="card">
-          <div class="card-title">公式说明</div>
+          <div class="card-title">Formül açıklaması</div>
           <div class="note">
             <p>
-              <strong>均值 (Mean)</strong>
-              : 所有数据的算术平均值
+              <strong>demek (Mean)</strong>
+              : Tüm verilerin aritmetik ortalaması
             </p>
             <p>
-              <strong>中位数 (Median)</strong>
-              : 将数据排序后处于中间位置的值
+              <strong>medyan (Median)</strong>
+              : Veriler sıralandıktan sonra ortadaki değer
             </p>
             <p>
-              <strong>众数 (Mode)</strong>
-              : 出现次数最多的值
+              <strong>mod (Mode)</strong>
+              : En sık karşılaşılan değer
             </p>
             <p>
-              <strong>方差 (Variance)</strong>
-              : 数据与均值差的平方的平均值，衡量离散程度
+              <strong>varyans (Variance)</strong>
+              : Dağılım derecesini ölçen, veriler ile ortalama arasındaki kare farkların ortalaması
             </p>
             <p>
-              <strong>标准差 (Standard Deviation)</strong>
-              : 方差的平方根，更直观的离散度量
+              <strong>standart sapma (Standard Deviation)</strong>
+              : Varyansın karekökü, daha sezgisel bir dağılım ölçüsü
             </p>
             <p>
-              <strong>四分位数</strong>
-              : Q1为25%分位数，Q3为75%分位数
+              <strong>çeyrekler</strong>
+              : Q1için25%niceliksel, Q3için75%niceliksel
             </p>
             <p>
-              <strong>四分位距 (IQR)</strong>
-              : Q3 - Q1，衡量数据的中间50%的分散程度
+              <strong>çeyrekler arası aralık (IQR)</strong>
+              : Q3 - Q1, Verilerin ortasını ölçün50%dağılım derecesi
             </p>
           </div>
         </div>

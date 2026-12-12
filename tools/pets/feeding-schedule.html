@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>宠物喂食提醒 - WebUtils</title>
+    <title>Evcil hayvan besleme hatırlatıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="宠物喂食时间提醒，记录喂食历史" />
-    <meta name="keywords" content="宠物 喂食 提醒 pet feeding schedule reminder" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Evcil hayvan besleme süresi hatırlatıcısı, besleme geçmişini kaydedin"
+    />
+    <meta
+      name="keywords"
+      content="Evcil hayvan besleme hatırlatıcısı pet feeding schedule reminder"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/pets/feeding-schedule" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/pets/feeding-schedule" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="宠物喂食提醒 - WebUtils" />
-    <meta property="og:description" content="宠物喂食时间提醒，记录喂食历史" />
+    <meta property="og:title" content="Evcil hayvan besleme hatırlatıcısı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Evcil hayvan besleme süresi hatırlatıcısı, besleme geçmişini kaydedin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/pets/feeding-schedule" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/pets/feeding-schedule" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="宠物喂食提醒 - WebUtils" />
-    <meta name="twitter:description" content="宠物喂食时间提醒，记录喂食历史" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Evcil hayvan besleme hatırlatıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Evcil hayvan besleme süresi hatırlatıcısı, besleme geçmişini kaydedin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "宠物工具",
-            "item": "https://tools.realtime-ai.chat/tools/pets/"
+            "name": "Evcil hayvanlar",
+            "item": "https://tools.veridostu.com/tools/pets/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "宠物喂食提醒",
-            "item": "https://tools.realtime-ai.chat/tools/pets/feeding-schedule"
+            "name": "Evcil hayvan besleme hatırlatıcısı",
+            "item": "https://tools.veridostu.com/tools/pets/feeding-schedule"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "宠物喂食提醒 - WebUtils",
+        "name": "Evcil hayvan besleme hatırlatıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -150,14 +162,16 @@
         color: var(--color-accent-cyan);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🍖 宠物喂食提醒</h1>
+        <h1>Evcil hayvan besleme hatırlatıcısı</h1>
         <div class="card">
-          <div class="time" id="lastFed">未喂食</div>
-          <button onclick="markFed()">✅ 已喂食</button>
+          <div class="time" id="lastFed">beslenmedi</div>
+          <button onclick="markFed()">✅ Fed</button>
         </div>
         <div class="card">
           <div id="schedule"></div>

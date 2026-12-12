@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>车牌归属地查询 - WebUtils</title>
+    <title>Plaka sahipliği sorgulama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="查询车牌号码归属地，支持全国省市" />
-    <meta name="keywords" content="车牌 归属地 省份 城市 牌照 汽车" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Ülke genelinde plaka numarasının konumunu, destekleyici il ve şehirleri sorgulayın"
+    />
+    <meta name="keywords" content="Plaka, il, şehir, plaka, araba" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/license-plate-lookup" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/license-plate-lookup" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="车牌归属地查询 - WebUtils" />
-    <meta property="og:description" content="查询车牌号码归属地，支持全国省市" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Plaka sahipliği sorgulama - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/life/license-plate-lookup"
+      property="og:description"
+      content="Ülke genelinde plaka numarasının konumunu, destekleyici il ve şehirleri sorgulayın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/license-plate-lookup" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="车牌归属地查询 - WebUtils" />
-    <meta name="twitter:description" content="查询车牌号码归属地，支持全国省市" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Plaka sahipliği sorgulama - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Ülke genelinde plaka numarasının konumunu, destekleyici il ve şehirleri sorgulayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "车牌归属地查询",
-            "item": "https://tools.realtime-ai.chat/tools/life/license-plate-lookup"
+            "name": "Plaka sahipliği sorgulama",
+            "item": "https://tools.veridostu.com/tools/life/license-plate-lookup"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "车牌归属地查询 - WebUtils",
+        "name": "Plaka sahipliği sorgulama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -577,9 +583,11 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">车牌归属地查询</h1>
+    <h1 class="tool-page-heading">Plaka sahipliği sorgulama</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
@@ -587,17 +595,17 @@
             <input
               type="text"
               id="plateInput"
-              placeholder="输入车牌号，如：京A、沪B"
+              placeholder="Plaka numarasını girin, örneğin: PekinA, ŞangayB"
               maxlength="7"
               oninput="search()"
             />
-            <button onclick="search()">🔍 查询</button>
+            <button onclick="search()">🔍 Sorgu</button>
           </div>
 
           <div class="result-box" id="resultBox">
-            <div class="result-plate" id="resultPlate">京A</div>
-            <div class="result-location" id="resultLocation">北京市</div>
-            <div class="result-detail" id="resultDetail">首都，直辖市</div>
+            <div class="result-plate" id="resultPlate">PekinA</div>
+            <div class="result-location" id="resultLocation">Pekin</div>
+            <div class="result-detail" id="resultDetail">başkent, belediye</div>
           </div>
         </div>
 
@@ -608,7 +616,7 @@
 
         <div class="card">
           <div class="legend">
-            <h3>🏷️ 省份简称对照</h3>
+            <h3>🏷️ İl kısaltma karşılaştırması</h3>
             <div class="legend-grid" id="legendGrid"></div>
           </div>
         </div>

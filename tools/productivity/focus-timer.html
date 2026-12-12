@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>专注力计时器 - WebUtils</title>
+    <title>Odaklanma zamanlayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="极简专注计时器，帮助保持专注，提升工作效率" />
-    <meta name="keywords" content="专注 计时器 番茄钟 效率 focus timer productivity pomodoro" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Odaklanmanıza ve iş verimliliğini artırmanıza yardımcı olan minimalist odak zamanlayıcısı"
+    />
+    <meta
+      name="keywords"
+      content="odaklama zamanlayıcısı pomodoro verimliliği focus timer productivity pomodoro"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/productivity/focus-timer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/productivity/focus-timer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="专注力计时器 - WebUtils" />
-    <meta property="og:description" content="极简专注计时器，帮助保持专注，提升工作效率" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Odaklanma zamanlayıcısı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/productivity/focus-timer"
+      property="og:description"
+      content="Odaklanmanıza ve iş verimliliğini artırmanıza yardımcı olan minimalist odak zamanlayıcısı"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/productivity/focus-timer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="专注力计时器 - WebUtils" />
-    <meta name="twitter:description" content="极简专注计时器，帮助保持专注，提升工作效率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Odaklanma zamanlayıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Odaklanmanıza ve iş verimliliğini artırmanıza yardımcı olan minimalist odak zamanlayıcısı"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "效率工具",
-            "item": "https://tools.realtime-ai.chat/tools/productivity/"
+            "name": "Verimlilik",
+            "item": "https://tools.veridostu.com/tools/productivity/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "专注力计时器",
-            "item": "https://tools.realtime-ai.chat/tools/productivity/focus-timer"
+            "name": "Odaklanma zamanlayıcısı",
+            "item": "https://tools.veridostu.com/tools/productivity/focus-timer"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "专注力计时器 - WebUtils",
+        "name": "Odaklanma zamanlayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -501,12 +510,14 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="timer-container">
-          <h1>⏱️ 专注力计时器</h1>
+          <h1>Odaklanma zamanlayıcısı</h1>
 
           <div class="progress-ring" style="display: none" id="progressRing">
             <svg width="100%" height="100%" viewBox="0 0 200 200">
@@ -535,15 +546,15 @@
           <div class="timer-display" id="timerDisplay">25:00</div>
 
           <div class="presets">
-            <button class="preset-btn active" onclick="setDuration(25, this)">25 分钟</button>
-            <button class="preset-btn" onclick="setDuration(15, this)">15 分钟</button>
-            <button class="preset-btn" onclick="setDuration(45, this)">45 分钟</button>
-            <button class="preset-btn" onclick="setDuration(60, this)">60 分钟</button>
+            <button class="preset-btn active" onclick="setDuration(25, this)">25 dakika</button>
+            <button class="preset-btn" onclick="setDuration(15, this)">15 dakika</button>
+            <button class="preset-btn" onclick="setDuration(45, this)">45 dakika</button>
+            <button class="preset-btn" onclick="setDuration(60, this)">60 dakika</button>
           </div>
 
           <div class="controls">
-            <button class="control-btn primary" id="startBtn" onclick="start()">开始</button>
-            <button class="control-btn secondary" onclick="reset()">重置</button>
+            <button class="control-btn primary" id="startBtn" onclick="start()">başlangıç</button>
+            <button class="control-btn secondary" onclick="reset()">Sıfırla</button>
           </div>
         </div>
       </div>

@@ -1,43 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>关键词密度分析器 - WebUtils</title>
+    <title>Anahtar Kelime Yoğunluğu Analiz Aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="关键词密度分析器，在线分析，SEO 工具，浏览器本地运行无需上传"
+      content="Anahtar kelime yoğunluğu analizörü, çevrimiçi analiz, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="keyword density 关键词密度分析器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="keyword density Anahtar Kelime Yoğunluğu Analiz Aracı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/seo/keyword-density" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/seo/keyword-density" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="关键词密度分析器 - WebUtils" />
+    <meta property="og:title" content="Anahtar Kelime Yoğunluğu Analiz Aracı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="关键词密度分析器，在线分析，SEO 工具，浏览器本地运行无需上传"
+      content="Anahtar kelime yoğunluğu analizörü, çevrimiçi analiz, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/seo/keyword-density" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/seo/keyword-density" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="关键词密度分析器 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="Anahtar Kelime Yoğunluğu Analiz Aracı - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="关键词密度分析器，在线分析，SEO 工具，浏览器本地运行无需上传"
+      content="Anahtar kelime yoğunluğu analizörü, çevrimiçi analiz, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "SEO 工具",
-            "item": "https://tools.realtime-ai.chat/tools/seo/"
+            "name": "SEO Araçlar",
+            "item": "https://tools.veridostu.com/tools/seo/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "关键词密度分析器",
-            "item": "https://tools.realtime-ai.chat/tools/seo/keyword-density"
+            "name": "Anahtar Kelime Yoğunluğu Analiz Aracı",
+            "item": "https://tools.veridostu.com/tools/seo/keyword-density"
           }
         ]
       }
@@ -78,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "关键词密度分析器 - WebUtils",
+        "name": "Anahtar Kelime Yoğunluğu Analiz Aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -661,20 +664,25 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>📊 关键词密度分析</h1>
-          <p>分析文本中关键词的出现频率和密度，优化 SEO 内容</p>
+          <h1>Anahtar Kelime Yoğunluğu Analiz Aracı</h1>
+          <p>
+            Metindeki anahtar kelimelerin sıklığını ve yoğunluğunu analiz edin ve optimize edin SEO
+            içerik
+          </p>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📝 输入文本内容</div>
+          <div class="panel-title">📝 Metin içeriğini girin</div>
           <textarea
             id="textInput"
-            placeholder="粘贴您的文章或网页内容..."
+            placeholder="Makalenizi veya web içeriğinizi yapıştırın..."
             oninput="analyze()"
           ></textarea>
 
@@ -683,10 +691,10 @@
               type="text"
               class="keyword-input"
               id="keywordInput"
-              placeholder="输入目标关键词（多个用逗号分隔）"
+              placeholder="Hedef anahtar kelimeleri girin (birden fazlasını virgülle ayırın))"
               onkeyup="if (event.key === 'Enter') analyze();"
             />
-            <button class="btn" onclick="analyze()">分析</button>
+            <button class="btn" onclick="analyze()">analiz</button>
           </div>
         </div>
 
@@ -694,26 +702,26 @@
           <div class="stats-grid">
             <div class="stat-card">
               <div class="stat-value" id="totalWords">0</div>
-              <div class="stat-label">总字数</div>
+              <div class="stat-label">Toplam kelime sayısı</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="totalChars">0</div>
-              <div class="stat-label">总字符</div>
+              <div class="stat-label">toplam karakter</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="uniqueWords">0</div>
-              <div class="stat-label">不重复词</div>
+              <div class="stat-label">tekrarlanan kelimeler yok</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="avgDensity">0%</div>
-              <div class="stat-label">平均密度</div>
+              <div class="stat-label">ortalama yoğunluk</div>
             </div>
           </div>
 
           <div id="keywordResults"></div>
 
           <div class="top-words">
-            <div class="top-words-title">🔥 高频词汇 TOP 10</div>
+            <div class="top-words-title">🔥 yüksek frekanslı kelime bilgisi TOP 10</div>
             <div class="word-list" id="topWordsList"></div>
           </div>
         </div>

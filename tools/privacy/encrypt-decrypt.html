@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>AES 加密解密 - WebUtils</title>
+    <title>AES Şifreleme ve şifre çözme | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="使用 AES-GCM 算法进行文本加密和解密" />
-    <meta name="keywords" content="aes 加密 解密 密码 安全" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Kullanım AES-GCM Metin şifreleme ve şifre çözme algoritmaları"
+    />
+    <meta name="keywords" content="aes Şifreleme Şifre Çözme Şifre Güvenliği" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/privacy/encrypt-decrypt" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/privacy/encrypt-decrypt" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="AES 加密解密 - WebUtils" />
-    <meta property="og:description" content="使用 AES-GCM 算法进行文本加密和解密" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="AES Şifreleme ve şifre çözme - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/privacy/encrypt-decrypt"
+      property="og:description"
+      content="Kullanım AES-GCM Metin şifreleme ve şifre çözme algoritmaları"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/privacy/encrypt-decrypt" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="AES 加密解密 - WebUtils" />
-    <meta name="twitter:description" content="使用 AES-GCM 算法进行文本加密和解密" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="AES Şifreleme ve şifre çözme - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Kullanım AES-GCM Metin şifreleme ve şifre çözme algoritmaları"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "隐私安全",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/"
+            "name": "Gizlilik",
+            "item": "https://tools.veridostu.com/tools/privacy/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "AES 加密解密",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/encrypt-decrypt"
+            "name": "AES Şifreleme ve şifre çözme",
+            "item": "https://tools.veridostu.com/tools/privacy/encrypt-decrypt"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "AES 加密解密 - WebUtils",
+        "name": "AES Şifreleme ve şifre çözme - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -623,45 +629,47 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
-          <h1>AES 加密解密</h1>
-          <p class="subtitle">使用 AES-GCM 算法进行文本加密和解密</p>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
+          <h1>AES Şifreleme ve şifre çözme</h1>
+          <p class="subtitle">Kullanım AES-GCM Metin şifreleme ve şifre çözme algoritmaları</p>
         </header>
 
         <div class="card">
           <div class="mode-tabs">
-            <button class="mode-tab active" data-mode="encrypt">加密</button>
-            <button class="mode-tab" data-mode="decrypt">解密</button>
+            <button class="mode-tab active" data-mode="encrypt">Şifreleme</button>
+            <button class="mode-tab" data-mode="decrypt">Şifreyi çöz</button>
           </div>
 
           <div class="form-group">
-            <label id="input-label">明文</label>
-            <textarea id="input" placeholder="输入要加密的文本..."></textarea>
+            <label id="input-label">düz metin</label>
+            <textarea id="input" placeholder="Şifrelenecek metni girin..."></textarea>
           </div>
 
           <div class="form-group">
-            <label>密码</label>
+            <label>Şifre</label>
             <div class="password-wrapper">
-              <input type="password" id="password" placeholder="输入加密密码" />
-              <button type="button" class="toggle-password" id="togglePassword">显示</button>
+              <input type="password" id="password" placeholder="Şifreleme şifresini girin" />
+              <button type="button" class="toggle-password" id="togglePassword">göstermek</button>
             </div>
           </div>
 
           <div class="row">
             <div class="form-group">
-              <label>密钥长度</label>
+              <label>Anahtar uzunluğu</label>
               <select id="keyLength">
-                <option value="128">AES-128 (128 位)</option>
-                <option value="256" selected="">AES-256 (256 位)</option>
+                <option value="128">AES-128 (128 Bit)</option>
+                <option value="256" selected="">AES-256 (256 Bit)</option>
               </select>
             </div>
             <div class="form-group">
-              <label>输出格式</label>
+              <label>Çıkış formatı</label>
               <select id="outputFormat">
                 <option value="base64" selected="">Base64</option>
                 <option value="hex">Hex</option>
@@ -670,24 +678,25 @@
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-primary" id="processBtn">加密</button>
-            <button class="btn btn-secondary" id="clearBtn">清空</button>
+            <button class="btn btn-primary" id="processBtn">Şifreleme</button>
+            <button class="btn btn-secondary" id="clearBtn">Temizle</button>
           </div>
 
           <div class="output-section">
             <div class="output-header">
-              <label id="output-label">密文</label>
-              <button class="copy-btn" id="copyBtn">复制</button>
+              <label id="output-label">şifre metni</label>
+              <button class="copy-btn" id="copyBtn">Kopyala</button>
             </div>
             <div class="output-box" id="output"></div>
             <div class="error" id="error"></div>
           </div>
 
           <div class="info-box">
-            <strong>安全说明：</strong>
-            使用 AES-GCM 模式，自动生成随机 IV（初始化向量）和盐值。 输出格式：
+            <strong>Güvenlik talimatları:</strong>
+            Kullanım AES-GCM Desen, otomatik olarak rastgele oluştur IV(başlatma vektörü) ve tuz
+            değeri. Çıkış formatı:
             <code>盐值(16字节) + IV(12字节) + 密文 + 认证标签(16字节)</code>
-            。 所有加密操作均在浏览器本地完成，数据不会上传到服务器。
+            . Tüm şifreleme işlemleri tarayıcıda yerel olarak yapılır ve veriler sunucuya yüklenmez.
           </div>
         </div>
       </div>

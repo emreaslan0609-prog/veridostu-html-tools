@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Pinball Game - WebUtils</title>
+    <title>Langırt Oyunu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Pinball Game，在线使用，小游戏，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Pinball Game, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="pinball game" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/game/pinball-game" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/game/pinball-game" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Pinball Game - WebUtils" />
+    <meta property="og:title" content="Pinball Game - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Pinball Game，在线使用，小游戏，浏览器本地运行无需上传"
+      content="Pinball Game, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/game/pinball-game" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/game/pinball-game" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Pinball Game - WebUtils" />
+    <meta name="twitter:title" content="Pinball Game - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Pinball Game，在线使用，小游戏，浏览器本地运行无需上传"
+      content="Pinball Game, Çevrimiçi kullanım, küçük oyunlar, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "小游戏",
-            "item": "https://tools.realtime-ai.chat/tools/game/"
+            "name": "Oyunlar",
+            "item": "https://tools.veridostu.com/tools/game/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Pinball Game",
-            "item": "https://tools.realtime-ai.chat/tools/game/pinball-game"
+            "item": "https://tools.veridostu.com/tools/game/pinball-game"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Pinball Game - WebUtils",
+        "name": "Pinball Game - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -467,37 +470,39 @@
         color: var(--color-text-secondary);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Pinball Game</h1>
+    <h1 class="tool-page-heading">Langırt Oyunu</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="stats">
           <div class="stat-item">
             <div class="stat-value" id="score">0</div>
-            <div class="stat-label">分数</div>
+            <div class="stat-label">puan</div>
           </div>
           <div class="stat-item">
             <div class="stat-value" id="combo">x1</div>
-            <div class="stat-label">连击</div>
+            <div class="stat-label">karma</div>
           </div>
           <div class="stat-item">
             <div class="stat-value" id="balls">3</div>
-            <div class="stat-label">球数</div>
+            <div class="stat-label">Top sayısı</div>
           </div>
         </div>
 
         <div class="game-wrapper">
           <canvas id="gameCanvas"></canvas>
           <div class="overlay" id="overlay">
-            <h2>🎱 弹球游戏</h2>
-            <p>用挡板反弹球击中目标</p>
-            <p>每次击中增加连击倍数</p>
-            <button class="btn" onclick="startGame()">开始游戏</button>
+            <h2>🎱 tilt oyunu</h2>
+            <p>Zıplayan topla hedefi vur</p>
+            <p>Her vuruş kombo çarpanını artırır</p>
+            <button class="btn" onclick="startGame()">Oyunu başlat</button>
           </div>
         </div>
 
-        <div class="controls-hint">← → 方向键或鼠标移动挡板</div>
+        <div class="controls-hint">← → Çerçeveyi hareket ettirmek için ok tuşları veya fare</div>
       </div>
     </div>
 

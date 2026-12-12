@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>宠物年龄计算器 - WebUtils</title>
+    <title>Evcil Hayvan Yaşı Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="将猫狗年龄转换为人类年龄" />
-    <meta name="keywords" content="宠物 年龄 猫 狗 pet age calculator cat dog" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Köpek ve kedi yaşını insan yaşına dönüştürün" />
+    <meta name="keywords" content="evcil hayvan yaşı kedi köpek pet age calculator cat dog" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/pets/pet-age-calculator-cn" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/pets/pet-age-calculator-cn" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="宠物年龄计算器 - WebUtils" />
-    <meta property="og:description" content="将猫狗年龄转换为人类年龄" />
+    <meta property="og:title" content="Evcil Hayvan Yaşı Hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Köpek ve kedi yaşını insan yaşına dönüştürün" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/pets/pet-age-calculator-cn"
+      content="https://tools.veridostu.com/tools/pets/pet-age-calculator-cn"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="宠物年龄计算器 - WebUtils" />
-    <meta name="twitter:description" content="将猫狗年龄转换为人类年龄" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Evcil Hayvan Yaşı Hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Köpek ve kedi yaşını insan yaşına dönüştürün" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "宠物工具",
-            "item": "https://tools.realtime-ai.chat/tools/pets/"
+            "name": "Evcil hayvanlar",
+            "item": "https://tools.veridostu.com/tools/pets/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "宠物年龄计算器",
-            "item": "https://tools.realtime-ai.chat/tools/pets/pet-age-calculator-cn"
+            "name": "Evcil Hayvan Yaşı Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/pets/pet-age-calculator-cn"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "宠物年龄计算器 - WebUtils",
+        "name": "Evcil Hayvan Yaşı Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -558,47 +558,54 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">宠物年龄计算</span>
+          <span class="breadcrumb-current">evcil hayvan yaşı hesaplama</span>
         </nav>
 
-        <h1>🐾 宠物年龄计算器</h1>
-        <p class="subtitle">将宠物年龄转换为人类年龄</p>
+        <h1>Evcil Hayvan Yaşı Hesaplayıcı</h1>
+        <p class="subtitle">Evcil hayvan yaşını insan yaşına dönüştürün</p>
 
         <div class="card">
-          <div class="card-title">🐕 选择宠物类型</div>
+          <div class="card-title">🐕 Evcil hayvan türünü seçin</div>
           <div class="pet-selector">
             <button class="pet-btn active" onclick="selectPet('dog')">
               <div class="pet-icon">🐕</div>
-              <div>狗狗</div>
+              <div>köpek</div>
             </button>
             <button class="pet-btn" onclick="selectPet('cat')">
               <div class="pet-icon">🐈</div>
-              <div>猫咪</div>
+              <div>kedi</div>
             </button>
           </div>
 
           <div class="form-group" id="dogSizeGroup">
-            <label>狗狗体型</label>
+            <label>köpek boyutu</label>
             <select id="dogSize" onchange="calculate()">
-              <option value="small">小型犬 (&lt; 9kg)</option>
-              <option value="medium" selected="">中型犬 (9-22kg)</option>
-              <option value="large">大型犬 (&gt; 22kg)</option>
+              <option value="small">küçük köpek (&lt; 9kg)</option>
+              <option value="medium" selected="">orta boy köpek (9-22kg)</option>
+              <option value="large">büyük köpekler (&gt; 22kg)</option>
             </select>
           </div>
 
           <div class="form-group">
-            <label id="ageLabel">宠物年龄 (岁)</label>
+            <label id="ageLabel">evcil hayvan yaşı (yaşında)</label>
             <input
               type="number"
               id="petAge"
@@ -607,46 +614,48 @@
               max="30"
               step="0.1"
               oninput="calculate()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
         </div>
 
         <div class="result">
-          <div class="result-label">相当于人类年龄</div>
+          <div class="result-label">insan yaşına eşdeğer</div>
           <div class="result-value" id="humanAge">28</div>
-          <div class="result-label">岁</div>
+          <div class="result-label">yaşında</div>
 
           <div class="life-stage" id="lifeStage">
-            <div class="life-stage-title">生命阶段：青年期</div>
-            <div class="life-stage-desc">宠物正处于精力旺盛的黄金时期</div>
+            <div class="life-stage-title">Yaşam evresi: ergenlik</div>
+            <div class="life-stage-desc">Evcil hayvanlar en enerjik yıllarındadır</div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📊 年龄对照表</div>
+          <div class="card-title">📊 yaş karşılaştırma tablosu</div>
           <div class="comparison" id="comparisonTable">
             <!-- Will be rendered by JS -->
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">💡 宠物年龄知识</div>
+          <div class="card-title">💡 Evcil hayvan yaşı bilgisi</div>
           <div class="life-stage-desc">
-            <p style="margin-bottom: 1rem"><strong>狗狗年龄计算：</strong></p>
+            <p style="margin-bottom: 1rem"><strong>köpek yaşı hesaplama:</strong></p>
             <ul style="margin-left: 1.5rem; line-height: 2">
-              <li>第1年 ≈ 人类15岁</li>
-              <li>第2年 ≈ 人类24岁</li>
-              <li>之后每年 ≈ 人类4-7岁（取决于体型）</li>
-              <li>小型犬寿命通常比大型犬更长</li>
+              <li>Hayır.1yıl ≈ insan15yaşında</li>
+              <li>Hayır.2yıl ≈ insan24yaşında</li>
+              <li>bundan sonra her yıl ≈ insan4-7yıl (vücut büyüklüğüne bağlı olarak))</li>
+              <li>Küçük köpekler genellikle büyük köpeklerden daha uzun yaşar</li>
             </ul>
-            <p style="margin-top: 1rem; margin-bottom: 1rem"><strong>猫咪年龄计算：</strong></p>
+            <p style="margin-top: 1rem; margin-bottom: 1rem">
+              <strong>Kedi yaşı hesaplaması:</strong>
+            </p>
             <ul style="margin-left: 1.5rem; line-height: 2">
-              <li>第1年 ≈ 人类15岁</li>
-              <li>第2年 ≈ 人类24岁</li>
-              <li>之后每年 ≈ 人类4岁</li>
-              <li>家猫平均寿命12-18岁</li>
+              <li>Hayır.1yıl ≈ insan15yaşında</li>
+              <li>Hayır.2yıl ≈ insan24yaşında</li>
+              <li>bundan sonra her yıl ≈ insan4yaşında</li>
+              <li>Evcil kedilerin ortalama ömrü12-18yaşında</li>
             </ul>
           </div>
         </div>

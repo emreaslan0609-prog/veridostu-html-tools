@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>签证要求查询 - WebUtils</title>
+    <title>Vize gereksinimleri sorgulama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="查询不同国家的签证要求和入境政策" />
-    <meta name="keywords" content="签证 护照 入境 旅游 visa passport travel requirements" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Farklı ülkelerin vize gerekliliklerini ve giriş politikalarını kontrol edin"
+    />
+    <meta name="keywords" content="vize pasaport giriş seyahat visa passport travel requirements" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/visa-requirements" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/visa-requirements" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="签证要求查询 - WebUtils" />
-    <meta property="og:description" content="查询不同国家的签证要求和入境政策" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vize gereksinimleri sorgulama - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/travel/visa-requirements"
+      property="og:description"
+      content="Farklı ülkelerin vize gerekliliklerini ve giriş politikalarını kontrol edin"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/visa-requirements" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="签证要求查询 - WebUtils" />
-    <meta name="twitter:description" content="查询不同国家的签证要求和入境政策" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Vize gereksinimleri sorgulama - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Farklı ülkelerin vize gerekliliklerini ve giriş politikalarını kontrol edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "签证要求查询",
-            "item": "https://tools.realtime-ai.chat/tools/travel/visa-requirements"
+            "name": "Vize gereksinimleri sorgulama",
+            "item": "https://tools.veridostu.com/tools/travel/visa-requirements"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "签证要求查询 - WebUtils",
+        "name": "Vize gereksinimleri sorgulama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -560,70 +566,79 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">签证要求查询</span>
+          <span class="breadcrumb-current">Vize gereksinimleri sorgulama</span>
         </nav>
 
-        <h1>✈️ 签证要求查询</h1>
-        <p class="subtitle">查询不同国家的签证政策和入境要求</p>
+        <h1>Vize gereksinimleri sorgulama</h1>
+        <p class="subtitle">
+          Farklı ülkelerin vize politikalarını ve giriş koşullarını kontrol edin
+        </p>
 
         <div class="card">
-          <div class="card-title">🔍 查询签证要求</div>
+          <div class="card-title">🔍 Vize gerekliliklerini kontrol edin</div>
           <div class="form-group">
-            <label>您的护照国籍</label>
+            <label>Pasaport uyruğunuz</label>
             <select id="passportCountry" onchange="checkVisa()">
-              <option value="">-- 选择国籍 --</option>
-              <option value="CN">中国 🇨🇳</option>
-              <option value="US">美国 🇺🇸</option>
-              <option value="GB">英国 🇬🇧</option>
-              <option value="JP">日本 🇯🇵</option>
-              <option value="KR">韩国 🇰🇷</option>
-              <option value="SG">新加坡 🇸🇬</option>
-              <option value="AU">澳大利亚 🇦🇺</option>
-              <option value="CA">加拿大 🇨🇦</option>
-              <option value="DE">德国 🇩🇪</option>
-              <option value="FR">法国 🇫🇷</option>
+              <option value="">-- Uyruğu seçin --</option>
+              <option value="CN">Çin 🇨🇳</option>
+              <option value="US">Amerika Birleşik Devletleri 🇺🇸</option>
+              <option value="GB">Birleşik Krallık 🇬🇧</option>
+              <option value="JP">Japonya 🇯🇵</option>
+              <option value="KR">Güney Kore 🇰🇷</option>
+              <option value="SG">Singapur 🇸🇬</option>
+              <option value="AU">Avustralya 🇦🇺</option>
+              <option value="CA">Kanada 🇨🇦</option>
+              <option value="DE">Almanya 🇩🇪</option>
+              <option value="FR">Fransa 🇫🇷</option>
             </select>
           </div>
           <div class="form-group">
-            <label>目的地国家</label>
+            <label>hedef ülke</label>
             <select id="destination" onchange="checkVisa()">
-              <option value="">-- 选择目的地 --</option>
+              <option value="">-- Hedef seçin --</option>
               <optgroup label="亚洲">
-                <option value="TH">泰国</option>
-                <option value="JP">日本</option>
-                <option value="KR">韩国</option>
-                <option value="SG">新加坡</option>
-                <option value="MY">马来西亚</option>
-                <option value="VN">越南</option>
-                <option value="ID">印度尼西亚</option>
+                <option value="TH">Tayland</option>
+                <option value="JP">Japonya</option>
+                <option value="KR">Güney Kore</option>
+                <option value="SG">Singapur</option>
+                <option value="MY">malezya</option>
+                <option value="VN">Vietnam</option>
+                <option value="ID">Endonezya</option>
               </optgroup>
               <optgroup label="欧洲">
-                <option value="GB">英国</option>
-                <option value="FR">法国</option>
-                <option value="DE">德国</option>
-                <option value="IT">意大利</option>
-                <option value="ES">西班牙</option>
+                <option value="GB">Birleşik Krallık</option>
+                <option value="FR">Fransa</option>
+                <option value="DE">Almanya</option>
+                <option value="IT">İtalya</option>
+                <option value="ES">İspanya</option>
               </optgroup>
               <optgroup label="美洲">
-                <option value="US">美国</option>
-                <option value="CA">加拿大</option>
-                <option value="MX">墨西哥</option>
-                <option value="BR">巴西</option>
+                <option value="US">Amerika Birleşik Devletleri</option>
+                <option value="CA">Kanada</option>
+                <option value="MX">Meksika</option>
+                <option value="BR">Brezilya</option>
               </optgroup>
               <optgroup label="大洋洲">
-                <option value="AU">澳大利亚</option>
-                <option value="NZ">新西兰</option>
+                <option value="AU">Avustralya</option>
+                <option value="NZ">yeni zelanda</option>
               </optgroup>
             </select>
           </div>
@@ -633,60 +648,62 @@
           <div class="visa-status">
             <div class="visa-icon" id="visaIcon">✅</div>
             <div class="visa-text">
-              <h2 id="visaTitle">免签入境</h2>
-              <p id="visaSubtitle">无需申请签证即可入境</p>
+              <h2 id="visaTitle">Vizesiz giriş</h2>
+              <p id="visaSubtitle">Ülkeye giriş için vize başvurusuna gerek yok</p>
             </div>
           </div>
 
           <div class="visa-details">
             <div class="detail-item">
-              <div class="detail-label">停留时间</div>
+              <div class="detail-label">ikamet süresi</div>
               <div class="detail-value" id="stayDuration">--</div>
             </div>
             <div class="detail-item">
-              <div class="detail-label">入境要求</div>
+              <div class="detail-label">Giriş koşulları</div>
               <div class="detail-value" id="entryRequirements">--</div>
             </div>
             <div class="detail-item">
-              <div class="detail-label">护照有效期</div>
+              <div class="detail-label">Pasaport geçerliliği</div>
               <div class="detail-value" id="passportValidity">--</div>
             </div>
           </div>
 
           <div class="notice">
-            <div class="notice-title">⚠️ 重要提示</div>
+            <div class="notice-title">⚠️ Önemli ipuçları</div>
             <div class="notice-text" id="noticeText">
-              签证政策可能随时变化，请在出行前访问目的地国家使领馆官网确认最新要求。
+              Vize politikaları herhangi bir zamanda değişebilir. Seyahate çıkmadan önce en son
+              gereklilikleri doğrulamak için lütfen gideceğiniz ülkenin büyükelçiliği veya
+              konsolosluğunun resmi web sitesini ziyaret edin..
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">🌍 热门目的地（中国护照）</div>
+          <div class="card-title">🌍 Popüler destinasyonlar (Çin pasaportu))</div>
           <div class="country-list">
             <div class="country-card" onclick="selectDestination('TH')">
-              <div class="country-name">🇹🇭 泰国</div>
-              <div class="country-type">免签 30天</div>
+              <div class="country-name">🇹🇭 Tayland</div>
+              <div class="country-type">Vizesiz 30gün</div>
             </div>
             <div class="country-card" onclick="selectDestination('SG')">
-              <div class="country-name">🇸🇬 新加坡</div>
-              <div class="country-type">免签 30天</div>
+              <div class="country-name">🇸🇬 Singapur</div>
+              <div class="country-type">Vizesiz 30gün</div>
             </div>
             <div class="country-card" onclick="selectDestination('MY')">
-              <div class="country-name">🇲🇾 马来西亚</div>
-              <div class="country-type">免签 30天</div>
+              <div class="country-name">🇲🇾 malezya</div>
+              <div class="country-type">Vizesiz 30gün</div>
             </div>
             <div class="country-card" onclick="selectDestination('JP')">
-              <div class="country-name">🇯🇵 日本</div>
-              <div class="country-type">需要签证</div>
+              <div class="country-name">🇯🇵 Japonya</div>
+              <div class="country-type">Vize gerekli</div>
             </div>
             <div class="country-card" onclick="selectDestination('KR')">
-              <div class="country-name">🇰🇷 韩国</div>
-              <div class="country-type">免签 60天</div>
+              <div class="country-name">🇰🇷 Güney Kore</div>
+              <div class="country-type">Vizesiz 60gün</div>
             </div>
             <div class="country-card" onclick="selectDestination('VN')">
-              <div class="country-name">🇻🇳 越南</div>
-              <div class="country-type">落地签</div>
+              <div class="country-name">🇻🇳 Vietnam</div>
+              <div class="country-type">Varışta vize</div>
             </div>
           </div>
         </div>

@@ -4,9 +4,9 @@
  */
 
 const I18N = {
-  currentLang: 'zh-CN',
+  currentLang: 'tr',
   translations: {},
-  supportedLangs: ['zh-CN', 'en'],
+  supportedLangs: ['tr', 'zh-CN', 'en'],
 
   /**
    * Initialize i18n with translations
@@ -21,7 +21,7 @@ const I18N = {
     } else if (browserLang.startsWith('en')) {
       this.currentLang = 'en';
     } else {
-      this.currentLang = 'zh-CN';
+      this.currentLang = 'tr';
     }
 
     // Load translations
@@ -37,6 +37,64 @@ const I18N = {
     try {
       // For local file loading, embed translations directly
       this.translations = {
+        tr: {
+          lang: 'tr',
+          name: 'Türkçe',
+          ui: {
+            title: 'Veridostu Araçlar',
+            subtitle: '1091+ ücretsiz tarayıcı aracı',
+            search: 'Araç ara...',
+            categories: 'Kategoriler',
+            all: 'Tümü',
+            tools: 'Araçlar',
+            home: 'Ana sayfa',
+            noResults: 'Eşleşen araç bulunamadı',
+            loading: 'Yükleniyor...',
+            darkMode: 'Koyu tema',
+            lightMode: 'Açık tema',
+            language: 'Dil',
+            backToTop: 'Yukarı dön',
+            footer: 'Çoğu işlem tarayıcınızda yapılır; ağ araçları üçüncü taraflara bağlanabilir.'
+          },
+          categories: {
+            dev: 'Geliştirici araçları',
+            text: 'Metin araçları',
+            time: 'Zaman araçları',
+            generator: 'Oluşturucular',
+            media: 'Medya araçları',
+            privacy: 'Gizlilik',
+            security: 'Güvenlik araçları',
+            network: 'Ağ araçları',
+            calculator: 'Hesaplayıcılar',
+            converter: 'Dönüştürücüler',
+            extractor: 'Veri çıkarma',
+            ai: 'Yapay zekâ araçları',
+            life: 'Günlük yaşam',
+            seo: 'SEO araçları',
+            fun: 'Eğlence',
+            game: 'Oyunlar',
+            finance: 'Finans',
+            health: 'Sağlık',
+            education: 'Eğitim',
+            food: 'Yemek',
+            chinese: 'Çince araçları',
+            'ai-coding': 'Yapay zekâ ile kodlama',
+            property: 'Real Estate',
+            business: 'İş araçları',
+            crypto: 'Kripto para',
+            realestate: 'Gayrimenkul',
+            legal: 'Hukuk ve uyum',
+            'social-media': 'Sosyal medya',
+            'team-tools': 'Ekip çalışması',
+            data: 'Veri araçları',
+            office: 'Ofis araçları',
+            travel: 'Seyahat',
+            design: 'Tasarım',
+            math: 'Matematik',
+            productivity: 'Verimlilik',
+            pets: 'Evcil hayvanlar'
+          }
+        },
         'zh-CN': {
           lang: 'zh-CN',
           name: '简体中文',

@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>工时计算器 - WebUtils</title>
+    <title>Saat Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算工作时长、加班时间和薪资估算" />
-    <meta name="keywords" content="工时 工作时间 加班 薪资 考勤" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Çalışılan saatleri, fazla mesaiyi ve maaş tahminlerini hesaplayın"
+    />
+    <meta
+      name="keywords"
+      content="Çalışma saatleri Çalışma saatleri Fazla Mesai Maaş Devamsızlık"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/time/work-hours" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/time/work-hours" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="工时计算器 - WebUtils" />
-    <meta property="og:description" content="计算工作时长、加班时间和薪资估算" />
+    <meta property="og:title" content="Saat Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Çalışılan saatleri, fazla mesaiyi ve maaş tahminlerini hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/time/work-hours" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/time/work-hours" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="工时计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算工作时长、加班时间和薪资估算" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Saat Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Çalışılan saatleri, fazla mesaiyi ve maaş tahminlerini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "时间工具",
-            "item": "https://tools.realtime-ai.chat/tools/time/"
+            "name": "Zaman araçları",
+            "item": "https://tools.veridostu.com/tools/time/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "工时计算器",
-            "item": "https://tools.realtime-ai.chat/tools/time/work-hours"
+            "name": "Saat Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/time/work-hours"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "工时计算器 - WebUtils",
+        "name": "Saat Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -659,44 +671,46 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
 
-        <h1>工时计算器</h1>
-        <p class="desc">计算每日工作时长、加班时间和薪资估算</p>
+        <h1>Saat Hesaplayıcı</h1>
+        <p class="desc">Günlük çalışma saatlerini, fazla mesaiyi ve maaş tahminlerini hesaplayın</p>
 
         <div class="card">
-          <div class="card-title">工作时间预设</div>
+          <div class="card-title">Varsayılan çalışma süresi</div>
           <div class="presets">
             <button class="preset-btn" data-start="09:00" data-end="18:00" data-break="60">
-              标准 9-18
+              Standart 9-18
             </button>
             <button class="preset-btn" data-start="09:00" data-end="21:00" data-break="60">
               996 9-21
             </button>
             <button class="preset-btn" data-start="10:00" data-end="19:00" data-break="60">
-              弹性 10-19
+              Esneklik 10-19
             </button>
             <button class="preset-btn" data-start="08:30" data-end="17:30" data-break="60">
-              朝九晚五半
+              9'dan 5:30'a
             </button>
           </div>
 
           <div class="time-entry">
-            <label for="input-----">上班时间</label>
-            <input type="time" id="startTime" value="09:00" aria-label="输入框" />
+            <label for="input-----">Çalışma saatleri</label>
+            <input type="time" id="startTime" value="09:00" aria-label="Giriş kutusu" />
           </div>
 
           <div class="time-entry">
-            <label for="input-----">下班时间</label>
-            <input type="time" id="endTime" value="18:00" aria-label="输入框" />
+            <label for="input-----">mesai dışı zaman</label>
+            <input type="time" id="endTime" value="18:00" aria-label="Giriş kutusu" />
           </div>
 
           <div class="time-entry">
-            <label for="input-----">午休时长</label>
+            <label for="input-----">öğle yemeği molası uzunluğu</label>
             <input
               type="number"
               id="breakTime"
@@ -704,24 +718,24 @@
               min="0"
               max="180"
               step="15"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
-            <span style="color: var(--text-muted); font-size: 0.85rem">分钟</span>
+            <span style="color: var(--text-muted); font-size: 0.85rem">dakika</span>
           </div>
 
           <div class="result-display">
             <div class="result-row">
-              <span class="result-label">总工作时长</span>
-              <span class="result-value" id="totalHours">8 小时 0 分钟</span>
+              <span class="result-label">Toplam çalışma saatleri</span>
+              <span class="result-value" id="totalHours">8 saat 0 dakika</span>
             </div>
             <div class="result-row">
-              <span class="result-label">净工作时长（扣除午休）</span>
-              <span class="result-value" id="netHours">7 小时 0 分钟</span>
+              <span class="result-label">Net çalışma saatleri (öğle yemeği molaları hariç))</span>
+              <span class="result-value" id="netHours">7 saat 0 dakika</span>
             </div>
             <div class="result-row">
-              <span class="result-label">加班时长（超过 8 小时）</span>
-              <span class="result-value" id="overtimeHours">0 小时 0 分钟</span>
+              <span class="result-label">Fazla mesai saatleri (fazla 8 saat)</span>
+              <span class="result-value" id="overtimeHours">0 saat 0 dakika</span>
             </div>
           </div>
 
@@ -729,38 +743,38 @@
         </div>
 
         <div class="card">
-          <div class="card-title">薪资估算（可选）</div>
+          <div class="card-title">Maaş tahmini (isteğe bağlı))</div>
 
           <div class="time-entry">
-            <label for="input---">月薪</label>
+            <label for="input---">aylık maaş</label>
             <input
               type="number"
               id="monthlySalary"
               value="10000"
               min="0"
               step="100"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
-            <span style="color: var(--text-muted); font-size: 0.85rem">元</span>
+            <span style="color: var(--text-muted); font-size: 0.85rem">yuan</span>
           </div>
 
           <div class="time-entry">
-            <label for="input------">每月工作日</label>
+            <label for="input------">Aylık çalışma günleri</label>
             <input
               type="number"
               id="workDays"
               value="22"
               min="1"
               max="31"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
-            <span style="color: var(--text-muted); font-size: 0.85rem">天</span>
+            <span style="color: var(--text-muted); font-size: 0.85rem">gün</span>
           </div>
 
           <div class="time-entry">
-            <label for="input-------">加班工资倍率</label>
+            <label for="input-------">Fazla mesai ücreti oranı</label>
             <input
               type="number"
               id="overtimeRate"
@@ -768,73 +782,75 @@
               min="1"
               max="3"
               step="0.5"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
-            <span style="color: var(--text-muted); font-size: 0.85rem">倍</span>
+            <span style="color: var(--text-muted); font-size: 0.85rem">kez</span>
           </div>
 
           <div class="summary">
             <div class="summary-card">
               <div class="summary-value" id="dailySalary">¥454.55</div>
-              <div class="summary-label">日薪</div>
+              <div class="summary-label">günlük maaş</div>
             </div>
             <div class="summary-card">
               <div class="summary-value" id="hourlySalary">¥56.82</div>
-              <div class="summary-label">时薪</div>
+              <div class="summary-label">Saatlik ücret</div>
             </div>
             <div class="summary-card">
               <div class="summary-value" id="overtimePay">¥0</div>
-              <div class="summary-label">加班费（当日）</div>
+              <div class="summary-label">Fazla mesai ücreti (o gün)</div>
             </div>
             <div class="summary-card">
               <div class="summary-value" id="totalDailyPay">¥454.55</div>
-              <div class="summary-label">当日总收入</div>
+              <div class="summary-label">Günlük toplam gelir</div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">每周/每月统计</div>
+          <div class="card-title">haftalık/aylık istatistikler</div>
 
           <div class="time-entry">
-            <label for="input-------">每周工作天数</label>
+            <label for="input-------">Haftalık çalışma günleri</label>
             <input
               type="number"
               id="weekDays"
               value="5"
               min="1"
               max="7"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
-            <span style="color: var(--text-muted); font-size: 0.85rem">天</span>
+            <span style="color: var(--text-muted); font-size: 0.85rem">gün</span>
           </div>
 
           <div class="summary">
             <div class="summary-card">
               <div class="summary-value" id="weeklyHours">35 h</div>
-              <div class="summary-label">每周工时</div>
+              <div class="summary-label">Haftalık çalışma saatleri</div>
             </div>
             <div class="summary-card">
               <div class="summary-value" id="monthlyHours">154 h</div>
-              <div class="summary-label">每月工时</div>
+              <div class="summary-label">Aylık çalışma saatleri</div>
             </div>
             <div class="summary-card">
               <div class="summary-value" id="weeklyOvertime">0 h</div>
-              <div class="summary-label">每周加班</div>
+              <div class="summary-label">Her hafta fazla mesai yapın</div>
             </div>
             <div class="summary-card">
               <div class="summary-value" id="monthlyOvertime">0 h</div>
-              <div class="summary-label">每月加班</div>
+              <div class="summary-label">Her ay fazla mesai</div>
             </div>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

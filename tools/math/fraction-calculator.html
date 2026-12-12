@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Fraction Calculator - WebUtils</title>
+    <title>Kesir Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Fraction Calculator，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Fraction Calculator, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
     <meta name="keywords" content="fraction calculator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/math/fraction-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/math/fraction-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Fraction Calculator - WebUtils" />
+    <meta property="og:title" content="Fraction Calculator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Fraction Calculator，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Fraction Calculator, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/math/fraction-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/math/fraction-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Fraction Calculator - WebUtils" />
+    <meta name="twitter:title" content="Fraction Calculator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Fraction Calculator，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Fraction Calculator, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数学工具",
-            "item": "https://tools.realtime-ai.chat/tools/math/"
+            "name": "Matematik",
+            "item": "https://tools.veridostu.com/tools/math/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Fraction Calculator",
-            "item": "https://tools.realtime-ai.chat/tools/math/fraction-calculator"
+            "item": "https://tools.veridostu.com/tools/math/fraction-calculator"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Fraction Calculator - WebUtils",
+        "name": "Fraction Calculator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -504,21 +501,35 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()">☀️</button>
-        <h1>分数计算器</h1>
-        <p class="desc">分数四则运算和化简</p>
+        <h1>Kesir Hesaplayıcı</h1>
+        <p class="desc">Dört aritmetik işlem ve kesirlerin basitleştirilmesi</p>
 
         <div class="card">
           <div class="fraction-input">
             <div class="fraction-box">
-              <input type="number" id="num1" placeholder="分子" value="1" oninput="calculate()" />
+              <input
+                type="number"
+                id="num1"
+                placeholder="molekül"
+                value="1"
+                oninput="calculate()"
+              />
               <div class="line"></div>
-              <input type="number" id="denom1" placeholder="分母" value="2" oninput="calculate()" />
+              <input
+                type="number"
+                id="denom1"
+                placeholder="Payda"
+                value="2"
+                oninput="calculate()"
+              />
             </div>
 
             <div class="operator-btns">
@@ -529,9 +540,21 @@
             </div>
 
             <div class="fraction-box">
-              <input type="number" id="num2" placeholder="分子" value="1" oninput="calculate()" />
+              <input
+                type="number"
+                id="num2"
+                placeholder="molekül"
+                value="1"
+                oninput="calculate()"
+              />
               <div class="line"></div>
-              <input type="number" id="denom2" placeholder="分母" value="3" oninput="calculate()" />
+              <input
+                type="number"
+                id="denom2"
+                placeholder="Payda"
+                value="3"
+                oninput="calculate()"
+              />
             </div>
           </div>
 
@@ -545,14 +568,14 @@
           </div>
 
           <div class="simplify-section">
-            <h4>快速约分</h4>
+            <h4>Hızlı skor</h4>
             <div class="simplify-input">
               <div class="fraction-box">
-                <input type="number" id="simplifyNum" placeholder="分子" value="12" />
+                <input type="number" id="simplifyNum" placeholder="molekül" value="12" />
                 <div class="line"></div>
-                <input type="number" id="simplifyDenom" placeholder="分母" value="18" />
+                <input type="number" id="simplifyDenom" placeholder="Payda" value="18" />
               </div>
-              <button class="btn" onclick="simplify()">约分</button>
+              <button class="btn" onclick="simplify()">yaklaşım</button>
               <div class="fraction-box">
                 <input type="text" id="simplifiedNum" readonly="" />
                 <div class="line"></div>
@@ -563,8 +586,8 @@
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

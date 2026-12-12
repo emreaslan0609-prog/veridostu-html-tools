@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Expense Report - WebUtils</title>
+    <title>Gider Raporu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Expense Report，在线使用，办公效率，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Expense Report, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="expense report" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/expense-report" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/expense-report" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Expense Report - WebUtils" />
+    <meta property="og:title" content="Expense Report - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Expense Report，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Expense Report, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/expense-report" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/expense-report" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Expense Report - WebUtils" />
+    <meta name="twitter:title" content="Expense Report - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Expense Report，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Expense Report, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Expense Report",
-            "item": "https://tools.realtime-ai.chat/tools/office/expense-report"
+            "item": "https://tools.veridostu.com/tools/office/expense-report"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Expense Report - WebUtils",
+        "name": "Expense Report - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -770,6 +773,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -778,40 +783,43 @@
           <div class="tool-header">
             <div class="tool-icon">💰</div>
             <div class="tool-info">
-              <h1>报销单</h1>
-              <p class="desc">费用报销管理，支持分类统计、CSV导出，数据本地存储</p>
+              <h1>Gider Raporu</h1>
+              <p class="desc">
+                Gizli istatistikleri destekleyen gider geri ödeme yönetimi, CSVDışa aktarma, veri
+                yerel depolama
+              </p>
             </div>
           </div>
 
           <div class="form-section">
             <div class="form-row">
               <div class="form-group">
-                <label class="form-label" for="expenseDate">日期</label>
+                <label class="form-label" for="expenseDate">Tarih</label>
                 <input type="date" id="expenseDate" class="form-input" />
               </div>
               <div class="form-group">
-                <label class="form-label" for="expenseCategory">分类</label>
+                <label class="form-label" for="expenseCategory">sınıflandırma</label>
                 <select id="expenseCategory" class="form-select">
-                  <option value="travel">差旅</option>
-                  <option value="meals">餐饮</option>
-                  <option value="supplies">办公用品</option>
-                  <option value="transport">交通</option>
-                  <option value="lodging">住宿</option>
-                  <option value="other">其他</option>
+                  <option value="travel">İş gezisi</option>
+                  <option value="meals">yemek servisi</option>
+                  <option value="supplies">ofis malzemeleri</option>
+                  <option value="transport">ulaşım</option>
+                  <option value="lodging">Konaklama</option>
+                  <option value="other">Diğerleri</option>
                 </select>
               </div>
               <div class="form-group">
-                <label class="form-label" for="expenseDesc">描述</label>
+                <label class="form-label" for="expenseDesc">Açıklama</label>
                 <input
                   type="text"
                   id="expenseDesc"
                   class="form-input"
-                  placeholder="费用说明..."
+                  placeholder="Ücret açıklaması..."
                   maxlength="100"
                 />
               </div>
               <div class="form-group">
-                <label class="form-label" for="expenseAmount">金额 (¥)</label>
+                <label class="form-label" for="expenseAmount">Tutar (¥)</label>
                 <input
                   type="number"
                   id="expenseAmount"
@@ -821,7 +829,7 @@
                   step="0.01"
                 />
               </div>
-              <button class="btn btn-primary" onclick="addExpense()">添加</button>
+              <button class="btn btn-primary" onclick="addExpense()">Ekle</button>
             </div>
           </div>
 
@@ -839,7 +847,7 @@
                 <polyline points="7 10 12 15 17 10"></polyline>
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
-              导出 CSV
+              İhracat CSV
             </button>
             <button class="btn btn-danger" onclick="clearAll()">
               <svg
@@ -855,7 +863,7 @@
                   d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"
                 ></path>
               </svg>
-              清空全部
+              Tümünü temizle
             </button>
           </div>
 
@@ -863,11 +871,11 @@
             <table class="expense-table">
               <thead>
                 <tr>
-                  <th>日期</th>
-                  <th>分类</th>
-                  <th>描述</th>
-                  <th style="text-align: right">金额</th>
-                  <th class="actions">操作</th>
+                  <th>Tarih</th>
+                  <th>sınıflandırma</th>
+                  <th>Açıklama</th>
+                  <th style="text-align: right">Tutar</th>
+                  <th class="actions">Operasyon</th>
                 </tr>
               </thead>
               <tbody id="expenseTableBody"></tbody>
@@ -875,9 +883,9 @@
           </div>
 
           <div class="summary-section">
-            <div class="summary-title">费用汇总</div>
+            <div class="summary-title">Maliyet özeti</div>
             <div class="summary-total">
-              <span class="summary-total-label">总计</span>
+              <span class="summary-total-label">toplam</span>
               <span class="summary-total-currency">¥</span>
               <span class="summary-total-value" id="totalAmount">0.00</span>
             </div>
@@ -887,13 +895,17 @@
 
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -907,20 +919,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "报销单",
-            "item": "https://tools.realtime-ai.chat/tools/office/expense-report"
+            "name": "geri ödeme formu",
+            "item": "https://tools.veridostu.com/tools/office/expense-report"
           }
         ]
       }

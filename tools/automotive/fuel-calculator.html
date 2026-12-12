@@ -1,40 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>油耗成本计算器 - WebUtils</title>
+    <title>Yakıt tüketimi maliyet hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算汽车油耗、行驶成本和燃油效率" />
+    <meta
+      name="description"
+      content="Araç yakıt tüketimini, sürüş maliyetlerini ve yakıt verimliliğini hesaplayın"
+    />
     <meta
       name="keywords"
-      content="油耗 汽车 燃油 成本 fuel consumption calculator car 油耗成本计算器"
+      content="yakıt tüketimi araba yakıt maliyeti fuel consumption calculator car Yakıt tüketimi maliyet hesaplayıcısı"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/automotive/fuel-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/automotive/fuel-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="油耗成本计算器 - WebUtils" />
-    <meta property="og:description" content="计算汽车油耗、行驶成本和燃油效率" />
+    <meta property="og:title" content="Yakıt tüketimi maliyet hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Araç yakıt tüketimini, sürüş maliyetlerini ve yakıt verimliliğini hesaplayın"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/automotive/fuel-calculator"
+      content="https://tools.veridostu.com/tools/automotive/fuel-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="油耗成本计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算汽车油耗、行驶成本和燃油效率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Yakıt tüketimi maliyet hesaplayıcısı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Araç yakıt tüketimini, sürüş maliyetlerini ve yakıt verimliliğini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "油耗成本计算器",
-            "item": "https://tools.realtime-ai.chat/tools/automotive/fuel-calculator"
+            "name": "Yakıt tüketimi maliyet hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/automotive/fuel-calculator"
           }
         ]
       }
@@ -75,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "油耗成本计算器 - WebUtils",
+        "name": "Yakıt tüketimi maliyet hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -519,88 +528,91 @@
         color: var(--color-accent-cyan);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <a href="../..#automotive" data-file-href="../../index.html#automotive">汽车工具</a>
+          <a href="../..#automotive" data-file-href="../../index.html#automotive">araba araçları</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">油耗计算</span>
+          <span class="breadcrumb-current">Yakıt tüketimi hesaplaması</span>
         </nav>
 
-        <h1>⛽ 油耗计算器</h1>
-        <p class="subtitle">计算燃油效率和行驶成本</p>
+        <h1>Yakıt tüketimi maliyet hesaplayıcısı</h1>
+        <p class="subtitle">Yakıt verimliliğini ve sürüş maliyetlerini hesaplayın</p>
 
         <div class="input-card">
           <div class="form-row">
             <div class="form-group">
-              <label>行驶里程（公里）</label>
+              <label>Sürüş kilometresi (km)</label>
               <input type="number" id="distance" placeholder="100" step="0.1" />
             </div>
             <div class="form-group">
-              <label>加油量（升）</label>
+              <label>Yakıt doldurma hacmi (litre)</label>
               <input type="number" id="fuel" placeholder="8" step="0.01" />
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label>油价（元/升）</label>
+              <label>Petrol fiyatı (yuan/ben)</label>
               <input type="number" id="price" placeholder="7.5" step="0.01" value="7.5" />
             </div>
             <div class="form-group">
-              <label>计算方式</label>
+              <label>Hesaplama yöntemi</label>
               <select id="mode">
-                <option value="consumption">计算油耗</option>
-                <option value="cost">计算成本</option>
-                <option value="distance">计算里程</option>
+                <option value="consumption">Yakıt tüketimini hesaplayın</option>
+                <option value="cost">Maliyeti hesapla</option>
+                <option value="distance">Kilometreyi hesapla</option>
               </select>
             </div>
           </div>
 
-          <button class="calc-btn" onclick="calculate()">计算</button>
+          <button class="calc-btn" onclick="calculate()">Hesapla</button>
         </div>
 
         <div class="result-card" id="resultCard">
-          <div class="result-title">📊 计算结果</div>
+          <div class="result-title">📊 Hesaplama sonucu</div>
 
           <div class="result-grid">
             <div class="result-item">
               <div class="result-value" id="consumption">-</div>
-              <div class="result-label">百公里油耗</div>
+              <div class="result-label">100 kilometre başına yakıt tüketimi</div>
               <div class="result-detail" id="mpg">-</div>
             </div>
 
             <div class="result-item">
               <div class="result-value" id="totalCost">-</div>
-              <div class="result-label">总成本</div>
+              <div class="result-label">toplam maliyet</div>
               <div class="result-detail" id="perKm">-</div>
             </div>
 
             <div class="result-item">
               <div class="result-value" id="range">-</div>
-              <div class="result-label">续航里程</div>
-              <div class="result-detail" id="tankInfo">基于当前油耗</div>
+              <div class="result-label">seyir aralığı</div>
+              <div class="result-detail" id="tankInfo">Mevcut yakıt tüketimine göre</div>
             </div>
           </div>
 
           <div class="tips">
-            <strong>省油建议：</strong>
+            <strong>Yakıt tasarrufu önerileri:</strong>
             <br />
-            • 保持匀速行驶，避免急加速和急刹车
+            • Sabit hızda sürmeye devam edin ve ani hızlanma ve frenlemelerden kaçının
             <br />
-            • 定期检查胎压，低胎压会增加油耗
+            • Lastik basıncını düzenli olarak kontrol edin, düşük lastik basıncı yakıt tüketimini
+            artıracaktır
             <br />
-            • 减少车内负重，每10kg额外重量增加1%油耗
+            • Her seferinde arabadaki yükü azaltın10kgekstra ağırlık eklendi1%Yakıt tüketimi
             <br />
-            • 关闭不必要的电器设备（空调、音响等）
+            • Gereksiz elektrikli ekipmanları (klima, hoparlör vb.) kapatın.)
             <br />
-            • 高速时关闭车窗以减少风阻
+            • Rüzgar direncini azaltmak için pencereleri yüksek hızlarda kapatın
           </div>
         </div>
       </div>

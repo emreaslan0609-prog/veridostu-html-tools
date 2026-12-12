@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>标题结构分析器 - WebUtils</title>
+    <title>Başlık yapısı analizörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="标题结构分析器，在线分析，SEO 工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="heading analyzer 标题结构分析器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Başlık yapısı analizörü, çevrimiçi analiz, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="heading analyzer Başlık yapısı analizörü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/seo/heading-analyzer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/seo/heading-analyzer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="标题结构分析器 - WebUtils" />
+    <meta property="og:title" content="Başlık yapısı analizörü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="标题结构分析器，在线分析，SEO 工具，浏览器本地运行无需上传"
+      content="Başlık yapısı analizörü, çevrimiçi analiz, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/seo/heading-analyzer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/seo/heading-analyzer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="标题结构分析器 - WebUtils" />
+    <meta name="twitter:title" content="Başlık yapısı analizörü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="标题结构分析器，在线分析，SEO 工具，浏览器本地运行无需上传"
+      content="Başlık yapısı analizörü, çevrimiçi analiz, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "SEO 工具",
-            "item": "https://tools.realtime-ai.chat/tools/seo/"
+            "name": "SEO Araçlar",
+            "item": "https://tools.veridostu.com/tools/seo/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "标题结构分析器",
-            "item": "https://tools.realtime-ai.chat/tools/seo/heading-analyzer"
+            "name": "Başlık yapısı analizörü",
+            "item": "https://tools.veridostu.com/tools/seo/heading-analyzer"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "标题结构分析器 - WebUtils",
+        "name": "Başlık yapısı analizörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -585,41 +588,43 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>📑 标题结构分析器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">
+          <h1>Başlık yapısı analizörü</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">
             <span id="theme-icon">🌙</span>
           </button>
         </header>
 
         <article>
-          <h3>输入HTML代码</h3>
+          <h3>GirdiHTMLkod</h3>
           <textarea
             id="htmlInput"
-            placeholder="在此粘贴包含标题标签的HTML代码...
+            placeholder="Başlık etiketini buraya yapıştırınHTMLkod...
 
-示例：
-<h2>网站主标题</h2>
-<h2>第一章</h2>
-<h3>第一节</h3>
-<h3>第二节</h3>
-<h2>第二章</h2>
-<h3>第一节</h3>"
+Örnek:
+<h2>Web sitesinin ana başlığı</h2>
+<h2>Bölüm 1</h2>
+<h3>Bölüm 1</h3>
+<h3>Bölüm 2</h3>
+<h2>Bölüm 2</h2>
+<h3>Bölüm 1</h3>"
           ></textarea>
-          <button onclick="analyzeHeadings()">分析标题结构</button>
+          <button onclick="analyzeHeadings()">Başlık yapısını analiz edin</button>
         </article>
 
         <div id="results" style="display: none">
           <div class="score-display">
             <div class="score-value" id="scoreValue">100</div>
-            <div class="score-label">标题结构评分</div>
+            <div class="score-label">Başlık Yapısı Derecelendirme</div>
           </div>
 
-          <h3>📊 标题统计</h3>
+          <h3>📊 Başlık istatistikleri</h3>
           <div class="stats-grid">
             <div class="stat-card h1">
               <h3 id="h1Count">0</h3>
@@ -648,35 +653,35 @@
           </div>
 
           <div class="issues-section" id="issuesSection">
-            <h3>🔍 检查结果</h3>
+            <h3>🔍 Sonuçları kontrol edin</h3>
             <div id="issuesList"></div>
           </div>
 
-          <h3>🌳 标题层级结构</h3>
+          <h3>🌳 başlık hiyerarşisi</h3>
           <div class="heading-tree" id="headingTree"></div>
 
           <div class="tips">
-            <h4>💡 SEO建议</h4>
+            <h4>💡 SEOÖneriler</h4>
             <ul>
               <li>
-                <strong>H1标签：</strong>
-                每页应该只有一个H1，作为页面主标题
+                <strong>H1etiket:</strong>
+                Her sayfada yalnızca bir tane olmalıdırH1, Sayfanın ana başlığı olarak
               </li>
               <li>
-                <strong>层级顺序：</strong>
-                应该按H1→H2→H3的顺序递进，不要跳级
+                <strong>Hiyerarşik düzen:</strong>
+                basmalıH1→H2→H3Sırayla ilerleyin, seviyeleri atlamayın
               </li>
               <li>
-                <strong>关键词：</strong>
-                在标题中自然地包含目标关键词
+                <strong>anahtar kelimeler:</strong>
+                Başlığa hedef anahtar kelimeleri doğal olarak ekleyin
               </li>
               <li>
-                <strong>长度：</strong>
-                标题应简洁明了，通常不超过70个字符
+                <strong>uzunluk:</strong>
+                Başlık kısa ve net olmalı, genellikle en fazla70karakterler
               </li>
               <li>
-                <strong>结构清晰：</strong>
-                标题应该能概括下方内容的主要信息
+                <strong>net yapı:</strong>
+                Başlık aşağıdaki içeriğin ana mesajını özetlemelidir
               </li>
             </ul>
           </div>

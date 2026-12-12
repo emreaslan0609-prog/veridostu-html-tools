@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>日志脱敏 - WebUtils</title>
+    <title>Günlük duyarsızlaştırma | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="自动识别并脱敏日志中的 IP、邮箱、手机号等敏感信息" />
-    <meta name="keywords" content="日志 脱敏 隐私 ip 邮箱 手机号 敏感信息" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Günlüklerdeki içeriği otomatik olarak tanımlayın ve duyarlılığını azaltın IP, E-posta adresi, cep telefonu numarası vb. gibi hassas bilgiler."
+    />
+    <meta
+      name="keywords"
+      content="Günlüğü Duyarsızlaştırma Gizliliği ip E-posta Cep telefonu numarası Hassas bilgiler"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/privacy/log-masker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/privacy/log-masker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="日志脱敏 - WebUtils" />
-    <meta property="og:description" content="自动识别并脱敏日志中的 IP、邮箱、手机号等敏感信息" />
+    <meta property="og:title" content="Günlük duyarsızlaştırma - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Günlüklerdeki içeriği otomatik olarak tanımlayın ve duyarlılığını azaltın IP, E-posta adresi, cep telefonu numarası vb. gibi hassas bilgiler."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/privacy/log-masker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/privacy/log-masker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="日志脱敏 - WebUtils" />
-    <meta name="twitter:description" content="自动识别并脱敏日志中的 IP、邮箱、手机号等敏感信息" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Günlük duyarsızlaştırma - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Günlüklerdeki içeriği otomatik olarak tanımlayın ve duyarlılığını azaltın IP, E-posta adresi, cep telefonu numarası vb. gibi hassas bilgiler."
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "隐私安全",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/"
+            "name": "Gizlilik",
+            "item": "https://tools.veridostu.com/tools/privacy/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "日志脱敏",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/log-masker"
+            "name": "Günlük duyarsızlaştırma",
+            "item": "https://tools.veridostu.com/tools/privacy/log-masker"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "日志脱敏 - WebUtils",
+        "name": "Günlük duyarsızlaştırma - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -795,14 +807,16 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">日志脱敏</h1>
+    <h1 class="tool-page-heading">Günlük duyarsızlaştırma</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <div class="card">
-            <h2 class="card-title">日志脱敏工具</h2>
+            <h2 class="card-title">Günlük duyarsızlaştırma aracı</h2>
             <p
               style="
                 color: var(--color-text-secondary);
@@ -810,59 +824,63 @@
                 font-size: 0.9375rem;
               "
             >
-              自动识别并脱敏日志中的 IP 地址、邮箱、手机号、身份证号等敏感信息
+              Günlüklerdeki içeriği otomatik olarak tanımlayın ve duyarlılığını azaltın IP Adres,
+              e-posta, cep telefonu numarası, kimlik numarası vb. gibi hassas bilgiler.
             </p>
 
             <div class="btn-row">
-              <button id="btnPaste">粘贴</button>
-              <button id="btnMask" class="primary">脱敏处理</button>
-              <button id="btnCopy">复制输出</button>
-              <button id="btnShare">分享链接</button>
-              <button id="btnClear">清空</button>
+              <button id="btnPaste">Yapıştır</button>
+              <button id="btnMask" class="primary">Duyarsızlaştırma tedavisi</button>
+              <button id="btnCopy">Çıktıyı kopyala</button>
+              <button id="btnShare">bağlantıyı paylaş</button>
+              <button id="btnClear">Temizle</button>
             </div>
 
             <div class="options">
               <label>
                 <input type="checkbox" id="maskIp" checked="" />
-                IPv4 地址
+                IPv4 adres
               </label>
               <label>
                 <input type="checkbox" id="maskIpv6" checked="" />
-                IPv6 地址
+                IPv6 adres
               </label>
               <label>
                 <input type="checkbox" id="maskEmail" checked="" />
-                邮箱
+                E-posta
               </label>
               <label>
                 <input type="checkbox" id="maskPhone" checked="" />
-                手机号
+                Cep telefonu numarası
               </label>
               <label>
                 <input type="checkbox" id="maskIdCard" checked="" />
-                身份证号
+                kimlik numarası
               </label>
               <label>
                 <input type="checkbox" id="maskBankCard" checked="" />
-                银行卡号
+                Banka kartı numarası
               </label>
               <label>
                 <input type="checkbox" id="maskMac" />
-                MAC 地址
+                MAC adres
               </label>
             </div>
 
             <div class="panels">
               <div class="panel">
-                <label for="input">输入日志</label>
-                <textarea id="input" placeholder="在此粘贴需要脱敏的日志内容..."></textarea>
+                <label for="input">giriş günlüğü</label>
+                <textarea
+                  id="input"
+                  placeholder="Duyarlılığının azaltılması gereken günlük içeriğini buraya yapıştırın..."
+                ></textarea>
               </div>
               <div class="panel">
-                <label for="output">脱敏结果</label>
+                <label for="output">Duyarsızlaştırma sonuçları</label>
                 <textarea
                   id="output"
                   readonly=""
-                  placeholder="脱敏后的内容将显示在这里..."
+                  placeholder="Hassasiyeti azaltılmış içerik burada görüntülenecek..."
                 ></textarea>
               </div>
             </div>
@@ -870,7 +888,7 @@
             <div id="status" class="status"></div>
 
             <div id="stats" class="stats" style="display: none">
-              <div class="stats-title">脱敏统计</div>
+              <div class="stats-title">Duyarsızlaştırma İstatistikleri</div>
               <div id="statsList" class="stats-list"></div>
             </div>
           </div>
@@ -886,20 +904,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "隐私工具",
-            "item": "https://tools.realtime-ai.chat/#privacy"
+            "name": "Gizlilik Araçları",
+            "item": "https://tools.veridostu.com/#privacy"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "日志脱敏",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/log-masker"
+            "name": "Günlük duyarsızlaştırma",
+            "item": "https://tools.veridostu.com/tools/privacy/log-masker"
           }
         ]
       }

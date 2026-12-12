@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>房产投资ROI计算器 - WebUtils</title>
+    <title>gayrimenkul yatırımıROIHesaplayıcılar | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算房产投资的投资回报率" />
-    <meta name="keywords" content="房产投资 ROI 回报率 收益" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Gayrimenkul yatırımı için yatırım getirisini hesaplayın" />
+    <meta name="keywords" content="gayrimenkul yatırımı ROI getiri oranı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/realestate/property-roi" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/realestate/property-roi" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="房产投资ROI计算器 - WebUtils" />
-    <meta property="og:description" content="计算房产投资的投资回报率" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="gayrimenkul yatırımıROIHesaplayıcılar - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/realestate/property-roi"
+      property="og:description"
+      content="Gayrimenkul yatırımı için yatırım getirisini hesaplayın"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/realestate/property-roi" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="房产投资ROI计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算房产投资的投资回报率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="gayrimenkul yatırımıROIHesaplayıcılar - Veridostu Araçlar"
+    />
+    <meta
+      name="twitter:description"
+      content="Gayrimenkul yatırımı için yatırım getirisini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "房产工具",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/"
+            "name": "Gayrimenkul",
+            "item": "https://tools.veridostu.com/tools/realestate/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "房产投资ROI计算器",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/property-roi"
+            "name": "gayrimenkul yatırımıROIHesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/realestate/property-roi"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "房产投资ROI计算器 - WebUtils",
+        "name": "gayrimenkul yatırımıROIHesaplayıcılar - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -524,225 +530,232 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📊 房产投资ROI计算器</h1>
-        <p class="subtitle">全面分析房产投资回报率，包含租金收益、增值收益和综合ROI</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>gayrimenkul yatırımıROIHesaplayıcılar</h1>
+        <p class="subtitle">
+          Kira geliri, katma değer geliri ve kapsamlı dahil olmak üzere gayrimenkul yatırım
+          getirisinin kapsamlı analiziROI
+        </p>
 
         <div class="card">
-          <div class="card-title">🏠 投资成本</div>
+          <div class="card-title">🏠 yatırım maliyeti</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----------">购房总价 (万元)</label>
+              <label for="input----------">Toplam satın alma fiyatı (On bin yuan)</label>
               <input
                 type="number"
                 id="purchasePrice"
                 value="200"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">首付金额 (万元)</label>
+              <label for="input----------">Peşinat tutarı (On bin yuan)</label>
               <input
                 type="number"
                 id="downPayment"
                 value="60"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">贷款利率 (%)</label>
+              <label for="input---------">kredi faiz oranı (%)</label>
               <input
                 type="number"
                 id="loanRate"
                 value="4.2"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">贷款年限 (年)</label>
+              <label for="input---------">Kredi vadesi (yıl)</label>
               <input
                 type="number"
                 id="loanYears"
                 value="30"
                 min="1"
                 max="30"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">装修费用 (万元)</label>
+              <label for="input----------">dekorasyon maliyeti (On bin yuan)</label>
               <input
                 type="number"
                 id="renovationCost"
                 value="10"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">其他费用 (万元)</label>
+              <label for="input----------">Diğer masraflar (On bin yuan)</label>
               <input
                 type="number"
                 id="otherCost"
                 value="5"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">💰 收益预期</div>
+          <div class="card-title">💰 Kazanç beklentileri</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----------">月租金收入 (元)</label>
+              <label for="input----------">aylık kira geliri (yuan)</label>
               <input
                 type="number"
                 id="monthlyRent"
                 value="4000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">年空置率 (%)</label>
+              <label for="input---------">yıllık boşluk oranı (%)</label>
               <input
                 type="number"
                 id="vacancyRate"
                 value="5"
                 min="0"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">年维护成本 (元)</label>
+              <label for="input----------">yıllık bakım maliyeti (yuan)</label>
               <input
                 type="number"
                 id="maintenanceCost"
                 value="3000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input------------">物业管理费 (元/月)</label>
+              <label for="input------------">Mülk yönetim ücreti (yuan/ay)</label>
               <input
                 type="number"
                 id="propertyFee"
                 value="300"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------------">预期房价年增长率 (%)</label>
+              <label for="input-------------">
+                Konut fiyatlarında beklenen yıllık artış oranı (%)
+              </label>
               <input
                 type="number"
                 id="appreciationRate"
                 value="3"
                 step="0.1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">持有年限 (年)</label>
+              <label for="input---------">Bekletme süresi (yıl)</label>
               <input
                 type="number"
                 id="holdingYears"
                 value="10"
                 min="1"
                 max="50"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算ROI">
-            计算ROI
+          <button class="btn btn-primary" onclick="calculate()" aria-label="HesaplaROI">
+            HesaplaROI
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">综合年化ROI</div>
+            <div class="highlight-label">Kapsamlı yıllıklandırılmışROI</div>
             <div class="highlight-value" id="totalROI"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📈 投资回报分析</div>
+            <div class="card-title">📈 Yatırım getirisi analizi</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">总投入成本</div>
+                <div class="result-label">toplam girdi maliyeti</div>
                 <div class="result-value" id="totalCost"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">租金净收益</div>
+                <div class="result-label">net kira geliri</div>
                 <div class="result-value green" id="netRentalIncome"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">房产增值</div>
+                <div class="result-label">Gayrimenkul değeri artışı</div>
                 <div class="result-value green" id="appreciation"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">总利息支出</div>
+                <div class="result-label">toplam faiz gideri</div>
                 <div class="result-value red" id="totalInterest"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">净利润</div>
+                <div class="result-label">net kar</div>
                 <div class="result-value" id="netProfit"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">资金回收周期</div>
+                <div class="result-label">Geri ödeme süresi</div>
                 <div class="result-value" id="paybackPeriod"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">📊 收益率明细</div>
+            <div class="card-title">📊 Verim ayrıntıları</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">租金回报率</div>
+                <div class="result-label">kira getirisi</div>
                 <div class="result-value" id="rentalYield"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">资本增值率</div>
+                <div class="result-label">sermaye takdir oranı</div>
                 <div class="result-value" id="capitalGainRate"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">现金回报率</div>
+                <div class="result-label">nakit iadesi</div>
                 <div class="result-value" id="cashOnCashReturn"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">杠杆倍数</div>
+                <div class="result-label">Birden fazla yararlanın</div>
                 <div class="result-value" id="leverageRatio"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">📅 年度收益预测</div>
+            <div class="card-title">📅 Yıllık Kazanç Tahmini</div>
             <div class="timeline" id="timeline"></div>
           </div>
         </div>

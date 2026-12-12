@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>数据采样器 - WebUtils</title>
+    <title>veri örnekleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="从数据集中采样，支持随机、前N条、后N条、每N条等模式" />
-    <meta name="keywords" content="data sample 采样 随机 random first last every nth 抽样 抽取" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Veri setinden örnekleme, rastgele, öncedenNMakale, sonraNMakale, herNçubuk modu"
+    />
+    <meta
+      name="keywords"
+      content="data sample Rastgele Örnekleme random first last every nth örnekleme"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/data-sampler" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/data-sampler" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="数据采样器 - WebUtils" />
-    <meta property="og:description" content="从数据集中采样，支持随机、前N条、后N条、每N条等模式" />
+    <meta property="og:title" content="veri örnekleyici - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Veri setinden örnekleme, rastgele, öncedenNMakale, sonraNMakale, herNçubuk modu"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/data-sampler" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/data-sampler" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="数据采样器 - WebUtils" />
+    <meta name="twitter:title" content="veri örnekleyici - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="从数据集中采样，支持随机、前N条、后N条、每N条等模式"
+      content="Veri setinden örnekleme, rastgele, öncedenNMakale, sonraNMakale, herNçubuk modu"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数据采样器",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-sampler"
+            "name": "veri örnekleyici",
+            "item": "https://tools.veridostu.com/tools/data/data-sampler"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "数据采样器 - WebUtils",
+        "name": "veri örnekleyici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -512,34 +521,33 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">数据采样器</span>
+            <span class="breadcrumb-current">veri örnekleyici</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">🎲</span>
-              数据采样器
-            </h1>
-            <p>从数据集中采样，支持随机、前N条、后N条、每N条模式</p>
+            <h1>veri örnekleyici</h1>
+            <p>Veri setinden örnekleme, rastgele, öncedenNMakale, sonraNMakale, herNçubuk deseni</p>
           </div>
         </header>
 
         <main class="main-content">
           <div class="tool-section">
-            <div class="section-title">数据输入</div>
+            <div class="section-title">Veri girişi</div>
             <div class="input-group">
-              <label class="input-label">输入数据（每行一条）</label>
+              <label class="input-label">Verileri girin (her satıra bir tane))</label>
               <textarea
                 id="input"
-                placeholder="输入数据集，每行一条...
-示例:
+                placeholder="Giriş veri seti, her satıra bir tane...
+Örnek:
 Item 1
 Item 2
 Item 3
@@ -550,18 +558,18 @@ Item 5"
           </div>
 
           <div class="tool-section">
-            <div class="section-title">采样设置</div>
+            <div class="section-title">Örnekleme ayarları</div>
             <div class="mode-selector">
-              <button class="mode-btn active" data-mode="random">🎲 随机采样</button>
-              <button class="mode-btn" data-mode="first">⬆️ 前 N 条</button>
-              <button class="mode-btn" data-mode="last">⬇️ 后 N 条</button>
-              <button class="mode-btn" data-mode="every">🔢 每 N 条</button>
-              <button class="mode-btn" data-mode="range">📍 指定范围</button>
+              <button class="mode-btn active" data-mode="random">🎲 rastgele örnekleme</button>
+              <button class="mode-btn" data-mode="first">⬆️ önce N 条</button>
+              <button class="mode-btn" data-mode="last">⬇️ sonra N 条</button>
+              <button class="mode-btn" data-mode="every">🔢 her N 条</button>
+              <button class="mode-btn" data-mode="range">📍 Aralığı belirtin</button>
             </div>
 
             <div class="options-grid">
               <div class="option-card" id="sizeOption">
-                <div class="option-title">采样数量</div>
+                <div class="option-title">Numune miktarı</div>
                 <div class="size-input-row">
                   <input type="number" id="sampleSize" value="10" min="1" />
                   <select id="sizeType">
@@ -572,61 +580,67 @@ Item 5"
               </div>
 
               <div class="option-card hidden" id="everyOption">
-                <div class="option-title">间隔设置</div>
+                <div class="option-title">aralık ayarı</div>
                 <div class="size-input-row">
-                  <span style="color: var(--color-text-secondary)">每</span>
+                  <span style="color: var(--color-text-secondary)">her</span>
                   <input type="number" id="everyN" value="2" min="1" style="width: 60px" />
-                  <span style="color: var(--color-text-secondary)">条取 1 条</span>
+                  <span style="color: var(--color-text-secondary)">şerit 1 条</span>
                 </div>
               </div>
 
               <div class="option-card hidden" id="rangeOption">
-                <div class="option-title">范围设置</div>
+                <div class="option-title">Kapsam ayarı</div>
                 <div class="size-input-row">
-                  <span style="color: var(--color-text-secondary)">从第</span>
+                  <span style="color: var(--color-text-secondary)">İlkinden</span>
                   <input type="number" id="rangeStart" value="1" min="1" style="width: 60px" />
-                  <span style="color: var(--color-text-secondary)">到第</span>
+                  <span style="color: var(--color-text-secondary)">Üçüncüye</span>
                   <input type="number" id="rangeEnd" value="10" min="1" style="width: 60px" />
                   <span style="color: var(--color-text-secondary)">条</span>
                 </div>
               </div>
 
               <div class="option-card" id="seedOption">
-                <div class="option-title">随机种子（可选）</div>
-                <input type="number" id="seed" placeholder="留空则每次随机" />
+                <div class="option-title">Rastgele tohum (isteğe bağlı)</div>
+                <input
+                  type="number"
+                  id="seed"
+                  placeholder="Her seferinde rastgele seçim yapmak için boş bırakın"
+                />
                 <div style="font-size: 0.75rem; color: var(--color-text-muted); margin-top: 4px">
-                  相同种子可重现相同结果
+                  Aynı tohumlar aynı sonuçları üretir
                 </div>
               </div>
             </div>
 
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="sampleData()">🎲 采样</button>
-              <button class="btn btn-secondary" onclick="resample()">🔄 重新采样</button>
-              <button class="btn btn-secondary" onclick="clearAll()">🗑️ 清空</button>
+              <button class="btn btn-primary" onclick="sampleData()">🎲 örnekleme</button>
+              <button class="btn btn-secondary" onclick="resample()">🔄 Yeniden örnekle</button>
+              <button class="btn btn-secondary" onclick="clearAll()">🗑️ Temizle</button>
             </div>
           </div>
 
           <div class="tool-section">
-            <div class="section-title">采样结果</div>
+            <div class="section-title">Örnekleme sonuçları</div>
             <div class="stats-row">
               <div class="stat-item">
                 <div class="stat-value" id="inputCount">0</div>
-                <div class="stat-label">输入总数</div>
+                <div class="stat-label">Toplamı girin</div>
               </div>
               <div class="stat-item">
                 <div class="stat-value" id="outputCount">0</div>
-                <div class="stat-label">采样数量</div>
+                <div class="stat-label">Numune miktarı</div>
               </div>
               <div class="stat-item">
                 <div class="stat-value" id="samplePercent">0%</div>
-                <div class="stat-label">采样比例</div>
+                <div class="stat-label">Örnekleme oranı</div>
               </div>
             </div>
-            <div class="result-box" id="result">采样结果将显示在这里...</div>
+            <div class="result-box" id="result">
+              Örnekleme sonuçları burada görüntülenecektir...
+            </div>
             <div class="btn-row" style="margin-top: 16px">
-              <button class="btn btn-primary" onclick="copyResult()">📋 复制结果</button>
-              <button class="btn btn-secondary" onclick="downloadResult()">💾 下载</button>
+              <button class="btn btn-primary" onclick="copyResult()">📋 Sonuçları kopyala</button>
+              <button class="btn btn-secondary" onclick="downloadResult()">💾 İndir</button>
             </div>
           </div>
         </main>
@@ -641,20 +655,20 @@ Item 5"
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/#data"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/#data"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "数据采样器",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-sampler"
+            "name": "veri örnekleyici",
+            "item": "https://tools.veridostu.com/tools/data/data-sampler"
           }
         ]
       }

@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Css Animation Generator - WebUtils</title>
+    <title>Css Animasyon Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Css Animation Generator，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Css Animation Generator, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta name="keywords" content="css animation generator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link
-      rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/design/css-animation-generator"
-    />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/css-animation-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Css Animation Generator - WebUtils" />
+    <meta property="og:title" content="Css Animation Generator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Css Animation Generator，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Css Animation Generator, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/design/css-animation-generator"
+      content="https://tools.veridostu.com/tools/design/css-animation-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Css Animation Generator - WebUtils" />
+    <meta name="twitter:title" content="Css Animation Generator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Css Animation Generator，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Css Animation Generator, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Css Animation Generator",
-            "item": "https://tools.realtime-ai.chat/tools/design/css-animation-generator"
+            "item": "https://tools.veridostu.com/tools/design/css-animation-generator"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Css Animation Generator - WebUtils",
+        "name": "Css Animation Generator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -495,14 +492,19 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="☀️">☀️</button>
-        <h1>CSS 动画生成器</h1>
-        <p class="desc">选择预设动画或自定义参数，生成 CSS 动画代码</p>
+        <h1>Css Animasyon Oluşturucu</h1>
+        <p class="desc">
+          Oluşturulacak önceden ayarlanmış animasyonları veya özel parametreleri seçin CSS animasyon
+          kodu
+        </p>
 
         <div class="card">
           <div class="presets" id="presets"></div>
@@ -513,18 +515,18 @@
 
           <div class="controls">
             <div class="control-group">
-              <label for="input-----">动画名称</label>
+              <label for="input-----">Animasyon adı</label>
               <input
                 type="text"
                 id="animName"
                 value="myAnimation"
                 oninput="updateAnimation()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
             </div>
             <div class="control-group">
-              <label>持续时间</label>
+              <label>süre</label>
               <select id="duration" onchange="updateAnimation()">
                 <option value="0.3s">0.3s</option>
                 <option value="0.5s">0.5s</option>
@@ -535,27 +537,27 @@
               </select>
             </div>
             <div class="control-group">
-              <label>缓动函数</label>
+              <label>Yavaşlatma işlevi</label>
               <select id="easing" onchange="updateAnimation()">
                 <option value="ease">ease</option>
                 <option value="ease-in">ease-in</option>
                 <option value="ease-out">ease-out</option>
                 <option value="ease-in-out" selected="">ease-in-out</option>
                 <option value="linear">linear</option>
-                <option value="cubic-bezier(0.68,-0.55,0.265,1.55)">弹性</option>
+                <option value="cubic-bezier(0.68,-0.55,0.265,1.55)">Esneklik</option>
               </select>
             </div>
             <div class="control-group">
-              <label>循环次数</label>
+              <label>Döngü sayısı</label>
               <select id="iteration" onchange="updateAnimation()">
                 <option value="1">1</option>
                 <option value="2">2</option>
                 <option value="3">3</option>
-                <option value="infinite" selected="">无限</option>
+                <option value="infinite" selected="">sınırsız</option>
               </select>
             </div>
             <div class="control-group">
-              <label>方向</label>
+              <label>yön</label>
               <select id="direction" onchange="updateAnimation()">
                 <option value="normal">normal</option>
                 <option value="reverse">reverse</option>
@@ -564,7 +566,7 @@
               </select>
             </div>
             <div class="control-group">
-              <label>填充模式</label>
+              <label>Doldurma modu</label>
               <select id="fillMode" onchange="updateAnimation()">
                 <option value="none">none</option>
                 <option value="forwards">forwards</option>
@@ -577,18 +579,20 @@
           <div class="output">
             <textarea id="cssOutput" readonly=""></textarea>
             <div class="btn-row">
-              <button class="btn primary" onclick="copyCSS()" aria-label="复制 CSS">
-                复制 CSS
+              <button class="btn primary" onclick="copyCSS()" aria-label="Kopyala CSS">
+                Kopyala CSS
               </button>
-              <button class="btn" onclick="playAnimation()" aria-label="重播动画">重播动画</button>
+              <button class="btn" onclick="playAnimation()" aria-label="Animasyonu tekrar oynat">
+                Animasyonu tekrar oynat
+              </button>
             </div>
             <div class="status" id="status"></div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

@@ -1,40 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>复利投资计算器 - WebUtils</title>
+    <title>Bileşik Faiz Yatırımı Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算复利投资收益，模拟长期理财规划" />
+    <meta
+      name="description"
+      content="Bileşik faiz yatırım getirilerini hesaplayın ve uzun vadeli finansal planlamayı simüle edin"
+    />
     <meta
       name="keywords"
-      content="复利 投资 理财 compound interest calculator investment 复利投资计算器"
+      content="Bileşik Faiz Yatırımı Finansal Yönetimi compound interest calculator investment Bileşik Faiz Yatırımı Hesaplayıcı"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/finance/compound-interest" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/finance/compound-interest" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="复利投资计算器 - WebUtils" />
-    <meta property="og:description" content="计算复利投资收益，模拟长期理财规划" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Bileşik Faiz Yatırımı Hesaplayıcı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/finance/compound-interest"
+      property="og:description"
+      content="Bileşik faiz yatırım getirilerini hesaplayın ve uzun vadeli finansal planlamayı simüle edin"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/finance/compound-interest" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="复利投资计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算复利投资收益，模拟长期理财规划" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Bileşik Faiz Yatırımı Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Bileşik faiz yatırım getirilerini hesaplayın ve uzun vadeli finansal planlamayı simüle edin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/tools/finance/"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/tools/finance/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "复利投资计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/compound-interest"
+            "name": "Bileşik Faiz Yatırımı Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/finance/compound-interest"
           }
         ]
       }
@@ -75,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "复利投资计算器 - WebUtils",
+        "name": "Bileşik Faiz Yatırımı Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -584,29 +590,36 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">复利计算器</span>
+          <span class="breadcrumb-current">Bileşik faiz hesaplayıcı</span>
         </nav>
 
-        <h1>💰 复利计算器</h1>
-        <p class="subtitle">时间的力量 - 计算长期投资收益</p>
+        <h1>Bileşik Faiz Yatırımı Hesaplayıcı</h1>
+        <p class="subtitle">zamanın gücü - Uzun vadeli yatırım getirilerini hesaplayın</p>
 
         <div class="layout">
           <div>
             <div class="card">
-              <div class="card-title">📝 投资参数</div>
+              <div class="card-title">📝 Yatırım parametreleri</div>
               <div class="form-group">
-                <label for="input---------">初始本金 (元)</label>
+                <label for="input---------">İlk anapara (yuan)</label>
                 <input
                   type="number"
                   id="principal"
@@ -614,12 +627,12 @@
                   min="0"
                   step="1000"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input--------">年利率 (%)</label>
+                <label for="input--------">yıllık faiz oranı (%)</label>
                 <input
                   type="number"
                   id="rate"
@@ -628,12 +641,12 @@
                   max="100"
                   step="0.1"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input-----">投资年限</label>
+                <label for="input-----">Yatırım dönemi</label>
                 <input
                   type="number"
                   id="years"
@@ -642,21 +655,21 @@
                   max="50"
                   step="1"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label>复利频率</label>
+                <label>bileşik faiz frekansı</label>
                 <select id="frequency" onchange="calculate()">
-                  <option value="1">年度复利</option>
-                  <option value="4">季度复利</option>
-                  <option value="12" selected="">月度复利</option>
-                  <option value="365">每日复利</option>
+                  <option value="1">yıllık bileşik faiz</option>
+                  <option value="4">Çeyreklik bileşik faiz</option>
+                  <option value="12" selected="">Aylık bileşik faiz</option>
+                  <option value="365">Günlük bileşik faiz</option>
                 </select>
               </div>
               <div class="form-group">
-                <label for="input-----------">定期追加 (元/月)</label>
+                <label for="input-----------">Düzenli olarak ekleyin (yuan/ay)</label>
                 <input
                   type="number"
                   id="monthly"
@@ -664,8 +677,8 @@
                   min="0"
                   step="100"
                   oninput="calculate()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
@@ -673,22 +686,22 @@
 
           <div>
             <div class="result-big">
-              <div class="result-label">最终资产</div>
+              <div class="result-label">nihai varlık</div>
               <div class="result-value" id="finalAmount">¥0</div>
               <div class="result-breakdown">
                 <div class="breakdown-item">
-                  <div class="breakdown-label">总本金</div>
+                  <div class="breakdown-label">Toplam anapara</div>
                   <div class="breakdown-value" id="totalPrincipal">¥0</div>
                 </div>
                 <div class="breakdown-item">
-                  <div class="breakdown-label">总利息</div>
+                  <div class="breakdown-label">toplam faiz</div>
                   <div class="breakdown-value" id="totalInterest">¥0</div>
                 </div>
               </div>
             </div>
 
             <div class="card">
-              <div class="card-title">📊 收益增长趋势</div>
+              <div class="card-title">📊 gelir artışı eğilimleri</div>
               <div class="chart">
                 <div class="chart-bars" id="chartBars">
                   <!-- Bars will be rendered here -->
@@ -697,11 +710,11 @@
               <div class="legend">
                 <div class="legend-item">
                   <div class="legend-box principal"></div>
-                  <span>本金</span>
+                  <span>Müdür</span>
                 </div>
                 <div class="legend-item">
                   <div class="legend-box interest"></div>
-                  <span>利息</span>
+                  <span>faiz</span>
                 </div>
               </div>
             </div>

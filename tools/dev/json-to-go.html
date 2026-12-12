@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSON 转 Go Struct - WebUtils</title>
+    <title>JSON Go Struct dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="JSON 转 Go Struct，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JSON dönüş Go Struct, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="json 转 go struct" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="json dönüş go struct" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/json-to-go" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/json-to-go" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSON 转 Go Struct - WebUtils" />
+    <meta property="og:title" content="JSON dönüş Go Struct - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="JSON 转 Go Struct，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JSON dönüş Go Struct, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/json-to-go" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/json-to-go" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSON 转 Go Struct - WebUtils" />
+    <meta name="twitter:title" content="JSON dönüş Go Struct - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="JSON 转 Go Struct，在线使用，开发工具，浏览器本地运行无需上传"
+      content="JSON dönüş Go Struct, Çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSON 转 Go Struct",
-            "item": "https://tools.realtime-ai.chat/tools/dev/json-to-go"
+            "name": "JSON dönüş Go Struct",
+            "item": "https://tools.veridostu.com/tools/dev/json-to-go"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSON 转 Go Struct - WebUtils",
+        "name": "JSON dönüş Go Struct - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -539,50 +539,52 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>JSON 转 Go Struct</h1>
-        <p class="desc">将 JSON 数据转换为 Go 语言结构体定义</p>
+        <h1>JSON Go Struct dönüştürücü</h1>
+        <p class="desc">irade JSON dönüştürülen veriler Go Dil yapısı tanımı</p>
 
         <div class="card">
           <div class="btn-row">
-            <button id="btnPaste">粘贴</button>
-            <button id="btnConvert" class="primary">转换</button>
-            <button id="btnCopy">复制结果</button>
-            <button id="btnClear">清空</button>
+            <button id="btnPaste">Yapıştır</button>
+            <button id="btnConvert" class="primary">Dönüştür</button>
+            <button id="btnCopy">Sonuçları kopyala</button>
+            <button id="btnClear">Temizle</button>
           </div>
 
           <div class="options">
             <div class="option-group">
-              <label for="structName">结构体名称:</label>
+              <label for="structName">Yapı adı:</label>
               <input type="text" id="structName" value="AutoGenerated" />
             </div>
             <div class="option-group">
               <input type="checkbox" id="inlineType" />
-              <label for="inlineType">内联嵌套类型</label>
+              <label for="inlineType">Satır içi iç içe geçmiş türler</label>
             </div>
             <div class="option-group">
               <input type="checkbox" id="omitempty" checked="" />
-              <label for="omitempty">添加 omitempty</label>
+              <label for="omitempty">Ekle omitempty</label>
             </div>
           </div>
 
           <div class="grid">
             <div class="panel">
-              <label for="input">JSON 输入</label>
+              <label for="input">JSON Girdi</label>
               <textarea
                 id="input"
-                placeholder='{"name": "张三", "age": 25, "email": "test@example.com"}'
+                placeholder='{"name": "Zhang San", "age": 25, "email": "test@example.com"}'
               ></textarea>
             </div>
             <div class="panel">
-              <label for="output">Go Struct 输出</label>
+              <label for="output">Go Struct Çıktı</label>
               <textarea
                 id="output"
                 readonly=""
-                placeholder="转换后的 Go 结构体将显示在这里..."
+                placeholder="dönüştürülmüş Go Yapı burada görünecek..."
               ></textarea>
             </div>
           </div>
@@ -591,11 +593,15 @@
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+          <a
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+            target="_blank"
+            rel="noreferrer"
+          >
             View source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

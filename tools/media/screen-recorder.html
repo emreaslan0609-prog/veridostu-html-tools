@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>屏幕录制器 - WebUtils</title>
+    <title>ekran kaydedici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="屏幕录制器，在线使用，媒体工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="screen recorder 屏幕录制器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Ekran kaydedici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="screen recorder ekran kaydedici" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/screen-recorder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/screen-recorder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="屏幕录制器 - WebUtils" />
+    <meta property="og:title" content="ekran kaydedici - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="屏幕录制器，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Ekran kaydedici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/screen-recorder" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/screen-recorder" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="屏幕录制器 - WebUtils" />
+    <meta name="twitter:title" content="ekran kaydedici - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="屏幕录制器，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Ekran kaydedici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "屏幕录制器",
-            "item": "https://tools.realtime-ai.chat/tools/media/screen-recorder"
+            "name": "ekran kaydedici",
+            "item": "https://tools.veridostu.com/tools/media/screen-recorder"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "屏幕录制器 - WebUtils",
+        "name": "ekran kaydedici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -605,31 +608,34 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🎬 屏幕录制</h1>
+          <h1>ekran kaydedici</h1>
           <div class="header-actions">
             <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
           </div>
         </header>
 
         <div class="support-warning" id="supportWarning">
-          <strong>⚠️ 浏览器支持：</strong>
-          您的浏览器可能不完全支持屏幕录制功能。建议使用最新版本的 Chrome、Edge 或 Firefox。
+          <strong>⚠️ Tarayıcı desteği:</strong>
+          Tarayıcınız ekran kaydetme özelliğini tam olarak desteklemiyor olabilir. En son sürümünün
+          kullanılması tavsiye edilir Chrome, Edge veya Firefox.
         </div>
 
         <div class="preview-container">
           <video id="preview" autoplay="" muted="" playsinline=""></video>
           <div class="preview-placeholder" id="placeholder">
             <div class="icon">🖥️</div>
-            <p>点击"开始录制"选择要录制的屏幕或窗口</p>
+            <p>Tıklayın"Kaydı başlat"Kaydedilecek ekranı veya pencereyi seçin</p>
           </div>
           <div class="recording-indicator" id="recordingIndicator">
             <span class="dot"></span>
-            <span>正在录制</span>
+            <span>Kayıt</span>
           </div>
           <div class="timer" id="timer">00:00:00</div>
         </div>
@@ -637,31 +643,31 @@
         <div class="controls">
           <button class="record" id="startBtn" onclick="startRecording()">
             <span>⏺</span>
-            开始录制
+            Kaydı başlat
           </button>
           <button class="stop secondary" id="stopBtn" onclick="stopRecording()" disabled="">
             <span>⏹</span>
-            停止录制
+            Kaydı durdur
           </button>
           <button class="secondary" id="pauseBtn" onclick="togglePause()" disabled="">
             <span>⏸</span>
-            暂停
+            duraklatma
           </button>
         </div>
 
         <div class="options-section">
-          <h3>录制选项</h3>
+          <h3>Kayıt seçenekleri</h3>
           <div class="options-grid">
             <div class="option-group">
-              <label>视频质量</label>
+              <label>Video kalitesi</label>
               <select id="quality">
-                <option value="high">高质量 (1080p)</option>
-                <option value="medium" selected="">中等质量 (720p)</option>
-                <option value="low">低质量 (480p)</option>
+                <option value="high">yüksek kalite (1080p)</option>
+                <option value="medium" selected="">orta kalite (720p)</option>
+                <option value="low">düşük kalite (480p)</option>
               </select>
             </div>
             <div class="option-group">
-              <label>帧率</label>
+              <label>Kare hızı</label>
               <select id="framerate">
                 <option value="60">60 fps</option>
                 <option value="30" selected="">30 fps</option>
@@ -670,40 +676,40 @@
               </select>
             </div>
             <div class="option-group">
-              <label>输出格式</label>
+              <label>Çıkış formatı</label>
               <select id="format">
                 <option value="webm" selected="">WebM</option>
-                <option value="mp4">MP4 (如支持)</option>
+                <option value="mp4">MP4 (Destekleniyorsa)</option>
               </select>
             </div>
             <div class="option-group checkbox-option">
               <input type="checkbox" id="includeAudio" checked="" />
-              <label for="includeAudio">录制系统音频</label>
+              <label for="includeAudio">Sistem sesini kaydet</label>
             </div>
             <div class="option-group checkbox-option">
               <input type="checkbox" id="includeMic" />
-              <label for="includeMic">录制麦克风</label>
+              <label for="includeMic">Kayıt mikrofonu</label>
             </div>
             <div class="option-group checkbox-option">
               <input type="checkbox" id="showCursor" checked="" />
-              <label for="showCursor">显示鼠标光标</label>
+              <label for="showCursor">Fare imlecini göster</label>
             </div>
           </div>
         </div>
 
         <div class="recordings-section">
           <h3>
-            录制列表
+            Kayıt listesi
             <button
               class="secondary outline"
               onclick="clearRecordings()"
               style="font-size: 0.8rem; padding: 0.3rem 0.6rem"
             >
-              清空
+              Temizle
             </button>
           </h3>
           <div class="recordings-list" id="recordingsList">
-            <div class="empty-state">暂无录制</div>
+            <div class="empty-state">Henüz kayıt yok</div>
           </div>
         </div>
         <div class="toast" id="toast" role="status" aria-live="polite"></div>

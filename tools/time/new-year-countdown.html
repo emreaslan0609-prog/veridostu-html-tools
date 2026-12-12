@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>新年倒计时 - WebUtils</title>
+    <title>Yeni Yıl Geri Sayımı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="精致美观的新年倒计时页面，支持主题切换与分享链接" />
-    <meta name="keywords" content="新年 倒计时 跨年 2026 new year countdown" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Tema değiştirmeyi ve bağlantı paylaşımını destekleyen zarif ve güzel bir Yeni Yıl geri sayım sayfası."
+    />
+    <meta name="keywords" content="yeni yıl geri sayımı yılbaşı gecesi 2026 new year countdown" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/time/new-year-countdown" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/time/new-year-countdown" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="新年倒计时 - WebUtils" />
-    <meta property="og:description" content="精致美观的新年倒计时页面，支持主题切换与分享链接" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Yeni Yıl Geri Sayımı - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/time/new-year-countdown"
+      property="og:description"
+      content="Tema değiştirmeyi ve bağlantı paylaşımını destekleyen zarif ve güzel bir Yeni Yıl geri sayım sayfası."
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/time/new-year-countdown" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="新年倒计时 - WebUtils" />
-    <meta name="twitter:description" content="精致美观的新年倒计时页面，支持主题切换与分享链接" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Yeni Yıl Geri Sayımı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Tema değiştirmeyi ve bağlantı paylaşımını destekleyen zarif ve güzel bir Yeni Yıl geri sayım sayfası."
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "时间工具",
-            "item": "https://tools.realtime-ai.chat/tools/time/"
+            "name": "Zaman araçları",
+            "item": "https://tools.veridostu.com/tools/time/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "新年倒计时",
-            "item": "https://tools.realtime-ai.chat/tools/time/new-year-countdown"
+            "name": "Yeni Yıl Geri Sayımı",
+            "item": "https://tools.veridostu.com/tools/time/new-year-countdown"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "新年倒计时 - WebUtils",
+        "name": "Yeni Yıl Geri Sayımı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1312,52 +1318,54 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">新年倒计时</h1>
+    <h1 class="tool-page-heading">Yeni Yıl Geri Sayımı</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
-          <section class="hero" aria-label="新年倒计时">
+          <section class="hero" aria-label="Yeni Yıl Geri Sayımı">
             <div class="hero-header">
               <div class="hero-title">
-                <div class="kicker" id="kicker">倒计时</div>
+                <div class="kicker" id="kicker">Geri sayım</div>
                 <div class="headline">
-                  距离
+                  mesafe
                   <strong id="targetYearText">2026</strong>
-                  还有
+                  ayrıca
                 </div>
               </div>
               <div class="actions">
                 <button class="btn btn-primary" type="button" onclick="togglePhotoMode()">
-                  📷 展示模式
+                  📷 ekran modu
                 </button>
                 <button class="btn btn-secondary" type="button" onclick="testCelebration()">
-                  🎆 测试庆祝
+                  🎆 deneme kutlaması
                 </button>
                 <button class="btn btn-secondary" type="button" onclick="resetToNextYear()">
-                  🔄 重置
+                  🔄 Sıfırla
                 </button>
                 <button class="btn btn-secondary" type="button" onclick="copyShareLink()">
-                  分享
+                  Paylaş
                 </button>
               </div>
             </div>
 
             <div class="meta">
               <div class="meta-row">
-                <div class="pill" aria-label="目标年份">
-                  <span>目标</span>
-                  <select id="yearSelect" aria-label="选择目标年份"></select>
+                <div class="pill" aria-label="hedef yıl">
+                  <span>hedef</span>
+                  <select id="yearSelect" aria-label="Hedef yılı seçin"></select>
                 </div>
-                <div class="pill" aria-label="时区">
-                  <span>时区</span>
+                <div class="pill" aria-label="saat dilimi">
+                  <span>saat dilimi</span>
                   <span id="tzText" style="font-weight: 600; color: var(--color-text-primary)">
-                    本地
+                    yerel
                   </span>
                 </div>
-                <div class="pill" aria-label="目标时间">
-                  <span>目标时刻</span>
+                <div class="pill" aria-label="hedef zaman">
+                  <span>hedef anı</span>
                   <span id="targetAt" style="font-weight: 600; color: var(--color-text-primary)">
                     --
                   </span>
@@ -1365,33 +1373,33 @@
               </div>
             </div>
 
-            <div class="countdown" role="group" aria-label="倒计时数字">
+            <div class="countdown" role="group" aria-label="Geri sayım numaraları">
               <div class="tile">
                 <div class="value" id="days">--</div>
-                <div class="label">天</div>
+                <div class="label">gün</div>
               </div>
               <div class="tile">
                 <div class="value" id="hours">--</div>
-                <div class="label">小时</div>
+                <div class="label">saat</div>
               </div>
               <div class="tile">
                 <div class="value" id="minutes">--</div>
-                <div class="label">分钟</div>
+                <div class="label">dakika</div>
               </div>
               <div class="tile">
                 <div class="value" id="seconds">--</div>
-                <div class="label">秒</div>
+                <div class="label">saniye</div>
               </div>
               <div class="tile">
                 <div class="value" id="milliseconds">--</div>
-                <div class="label">毫秒</div>
+                <div class="label">milisaniye</div>
               </div>
             </div>
 
             <div class="subline">
               <div id="subtitle" aria-live="polite">--</div>
               <div style="flex: 1; min-width: 180px">
-                <div class="progress" aria-label="年度进度">
+                <div class="progress" aria-label="yıllık ilerleme">
                   <div class="progress-bar" id="progressBar"></div>
                 </div>
               </div>
@@ -1400,14 +1408,14 @@
 
           <div class="footer">
             <a
-              href="https://github.com/chicogong/html-tools"
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
               target="_blank"
               rel="noopener noreferrer"
             >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 离线可用</span>
+            <span>Kusursuz ön uç · çevrimdışı kullanılabilir</span>
           </div>
         </div>
       </main>
@@ -1421,20 +1429,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "时间工具",
-            "item": "https://tools.realtime-ai.chat/#time"
+            "name": "Zaman araçları",
+            "item": "https://tools.veridostu.com/#time"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "新年倒计时",
-            "item": "https://tools.realtime-ai.chat/tools/time/new-year-countdown"
+            "name": "Yeni Yıl Geri Sayımı",
+            "item": "https://tools.veridostu.com/tools/time/new-year-countdown"
           }
         ]
       }

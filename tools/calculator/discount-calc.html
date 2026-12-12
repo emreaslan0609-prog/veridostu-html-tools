@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>折扣计算器 - WebUtils</title>
+    <title>İndirim Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="折扣计算器，快速计算结果，计算器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="折扣计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="İndirim hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="İndirim Hesaplayıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/discount-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/discount-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="折扣计算器 - WebUtils" />
+    <meta property="og:title" content="İndirim Hesaplayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="折扣计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="İndirim hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/discount-calc"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/calculator/discount-calc" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="折扣计算器 - WebUtils" />
+    <meta name="twitter:title" content="İndirim Hesaplayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="折扣计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="İndirim hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "折扣计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/discount-calc"
+            "name": "İndirim Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/discount-calc"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "折扣计算器 - WebUtils",
+        "name": "İndirim Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -430,54 +430,56 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>🏷️ 折扣计算器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>İndirim Hesaplayıcı</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </header>
 
         <article>
-          <label>计算模式</label>
+          <label>Hesaplama modu</label>
           <div class="calc-mode">
-            <button class="active" onclick="setMode('calcFinal')">算到手价</button>
-            <button onclick="setMode('calcDiscount')">算折扣</button>
-            <button onclick="setMode('calcOriginal')">算原价</button>
+            <button class="active" onclick="setMode('calcFinal')">El fiyatını hesapla</button>
+            <button onclick="setMode('calcDiscount')">İndirim olarak sayın</button>
+            <button onclick="setMode('calcOriginal')">Orijinal fiyatı hesaplayın</button>
           </div>
 
           <!-- 模式1: 已知原价和折扣，算到手价 -->
           <div id="mode-calcFinal" class="input-section active">
             <label for="original1">
-              原价
+              orijinal fiyat
               <input
                 type="number"
                 id="original1"
-                placeholder="请输入原价"
+                placeholder="Lütfen orijinal fiyatı girin"
                 min="0"
                 step="0.01"
                 oninput="calculate()"
               />
             </label>
 
-            <label>快速选择折扣</label>
+            <label>İndirimleri hızla seçin</label>
             <div class="discount-presets">
-              <button onclick="setDiscount(50)">5折</button>
-              <button onclick="setDiscount(60)">6折</button>
-              <button onclick="setDiscount(70)">7折</button>
-              <button onclick="setDiscount(80)">8折</button>
-              <button onclick="setDiscount(85)">8.5折</button>
-              <button onclick="setDiscount(90)">9折</button>
-              <button onclick="setDiscount(95)">9.5折</button>
+              <button onclick="setDiscount(50)">5katlamak</button>
+              <button onclick="setDiscount(60)">6katlamak</button>
+              <button onclick="setDiscount(70)">7katlamak</button>
+              <button onclick="setDiscount(80)">8katlamak</button>
+              <button onclick="setDiscount(85)">8.5katlamak</button>
+              <button onclick="setDiscount(90)">9katlamak</button>
+              <button onclick="setDiscount(95)">9.5katlamak</button>
             </div>
 
             <label for="discount1">
-              折扣 (如：8折输入80，打7折输入70)
+              İndirim (Mesela:8Katlama girişi80, vurmak7Katlama girişi70)
               <input
                 type="number"
                 id="discount1"
-                placeholder="输入折扣，如80表示8折"
+                placeholder="İndirimi şöyle girin80ekspres8katlamak"
                 min="0"
                 max="100"
                 step="1"
@@ -489,22 +491,22 @@
           <!-- 模式2: 已知原价和到手价，算折扣 -->
           <div id="mode-calcDiscount" class="input-section">
             <label for="original2">
-              原价
+              orijinal fiyat
               <input
                 type="number"
                 id="original2"
-                placeholder="请输入原价"
+                placeholder="Lütfen orijinal fiyatı girin"
                 min="0"
                 step="0.01"
                 oninput="calculate()"
               />
             </label>
             <label for="final2">
-              到手价
+              Alınan fiyat
               <input
                 type="number"
                 id="final2"
-                placeholder="请输入到手价"
+                placeholder="Lütfen güncel fiyatı giriniz"
                 min="0"
                 step="0.01"
                 oninput="calculate()"
@@ -515,22 +517,22 @@
           <!-- 模式3: 已知到手价和折扣，算原价 -->
           <div id="mode-calcOriginal" class="input-section">
             <label for="final3">
-              到手价
+              Alınan fiyat
               <input
                 type="number"
                 id="final3"
-                placeholder="请输入到手价"
+                placeholder="Lütfen güncel fiyatı giriniz"
                 min="0"
                 step="0.01"
                 oninput="calculate()"
               />
             </label>
             <label for="discount3">
-              折扣 (如：8折输入80)
+              İndirim (Mesela:8Katlama girişi80)
               <input
                 type="number"
                 id="discount3"
-                placeholder="输入折扣，如80表示8折"
+                placeholder="İndirimi şöyle girin80ekspres8katlamak"
                 min="1"
                 max="100"
                 step="1"
@@ -541,25 +543,25 @@
         </article>
 
         <div class="result-card">
-          <h3>计算结果</h3>
+          <h3>Hesaplama sonucu</h3>
           <div class="result-row">
-            <span class="result-label">原价</span>
+            <span class="result-label">orijinal fiyat</span>
             <span class="result-value" id="resultOriginal">¥0.00</span>
           </div>
           <div class="result-row">
-            <span class="result-label">折扣</span>
-            <span class="result-value" id="resultDiscount">0折</span>
+            <span class="result-label">İndirim</span>
+            <span class="result-value" id="resultDiscount">0katlamak</span>
           </div>
           <div class="result-row">
-            <span class="result-label">到手价</span>
+            <span class="result-label">Alınan fiyat</span>
             <span class="result-value highlight" id="resultFinal">¥0.00</span>
           </div>
           <div class="result-row">
-            <span class="result-label">节省金额</span>
+            <span class="result-label">Kaydedilen tutar</span>
             <span class="result-value savings" id="resultSavings">¥0.00</span>
           </div>
           <div class="result-row">
-            <span class="result-label">节省比例</span>
+            <span class="result-label">Tasarruf oranı</span>
             <span class="result-value savings" id="resultSavingsPercent">0%</span>
           </div>
         </div>

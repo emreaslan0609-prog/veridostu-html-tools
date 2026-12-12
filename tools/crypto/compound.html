@@ -1,34 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>复利收益计算器 - WebUtils</title>
+    <title>Bileşik faiz getirisi hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算加密货币复利收益" />
-    <meta name="keywords" content="复利 利息 收益 投资 复利收益计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kripto Para Bileşik Faiz Getirilerini Hesaplayın" />
+    <meta
+      name="keywords"
+      content="Bileşik faiz geliri yatırımı bileşik faiz geliri hesaplayıcısı"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/crypto/compound" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/crypto/compound" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="复利收益计算器 - WebUtils" />
-    <meta property="og:description" content="计算加密货币复利收益" />
+    <meta property="og:title" content="Bileşik faiz getirisi hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Kripto Para Bileşik Faiz Getirilerini Hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/crypto/compound" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/crypto/compound" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="复利收益计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算加密货币复利收益" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Bileşik faiz getirisi hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Kripto Para Bileşik Faiz Getirilerini Hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "加密货币",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/"
+            "name": "Kripto para",
+            "item": "https://tools.veridostu.com/tools/crypto/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "复利收益计算器",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/compound"
+            "name": "Bileşik faiz getirisi hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/crypto/compound"
           }
         ]
       }
@@ -69,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "复利收益计算器 - WebUtils",
+        "name": "Bileşik faiz getirisi hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -518,98 +521,102 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>📈 复利计算器</h1>
-        <p class="subtitle">计算加密货币质押/挖矿的复利收益</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Bileşik faiz getirisi hesaplayıcı</h1>
+        <p class="subtitle">
+          Kripto Para Hissesinin Hesaplanması/Madencilikten elde edilen bileşik faiz getirisi
+        </p>
 
         <div class="card">
-          <div class="card-title">💰 投资设置</div>
+          <div class="card-title">💰 yatırım kurulumu</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-------usdt-">初始本金 (USDT)</label>
+              <label for="input-------usdt-">İlk anapara (USDT)</label>
               <input
                 type="number"
                 id="principal"
                 value="10000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">年化收益率 (%)</label>
+              <label for="input----------">yıllık getiri oranı (%)</label>
               <input
                 type="number"
                 id="apy"
                 value="20"
                 min="0"
                 step="0.1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>复利频率</label>
+              <label>bileşik faiz frekansı</label>
               <select id="compoundFreq">
-                <option value="365">每日</option>
-                <option value="52">每周</option>
-                <option value="12">每月</option>
-                <option value="4">每季度</option>
-                <option value="1">每年</option>
+                <option value="365">günlük</option>
+                <option value="52">haftalık</option>
+                <option value="12">aylık</option>
+                <option value="4">üç ayda bir</option>
+                <option value="1">her yıl</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="input---------">投资期限 (年)</label>
+              <label for="input---------">yatırım dönemi (yıl)</label>
               <input
                 type="number"
                 id="years"
                 value="3"
                 min="1"
                 max="30"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算收益">
-            计算收益
+          <button class="btn btn-primary" onclick="calculate()" aria-label="Getiriyi hesapla">
+            Getiriyi hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">最终金额</div>
+            <div class="highlight-label">nihai miktar</div>
             <div class="highlight-value" id="finalAmount"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📊 收益分析</div>
+            <div class="card-title">📊 Gelir analizi</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">总收益</div>
+                <div class="result-label">toplam gelir</div>
                 <div class="result-value" id="totalProfit"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">收益倍数</div>
+                <div class="result-label">gelir çarpanı</div>
                 <div class="result-value" id="multiple"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">单利收益</div>
+                <div class="result-label">basit faiz geliri</div>
                 <div class="result-value" id="simpleInterest"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">复利增益</div>
+                <div class="result-label">bileşik faiz kazancı</div>
                 <div class="result-value" id="compoundBonus"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">📅 年度增长</div>
+            <div class="card-title">📅 yıllık büyüme</div>
             <div class="timeline" id="timeline"></div>
           </div>
         </div>

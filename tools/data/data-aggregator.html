@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Data Aggregator - WebUtils</title>
+    <title>Veri Toplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Data Aggregator，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Data Aggregator, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta name="keywords" content="data aggregator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/data/data-aggregator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/data/data-aggregator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Data Aggregator - WebUtils" />
+    <meta property="og:title" content="Data Aggregator - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Data Aggregator，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Data Aggregator, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/data/data-aggregator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/data/data-aggregator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Data Aggregator - WebUtils" />
+    <meta name="twitter:title" content="Data Aggregator - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Data Aggregator，在线使用，数据工具，浏览器本地运行无需上传"
+      content="Data Aggregator, Çevrimiçi kullanım, veri aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数据工具",
-            "item": "https://tools.realtime-ai.chat/tools/data/"
+            "name": "Veri araçları",
+            "item": "https://tools.veridostu.com/tools/data/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Data Aggregator",
-            "item": "https://tools.realtime-ai.chat/tools/data/data-aggregator"
+            "item": "https://tools.veridostu.com/tools/data/data-aggregator"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Data Aggregator - WebUtils",
+        "name": "Data Aggregator - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -441,31 +441,30 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">数据聚合</span>
+            <span class="breadcrumb-current">Veri toplama</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">📊</span>
-              数据聚合
-            </h1>
-            <p>对 CSV 数据进行分组聚合计算</p>
+            <h1>Veri Toplayıcı</h1>
+            <p>Evet CSV Veri gruplama ve toplama hesaplamaları</p>
           </div>
         </header>
 
         <main class="main-content">
           <div class="tool-layout">
             <div class="input-panel">
-              <div class="section-title">数据输入</div>
+              <div class="section-title">Veri girişi</div>
               <div class="input-group">
-                <label class="input-label">CSV 数据（含表头）</label>
+                <label class="input-label">CSV Veri (başlık dahil))</label>
                 <textarea
                   id="csvInput"
                   placeholder="name,category,value
@@ -476,62 +475,67 @@ Bob,A,300
 Charlie,B,250
 Alice,B,180"
                 ></textarea>
-                <div class="input-hint">第一行为表头，使用逗号分隔</div>
+                <div class="input-hint">İlk satır virgülle ayrılmış başlıktır</div>
               </div>
 
-              <div class="section-title">聚合配置</div>
+              <div class="section-title">Toplama yapılandırması</div>
               <div class="config-row">
                 <div class="input-group">
-                  <label class="input-label">分组列 (Group By)</label>
+                  <label class="input-label">gruplandırma sütunu (Group By)</label>
                   <select id="groupByCol">
-                    <option value="">-- 请先输入数据 --</option>
+                    <option value="">-- Lütfen önce verileri girin --</option>
                   </select>
                 </div>
                 <div class="input-group">
-                  <label class="input-label">数值列 (Value)</label>
+                  <label class="input-label">sayısal sütun (Value)</label>
                   <select id="valueCol">
-                    <option value="">-- 请先输入数据 --</option>
+                    <option value="">-- Lütfen önce verileri girin --</option>
                   </select>
                 </div>
               </div>
               <div class="input-group">
-                <label class="input-label">聚合函数</label>
+                <label class="input-label">toplama işlevi</label>
                 <select id="aggFunc">
-                  <option value="count">COUNT (计数)</option>
-                  <option value="sum">SUM (求和)</option>
-                  <option value="avg">AVG (平均值)</option>
-                  <option value="min">MIN (最小值)</option>
-                  <option value="max">MAX (最大值)</option>
+                  <option value="count">COUNT (saymak)</option>
+                  <option value="sum">SUM (Toplam)</option>
+                  <option value="avg">AVG (ortalama)</option>
+                  <option value="min">MIN (minimum değer)</option>
+                  <option value="max">MAX (maksimum değer)</option>
                 </select>
               </div>
 
               <div class="btn-row">
-                <button class="btn btn-primary" onclick="aggregate()">📊 聚合</button>
-                <button class="btn btn-secondary" onclick="loadSample()">📝 示例</button>
-                <button class="btn btn-secondary" onclick="clearAll()">🔄 清空</button>
+                <button class="btn btn-primary" onclick="aggregate()">📊 toplama</button>
+                <button class="btn btn-secondary" onclick="loadSample()">📝 Örnek</button>
+                <button class="btn btn-secondary" onclick="clearAll()">🔄 Temizle</button>
               </div>
             </div>
 
             <div class="output-panel">
-              <div class="section-title">聚合结果</div>
+              <div class="section-title">Toplama sonuçları</div>
               <div class="result-table-wrapper" id="resultWrapper">
-                <div class="empty-state">输入数据并配置聚合参数后点击聚合</div>
+                <div class="empty-state">
+                  Verileri girdikten ve toplama parametrelerini yapılandırdıktan sonra Toplama'ya
+                  tıklayın.
+                </div>
               </div>
 
               <div class="stats-bar" id="statsBar" style="display: none">
                 <div class="stat-badge">
-                  分组数:
+                  Grup sayısı:
                   <span id="groupCount">0</span>
                 </div>
                 <div class="stat-badge">
-                  总行数:
+                  Toplam satır sayısı:
                   <span id="rowCount">0</span>
                 </div>
               </div>
 
               <div class="btn-row" style="margin-top: 16px">
-                <button class="btn btn-secondary" onclick="copyResults()">📋 复制结果</button>
-                <button class="btn btn-secondary" onclick="downloadCSV()">📥 下载 CSV</button>
+                <button class="btn btn-secondary" onclick="copyResults()">
+                  📋 Sonuçları kopyala
+                </button>
+                <button class="btn btn-secondary" onclick="downloadCSV()">📥 İndir CSV</button>
               </div>
             </div>
           </div>

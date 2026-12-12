@@ -1,49 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>相机标定图 - WebUtils</title>
+    <title>Kamera kalibrasyon tablosu | Veridostu Araçlar</title>
 
     <meta
       name="description"
-      content="按当前设备的屏幕分辨率与设备像素比自动生成相机标定图，提供毫米标尺、棋盘格、同心圆与灰阶，可用直尺或银行卡校准。"
+      content="Milimetrik cetveller, dama tahtaları, eşmerkezli daireler ve gri tonlamalar sağlayan mevcut cihazın ekran çözünürlüğüne ve cihaz piksel oranına göre otomatik olarak bir kamera kalibrasyon tablosu oluşturun ve bir cetvel veya banka kartıyla kalibre edilebilir."
     />
     <meta
       name="keywords"
-      content="相机标定 标定图 比例尺 屏幕标尺 毫米标尺 calibration ruler 棋盘格 同心圆 灰阶 dpr"
+      content="Kamera Kalibrasyonu Kalibrasyon Tablosu Ölçek Çubuğu Ekran Cetveli Milimetre Cetveli calibration ruler Dama Tahtası Eşmerkezli Daireler Gri Tonlamalı dpr"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/generator/camera-calibration-chart"
+      href="https://tools.veridostu.com/tools/generator/camera-calibration-chart"
     />
 
-    <meta property="og:title" content="相机标定图 - WebUtils" />
+    <meta property="og:title" content="Kamera kalibrasyon tablosu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="按当前设备的屏幕分辨率与设备像素比自动生成相机标定图，提供毫米标尺、棋盘格、同心圆与灰阶，可用直尺或银行卡校准。"
+      content="Milimetrik cetveller, dama tahtaları, eşmerkezli daireler ve gri tonlamalar sağlayan mevcut cihazın ekran çözünürlüğüne ve cihaz piksel oranına göre otomatik olarak bir kamera kalibrasyon tablosu oluşturun ve bir cetvel veya banka kartıyla kalibre edilebilir."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/camera-calibration-chart"
+      content="https://tools.veridostu.com/tools/generator/camera-calibration-chart"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="相机标定图 - WebUtils" />
+    <meta name="twitter:title" content="Kamera kalibrasyon tablosu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="按当前设备的屏幕分辨率与设备像素比自动生成相机标定图，提供毫米标尺、棋盘格、同心圆与灰阶，可用直尺或银行卡校准。"
+      content="Milimetrik cetveller, dama tahtaları, eşmerkezli daireler ve gri tonlamalar sağlayan mevcut cihazın ekran çözünürlüğüne ve cihaz piksel oranına göre otomatik olarak bir kamera kalibrasyon tablosu oluşturun ve bir cetvel veya banka kartıyla kalibre edilebilir."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png" />
@@ -60,20 +60,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "相机标定图",
-            "item": "https://tools.realtime-ai.chat/tools/generator/camera-calibration-chart"
+            "name": "Kamera kalibrasyon tablosu",
+            "item": "https://tools.veridostu.com/tools/generator/camera-calibration-chart"
           }
         ]
       }
@@ -82,7 +82,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "相机标定图 - WebUtils",
+        "name": "Kamera kalibrasyon tablosu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -478,71 +478,79 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main">
       <main class="cal-wrap" id="main-content">
         <header class="cal-head">
-          <span class="cal-badge">生成器</span>
-          <h1>相机标定图</h1>
+          <span class="cal-badge">Oluşturucular</span>
+          <h1>Kamera kalibrasyon tablosu</h1>
           <p>
-            打开页面即读取当前设备的屏幕分辨率、设备像素比与方向，自动生成 1:1
-            屏幕标定图。可用实体直尺或银行卡校准一次，使图中毫米刻度与屏幕实际尺寸一致；所有计算在浏览器本地完成，不会上传任何数据。
+            Sayfa açıldığında mevcut cihazın ekran çözünürlüğü, cihaz piksel oranı ve yönü okunur ve
+            otomatik olarak oluşturulur. 1:1 Ekran kalibrasyon tablosu. Resimdeki milimetre
+            ölçeğinin ekranın gerçek boyutuyla tutarlı olması için fiziksel bir cetvel veya banka
+            kartıyla bir kez kalibre edebilirsiniz; tüm hesaplamalar tarayıcıda yerel olarak
+            tamamlanır ve hiçbir veri yüklenmez..
           </p>
         </header>
 
         <section class="cal-panel" aria-labelledby="screen-heading">
           <div class="cal-panel-head">
-            <h2 id="screen-heading">请求来源屏幕参数</h2>
-            <button class="cal-btn" id="refreshBtn" type="button">重新检测</button>
+            <h2 id="screen-heading">Kaynak ekranı parametrelerini isteyin</h2>
+            <button class="cal-btn" id="refreshBtn" type="button">Tekrar test et</button>
           </div>
           <dl class="cal-screen-grid" id="screenGrid">
             <div class="cal-stat">
-              <dt>屏幕分辨率（CSS px）</dt>
+              <dt>ekran çözünürlüğü(CSS px)</dt>
               <dd id="statCss">—</dd>
             </div>
             <div class="cal-stat">
-              <dt>物理像素分辨率</dt>
+              <dt>fiziksel piksel çözünürlüğü</dt>
               <dd id="statDevice">—</dd>
             </div>
             <div class="cal-stat">
-              <dt>设备像素比 DPR</dt>
+              <dt>Cihaz piksel oranı DPR</dt>
               <dd id="statDpr">—</dd>
             </div>
             <div class="cal-stat">
-              <dt>当前视口</dt>
+              <dt>geçerli görünüm alanı</dt>
               <dd id="statViewport">—</dd>
             </div>
             <div class="cal-stat">
-              <dt>可用屏幕区域</dt>
+              <dt>Mevcut ekran alanı</dt>
               <dd id="statAvail">—</dd>
             </div>
             <div class="cal-stat">
-              <dt>屏幕方向</dt>
+              <dt>ekran yönü</dt>
               <dd id="statOrientation">—</dd>
             </div>
             <div class="cal-stat">
-              <dt>颜色深度</dt>
+              <dt>renk derinliği</dt>
               <dd id="statDepth">—</dd>
             </div>
             <div class="cal-stat">
-              <dt>触控支持</dt>
+              <dt>Dokunmatik destek</dt>
               <dd id="statTouch">—</dd>
             </div>
           </dl>
           <p class="cal-note" id="screenNote" aria-live="polite">
-            以上参数由浏览器上报，物理尺寸无法直接获取，因此需要下文的校准步骤。
+            Yukarıdaki parametreler tarayıcı tarafından raporlanır ve fiziksel boyut doğrudan elde
+            edilemez, bu nedenle aşağıdaki kalibrasyon adımları gereklidir..
           </p>
         </section>
 
         <section class="cal-panel" aria-labelledby="calib-heading">
           <div class="cal-panel-head">
-            <h2 id="calib-heading">屏幕校准</h2>
-            <button class="cal-btn" id="resetBtn" type="button">恢复 96 dpi 默认</button>
+            <h2 id="calib-heading">Ekran kalibrasyonu</h2>
+            <button class="cal-btn" id="resetBtn" type="button">
+              geri yükleme 96 dpi Varsayılan
+            </button>
           </div>
           <div class="cal-calib">
             <div class="calib-row">
-              <label for="ppiRange">屏幕 PPI（设备像素/英寸）</label>
+              <label for="ppiRange">ekran PPI(cihaz pikselleri/inç)</label>
               <input
                 id="ppiRange"
                 type="range"
@@ -560,11 +568,11 @@
                 step="0.1"
                 value="96"
                 inputmode="decimal"
-                aria-label="屏幕 PPI（设备像素每英寸）"
+                aria-label="ekran PPI(İnç başına cihaz pikseli)"
               />
             </div>
             <div class="calib-row">
-              <label for="diagonal">屏幕对角线（英寸，可选）</label>
+              <label for="diagonal">Ekran köşegeni (inç, isteğe bağlı))</label>
               <input
                 id="diagonal"
                 type="number"
@@ -572,89 +580,103 @@
                 max="120"
                 step="0.1"
                 inputmode="decimal"
-                placeholder="例如 14 或 6.1"
+                placeholder="örneğin 14 veya 6.1"
               />
-              <button class="cal-btn" id="estimateBtn" type="button">按对角线估算</button>
+              <button class="cal-btn" id="estimateBtn" type="button">
+                Çapraz olarak tahmin edilmiştir
+              </button>
             </div>
             <p class="cal-summary" id="scaleSummary" aria-live="polite">
               <span>
                 1 mm ≈
                 <strong id="scaleOut">3.7795</strong>
-                设备像素
+                cihaz pikselleri
               </span>
               <span>
-                当前 PPI
+                akım PPI
                 <strong id="ppiOut">—</strong>
               </span>
               <span>
-                估算对角线
+                Çapraz tahmin
                 <strong id="diagOut">—</strong>
               </span>
               <span>
-                来源：
-                <strong id="sourceOut">96 dpi 默认</strong>
+                Kaynak:
+                <strong id="sourceOut">96 dpi Varsayılan</strong>
               </span>
             </p>
           </div>
           <p class="cal-note">
-            校准方法：把实体直尺贴到屏幕上，拖动 PPI 滑块直到图中 100 mm
-            标尺与直尺完全重合；也可以把银行卡短边对齐图中 85.60 mm 参照线，或直接手填屏幕 PPI /
-            对角线。浏览器按 CSS 像素排版，内部会自动按当前 DPR
-            换算，无需手动计算。校准结果会保存在本机浏览器中，下次打开自动沿用。
+            Kalibrasyon yöntemi: Fiziksel cetveli ekrana yapıştırın ve sürükleyin PPI Çubuğu resme
+            kadar kaydırın 100 mm Cetvel ve cetvel tamamen örtüşüyor; banka kartının kısa tarafını
+            da resimde gösterildiği gibi hizalayabilirsiniz. 85.60 mm Referans çizgileri veya ekranı
+            doğrudan elle doldurun PPI / diyagonal. tarayıcı tuşuna basın CSS Piksel dizgisi, dahili
+            otomatik olarak geçerli basacaktır DPR Dönüşüm, manuel hesaplamaya gerek yoktur.
+            Kalibrasyon sonuçları yerel tarayıcıya kaydedilecek ve bir sonraki açışınızda otomatik
+            olarak kullanılacaktır..
           </p>
           <p class="cal-status" id="chartStatus" aria-live="polite"></p>
         </section>
 
         <section class="cal-panel" aria-labelledby="chart-heading">
           <div class="cal-panel-head">
-            <h2 id="chart-heading">标定图</h2>
+            <h2 id="chart-heading">Kalibrasyon tablosu</h2>
             <div class="cal-actions">
               <button class="cal-btn cal-btn-primary" id="fullscreenBtn" type="button">
-                全屏查看
+                Tam ekranı görüntüle
               </button>
             </div>
           </div>
           <p class="cal-swipe-hint">
-            标定图保持 1:1 实际尺寸，较窄的屏幕可左右滑动查看；横屏可获得更完整的视野。
+            Kalibrasyon tablosu korundu 1:1 Gerçek boyutta, daha dar olan ekranı görüntülemek için
+            sola ve sağa kaydırılabilir; yatay ekran daha eksiksiz bir görünüm elde edebilir.
           </p>
           <div class="cal-chart-scroll" id="chartScroll">
             <div class="cal-sheet">
               <svg
                 id="chart"
                 role="img"
-                aria-label="相机比例尺标定图：A4 版式，含双标尺、1 毫米网格、棋盘格、同心圆、放射星、灰阶、线宽样条与校验方框"
+                aria-label="Kamera ölçeği kalibrasyon tablosu:A4 Çift cetvel dahil düzen, 1 Milimetre ızgarası, dama tahtası, eşmerkezli daireler, yayılan yıldızlar, gri tonlama, çizgi genişliği spline ve onay kutusu"
               ></svg>
             </div>
           </div>
           <p class="cal-note">
-            标定图为 A4 版式（210 × 297
-            mm）的屏幕显示版，尺寸随校准值实时变化。拍摄前请保持浏览器缩放
-            100%、关闭页面缩放插件，并尽量让屏幕正对镜头。
+            Kalibrasyon diyagramı A4 Düzen(210 × 297 mm)Ekran görüntüsü versiyonunda boyut,
+            kalibrasyon değeri ile gerçek zamanlı olarak değişir. Fotoğrafı çekmeden önce lütfen
+            tarayıcınızı yakınlaştırın 100%, Sayfa yakınlaştırma eklentisini kapatın ve ekranı
+            kameraya dönük tutmaya çalışın.
           </p>
         </section>
 
         <section class="cal-panel" aria-labelledby="check-heading">
-          <h2 id="check-heading">核对与使用说明</h2>
+          <h2 id="check-heading">Talimatları kontrol edin ve kullanın</h2>
           <ul class="cal-list">
             <li>
-              <strong>自动检测：</strong>
-              页面加载与窗口尺寸变化时会重新读取屏幕参数，标定图按当前校准值重绘。
+              <strong>Otomatik algılama:</strong>
+              Sayfa yüklendiğinde ve pencere boyutu değiştiğinde ekran parametreleri yeniden
+              okunacak ve kalibrasyon tablosu mevcut kalibrasyon değerine göre yeniden
+              çizilecektir..
             </li>
             <li>
-              <strong>尺寸核对：</strong>
-              标尺 0–100 刻度之间应为 100.0 mm，校验方框边长应为 20.0 mm。
+              <strong>Boyut kontrolü:</strong>
+              cetvel 0–100 Ölçek şu şekilde olmalıdır: 100.0 mm, Doğrulama kutusunun kenar uzunluğu
+              şu şekilde olmalıdır: 20.0 mm.
             </li>
             <li>
-              <strong>偏差处理：</strong>
-              用直尺核对偏差超过 ±0.5 mm 时重新拖动滑块校准，不要依赖浏览器缩放修正。
+              <strong>Sapma yönetimi:</strong>
+              Sapmanın aşıp aşmadığını kontrol etmek için bir cetvel kullanın ±0.5 mm Kalibre etmek
+              için kaydırıcıyı yeniden sürükleyin; tarayıcı yakınlaştırma düzeltmesine güvenmeyin.
             </li>
             <li>
-              <strong>相机标定：</strong>
-              可用棋盘格检查对焦与几何畸变，用同心圆检查中心偏移，用灰阶观察曝光与对比度。
+              <strong>Kamera kalibrasyonu:</strong>
+              Odaklanmayı ve geometrik bozulmayı kontrol etmek için dama tahtalarını, merkez
+              uzaklığını kontrol etmek için eşmerkezli daireleri ve pozlamayı ve kontrastı
+              gözlemlemek için gri tonlamayı kullanın..
             </li>
             <li>
-              <strong>介质差异：</strong>
-              屏幕发光与打印墨量不同，灰阶只反映屏幕亮度分级，不等同于印刷密度。
+              <strong>Medya farklılıkları:</strong>
+              Ekran parlaklığı baskı mürekkebi hacminden farklıdır. Gri tonlama yalnızca ekran
+              parlaklık derecesini yansıtır ve yazdırma yoğunluğuna eşdeğer değildir..
             </li>
           </ul>
         </section>

@@ -1,46 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Number Base Converter - WebUtils</title>
+    <title>Sayı Tabanı Dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Number Base Converter，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Number Base Converter, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
     <meta name="keywords" content="number base converter" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/math/number-base-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/math/number-base-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Number Base Converter - WebUtils" />
+    <meta property="og:title" content="Number Base Converter - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Number Base Converter，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Number Base Converter, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/math/number-base-converter"
+      content="https://tools.veridostu.com/tools/math/number-base-converter"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Number Base Converter - WebUtils" />
+    <meta name="twitter:title" content="Number Base Converter - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Number Base Converter，在线使用，数学工具，浏览器本地运行无需上传"
+      content="Number Base Converter, Çevrimiçi kullanım, matematik araçları, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalıştırılır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数学工具",
-            "item": "https://tools.realtime-ai.chat/tools/math/"
+            "name": "Matematik",
+            "item": "https://tools.veridostu.com/tools/math/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Number Base Converter",
-            "item": "https://tools.realtime-ai.chat/tools/math/number-base-converter"
+            "item": "https://tools.veridostu.com/tools/math/number-base-converter"
           }
         ]
       }
@@ -81,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Number Base Converter - WebUtils",
+        "name": "Number Base Converter - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -511,62 +511,64 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()">☀️</button>
-        <h1>进制转换器</h1>
-        <p class="desc">二进制、八进制、十进制、十六进制相互转换</p>
+        <h1>Sayı Tabanı Dönüştürücü</h1>
+        <p class="desc">İkili, sekizli, ondalık, onaltılı dönüşüm</p>
 
         <div class="card">
           <div class="input-section">
-            <label>输入数值</label>
+            <label>Değeri girin</label>
             <div class="input-row">
-              <input type="text" id="inputValue" placeholder="输入数字" oninput="convert()" />
+              <input type="text" id="inputValue" placeholder="Numarayı girin" oninput="convert()" />
               <select id="inputBase" onchange="convert()">
-                <option value="2">二进制 (2)</option>
-                <option value="8">八进制 (8)</option>
-                <option value="10" selected="">十进制 (10)</option>
-                <option value="16">十六进制 (16)</option>
+                <option value="2">ikili (2)</option>
+                <option value="8">sekizli (8)</option>
+                <option value="10" selected="">ondalık sayı (10)</option>
+                <option value="16">onaltılık (16)</option>
               </select>
             </div>
           </div>
 
           <div class="results">
             <div class="result-item">
-              <span class="label">二进制</span>
+              <span class="label">ikili</span>
               <span class="value" id="binary">-</span>
-              <button class="copy-btn" onclick="copyValue('binary')">复制</button>
+              <button class="copy-btn" onclick="copyValue('binary')">Kopyala</button>
             </div>
             <div class="result-item">
-              <span class="label">八进制</span>
+              <span class="label">sekizli</span>
               <span class="value" id="octal">-</span>
-              <button class="copy-btn" onclick="copyValue('octal')">复制</button>
+              <button class="copy-btn" onclick="copyValue('octal')">Kopyala</button>
             </div>
             <div class="result-item">
-              <span class="label">十进制</span>
+              <span class="label">ondalık sayı</span>
               <span class="value" id="decimal">-</span>
-              <button class="copy-btn" onclick="copyValue('decimal')">复制</button>
+              <button class="copy-btn" onclick="copyValue('decimal')">Kopyala</button>
             </div>
             <div class="result-item">
-              <span class="label">十六进制</span>
+              <span class="label">onaltılık</span>
               <span class="value" id="hex">-</span>
-              <button class="copy-btn" onclick="copyValue('hex')">复制</button>
+              <button class="copy-btn" onclick="copyValue('hex')">Kopyala</button>
             </div>
           </div>
 
           <div class="bit-display" id="bitDisplay" style="display: none">
-            <h4>二进制位显示 (32位)</h4>
+            <h4>İkili bit ekranı (32Bit)</h4>
             <div class="bits" id="bits"></div>
             <div class="bit-index" id="bitIndex"></div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

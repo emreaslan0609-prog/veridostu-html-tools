@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>转盘抽奖 - WebUtils</title>
+    <title>Rulet piyango | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="自定义转盘抽奖，支持自定义选项、颜色和历史记录" />
-    <meta name="keywords" content="转盘 抽奖 随机 wheel spinner 幸运大转盘 抽签" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Özel seçenekler, renkler ve geçmiş desteğiyle özel tekerlek çizimleri"
+    />
+    <meta name="keywords" content="Rulet Piyango Rastgele wheel spinner Şans Çarkı Çekilişi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fun/wheel-spinner" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fun/wheel-spinner" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="转盘抽奖 - WebUtils" />
-    <meta property="og:description" content="自定义转盘抽奖，支持自定义选项、颜色和历史记录" />
+    <meta property="og:title" content="Rulet piyango - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Özel seçenekler, renkler ve geçmiş desteğiyle özel tekerlek çizimleri"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fun/wheel-spinner" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fun/wheel-spinner" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="转盘抽奖 - WebUtils" />
-    <meta name="twitter:description" content="自定义转盘抽奖，支持自定义选项、颜色和历史记录" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Rulet piyango - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Özel seçenekler, renkler ve geçmiş desteğiyle özel tekerlek çizimleri"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "趣味工具",
-            "item": "https://tools.realtime-ai.chat/tools/fun/"
+            "name": "Eğlence",
+            "item": "https://tools.veridostu.com/tools/fun/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "转盘抽奖",
-            "item": "https://tools.realtime-ai.chat/tools/fun/wheel-spinner"
+            "name": "Rulet piyango",
+            "item": "https://tools.veridostu.com/tools/fun/wheel-spinner"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "转盘抽奖 - WebUtils",
+        "name": "Rulet piyango - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -799,9 +808,11 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">转盘抽奖</h1>
+    <h1 class="tool-page-heading">Rulet piyango</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="wheel-section">
@@ -809,47 +820,47 @@
             <div class="pointer"></div>
             <canvas id="wheelCanvas" class="wheel"></canvas>
             <div class="wheel-center" onclick="spin()">
-              点击
+              Tıklayın
               <br />
-              抽奖
+              Piyango
             </div>
           </div>
           <div class="stats-bar">
             <div class="stat-item">
               <div class="stat-value" id="totalSpins">0</div>
-              <div class="stat-label">总抽奖次数</div>
+              <div class="stat-label">Toplam çekiliş sayısı</div>
             </div>
             <div class="stat-item">
               <div class="stat-value" id="optionCount">6</div>
-              <div class="stat-label">当前选项数</div>
+              <div class="stat-label">Mevcut seçenek sayısı</div>
             </div>
           </div>
         </div>
 
         <div class="control-panel">
-          <div class="panel-title">⚙️ 选项设置</div>
+          <div class="panel-title">⚙️ Seçenek ayarları</div>
           <div class="options-list" id="optionsList"></div>
-          <button class="add-option-btn" onclick="addOption()" aria-label="+ 添加选项">
-            + 添加选项
+          <button class="add-option-btn" onclick="addOption()" aria-label="+ Seçenek ekle">
+            + Seçenek ekle
           </button>
 
           <div class="settings-section">
             <div class="setting-row">
-              <span class="setting-label">抽中后移除</span>
+              <span class="setting-label">Çekilişten sonra kaldır</span>
               <label class="toggle-switch">
                 <input type="checkbox" id="removeWinner" />
                 <span class="toggle-slider"></span>
               </label>
             </div>
             <div class="setting-row">
-              <span class="setting-label">音效</span>
+              <span class="setting-label">Ses efektleri</span>
               <label class="toggle-switch">
                 <input type="checkbox" id="soundEnabled" checked="" />
                 <span class="toggle-slider"></span>
               </label>
             </div>
             <div class="setting-row">
-              <span class="setting-label">彩带效果</span>
+              <span class="setting-label">şerit efekti</span>
               <label class="toggle-switch">
                 <input type="checkbox" id="confettiEnabled" checked="" />
                 <span class="toggle-slider"></span>
@@ -859,8 +870,10 @@
 
           <div class="history-section">
             <div class="history-title">
-              <span>📜 抽奖历史</span>
-              <button class="history-clear" onclick="clearHistory()" aria-label="清空">清空</button>
+              <span>📜 Piyango Tarihi</span>
+              <button class="history-clear" onclick="clearHistory()" aria-label="Temizle">
+                Temizle
+              </button>
             </div>
             <div class="history-list" id="historyList">
               <div
@@ -871,7 +884,7 @@
                   font-size: 13px;
                 "
               >
-                暂无抽奖记录
+                Henüz piyango kaydı yok
               </div>
             </div>
           </div>

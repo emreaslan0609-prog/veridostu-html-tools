@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>中文大写数字转换 - WebUtils</title>
+    <title>Çince büyük harf sayı dönüşümü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="数字转中文大写金额" />
-    <meta name="keywords" content="大写数字 金额 人民币" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Sayıları Çince büyük harflere dönüştürün" />
+    <meta name="keywords" content="Büyük harfler Tutar RMB" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/chinese/chinese-number" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/chinese/chinese-number" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="中文大写数字转换 - WebUtils" />
-    <meta property="og:description" content="数字转中文大写金额" />
+    <meta property="og:title" content="Çince büyük harf sayı dönüşümü - Veridostu Araçlar" />
+    <meta property="og:description" content="Sayıları Çince büyük harflere dönüştürün" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/chinese/chinese-number" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/chinese/chinese-number" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="中文大写数字转换 - WebUtils" />
-    <meta name="twitter:description" content="数字转中文大写金额" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Çince büyük harf sayı dönüşümü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Sayıları Çince büyük harflere dönüştürün" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "中文工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/"
+            "name": "Çince araçları",
+            "item": "https://tools.veridostu.com/tools/chinese/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "中文大写数字转换",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/chinese-number"
+            "name": "Çince büyük harf sayı dönüşümü",
+            "item": "https://tools.veridostu.com/tools/chinese/chinese-number"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "中文大写数字转换 - WebUtils",
+        "name": "Çince büyük harf sayı dönüşümü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -545,19 +545,21 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>中文大写数字转换</h1>
-        <p class="subtitle">阿拉伯数字转换为中文大写金额</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Çince büyük harf sayı dönüşümü</h1>
+        <p class="subtitle">Arap rakamlarını Çince büyük harf miktarlarına dönüştürün</p>
 
         <div class="card">
-          <div class="card-title">输入数字</div>
+          <div class="card-title">Numarayı girin</div>
           <div class="form-group">
-            <label>请输入金额（支持小数点后两位）</label>
-            <input type="text" id="numberInput" placeholder="如：12345.67" oninput="convert()" />
+            <label>Lütfen tutarı girin (iki ondalık basamağı destekler))</label>
+            <input type="text" id="numberInput" placeholder="Mesela:12345.67" oninput="convert()" />
           </div>
 
           <div class="quick-numbers">
@@ -572,93 +574,93 @@
           <div class="result-box">
             <div class="result-item">
               <div class="result-label">
-                <span>大写金额（财务格式）</span>
-                <button class="copy-btn" onclick="copyResult('moneyResult', this)">复制</button>
+                <span>Tutarların aktifleştirilmesi (finansal format))</span>
+                <button class="copy-btn" onclick="copyResult('moneyResult', this)">Kopyala</button>
               </div>
-              <div class="result-value highlight" id="moneyResult">请输入数字</div>
+              <div class="result-value highlight" id="moneyResult">Lütfen bir sayı girin</div>
             </div>
 
             <div class="result-item">
               <div class="result-label">
-                <span>中文数字（简写）</span>
-                <button class="copy-btn" onclick="copyResult('simpleResult', this)">复制</button>
+                <span>Çin rakamları (kısaltmalar))</span>
+                <button class="copy-btn" onclick="copyResult('simpleResult', this)">Kopyala</button>
               </div>
-              <div class="result-value" id="simpleResult">请输入数字</div>
+              <div class="result-value" id="simpleResult">Lütfen bir sayı girin</div>
             </div>
 
             <div class="result-item">
               <div class="result-label">
-                <span>中文数字（口语）</span>
-                <button class="copy-btn" onclick="copyResult('oralResult', this)">复制</button>
+                <span>Çin rakamları (konuşulan)</span>
+                <button class="copy-btn" onclick="copyResult('oralResult', this)">Kopyala</button>
               </div>
-              <div class="result-value" id="oralResult">请输入数字</div>
+              <div class="result-value" id="oralResult">Lütfen bir sayı girin</div>
             </div>
           </div>
         </div>
 
         <div class="card">
           <div class="reference">
-            <h4>大写数字对照表</h4>
+            <h4>Büyük harf sayıları karşılaştırma tablosu</h4>
             <div class="ref-grid">
               <div class="ref-item">
                 <div class="num">0</div>
-                <div class="cn">零</div>
+                <div class="cn">sıfır</div>
               </div>
               <div class="ref-item">
                 <div class="num">1</div>
-                <div class="cn">壹</div>
+                <div class="cn">Bir</div>
               </div>
               <div class="ref-item">
                 <div class="num">2</div>
-                <div class="cn">贰</div>
+                <div class="cn">iki</div>
               </div>
               <div class="ref-item">
                 <div class="num">3</div>
-                <div class="cn">叁</div>
+                <div class="cn">üç</div>
               </div>
               <div class="ref-item">
                 <div class="num">4</div>
-                <div class="cn">肆</div>
+                <div class="cn">Dört</div>
               </div>
               <div class="ref-item">
                 <div class="num">5</div>
-                <div class="cn">伍</div>
+                <div class="cn">Wu</div>
               </div>
               <div class="ref-item">
                 <div class="num">6</div>
-                <div class="cn">陆</div>
+                <div class="cn">arazi</div>
               </div>
               <div class="ref-item">
                 <div class="num">7</div>
-                <div class="cn">柒</div>
+                <div class="cn">yedi</div>
               </div>
               <div class="ref-item">
                 <div class="num">8</div>
-                <div class="cn">捌</div>
+                <div class="cn">sekiz</div>
               </div>
               <div class="ref-item">
                 <div class="num">9</div>
-                <div class="cn">玖</div>
+                <div class="cn">Jiu</div>
               </div>
               <div class="ref-item">
                 <div class="num">10</div>
-                <div class="cn">拾</div>
+                <div class="cn">Almak</div>
               </div>
               <div class="ref-item">
                 <div class="num">100</div>
-                <div class="cn">佰</div>
+                <div class="cn">Yüz</div>
               </div>
               <div class="ref-item">
                 <div class="num">1000</div>
-                <div class="cn">仟</div>
+                <div class="cn">Bin</div>
               </div>
               <div class="ref-item">
-                <div class="num">万</div>
-                <div class="cn">万</div>
+                <div class="num">milyon</div>
+                <div class="cn">milyon</div>
               </div>
               <div class="ref-item">
-                <div class="num">亿</div>
-                <div class="cn">亿</div>
+                <div class="num">milyar</div>
+                <div class="cn">milyar</div>
               </div>
             </div>
           </div>

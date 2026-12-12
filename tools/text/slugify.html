@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Slugify 工具 - WebUtils</title>
+    <title>Slugify Araçlar | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成 URL slug" />
-    <meta name="keywords" content="slugify 工具" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Oluştur URL slug" />
+    <meta name="keywords" content="slugify Araçlar" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/slugify" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/slugify" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Slugify 工具 - WebUtils" />
-    <meta property="og:description" content="生成 URL slug" />
+    <meta property="og:title" content="Slugify Araçlar - Veridostu Araçlar" />
+    <meta property="og:description" content="Oluştur URL slug" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/slugify" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/slugify" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Slugify 工具 - WebUtils" />
-    <meta name="twitter:description" content="生成 URL slug" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Slugify Araçlar - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Oluştur URL slug" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Slugify 工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/slugify"
+            "name": "Slugify Araçlar",
+            "item": "https://tools.veridostu.com/tools/text/slugify"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Slugify 工具 - WebUtils",
+        "name": "Slugify Araçlar - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -528,60 +528,62 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
-        <h1>Slugify 工具</h1>
-        <p class="desc">将文字转换为 URL 友好的 slug 格式</p>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
+        <h1>Slugify Araçlar</h1>
+        <p class="desc">Metni şuna dönüştür: URL dost canlısı slug Biçim</p>
 
         <div class="card">
           <div class="btn-row">
-            <button id="btnPaste">粘贴</button>
-            <button id="btnCopy" class="primary">复制结果</button>
-            <button id="btnClear">清空</button>
+            <button id="btnPaste">Yapıştır</button>
+            <button id="btnCopy" class="primary">Sonuçları kopyala</button>
+            <button id="btnClear">Temizle</button>
           </div>
 
-          <label for="input">输入文字</label>
-          <input type="text" id="input" placeholder="例如: Hello World 你好世界!" />
+          <label for="input">Metni girin</label>
+          <input type="text" id="input" placeholder="örneğin: Hello World merhaba dünya!" />
 
           <div class="options">
             <label>
               <input type="checkbox" id="optLower" checked="" />
-              转小写
+              Küçük harfe dönüştür
             </label>
             <label>
-              分隔符:
+              sınırlayıcı:
               <select id="optSeparator" style="width: auto; margin: 0; padding: 6px 10px">
-                <option value="-">连字符 (-)</option>
-                <option value="_">下划线 (_)</option>
-                <option value=".">点号 (.)</option>
-                <option value="">无分隔符</option>
+                <option value="-">kısa çizgi (-)</option>
+                <option value="_">Altı çizili (_)</option>
+                <option value=".">nokta numarası (.)</option>
+                <option value="">ayırıcı yok</option>
               </select>
             </label>
             <label>
               <input type="checkbox" id="optTrim" checked="" />
-              去除首尾空格
+              Baştaki ve sondaki boşlukları kaldırın
             </label>
             <label>
               <input type="checkbox" id="optStrict" />
-              严格模式 (仅保留 a-z 0-9)
+              katı mod (Sadece tut a-z 0-9)
             </label>
           </div>
 
           <div class="result-box">
-            <div class="label">Slug 结果</div>
+            <div class="label">Slug Sonuç</div>
             <div class="value" id="output">-</div>
           </div>
 
           <div class="stats">
             <span>
-              原文长度:
+              Orijinal uzunluk:
               <strong id="origLen">0</strong>
             </span>
             <span>
-              Slug 长度:
+              Slug uzunluk:
               <strong id="slugLen">0</strong>
             </span>
           </div>
@@ -590,11 +592,15 @@
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+          <a
+            href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+            target="_blank"
+            rel="noreferrer"
+          >
             View source
           </a>
-          · 纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          · Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

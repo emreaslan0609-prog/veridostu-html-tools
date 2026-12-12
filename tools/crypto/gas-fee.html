@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Gas费计算器 - WebUtils</title>
+    <title>Gasücret hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="估算以太坊交易Gas费用" />
-    <meta name="keywords" content="Gas费 以太坊 交易费用 Gwei" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Ethereum işlemlerini tahmin etmeGasmaliyet" />
+    <meta name="keywords" content="GasÜcretler Ethereum işlem ücretleri Gwei" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/crypto/gas-fee" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/crypto/gas-fee" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Gas费计算器 - WebUtils" />
-    <meta property="og:description" content="估算以太坊交易Gas费用" />
+    <meta property="og:title" content="Gasücret hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Ethereum işlemlerini tahmin etmeGasmaliyet" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/crypto/gas-fee" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/crypto/gas-fee" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Gas费计算器 - WebUtils" />
-    <meta name="twitter:description" content="估算以太坊交易Gas费用" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Gasücret hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Ethereum işlemlerini tahmin etmeGasmaliyet" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "加密货币",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/"
+            "name": "Kripto para",
+            "item": "https://tools.veridostu.com/tools/crypto/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Gas费计算器",
-            "item": "https://tools.realtime-ai.chat/tools/crypto/gas-fee"
+            "name": "Gasücret hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/crypto/gas-fee"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Gas费计算器 - WebUtils",
+        "name": "Gasücret hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -563,117 +563,119 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>⛽ Gas费计算器</h1>
-        <p class="subtitle">计算以太坊交易的Gas费用</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Gasücret hesaplayıcı</h1>
+        <p class="subtitle">Ethereum işlemlerini hesaplayınGasmaliyet</p>
 
         <div class="card">
-          <div class="card-title">🚀 Gas价格选择</div>
+          <div class="card-title">🚀 GasFiyat seçenekleri</div>
           <div class="gas-presets">
             <div class="gas-preset slow" onclick="selectPreset('slow', 15)">
-              <div class="gas-preset-label">慢速</div>
+              <div class="gas-preset-label">yavaş</div>
               <div class="gas-preset-value">15 Gwei</div>
-              <div class="gas-preset-time">约10分钟</div>
+              <div class="gas-preset-time">yaklaşık.10dakika</div>
             </div>
             <div class="gas-preset standard active" onclick="selectPreset('standard', 25)">
-              <div class="gas-preset-label">标准</div>
+              <div class="gas-preset-label">Standart</div>
               <div class="gas-preset-value">25 Gwei</div>
-              <div class="gas-preset-time">约3分钟</div>
+              <div class="gas-preset-time">yaklaşık.3dakika</div>
             </div>
             <div class="gas-preset fast" onclick="selectPreset('fast', 40)">
-              <div class="gas-preset-label">快速</div>
+              <div class="gas-preset-label">hızlı</div>
               <div class="gas-preset-value">40 Gwei</div>
-              <div class="gas-preset-time">约30秒</div>
+              <div class="gas-preset-time">yaklaşık.30saniye</div>
             </div>
           </div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----gas----gwei-">自定义Gas价格 (Gwei)</label>
+              <label for="input----gas----gwei-">ÖzelleştirGasFiyat (Gwei)</label>
               <input
                 type="number"
                 id="gasPrice"
                 value="25"
                 min="1"
                 step="1"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-gas--">Gas限制</label>
+              <label for="input-gas--">GasSınır</label>
               <input
                 type="number"
                 id="gasLimit"
                 value="21000"
                 min="21000"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">💰 ETH价格</div>
+          <div class="card-title">💰 ETHFiyat</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input-eth----usdt-">ETH价格 (USDT)</label>
+              <label for="input-eth----usdt-">ETHFiyat (USDT)</label>
               <input
                 type="number"
                 id="ethPrice"
                 value="2000"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>交易类型</label>
+              <label>işlem türü</label>
               <select id="txType" onchange="updateGasLimit()">
-                <option value="21000">ETH转账 (21,000)</option>
-                <option value="65000">ERC20转账 (65,000)</option>
-                <option value="150000">DEX交换 (150,000)</option>
-                <option value="200000">NFT铸造 (200,000)</option>
-                <option value="350000">复杂合约 (350,000)</option>
-                <option value="custom">自定义</option>
+                <option value="21000">ETHaktarma (21,000)</option>
+                <option value="65000">ERC20aktarma (65,000)</option>
+                <option value="150000">DEXDeğişim (150,000)</option>
+                <option value="200000">NFTdöküm (200,000)</option>
+                <option value="350000">karmaşık sözleşme (350,000)</option>
+                <option value="custom">Özelleştir</option>
               </select>
             </div>
           </div>
-          <button class="btn btn-primary" onclick="calculate()" aria-label="计算费用">
-            计算费用
+          <button class="btn btn-primary" onclick="calculate()" aria-label="Ücretleri hesapla">
+            Ücretleri hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="highlight">
-            <div class="highlight-label">交易费用</div>
+            <div class="highlight-label">İşlem ücretleri</div>
             <div class="highlight-value" id="totalFee"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📊 费用明细</div>
+            <div class="card-title">📊 Maliyet ayrıntıları</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">Gas费 (ETH)</div>
+                <div class="result-label">Gasücret (ETH)</div>
                 <div class="result-value" id="feeEth"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">Gas费 (USDT)</div>
+                <div class="result-label">Gasücret (USDT)</div>
                 <div class="result-value" id="feeUsdt"></div>
               </div>
               <div class="result-item">
-                <div class="result-label">Gas费 (CNY)</div>
+                <div class="result-label">Gasücret (CNY)</div>
                 <div class="result-value" id="feeCny"></div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="card-title">📋 常见交易Gas费参考</div>
+            <div class="card-title">📋 Ortak işlemlerGasÜcret referansı</div>
             <div class="tx-types" id="txTypes"></div>
           </div>
         </div>

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>EXIF 信息移除器 - WebUtils</title>
+    <title>EXIF bilgi sökücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="EXIF 信息移除器，在线使用，隐私安全，浏览器本地运行无需上传"
+      content="EXIF Bilgi kaldırıcı, çevrimiçi kullanım, gizlilik ve güvenlik, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="exif remover exif 信息移除器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="exif remover exif bilgi sökücü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/privacy/exif-remover" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/privacy/exif-remover" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="EXIF 信息移除器 - WebUtils" />
+    <meta property="og:title" content="EXIF bilgi sökücü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="EXIF 信息移除器，在线使用，隐私安全，浏览器本地运行无需上传"
+      content="EXIF Bilgi kaldırıcı, çevrimiçi kullanım, gizlilik ve güvenlik, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/privacy/exif-remover" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/privacy/exif-remover" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="EXIF 信息移除器 - WebUtils" />
+    <meta name="twitter:title" content="EXIF bilgi sökücü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="EXIF 信息移除器，在线使用，隐私安全，浏览器本地运行无需上传"
+      content="EXIF Bilgi kaldırıcı, çevrimiçi kullanım, gizlilik ve güvenlik, yükleme yapmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "隐私安全",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/"
+            "name": "Gizlilik",
+            "item": "https://tools.veridostu.com/tools/privacy/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "EXIF 信息移除器",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/exif-remover"
+            "name": "EXIF bilgi sökücü",
+            "item": "https://tools.veridostu.com/tools/privacy/exif-remover"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "EXIF 信息移除器 - WebUtils",
+        "name": "EXIF bilgi sökücü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -557,60 +557,69 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <div class="header">
-          <h1>EXIF 信息移除器</h1>
-          <button id="themeToggle" class="outline">深色模式</button>
+          <h1>EXIF bilgi sökücü</h1>
+          <button id="themeToggle" class="outline">karanlık mod</button>
         </div>
 
         <div class="panel">
-          <h3>关于 EXIF 信息</h3>
+          <h3>Hakkında EXIF bilgi</h3>
           <div class="info-box">
-            <p>EXIF（可交换图像文件格式）信息包含图片的元数据，可能包括：</p>
+            <p>
+              EXIF(Değiştirilebilir Görüntü Dosyası Formatı) bilgileri, görüntüye ilişkin meta
+              verileri içerir.:
+            </p>
             <ul>
               <li>
-                <strong>GPS 位置</strong>
-                - 拍摄地点的精确坐标
+                <strong>GPS konum</strong>
+                - Çekim yerinin kesin koordinatları
               </li>
               <li>
-                <strong>拍摄时间</strong>
-                - 照片拍摄的日期和时间
+                <strong>Çekim süresi</strong>
+                - Fotoğrafın çekildiği tarih ve saat
               </li>
               <li>
-                <strong>设备信息</strong>
-                - 相机/手机型号、镜头参数
+                <strong>Cihaz bilgileri</strong>
+                - kamera/Cep telefonu modeli, lens parametreleri
               </li>
               <li>
-                <strong>拍摄参数</strong>
-                - 光圈、快门、ISO 等
+                <strong>Çekim parametreleri</strong>
+                - diyafram açıklığı, deklanşör, ISO Bekle
               </li>
             </ul>
             <p>
-              分享照片前移除这些信息可以保护您的隐私。所有处理均在本地完成，图片不会上传到服务器。
+              Fotoğrafı paylaşmadan önce bu bilgilerin kaldırılması gizliliğinizi korur. Tüm
+              işlemler yerel olarak yapılır, görüntüler sunucuya yüklenmez.
             </p>
           </div>
         </div>
 
         <div class="panel">
-          <h3>输出设置</h3>
+          <h3>Çıkış ayarları</h3>
           <label>
-            输出质量
+            Çıktı kalitesi
             <div class="quality-slider">
               <input type="range" id="quality" min="10" max="100" value="92" />
               <span class="quality-value" id="qualityValue">92%</span>
             </div>
           </label>
-          <small>较高的质量会产生较大的文件。JPEG 格式图片建议使用 85-95%。</small>
+          <small>
+            Daha yüksek kalite daha büyük dosyalar üretir.JPEG Formatlı resimlerin kullanılması
+            tavsiye edilir 85-95%.
+          </small>
         </div>
 
         <div class="drop-zone" id="dropZone">
           <div class="drop-zone-icon">📷</div>
-          <p><strong>拖拽图片到此处</strong></p>
-          <p>或点击选择文件</p>
-          <p><small>支持 JPG、PNG、WebP 格式，可多选</small></p>
+          <p><strong>Resmi buraya sürükleyin</strong></p>
+          <p>Veya bir dosya seçmek için tıklayın</p>
+          <p><small>destek JPG, PNG, WebP Biçim, birden fazla seçenek mevcut</small></p>
           <input
             type="file"
             id="fileInput"
@@ -621,26 +630,26 @@
         </div>
 
         <div class="toolbar" id="toolbar" style="display: none">
-          <button onclick="removeAllExif()">移除所有 EXIF</button>
-          <button class="secondary" onclick="downloadAll()">下载全部</button>
-          <button class="secondary outline" onclick="clearAll()">清空列表</button>
+          <button onclick="removeAllExif()">Tümünü kaldır EXIF</button>
+          <button class="secondary" onclick="downloadAll()">Tümünü indir</button>
+          <button class="secondary outline" onclick="clearAll()">Listeyi temizle</button>
           <div class="stats">
             <span>
-              共
+              toplam
               <strong id="totalCount">0</strong>
-              张图片
+              resimler
             </span>
             <span>
-              已处理
+              İşlendi
               <strong id="processedCount">0</strong>
-              张
+              Zhang
             </span>
           </div>
         </div>
 
         <div class="image-list" id="imageList">
           <div class="empty-state">
-            <p>暂无图片，请拖拽或点击上方区域添加</p>
+            <p>Henüz resim yok, eklemek için lütfen yukarıdaki alanı sürükleyin veya tıklayın</p>
           </div>
         </div>
       </main>

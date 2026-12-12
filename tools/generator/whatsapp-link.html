@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>WhatsApp 链接生成器 - WebUtils</title>
+    <title>WhatsApp bağlantı oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成 WhatsApp 聊天链接，可预设消息内容" />
-    <meta name="keywords" content="whatsapp wa.me 聊天 链接 分享" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Oluştur WhatsApp Sohbet bağlantısı, mesaj içeriği önceden ayarlanabilir"
+    />
+    <meta name="keywords" content="whatsapp wa.me Sohbet Bağlantısı Paylaş" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/whatsapp-link" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/whatsapp-link" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="WhatsApp 链接生成器 - WebUtils" />
-    <meta property="og:description" content="生成 WhatsApp 聊天链接，可预设消息内容" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="WhatsApp bağlantı oluşturucu - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/whatsapp-link"
+      property="og:description"
+      content="Oluştur WhatsApp Sohbet bağlantısı, mesaj içeriği önceden ayarlanabilir"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/whatsapp-link" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="WhatsApp 链接生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成 WhatsApp 聊天链接，可预设消息内容" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="WhatsApp bağlantı oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Oluştur WhatsApp Sohbet bağlantısı, mesaj içeriği önceden ayarlanabilir"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "WhatsApp 链接生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/whatsapp-link"
+            "name": "WhatsApp bağlantı oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/whatsapp-link"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "WhatsApp 链接生成器 - WebUtils",
+        "name": "WhatsApp bağlantı oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -695,16 +701,20 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>WhatsApp 链接生成器</h1>
-        <p class="subtitle">创建 WhatsApp 聊天链接，无需添加联系人即可发起对话</p>
+        <h1>WhatsApp bağlantı oluşturucu</h1>
+        <p class="subtitle">
+          yarat WhatsApp Kişi eklemeden sohbet başlatmak için sohbet bağlantısı
+        </p>
 
         <div class="card">
           <div class="form-group">
-            <label class="form-label">手机号码</label>
+            <label class="form-label">Cep telefonu numarası</label>
             <div class="phone-input">
               <select class="country-select" id="countryCode">
                 <option value="86">🇨🇳 +86</option>
@@ -730,18 +740,20 @@
               </select>
               <input type="tel" id="phoneNumber" placeholder="13800138000" />
             </div>
-            <div class="form-hint">输入不含国家代码的手机号</div>
+            <div class="form-hint">Cep telefonu numaranızı ülke kodu olmadan girin</div>
           </div>
 
           <div class="form-group">
-            <label class="form-label">预设消息 (可选)</label>
-            <textarea id="message" placeholder="你好，我想咨询..."></textarea>
-            <div class="form-hint">对方打开链接后会自动填入此消息</div>
+            <label class="form-label">Varsayılan mesaj (İsteğe bağlı)</label>
+            <textarea id="message" placeholder="Merhaba danışmak isterim..."></textarea>
+            <div class="form-hint">
+              Bu mesaj karşı taraf bağlantıyı açtıktan sonra otomatik olarak doldurulacaktır.
+            </div>
           </div>
         </div>
 
         <div class="output-section">
-          <div class="output-label">生成的链接</div>
+          <div class="output-label">oluşturulan bağlantı</div>
           <input
             type="text"
             class="output-url"
@@ -757,28 +769,37 @@
                   d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
                 ></path>
               </svg>
-              打开 WhatsApp
+              açık WhatsApp
             </button>
-            <button class="btn btn-copy" onclick="copyUrl()">复制链接</button>
+            <button class="btn btn-copy" onclick="copyUrl()">Bağlantıyı kopyala</button>
           </div>
         </div>
 
         <div class="preview-section">
-          <div class="preview-title">预览</div>
+          <div class="preview-title">Önizleme</div>
           <div class="preview-phone">
             <div class="preview-phone-icon">📱</div>
             <div class="preview-phone-number" id="previewPhone">+86 138 0013 8000</div>
           </div>
-          <div class="preview-message" id="previewMessage">你好，我想咨询...</div>
+          <div class="preview-message" id="previewMessage">Merhaba danışmak isterim...</div>
         </div>
 
         <div class="tips">
-          <h3>使用说明</h3>
+          <h3>Kullanım</h3>
           <ul>
-            <li>生成的链接可分享给任何人，点击后直接打开 WhatsApp 对话</li>
-            <li>适合放在网站、名片、社交媒体上作为联系方式</li>
-            <li>预设消息会自动填入对话框，用户可修改后发送</li>
-            <li>链接格式: wa.me/[国家代码][手机号]?text=[消息]</li>
+            <li>
+              Oluşturulan bağlantı herkesle paylaşılabilir ve tıklandıktan hemen sonra açılabilir.
+              WhatsApp diyalog
+            </li>
+            <li>
+              İletişim bilgileri olarak web sitelerine, kartvizitlere ve sosyal medyaya yerleştirmek
+              için idealdir
+            </li>
+            <li>
+              Önceden ayarlanmış mesaj otomatik olarak iletişim kutusuna doldurulacaktır ve
+              kullanıcı mesajı göndermeden önce değiştirebilir.
+            </li>
+            <li>bağlantı formatı: wa.me/[ülke kodu][Cep telefonu numarası]?text=[haberler]</li>
           </ul>
         </div>
       </div>

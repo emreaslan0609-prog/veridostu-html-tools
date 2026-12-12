@@ -1,37 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>空白字符清理 - WebUtils</title>
+    <title>Beyaz alan temizliği | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="清理多余空白、空行、行首尾空格" />
-    <meta name="keywords" content="空白 空格 tab 换行 清理 trim" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Fazla beyaz alanı, boş satırları ve satırların başındaki ve sonundaki boşlukları temizleyin"
+    />
+    <meta name="keywords" content="boşluk tab yeni satır temizleme trim" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/whitespace-cleaner" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/whitespace-cleaner" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="空白字符清理 - WebUtils" />
-    <meta property="og:description" content="清理多余空白、空行、行首尾空格" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Beyaz alan temizliği - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/text/whitespace-cleaner"
+      property="og:description"
+      content="Fazla beyaz alanı, boş satırları ve satırların başındaki ve sonundaki boşlukları temizleyin"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/whitespace-cleaner" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="空白字符清理 - WebUtils" />
-    <meta name="twitter:description" content="清理多余空白、空行、行首尾空格" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Beyaz alan temizliği - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Fazla beyaz alanı, boş satırları ve satırların başındaki ve sonundaki boşlukları temizleyin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "空白字符清理",
-            "item": "https://tools.realtime-ai.chat/tools/text/whitespace-cleaner"
+            "name": "Beyaz alan temizliği",
+            "item": "https://tools.veridostu.com/tools/text/whitespace-cleaner"
           }
         ]
       }
@@ -72,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "空白字符清理 - WebUtils",
+        "name": "Beyaz alan temizliği - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -626,98 +632,111 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
 
-        <h1>空白字符清理</h1>
-        <p class="desc">清理文本中的各种空白字符、特殊空格和不可见字符</p>
+        <h1>Beyaz alan temizliği</h1>
+        <p class="desc">
+          Metindeki çeşitli boşluk karakterlerini, özel boşlukları ve görünmeyen karakterleri
+          temizleyin
+        </p>
 
         <div class="card">
           <div class="btn-grid">
             <button class="clean-btn" data-mode="trim-lines">
-              <span class="label">去除行首尾空白</span>
+              <span class="label">Satırın başındaki ve sonundaki boşlukları kaldırın</span>
               <span class="example">" hello " → "hello"</span>
             </button>
             <button class="clean-btn" data-mode="collapse-spaces">
-              <span class="label">合并多余空格</span>
+              <span class="label">Ekstra alanları birleştir</span>
               <span class="example">"a b" → "a b"</span>
             </button>
             <button class="clean-btn" data-mode="remove-empty-lines">
-              <span class="label">删除空行</span>
-              <span class="example">移除所有空白行</span>
+              <span class="label">Boş satırları sil</span>
+              <span class="example">Tüm boş satırları kaldır</span>
             </button>
             <button class="clean-btn" data-mode="collapse-empty-lines">
-              <span class="label">合并连续空行</span>
-              <span class="example">多个空行 → 一个空行</span>
+              <span class="label">Ardışık boş satırları birleştir</span>
+              <span class="example">birden fazla boş satır → boş bir satır</span>
             </button>
             <button class="clean-btn" data-mode="remove-all-spaces">
-              <span class="label">删除所有空格</span>
+              <span class="label">Tüm boşlukları kaldır</span>
               <span class="example">"a b c" → "abc"</span>
             </button>
             <button class="clean-btn" data-mode="tabs-to-spaces">
-              <span class="label">Tab 转空格</span>
-              <span class="example">Tab → 4个空格</span>
+              <span class="label">Tab Boşlukları dönüştür</span>
+              <span class="example">Tab → 4boşluklar</span>
             </button>
             <button class="clean-btn" data-mode="spaces-to-tabs">
-              <span class="label">空格转 Tab</span>
-              <span class="example">4个空格 → Tab</span>
+              <span class="label">Alanı dönüştür Tab</span>
+              <span class="example">4boşluklar → Tab</span>
             </button>
             <button class="clean-btn" data-mode="normalize-unicode">
-              <span class="label">规范化 Unicode 空格</span>
-              <span class="example">全角空格/NBSP → 普通空格</span>
+              <span class="label">Standartlaştır Unicode uzay</span>
+              <span class="example">tam genişlikte alan/NBSP → Normal alanlar</span>
             </button>
             <button class="clean-btn" data-mode="remove-invisible">
-              <span class="label">删除不可见字符</span>
-              <span class="example">零宽字符、控制字符</span>
+              <span class="label">Görünmez karakterleri kaldır</span>
+              <span class="example">Sıfır genişlikli karakterler, kontrol karakterleri</span>
             </button>
             <button class="clean-btn" data-mode="clean-all">
-              <span class="label">一键全部清理</span>
-              <span class="example">应用所有常用清理</span>
+              <span class="label">Hepsini tek tıkla temizleyin</span>
+              <span class="example">Tüm genel temizlik işlemlerini uygulayın</span>
             </button>
           </div>
 
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <label>输入文本</label>
-                <span class="info" id="inputInfo">0 字符</span>
+                <label>Metni girin</label>
+                <span class="info" id="inputInfo">0 karakter</span>
               </div>
-              <textarea id="input" placeholder="输入要清理的文本..." spellcheck="false"></textarea>
+              <textarea
+                id="input"
+                placeholder="Temizlemek istediğiniz metni girin..."
+                spellcheck="false"
+              ></textarea>
             </div>
 
             <div class="panel">
               <div class="panel-header">
-                <label>清理结果</label>
-                <span class="info" id="outputInfo">0 字符</span>
+                <label>Temiz sonuçlar</label>
+                <span class="info" id="outputInfo">0 karakter</span>
               </div>
-              <textarea id="output" readonly="" placeholder="清理结果将显示在这里..."></textarea>
+              <textarea
+                id="output"
+                readonly=""
+                placeholder="Temizleme sonuçları burada görüntülenecek..."
+              ></textarea>
             </div>
           </div>
 
           <div class="actions">
-            <button id="btnCopy">复制结果</button>
-            <button id="btnSwap">↔ 交换</button>
-            <button id="btnClear">清空</button>
+            <button id="btnCopy">Sonuçları kopyala</button>
+            <button id="btnSwap">↔ Değişim</button>
+            <button id="btnClear">Temizle</button>
           </div>
 
           <div class="stats">
             <span class="stat">
-              原始:
+              orijinal:
               <strong id="statOriginal">0</strong>
-              字符
+              karakter
             </span>
             <span class="stat">
-              清理后:
+              Temizledikten sonra:
               <strong id="statCleaned">0</strong>
-              字符
+              karakter
             </span>
             <span class="stat">
-              减少:
+              azaltmak:
               <strong id="statReduced">0</strong>
-              字符
+              karakter
             </span>
           </div>
 
@@ -725,9 +744,11 @@
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
-          · 纯前端 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
+          · Saf ön uç · sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

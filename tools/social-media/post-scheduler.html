@@ -1,37 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>发布时间建议器 - WebUtils</title>
+    <title>Yayınlanma zamanı önericisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="推荐各平台最佳发布时间" />
-    <meta name="keywords" content="发布时间 最佳时间 社交媒体 运营 排期" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Her platform için en iyi yayınlama zamanını önerin" />
+    <meta
+      name="keywords"
+      content="Yayınlanma zamanı En iyi zaman Sosyal medya operasyonu Planlama"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/social-media/post-scheduler" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/social-media/post-scheduler" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="发布时间建议器 - WebUtils" />
-    <meta property="og:description" content="推荐各平台最佳发布时间" />
+    <meta property="og:title" content="Yayınlanma zamanı önericisi - Veridostu Araçlar" />
+    <meta property="og:description" content="Her platform için en iyi yayınlama zamanını önerin" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/social-media/post-scheduler"
+      content="https://tools.veridostu.com/tools/social-media/post-scheduler"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="发布时间建议器 - WebUtils" />
-    <meta name="twitter:description" content="推荐各平台最佳发布时间" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Yayınlanma zamanı önericisi - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Her platform için en iyi yayınlama zamanını önerin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "社交媒体",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/"
+            "name": "Sosyal medya",
+            "item": "https://tools.veridostu.com/tools/social-media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "发布时间建议器",
-            "item": "https://tools.realtime-ai.chat/tools/social-media/post-scheduler"
+            "name": "Yayınlanma zamanı önericisi",
+            "item": "https://tools.veridostu.com/tools/social-media/post-scheduler"
           }
         ]
       }
@@ -72,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "发布时间建议器 - WebUtils",
+        "name": "Yayınlanma zamanı önericisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -666,87 +669,86 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">发布时间建议器</span>
+            <span class="breadcrumb-current">Yayınlanma zamanı önericisi</span>
           </nav>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">🕐</span>
-              发布时间建议器
-            </h1>
-            <p class="desc">根据平台和目标受众推荐最佳发布时间</p>
+            <h1>Yayınlanma zamanı önericisi</h1>
+            <p class="desc">Platform ve hedef kitleye göre en uygun gönderim sürelerini önerin</p>
           </div>
         </div>
 
         <div class="main-card">
           <div class="options">
             <label>
-              平台:
+              platformu:
               <select id="platform">
                 <option value="instagram">Instagram</option>
                 <option value="twitter">Twitter/X</option>
                 <option value="tiktok">TikTok</option>
-                <option value="weibo">微博</option>
-                <option value="xiaohongshu">小红书</option>
+                <option value="weibo">Weibo</option>
+                <option value="xiaohongshu">küçük kırmızı kitap</option>
                 <option value="linkedin">LinkedIn</option>
                 <option value="facebook">Facebook</option>
                 <option value="youtube">YouTube</option>
               </select>
             </label>
             <label>
-              目标受众:
+              hedef kitle:
               <select id="audience">
-                <option value="general">大众用户</option>
-                <option value="business">商务人士</option>
-                <option value="students">学生群体</option>
-                <option value="parents">家长群体</option>
-                <option value="night_owl">夜猫子</option>
+                <option value="general">Toplu kullanıcılar</option>
+                <option value="business">iş adamları</option>
+                <option value="students">öğrenci grubu</option>
+                <option value="parents">ebeveyn grubu</option>
+                <option value="night_owl">gece kuşu</option>
               </select>
             </label>
             <label>
-              时区:
+              saat dilimi:
               <select id="timezone">
-                <option value="Asia/Shanghai">中国 (UTC+8)</option>
-                <option value="America/New_York">美东 (UTC-5)</option>
-                <option value="America/Los_Angeles">美西 (UTC-8)</option>
-                <option value="Europe/London">伦敦 (UTC+0)</option>
-                <option value="Asia/Tokyo">东京 (UTC+9)</option>
+                <option value="Asia/Shanghai">Çin (UTC+8)</option>
+                <option value="America/New_York">Doğu Amerika Birleşik Devletleri (UTC-5)</option>
+                <option value="America/Los_Angeles">Batı Amerika (UTC-8)</option>
+                <option value="Europe/London">Londra (UTC+0)</option>
+                <option value="Asia/Tokyo">Tokyo (UTC+9)</option>
               </select>
             </label>
-            <button id="btnAnalyze">分析最佳时间</button>
+            <button id="btnAnalyze">En iyi zamanı analiz edin</button>
           </div>
 
           <div class="result-section">
-            <div class="result-title">一周发布热度图</div>
+            <div class="result-title">Haftalık ısı haritasını yayınlayın</div>
             <div class="time-grid" id="timeGrid"></div>
 
             <div class="legend">
               <div class="legend-item">
                 <div class="legend-color hot"></div>
-                <span>最佳时段</span>
+                <span>en iyi zaman</span>
               </div>
               <div class="legend-item">
                 <div class="legend-color warm"></div>
-                <span>较好时段</span>
+                <span>daha iyi zaman</span>
               </div>
               <div class="legend-item">
                 <div class="legend-color normal"></div>
-                <span>一般时段</span>
+                <span>Genel saatler</span>
               </div>
             </div>
 
             <div class="best-times" id="bestTimes"></div>
 
             <div class="tips-section" id="tipsSection">
-              <div class="tips-title">发布建议</div>
+              <div class="tips-title">Bir öneri yayınlayın</div>
               <ul class="tips-list" id="tipsList"></ul>
             </div>
           </div>
@@ -758,9 +760,9 @@
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

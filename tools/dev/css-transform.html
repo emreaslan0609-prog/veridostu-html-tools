@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS Transform 生成器 - WebUtils</title>
+    <title>CSS Transform oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CSS Transform 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Transform Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="css transform 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="css transform Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-transform" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-transform" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS Transform 生成器 - WebUtils" />
+    <meta property="og:title" content="CSS Transform Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="CSS Transform 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Transform Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-transform" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-transform" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS Transform 生成器 - WebUtils" />
+    <meta name="twitter:title" content="CSS Transform Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="CSS Transform 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Transform Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS Transform 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-transform"
+            "name": "CSS Transform Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/css-transform"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS Transform 生成器 - WebUtils",
+        "name": "CSS Transform Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -607,13 +607,20 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>CSS Transform 生成器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+          <h1>CSS Transform oluşturucu</h1>
+          <button
+            class="theme-toggle"
+            onclick="toggleTheme()"
+            title="temayı değiştir"
+            aria-label="🌓"
+          >
             🌓
           </button>
         </div>
@@ -621,40 +628,60 @@
         <div class="main-grid">
           <div class="controls-panel">
             <div class="presets-section">
-              <label>快速预设</label>
+              <label>Hızlı ön ayar</label>
               <div class="presets-grid">
-                <button class="preset-btn" onclick="applyPreset('flip')" aria-label="水平翻转">
-                  水平翻转
+                <button
+                  class="preset-btn"
+                  onclick="applyPreset('flip')"
+                  aria-label="Yatay olarak çevir"
+                >
+                  Yatay olarak çevir
                 </button>
-                <button class="preset-btn" onclick="applyPreset('flipV')" aria-label="垂直翻转">
-                  垂直翻转
+                <button
+                  class="preset-btn"
+                  onclick="applyPreset('flipV')"
+                  aria-label="dikey olarak çevir"
+                >
+                  dikey olarak çevir
                 </button>
-                <button class="preset-btn" onclick="applyPreset('rotate45')" aria-label="旋转45°">
-                  旋转45°
+                <button
+                  class="preset-btn"
+                  onclick="applyPreset('rotate45')"
+                  aria-label="döndürmek45°"
+                >
+                  döndürmek45°
                 </button>
-                <button class="preset-btn" onclick="applyPreset('scale2x')" aria-label="放大2倍">
-                  放大2倍
+                <button
+                  class="preset-btn"
+                  onclick="applyPreset('scale2x')"
+                  aria-label="Yakınlaştır2kez"
+                >
+                  Yakınlaştır2kez
                 </button>
-                <button class="preset-btn" onclick="applyPreset('skew')" aria-label="倾斜">
-                  倾斜
+                <button class="preset-btn" onclick="applyPreset('skew')" aria-label="eğim">
+                  eğim
                 </button>
-                <button class="preset-btn" onclick="applyPreset('perspective')" aria-label="透视">
-                  透视
+                <button
+                  class="preset-btn"
+                  onclick="applyPreset('perspective')"
+                  aria-label="perspektif"
+                >
+                  perspektif
                 </button>
-                <button class="preset-btn" onclick="applyPreset('card3d')" aria-label="3D卡片">
-                  3D卡片
+                <button class="preset-btn" onclick="applyPreset('card3d')" aria-label="3Dkart">
+                  3Dkart
                 </button>
-                <button class="preset-btn" onclick="applyPreset('swing')" aria-label="摆动">
-                  摆动
+                <button class="preset-btn" onclick="applyPreset('swing')" aria-label="Salıncak">
+                  Salıncak
                 </button>
               </div>
             </div>
 
-            <div class="section-title">2D 变换</div>
+            <div class="section-title">2D dönüştürmek</div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>translateX (水平位移)</label>
+                <label>translateX (yatay yer değiştirme)</label>
                 <span class="control-value" id="translateXValue">0px</span>
               </div>
               <div class="slider-container">
@@ -666,15 +693,19 @@
                   value="0"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('translateX', 0)" aria-label="重置">
-                  重置
+                <button
+                  class="reset-btn"
+                  onclick="resetControl('translateX', 0)"
+                  aria-label="Sıfırla"
+                >
+                  Sıfırla
                 </button>
               </div>
             </div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>translateY (垂直位移)</label>
+                <label>translateY (dikey yer değiştirme)</label>
                 <span class="control-value" id="translateYValue">0px</span>
               </div>
               <div class="slider-container">
@@ -686,15 +717,19 @@
                   value="0"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('translateY', 0)" aria-label="重置">
-                  重置
+                <button
+                  class="reset-btn"
+                  onclick="resetControl('translateY', 0)"
+                  aria-label="Sıfırla"
+                >
+                  Sıfırla
                 </button>
               </div>
             </div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>rotate (旋转)</label>
+                <label>rotate (döndürmek)</label>
                 <span class="control-value" id="rotateValue">0deg</span>
               </div>
               <div class="slider-container">
@@ -706,15 +741,15 @@
                   value="0"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('rotate', 0)" aria-label="重置">
-                  重置
+                <button class="reset-btn" onclick="resetControl('rotate', 0)" aria-label="Sıfırla">
+                  Sıfırla
                 </button>
               </div>
             </div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>scaleX (水平缩放)</label>
+                <label>scaleX (Yatay yakınlaştırma)</label>
                 <span class="control-value" id="scaleXValue">1</span>
               </div>
               <div class="slider-container">
@@ -727,15 +762,15 @@
                   step="0.1"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('scaleX', 1)" aria-label="重置">
-                  重置
+                <button class="reset-btn" onclick="resetControl('scaleX', 1)" aria-label="Sıfırla">
+                  Sıfırla
                 </button>
               </div>
             </div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>scaleY (垂直缩放)</label>
+                <label>scaleY (dikey yakınlaştırma)</label>
                 <span class="control-value" id="scaleYValue">1</span>
               </div>
               <div class="slider-container">
@@ -748,15 +783,15 @@
                   step="0.1"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('scaleY', 1)" aria-label="重置">
-                  重置
+                <button class="reset-btn" onclick="resetControl('scaleY', 1)" aria-label="Sıfırla">
+                  Sıfırla
                 </button>
               </div>
             </div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>skewX (水平倾斜)</label>
+                <label>skewX (yatay eğim)</label>
                 <span class="control-value" id="skewXValue">0deg</span>
               </div>
               <div class="slider-container">
@@ -768,15 +803,15 @@
                   value="0"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('skewX', 0)" aria-label="重置">
-                  重置
+                <button class="reset-btn" onclick="resetControl('skewX', 0)" aria-label="Sıfırla">
+                  Sıfırla
                 </button>
               </div>
             </div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>skewY (垂直倾斜)</label>
+                <label>skewY (dikey eğim)</label>
                 <span class="control-value" id="skewYValue">0deg</span>
               </div>
               <div class="slider-container">
@@ -788,17 +823,17 @@
                   value="0"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('skewY', 0)" aria-label="重置">
-                  重置
+                <button class="reset-btn" onclick="resetControl('skewY', 0)" aria-label="Sıfırla">
+                  Sıfırla
                 </button>
               </div>
             </div>
 
-            <div class="section-title">3D 变换</div>
+            <div class="section-title">3D dönüştürmek</div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>perspective (透视距离)</label>
+                <label>perspective (perspektif mesafesi)</label>
                 <span class="control-value" id="perspectiveValue">800px</span>
               </div>
               <div class="slider-container">
@@ -813,16 +848,16 @@
                 <button
                   class="reset-btn"
                   onclick="resetControl('perspective', 800)"
-                  aria-label="重置"
+                  aria-label="Sıfırla"
                 >
-                  重置
+                  Sıfırla
                 </button>
               </div>
             </div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>rotateX (X轴旋转)</label>
+                <label>rotateX (Xeksen dönüşü)</label>
                 <span class="control-value" id="rotateXValue">0deg</span>
               </div>
               <div class="slider-container">
@@ -834,15 +869,15 @@
                   value="0"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('rotateX', 0)" aria-label="重置">
-                  重置
+                <button class="reset-btn" onclick="resetControl('rotateX', 0)" aria-label="Sıfırla">
+                  Sıfırla
                 </button>
               </div>
             </div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>rotateY (Y轴旋转)</label>
+                <label>rotateY (Yeksen dönüşü)</label>
                 <span class="control-value" id="rotateYValue">0deg</span>
               </div>
               <div class="slider-container">
@@ -854,15 +889,15 @@
                   value="0"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('rotateY', 0)" aria-label="重置">
-                  重置
+                <button class="reset-btn" onclick="resetControl('rotateY', 0)" aria-label="Sıfırla">
+                  Sıfırla
                 </button>
               </div>
             </div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>rotateZ (Z轴旋转)</label>
+                <label>rotateZ (Zeksen dönüşü)</label>
                 <span class="control-value" id="rotateZValue">0deg</span>
               </div>
               <div class="slider-container">
@@ -874,15 +909,15 @@
                   value="0"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('rotateZ', 0)" aria-label="重置">
-                  重置
+                <button class="reset-btn" onclick="resetControl('rotateZ', 0)" aria-label="Sıfırla">
+                  Sıfırla
                 </button>
               </div>
             </div>
 
             <div class="control-group">
               <div class="control-header">
-                <label>translateZ (Z轴位移)</label>
+                <label>translateZ (Zeksen kayması)</label>
                 <span class="control-value" id="translateZValue">0px</span>
               </div>
               <div class="slider-container">
@@ -894,57 +929,81 @@
                   value="0"
                   oninput="updateTransform()"
                 />
-                <button class="reset-btn" onclick="resetControl('translateZ', 0)" aria-label="重置">
-                  重置
+                <button
+                  class="reset-btn"
+                  onclick="resetControl('translateZ', 0)"
+                  aria-label="Sıfırla"
+                >
+                  Sıfırla
                 </button>
               </div>
             </div>
 
-            <div class="section-title">变换原点</div>
+            <div class="section-title">Kökeni dönüştür</div>
 
             <div class="origin-presets">
-              <button class="origin-preset-btn" onclick="setOrigin('0%', '0%')" aria-label="左上">
-                左上
+              <button
+                class="origin-preset-btn"
+                onclick="setOrigin('0%', '0%')"
+                aria-label="sol üst"
+              >
+                sol üst
               </button>
-              <button class="origin-preset-btn" onclick="setOrigin('50%', '0%')" aria-label="上中">
-                上中
+              <button
+                class="origin-preset-btn"
+                onclick="setOrigin('50%', '0%')"
+                aria-label="Şangzhong"
+              >
+                Şangzhong
               </button>
-              <button class="origin-preset-btn" onclick="setOrigin('100%', '0%')" aria-label="右上">
-                右上
+              <button
+                class="origin-preset-btn"
+                onclick="setOrigin('100%', '0%')"
+                aria-label="sağ üst"
+              >
+                sağ üst
               </button>
-              <button class="origin-preset-btn" onclick="setOrigin('0%', '50%')" aria-label="左中">
-                左中
+              <button
+                class="origin-preset-btn"
+                onclick="setOrigin('0%', '50%')"
+                aria-label="orta sol"
+              >
+                orta sol
               </button>
               <button
                 class="origin-preset-btn active"
                 onclick="setOrigin('50%', '50%')"
-                aria-label="中心"
+                aria-label="Merkez"
               >
-                中心
+                Merkez
               </button>
               <button
                 class="origin-preset-btn"
                 onclick="setOrigin('100%', '50%')"
-                aria-label="右中"
+                aria-label="orta sağ"
               >
-                右中
+                orta sağ
               </button>
-              <button class="origin-preset-btn" onclick="setOrigin('0%', '100%')" aria-label="左下">
-                左下
+              <button
+                class="origin-preset-btn"
+                onclick="setOrigin('0%', '100%')"
+                aria-label="sol alt"
+              >
+                sol alt
               </button>
               <button
                 class="origin-preset-btn"
                 onclick="setOrigin('50%', '100%')"
-                aria-label="下中"
+                aria-label="alt orta okul"
               >
-                下中
+                alt orta okul
               </button>
               <button
                 class="origin-preset-btn"
                 onclick="setOrigin('100%', '100%')"
-                aria-label="右下"
+                aria-label="sağ alt"
               >
-                右下
+                sağ alt
               </button>
             </div>
 
@@ -979,23 +1038,25 @@
               </div>
             </div>
 
-            <button class="reset-all-btn" onclick="resetAll()" aria-label="重置所有变换">
-              重置所有变换
+            <button class="reset-all-btn" onclick="resetAll()" aria-label="tüm dönüşümleri sıfırla">
+              tüm dönüşümleri sıfırla
             </button>
           </div>
 
           <div class="preview-area">
             <div class="preview-container">
-              <h3>预览</h3>
+              <h3>Önizleme</h3>
               <div class="preview-stage" id="previewStage">
                 <div class="preview-box" id="previewBox">Transform</div>
               </div>
             </div>
 
             <div class="code-output">
-              <h3>CSS 代码</h3>
+              <h3>CSS kod</h3>
               <div class="code-block" id="codeOutput"></div>
-              <button class="copy-btn" onclick="copyCode()" aria-label="复制代码">复制代码</button>
+              <button class="copy-btn" onclick="copyCode()" aria-label="Kodu kopyala">
+                Kodu kopyala
+              </button>
             </div>
           </div>
         </div>

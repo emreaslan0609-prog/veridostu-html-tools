@@ -1,49 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>质因数分解器 - WebUtils</title>
+    <title>asal çarpanlara ayırıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="将任意整数分解为质因数乘积（支持大数），以因数树或指数形式显示，并列出所有因数。"
+      content="Herhangi bir tam sayıyı asal çarpanların çarpımlarına ayırın (büyük sayılar desteklenir), çarpan ağacında veya üstel biçimde görüntüleyin ve tüm çarpanları listeleyin."
     />
     <meta
       name="keywords"
-      content="prime factorization 质因数分解 因数树 factor tree prime factors 整数 因子"
+      content="prime factorization Asal çarpanlara ayırma faktör ağacı factor tree prime factors tamsayı faktörü"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/math/prime-factorization" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/math/prime-factorization" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="质因数分解器 - WebUtils" />
+    <meta property="og:title" content="asal çarpanlara ayırıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="将任意整数分解为质因数乘积（支持大数），以因数树或指数形式显示，并列出所有因数。"
+      content="Herhangi bir tam sayıyı asal çarpanların çarpımlarına ayırın (büyük sayılar desteklenir), çarpan ağacında veya üstel biçimde görüntüleyin ve tüm çarpanları listeleyin."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/math/prime-factorization"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/math/prime-factorization" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="质因数分解器 - WebUtils" />
+    <meta name="twitter:title" content="asal çarpanlara ayırıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="将任意整数分解为质因数乘积（支持大数），以因数树或指数形式显示，并列出所有因数。"
+      content="Herhangi bir tam sayıyı asal çarpanların çarpımlarına ayırın (büyük sayılar desteklenir), çarpan ağacında veya üstel biçimde görüntüleyin ve tüm çarpanları listeleyin."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数学工具",
-            "item": "https://tools.realtime-ai.chat/tools/math/"
+            "name": "Matematik",
+            "item": "https://tools.veridostu.com/tools/math/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "质因数分解器",
-            "item": "https://tools.realtime-ai.chat/tools/math/prime-factorization"
+            "name": "asal çarpanlara ayırıcı",
+            "item": "https://tools.veridostu.com/tools/math/prime-factorization"
           }
         ]
       }
@@ -84,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "质因数分解器 - WebUtils",
+        "name": "asal çarpanlara ayırıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1021,6 +1018,8 @@
         opacity: 0.4;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1029,9 +1028,10 @@
           <div class="tool-header">
             <div class="tool-icon">🔢</div>
             <div class="tool-info">
-              <h1>质因数分解器</h1>
+              <h1>asal çarpanlara ayırıcı</h1>
               <p class="desc">
-                将整数分解为质因数乘积，支持大数，因数树/指数形式显示，列出所有因数
+                Tam sayıları asal çarpanlara ayırma, büyük sayıları destekleme, çarpan ağaçları/Tüm
+                faktörleri listeleyen üstel formda görüntüleme
               </p>
             </div>
           </div>
@@ -1043,34 +1043,34 @@
               class="number-input"
               type="text"
               inputmode="numeric"
-              placeholder="输入正整数（如 360、1000000007）…"
+              placeholder="Pozitif bir tamsayı girin (ör. 360, 1000000007)…"
               autocomplete="off"
               spellcheck="false"
             />
             <div class="btn-group">
-              <button id="btnFactorize" class="btn btn-primary">分解</button>
-              <button id="btnRandom" class="btn">随机</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnFactorize" class="btn btn-primary">ayrışmak</button>
+              <button id="btnRandom" class="btn">rastgele</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
 
           <!-- 显示模式选项 -->
           <div class="options-bar">
             <div class="option-item">
-              <span>显示模式:</span>
+              <span>ekran modu:</span>
               <select id="displayMode">
-                <option value="exponent">指数形式</option>
-                <option value="expanded">展开乘积</option>
-                <option value="both">两种形式</option>
+                <option value="exponent">üstel form</option>
+                <option value="expanded">Ürünü genişlet</option>
+                <option value="both">iki form</option>
               </select>
             </div>
             <div class="option-item">
               <input type="checkbox" id="showTree" checked="" />
-              <label for="showTree">显示因数树</label>
+              <label for="showTree">Faktör ağacını göster</label>
             </div>
             <div class="option-item">
               <input type="checkbox" id="showDivisors" checked="" />
-              <label for="showDivisors">列出所有因数</label>
+              <label for="showDivisors">tüm faktörleri listele</label>
             </div>
           </div>
 
@@ -1078,7 +1078,7 @@
           <div id="resultSection" class="result-section">
             <div class="empty-state">
               <div class="empty-state-icon">🔢</div>
-              <div>输入一个正整数，点击「分解」查看结果</div>
+              <div>Pozitif bir tamsayı girin ve tıklayın「ayrışmak」Sonuçları görüntüle</div>
             </div>
           </div>
 
@@ -1088,28 +1088,32 @@
             <div id="stats" class="stats">
               <div class="stat-item">
                 <span class="stat-value" id="statFactors">—</span>
-                <span class="stat-label">质因子</span>
+                <span class="stat-label">asal faktör</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statDivisors">—</span>
-                <span class="stat-label">因数个数</span>
+                <span class="stat-label">Faktör sayısı</span>
               </div>
               <div class="stat-item">
                 <span class="stat-value" id="statIsPrime">—</span>
-                <span class="stat-label">是否质数</span>
+                <span class="stat-label">Asal sayı mı?</span>
               </div>
             </div>
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1123,20 +1127,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "数学工具",
-            "item": "https://tools.realtime-ai.chat/#math"
+            "name": "Matematik",
+            "item": "https://tools.veridostu.com/#math"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "质因数分解器",
-            "item": "https://tools.realtime-ai.chat/tools/math/prime-factorization"
+            "name": "asal çarpanlara ayırıcı",
+            "item": "https://tools.veridostu.com/tools/math/prime-factorization"
           }
         ]
       }

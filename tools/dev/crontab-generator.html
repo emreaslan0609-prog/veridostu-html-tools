@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Crontab 生成器 - WebUtils</title>
+    <title>Crontab oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Crontab 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Crontab Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="crontab 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="crontab Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/crontab-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/crontab-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Crontab 生成器 - WebUtils" />
+    <meta property="og:title" content="Crontab Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Crontab 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Crontab Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/crontab-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/crontab-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Crontab 生成器 - WebUtils" />
+    <meta name="twitter:title" content="Crontab Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Crontab 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="Crontab Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Crontab 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/crontab-generator"
+            "name": "Crontab Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/crontab-generator"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Crontab 生成器 - WebUtils",
+        "name": "Crontab Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -680,192 +680,194 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>Crontab 生成器</h1>
-          <p class="subtitle">可视化生成 Cron 定时任务表达式</p>
+          <h1>Crontab oluşturucu</h1>
+          <p class="subtitle">Görsel nesil Cron Zamanlanmış görev ifadesi</p>
         </header>
 
         <div class="panel">
           <div class="cron-output">
             <div class="cron-value" id="cronValue">* * * * *</div>
-            <div class="cron-desc" id="cronDesc">每分钟执行</div>
+            <div class="cron-desc" id="cronDesc">Her dakika çalıştır</div>
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="copyCron()" aria-label="📋 复制">
-                📋 复制
+              <button class="btn btn-primary" onclick="copyCron()" aria-label="📋 Kopyala">
+                📋 Kopyala
               </button>
             </div>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">常用模板</h2>
+          <h2 class="panel-title">Yaygın olarak kullanılan şablonlar</h2>
           <div class="templates">
             <button class="template-btn" onclick="setTemplate('* * * * *')">
-              <div class="name">每分钟</div>
+              <div class="name">dakikada</div>
               <div class="cron">* * * * *</div>
             </button>
             <button class="template-btn" onclick="setTemplate('0 * * * *')">
-              <div class="name">每小时</div>
+              <div class="name">saatlik</div>
               <div class="cron">0 * * * *</div>
             </button>
             <button class="template-btn" onclick="setTemplate('0 0 * * *')">
-              <div class="name">每天午夜</div>
+              <div class="name">her gün gece yarısı</div>
               <div class="cron">0 0 * * *</div>
             </button>
             <button class="template-btn" onclick="setTemplate('0 9 * * *')">
-              <div class="name">每天上午9点</div>
+              <div class="name">her sabah9nokta</div>
               <div class="cron">0 9 * * *</div>
             </button>
             <button class="template-btn" onclick="setTemplate('0 9 * * 1-5')">
-              <div class="name">工作日9点</div>
+              <div class="name">iş günü9nokta</div>
               <div class="cron">0 9 * * 1-5</div>
             </button>
             <button class="template-btn" onclick="setTemplate('0 0 * * 0')">
-              <div class="name">每周日午夜</div>
+              <div class="name">Her pazar gece yarısı</div>
               <div class="cron">0 0 * * 0</div>
             </button>
             <button class="template-btn" onclick="setTemplate('0 0 1 * *')">
-              <div class="name">每月1号</div>
+              <div class="name">aylık1Hayır.</div>
               <div class="cron">0 0 1 * *</div>
             </button>
             <button class="template-btn" onclick="setTemplate('0 0 1 1 *')">
-              <div class="name">每年1月1日</div>
+              <div class="name">her yıl1ay1gün</div>
               <div class="cron">0 0 1 1 *</div>
             </button>
             <button class="template-btn" onclick="setTemplate('*/5 * * * *')">
-              <div class="name">每5分钟</div>
+              <div class="name">her5dakika</div>
               <div class="cron">*/5 * * * *</div>
             </button>
             <button class="template-btn" onclick="setTemplate('0 */2 * * *')">
-              <div class="name">每2小时</div>
+              <div class="name">her2saat</div>
               <div class="cron">0 */2 * * *</div>
             </button>
             <button class="template-btn" onclick="setTemplate('30 4 * * *')">
-              <div class="name">每天凌晨4:30</div>
+              <div class="name">her sabah erkenden4:30</div>
               <div class="cron">30 4 * * *</div>
             </button>
             <button class="template-btn" onclick="setTemplate('0 0 * * 1')">
-              <div class="name">每周一午夜</div>
+              <div class="name">Her pazartesi gece yarısı</div>
               <div class="cron">0 0 * * 1</div>
             </button>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">自定义配置</h2>
+          <h2 class="panel-title">Özel yapılandırma</h2>
           <div class="fields-grid">
             <div class="field-item">
-              <label for="input---">分钟</label>
+              <label for="input---">dakika</label>
               <input
                 type="text"
                 id="minute"
                 value="*"
                 oninput="updateCron()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
               <div class="field-hint">0-59</div>
             </div>
             <div class="field-item">
-              <label for="input---">小时</label>
+              <label for="input---">saat</label>
               <input
                 type="text"
                 id="hour"
                 value="*"
                 oninput="updateCron()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
               <div class="field-hint">0-23</div>
             </div>
             <div class="field-item">
-              <label for="input---">日期</label>
+              <label for="input---">Tarih</label>
               <input
                 type="text"
                 id="day"
                 value="*"
                 oninput="updateCron()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
               <div class="field-hint">1-31</div>
             </div>
             <div class="field-item">
-              <label for="input---">月份</label>
+              <label for="input---">ay</label>
               <input
                 type="text"
                 id="month"
                 value="*"
                 oninput="updateCron()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
               <div class="field-hint">1-12</div>
             </div>
             <div class="field-item">
-              <label for="input---">星期</label>
+              <label for="input---">hafta</label>
               <input
                 type="text"
                 id="weekday"
                 value="*"
                 oninput="updateCron()"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <div class="field-hint">0-6 (0=周日)</div>
+              <div class="field-hint">0-6 (0=Pazar)</div>
             </div>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">下次执行时间</h2>
+          <h2 class="panel-title">Sonraki yürütme zamanı</h2>
           <div class="next-runs">
             <ul class="run-list" id="nextRuns"></ul>
           </div>
         </div>
 
         <div class="panel">
-          <h2 class="panel-title">语法说明</h2>
+          <h2 class="panel-title">Dilbilgisi talimatları</h2>
           <div class="syntax-help">
             <div class="syntax-item">
               <code>*</code>
-              <div class="desc">任意值</div>
+              <div class="desc">herhangi bir değer</div>
             </div>
             <div class="syntax-item">
               <code>,</code>
-              <div class="desc">值列表 (1,3,5)</div>
+              <div class="desc">değerler listesi (1,3,5)</div>
             </div>
             <div class="syntax-item">
               <code>-</code>
-              <div class="desc">范围 (1-5)</div>
+              <div class="desc">aralık (1-5)</div>
             </div>
             <div class="syntax-item">
               <code>/</code>
-              <div class="desc">步长 (*/5)</div>
+              <div class="desc">adım boyutu (*/5)</div>
             </div>
             <div class="syntax-item">
               <code>0-59</code>
-              <div class="desc">分钟范围</div>
+              <div class="desc">dakika aralığı</div>
             </div>
             <div class="syntax-item">
               <code>0-23</code>
-              <div class="desc">小时范围</div>
+              <div class="desc">saat aralığı</div>
             </div>
             <div class="syntax-item">
               <code>1-31</code>
-              <div class="desc">日期范围</div>
+              <div class="desc">tarih aralığı</div>
             </div>
             <div class="syntax-item">
               <code>1-12</code>
-              <div class="desc">月份范围</div>
+              <div class="desc">ay aralığı</div>
             </div>
             <div class="syntax-item">
               <code>0-6</code>
-              <div class="desc">星期范围</div>
+              <div class="desc">hafta aralığı</div>
             </div>
           </div>
         </div>

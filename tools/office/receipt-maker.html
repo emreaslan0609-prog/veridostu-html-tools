@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Receipt Maker - WebUtils</title>
+    <title>Makbuz Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Receipt Maker，在线使用，办公效率，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Receipt Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="receipt maker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/receipt-maker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/receipt-maker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Receipt Maker - WebUtils" />
+    <meta property="og:title" content="Receipt Maker - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Receipt Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Receipt Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/receipt-maker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/receipt-maker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Receipt Maker - WebUtils" />
+    <meta name="twitter:title" content="Receipt Maker - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Receipt Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Receipt Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Receipt Maker",
-            "item": "https://tools.realtime-ai.chat/tools/office/receipt-maker"
+            "item": "https://tools.veridostu.com/tools/office/receipt-maker"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Receipt Maker - WebUtils",
+        "name": "Receipt Maker - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -880,6 +883,8 @@
         outline: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -888,37 +893,40 @@
           <div class="tool-header">
             <div class="tool-icon">🧾</div>
             <div class="tool-info">
-              <h1>收据生成器</h1>
-              <p class="desc">生成专业收据，支持商品明细、税费计算和打印</p>
+              <h1>Makbuz Oluşturucu</h1>
+              <p class="desc">
+                Profesyonel makbuzları, destekleyici ürün ayrıntılarını, vergi hesaplamasını ve
+                basımını oluşturun
+              </p>
             </div>
           </div>
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPrint" class="btn btn-primary">打印</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnPrint" class="btn btn-primary">Yazdır</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
           </div>
           <div class="panels">
             <div class="panel">
-              <div class="panel-header"><span class="panel-label">收据信息</span></div>
+              <div class="panel-header"><span class="panel-label">makbuz bilgileri</span></div>
               <div class="form-section">
                 <div class="form-section-title">
                   <span>🏪</span>
-                  <span>商家信息</span>
+                  <span>iş bilgileri</span>
                 </div>
                 <div class="form-row single">
                   <div class="form-group">
-                    <label for="storeName">商家名称</label>
-                    <input type="text" id="storeName" placeholder="例如：XX 便利店" />
+                    <label for="storeName">İşletme adı</label>
+                    <input type="text" id="storeName" placeholder="örneğin:XX market" />
                   </div>
                 </div>
                 <div class="form-row single">
                   <div class="form-group">
-                    <label for="storeAddress">商家地址</label>
+                    <label for="storeAddress">İşletme adresi</label>
                     <textarea
                       id="storeAddress"
-                      placeholder="例如：XX市XX区XX路XX号
-电话：XXX-XXXX-XXXX"
+                      placeholder="örneğin:XXşehirXXBölgeXXyolXXHayır.
+telefon:XXX-XXXX-XXXX"
                     ></textarea>
                   </div>
                 </div>
@@ -926,52 +934,52 @@
               <div class="form-section">
                 <div class="form-section-title">
                   <span>📋</span>
-                  <span>收据信息</span>
+                  <span>makbuz bilgileri</span>
                 </div>
                 <div class="form-row">
                   <div class="form-group">
-                    <label for="receiptNo">收据号</label>
+                    <label for="receiptNo">makbuz numarası</label>
                     <input type="text" id="receiptNo" readonly="" />
                   </div>
                   <div class="form-group">
-                    <label for="receiptDate">日期</label>
+                    <label for="receiptDate">Tarih</label>
                     <input type="date" id="receiptDate" />
                   </div>
                 </div>
                 <div class="form-row">
                   <div class="form-group">
-                    <label for="receiptTime">时间</label>
+                    <label for="receiptTime">zaman</label>
                     <input type="time" id="receiptTime" />
                   </div>
                   <div class="form-group">
-                    <label for="cashier">收银员</label>
-                    <input type="text" id="cashier" placeholder="可选" />
+                    <label for="cashier">kasiyer</label>
+                    <input type="text" id="cashier" placeholder="İsteğe bağlı" />
                   </div>
                 </div>
               </div>
               <div class="form-section">
                 <div class="form-section-title">
                   <span>🛒</span>
-                  <span>商品明细</span>
+                  <span>Ürün detayları</span>
                 </div>
                 <div class="item-header">
-                  <span>商品名称</span>
-                  <span>数量</span>
-                  <span>单价</span>
-                  <span>小计</span>
+                  <span>Ürün adı</span>
+                  <span>miktar</span>
+                  <span>birim fiyat</span>
+                  <span>Ara toplam</span>
                   <span></span>
                 </div>
                 <div class="items-list" id="itemsList"></div>
-                <button class="add-item-btn" id="btnAddItem">+ 添加商品</button>
+                <button class="add-item-btn" id="btnAddItem">+ Ürün ekle</button>
               </div>
               <div class="form-section">
                 <div class="form-section-title">
                   <span>💰</span>
-                  <span>税费与支付</span>
+                  <span>Vergiler ve Ödemeler</span>
                 </div>
                 <div class="tax-row">
                   <input type="checkbox" id="enableTax" />
-                  <label for="enableTax">启用税费</label>
+                  <label for="enableTax">Vergileri etkinleştir</label>
                   <input
                     type="number"
                     id="taxRate"
@@ -985,44 +993,50 @@
                 </div>
                 <div class="form-row" style="margin-top: var(--space-3)">
                   <div class="form-group">
-                    <label for="paymentMethod">支付方式</label>
+                    <label for="paymentMethod">Ödeme yöntemi</label>
                     <select id="paymentMethod">
-                      <option value="cash">现金</option>
-                      <option value="card">银行卡</option>
-                      <option value="wechat">微信支付</option>
-                      <option value="alipay">支付宝</option>
-                      <option value="other">其他</option>
+                      <option value="cash">Nakit</option>
+                      <option value="card">banka kartı</option>
+                      <option value="wechat">WeChat Pay</option>
+                      <option value="alipay">Alipay</option>
+                      <option value="other">Diğerleri</option>
                     </select>
                   </div>
                   <div class="form-group">
-                    <label for="amountPaid">实收金额</label>
-                    <input type="number" id="amountPaid" placeholder="可选" min="0" step="0.01" />
+                    <label for="amountPaid">Gerçekte alınan tutar</label>
+                    <input
+                      type="number"
+                      id="amountPaid"
+                      placeholder="İsteğe bağlı"
+                      min="0"
+                      step="0.01"
+                    />
                   </div>
                 </div>
               </div>
             </div>
             <div class="panel">
-              <div class="panel-header"><span class="panel-label">预览</span></div>
+              <div class="panel-header"><span class="panel-label">Önizleme</span></div>
               <div class="receipt-preview" id="receiptPreview">
                 <div class="receipt-header">
-                  <div class="store-name" id="previewStoreName">商家名称</div>
-                  <div class="store-address" id="previewStoreAddress">商家地址</div>
+                  <div class="store-name" id="previewStoreName">İşletme adı</div>
+                  <div class="store-address" id="previewStoreAddress">İşletme adresi</div>
                 </div>
                 <div class="receipt-info">
                   <div>
-                    <span>收据号:</span>
+                    <span>makbuz numarası:</span>
                     <span id="previewReceiptNo">-</span>
                   </div>
                   <div>
-                    <span>日期:</span>
+                    <span>Tarih:</span>
                     <span id="previewDate">-</span>
                   </div>
                   <div>
-                    <span>时间:</span>
+                    <span>zaman:</span>
                     <span id="previewTime">-</span>
                   </div>
                   <div id="previewCashierRow" style="display: none">
-                    <span>收银员:</span>
+                    <span>kasiyer:</span>
                     <span id="previewCashier">-</span>
                   </div>
                 </div>
@@ -1036,47 +1050,47 @@
                       margin-bottom: 4px;
                     "
                   >
-                    <span class="item-name">商品</span>
-                    <span class="item-qty">数量</span>
-                    <span class="item-price">金额</span>
+                    <span class="item-name">mal</span>
+                    <span class="item-qty">miktar</span>
+                    <span class="item-price">Tutar</span>
                   </div>
                   <div id="previewItems"></div>
                 </div>
                 <div class="totals-section">
                   <div class="total-line">
-                    <span>小计:</span>
+                    <span>Ara toplam:</span>
                     <span id="previewSubtotal">¥0.00</span>
                   </div>
                   <div class="total-line" id="previewTaxRow" style="display: none">
                     <span>
-                      税费 (
+                      vergiler (
                       <span id="previewTaxRate">0</span>
                       %):
                     </span>
                     <span id="previewTax">¥0.00</span>
                   </div>
                   <div class="total-line grand-total">
-                    <span>合计:</span>
+                    <span>toplam:</span>
                     <span id="previewTotal">¥0.00</span>
                   </div>
                 </div>
                 <div class="payment-section">
                   <div class="total-line">
-                    <span>支付方式:</span>
-                    <span id="previewPayment">现金</span>
+                    <span>Ödeme yöntemi:</span>
+                    <span id="previewPayment">Nakit</span>
                   </div>
                   <div class="total-line" id="previewPaidRow" style="display: none">
-                    <span>实收:</span>
+                    <span>Gerçek makbuz:</span>
                     <span id="previewPaid">¥0.00</span>
                   </div>
                   <div class="total-line" id="previewChangeRow" style="display: none">
-                    <span>找零:</span>
+                    <span>değişiklik:</span>
                     <span id="previewChange">¥0.00</span>
                   </div>
                 </div>
                 <div class="receipt-footer">
-                  <p>感谢您的惠顾！</p>
-                  <p>欢迎再次光临</p>
+                  <p>Patronajınız için teşekkür ederiz!</p>
+                  <p>tekrar ziyaret etmenizi bekliyoruz</p>
                 </div>
               </div>
             </div>
@@ -1087,13 +1101,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1107,20 +1125,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "收据生成器",
-            "item": "https://tools.realtime-ai.chat/tools/office/receipt-maker"
+            "name": "makbuz oluşturucu",
+            "item": "https://tools.veridostu.com/tools/office/receipt-maker"
           }
         ]
       }

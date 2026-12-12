@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>植物浇水提醒 - WebUtils</title>
+    <title>Bitki sulama hatırlatıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="管理植物浇水时间" />
-    <meta name="keywords" content="植物 浇水 plant watering garden reminder" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Bitki sulama programlarını yönetin" />
+    <meta name="keywords" content="bitki sulama plant watering garden reminder" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/gardening/plant-watering" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/gardening/plant-watering" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="植物浇水提醒 - WebUtils" />
-    <meta property="og:description" content="管理植物浇水时间" />
+    <meta property="og:title" content="Bitki sulama hatırlatıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Bitki sulama programlarını yönetin" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/gardening/plant-watering"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/gardening/plant-watering" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="植物浇水提醒 - WebUtils" />
-    <meta name="twitter:description" content="管理植物浇水时间" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Bitki sulama hatırlatıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Bitki sulama programlarını yönetin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "植物浇水提醒",
-            "item": "https://tools.realtime-ai.chat/tools/gardening/plant-watering"
+            "name": "Bitki sulama hatırlatıcısı",
+            "item": "https://tools.veridostu.com/tools/gardening/plant-watering"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "植物浇水提醒 - WebUtils",
+        "name": "Bitki sulama hatırlatıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -632,44 +629,48 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">植物浇水提醒</span>
+          <span class="breadcrumb-current">Bitki sulama hatırlatıcısı</span>
         </nav>
 
-        <h1>🌱 植物浇水提醒</h1>
-        <p class="subtitle">科学管理浇水时间，让植物茁壮成长</p>
+        <h1>Bitki sulama hatırlatıcısı</h1>
+        <p class="subtitle">
+          Bitkilerin gelişmesini sağlamak için sulama süresini bilimsel olarak yönetin
+        </p>
 
         <div class="add-form" id="addForm">
           <div class="form-group">
-            <label>植物名称</label>
-            <input type="text" id="plantName" placeholder="如：绿萝、多肉..." />
+            <label>bitki adı</label>
+            <input type="text" id="plantName" placeholder="Mesela: yeşil turp, sulu meyveler..." />
           </div>
           <div class="form-group">
-            <label>植物类型</label>
+            <label>bitki türü</label>
             <select id="plantType">
-              <option value="">请选择</option>
-              <option value="观叶植物">观叶植物 (绿萝、龟背竹)</option>
-              <option value="多肉植物">多肉植物 (仙人掌、芦荟)</option>
-              <option value="开花植物">开花植物 (月季、茉莉)</option>
-              <option value="水生植物">水生植物 (铜钱草、富贵竹)</option>
-              <option value="其他">其他</option>
+              <option value="">Lütfen seçin</option>
+              <option value="观叶植物">yeşillik bitkileri (Pothos, Monstera)</option>
+              <option value="多肉植物">sulu meyveler (Kaktüs, aloe vera)</option>
+              <option value="开花植物">Çiçekli bitki (Gül, yasemin)</option>
+              <option value="水生植物">su bitkileri (Bakır para otu, şanslı bambu)</option>
+              <option value="其他">Diğerleri</option>
             </select>
           </div>
           <div class="form-group">
-            <label>浇水间隔 (天)</label>
+            <label>Sulama aralığı (gün)</label>
             <input type="number" id="waterInterval" value="3" min="1" max="30" />
           </div>
           <div class="form-btns">
-            <button class="btn btn-secondary" onclick="hideForm()">取消</button>
-            <button class="btn btn-primary" onclick="addPlant()">添加</button>
+            <button class="btn btn-secondary" onclick="hideForm()">İptal</button>
+            <button class="btn btn-primary" onclick="addPlant()">Ekle</button>
           </div>
         </div>
 
@@ -679,7 +680,7 @@
 
         <button class="add-btn" onclick="showForm()">
           <span>+</span>
-          添加植物
+          bitki ekle
         </button>
 
         <footer>

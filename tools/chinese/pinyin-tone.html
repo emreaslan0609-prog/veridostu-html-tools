@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>拼音声调标注 - WebUtils</title>
+    <title>Pinyin tonu açıklaması | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="为汉字添加拼音注音" />
-    <meta name="keywords" content="拼音 声调 注音 汉字" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Çince karakterlere Pinyin fonetik notasyonu ekleme" />
+    <meta name="keywords" content="Pinyin Ton Fonetik Fonetik Çince Karakterler" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/chinese/pinyin-tone" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/chinese/pinyin-tone" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="拼音声调标注 - WebUtils" />
-    <meta property="og:description" content="为汉字添加拼音注音" />
+    <meta property="og:title" content="Pinyin tonu açıklaması - Veridostu Araçlar" />
+    <meta property="og:description" content="Çince karakterlere Pinyin fonetik notasyonu ekleme" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/chinese/pinyin-tone" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/chinese/pinyin-tone" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="拼音声调标注 - WebUtils" />
-    <meta name="twitter:description" content="为汉字添加拼音注音" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Pinyin tonu açıklaması - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Çince karakterlere Pinyin fonetik notasyonu ekleme" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "中文工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/"
+            "name": "Çince araçları",
+            "item": "https://tools.veridostu.com/tools/chinese/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "拼音声调标注",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/pinyin-tone"
+            "name": "Pinyin tonu açıklaması",
+            "item": "https://tools.veridostu.com/tools/chinese/pinyin-tone"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "拼音声调标注 - WebUtils",
+        "name": "Pinyin tonu açıklaması - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -595,48 +595,70 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>拼音声调标注</h1>
-        <p class="subtitle">为汉字添加拼音注音，支持声调转换</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Pinyin tonu açıklaması</h1>
+        <p class="subtitle">
+          Çince karakterlere pinyin fonetik notasyonu ekleyin ve ton dönüştürmeyi destekleyin
+        </p>
 
         <div class="card">
           <div class="mode-switch">
-            <div class="mode-btn active" data-mode="text" onclick="setMode('text')">汉字转拼音</div>
-            <div class="mode-btn" data-mode="number" onclick="setMode('number')">数字声调转换</div>
-            <div class="mode-btn" data-mode="keyboard" onclick="setMode('keyboard')">拼音键盘</div>
+            <div class="mode-btn active" data-mode="text" onclick="setMode('text')">
+              Çince karakterleri Pinyin'e dönüştürün
+            </div>
+            <div class="mode-btn" data-mode="number" onclick="setMode('number')">
+              dijital ton dönüşümü
+            </div>
+            <div class="mode-btn" data-mode="keyboard" onclick="setMode('keyboard')">
+              pinyin klavye
+            </div>
           </div>
 
           <div id="textMode">
-            <div class="card-title">输入汉字</div>
-            <textarea id="textInput" placeholder="输入汉字，自动标注拼音..."></textarea>
+            <div class="card-title">Çince karakterleri girin</div>
+            <textarea
+              id="textInput"
+              placeholder="Çince karakterleri girin ve bunları otomatik olarak pinyin ile işaretleyin..."
+            ></textarea>
 
             <div class="quick-input">
               <span style="color: var(--text-secondary); font-size: 0.9rem; line-height: 32px">
-                示例：
+                Örnek:
               </span>
-              <span class="quick-item" onclick="setExample('中华人民共和国')">中华人民共和国</span>
-              <span class="quick-item" onclick="setExample('床前明月光')">床前明月光</span>
-              <span class="quick-item" onclick="setExample('学而时习之')">学而时习之</span>
+              <span class="quick-item" onclick="setExample('中华人民共和国')">
+                Çin Halk Cumhuriyeti
+              </span>
+              <span class="quick-item" onclick="setExample('床前明月光')">
+                Yatağın önünde ay ışığı
+              </span>
+              <span class="quick-item" onclick="setExample('学而时习之')">
+                Zaman zaman öğrenin ve pratik yapın
+              </span>
             </div>
 
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="convertText()">转换拼音</button>
-              <button class="btn btn-secondary" onclick="copyResult()">复制结果</button>
-              <button class="btn btn-secondary" onclick="clearInput()">清空</button>
+              <button class="btn btn-primary" onclick="convertText()">Pinyini dönüştür</button>
+              <button class="btn btn-secondary" onclick="copyResult()">Sonuçları kopyala</button>
+              <button class="btn btn-secondary" onclick="clearInput()">Temizle</button>
             </div>
           </div>
 
           <div id="numberMode" style="display: none">
-            <div class="card-title">输入数字声调拼音</div>
-            <textarea id="numberInput" placeholder="输入数字声调拼音，如：zhong1 guo2"></textarea>
+            <div class="card-title">Dijital tonların pinyinini girin</div>
+            <textarea
+              id="numberInput"
+              placeholder="Dijital tonların pinyinini girin, örneğin:zhong1 guo2"
+            ></textarea>
 
             <div class="quick-input">
               <span style="color: var(--text-secondary); font-size: 0.9rem; line-height: 32px">
-                示例：
+                Örnek:
               </span>
               <span class="quick-item" onclick="setNumberExample('ni3 hao3')">ni3 hao3</span>
               <span class="quick-item" onclick="setNumberExample('zhong1 guo2')">zhong1 guo2</span>
@@ -644,13 +666,15 @@
             </div>
 
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="convertNumber()">转换声调</button>
-              <button class="btn btn-secondary" onclick="copyNumberResult()">复制结果</button>
+              <button class="btn btn-primary" onclick="convertNumber()">geçiş sesi</button>
+              <button class="btn btn-secondary" onclick="copyNumberResult()">
+                Sonuçları kopyala
+              </button>
             </div>
           </div>
 
           <div id="keyboardMode" style="display: none">
-            <div class="card-title">点击输入带声调的拼音字母</div>
+            <div class="card-title">Pinyin harflerini tonlarla girmek için tıklayın</div>
             <div
               id="pinyinOutput"
               style="
@@ -664,7 +688,7 @@
             ></div>
 
             <div class="vowel-group">
-              <div class="vowel-group-title">a 系列</div>
+              <div class="vowel-group-title">a Serisi</div>
               <div class="vowel-keyboard" style="grid-template-columns: repeat(5, 1fr)">
                 <div class="vowel-btn" onclick="insertVowel('ā')">ā</div>
                 <div class="vowel-btn" onclick="insertVowel('á')">á</div>
@@ -675,7 +699,7 @@
             </div>
 
             <div class="vowel-group">
-              <div class="vowel-group-title">o 系列</div>
+              <div class="vowel-group-title">o Serisi</div>
               <div class="vowel-keyboard" style="grid-template-columns: repeat(5, 1fr)">
                 <div class="vowel-btn" onclick="insertVowel('ō')">ō</div>
                 <div class="vowel-btn" onclick="insertVowel('ó')">ó</div>
@@ -686,7 +710,7 @@
             </div>
 
             <div class="vowel-group">
-              <div class="vowel-group-title">e 系列</div>
+              <div class="vowel-group-title">e Serisi</div>
               <div class="vowel-keyboard" style="grid-template-columns: repeat(5, 1fr)">
                 <div class="vowel-btn" onclick="insertVowel('ē')">ē</div>
                 <div class="vowel-btn" onclick="insertVowel('é')">é</div>
@@ -697,7 +721,7 @@
             </div>
 
             <div class="vowel-group">
-              <div class="vowel-group-title">i 系列</div>
+              <div class="vowel-group-title">i Serisi</div>
               <div class="vowel-keyboard" style="grid-template-columns: repeat(5, 1fr)">
                 <div class="vowel-btn" onclick="insertVowel('ī')">ī</div>
                 <div class="vowel-btn" onclick="insertVowel('í')">í</div>
@@ -708,7 +732,7 @@
             </div>
 
             <div class="vowel-group">
-              <div class="vowel-group-title">u 系列</div>
+              <div class="vowel-group-title">u Serisi</div>
               <div class="vowel-keyboard" style="grid-template-columns: repeat(5, 1fr)">
                 <div class="vowel-btn" onclick="insertVowel('ū')">ū</div>
                 <div class="vowel-btn" onclick="insertVowel('ú')">ú</div>
@@ -719,7 +743,7 @@
             </div>
 
             <div class="vowel-group">
-              <div class="vowel-group-title">ü 系列</div>
+              <div class="vowel-group-title">ü Serisi</div>
               <div class="vowel-keyboard" style="grid-template-columns: repeat(5, 1fr)">
                 <div class="vowel-btn" onclick="insertVowel('ǖ')">ǖ</div>
                 <div class="vowel-btn" onclick="insertVowel('ǘ')">ǘ</div>
@@ -730,40 +754,42 @@
             </div>
 
             <div class="btn-row">
-              <button class="btn btn-secondary" onclick="insertVowel(' ')">空格</button>
-              <button class="btn btn-secondary" onclick="backspace()">退格</button>
-              <button class="btn btn-secondary" onclick="copyKeyboardResult()">复制</button>
-              <button class="btn btn-secondary" onclick="clearKeyboard()">清空</button>
+              <button class="btn btn-secondary" onclick="insertVowel(' ')">uzay</button>
+              <button class="btn btn-secondary" onclick="backspace()">Geri tuşu</button>
+              <button class="btn btn-secondary" onclick="copyKeyboardResult()">Kopyala</button>
+              <button class="btn btn-secondary" onclick="clearKeyboard()">Temizle</button>
             </div>
           </div>
 
           <div class="result-box" id="resultBox">
-            <div class="result-pinyin" id="resultPinyin">转换结果将显示在这里</div>
+            <div class="result-pinyin" id="resultPinyin">
+              Dönüşüm sonuçları burada görüntülenecek
+            </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">声调说明</div>
+          <div class="card-title">Ton açıklaması</div>
           <div class="tone-guide">
             <div class="tone-item">
               <div class="symbol">ā</div>
-              <div class="name">第一声（阴平）</div>
-              <div class="desc">高平调 ˉ</div>
+              <div class="name">İlk ses (Yinping)</div>
+              <div class="desc">Gao Pingdiao ˉ</div>
             </div>
             <div class="tone-item">
               <div class="symbol">á</div>
-              <div class="name">第二声（阳平）</div>
-              <div class="desc">升调 ˊ</div>
+              <div class="name">İkinci ton (Asılı)</div>
+              <div class="desc">yükselen ton ˊ</div>
             </div>
             <div class="tone-item">
               <div class="symbol">ǎ</div>
-              <div class="name">第三声（上声）</div>
-              <div class="desc">降升调 ˇ</div>
+              <div class="name">Üçüncü ton (üst ton))</div>
+              <div class="desc">düşüyor ve yükseliyor ˇ</div>
             </div>
             <div class="tone-item">
               <div class="symbol">à</div>
-              <div class="name">第四声（去声）</div>
-              <div class="desc">降调 ˋ</div>
+              <div class="name">Dördüncü ton (gidiş tonu))</div>
+              <div class="desc">düz ton ˋ</div>
             </div>
           </div>
         </div>

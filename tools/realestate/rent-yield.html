@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>租金回报率计算器 - WebUtils</title>
+    <title>kira getirisi hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算房产出租的租金回报率" />
-    <meta name="keywords" content="租金回报 投资收益 出租 房产投资" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Bir mülkü kiralamak için kira getirisi oranını hesaplayın" />
+    <meta name="keywords" content="Kira Getirisi Yatırım Geliri Kira Gayrimenkul Yatırımı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/realestate/rent-yield" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/realestate/rent-yield" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="租金回报率计算器 - WebUtils" />
-    <meta property="og:description" content="计算房产出租的租金回报率" />
+    <meta property="og:title" content="kira getirisi hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Bir mülkü kiralamak için kira getirisi oranını hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/realestate/rent-yield" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/realestate/rent-yield" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="租金回报率计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算房产出租的租金回报率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="kira getirisi hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Bir mülkü kiralamak için kira getirisi oranını hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "房产工具",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/"
+            "name": "Gayrimenkul",
+            "item": "https://tools.veridostu.com/tools/realestate/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "租金回报率计算器",
-            "item": "https://tools.realtime-ai.chat/tools/realestate/rent-yield"
+            "name": "kira getirisi hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/realestate/rent-yield"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "租金回报率计算器 - WebUtils",
+        "name": "kira getirisi hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -702,32 +708,39 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">租金回报率计算器</span>
+            <span class="breadcrumb-current">kira getirisi hesaplayıcı</span>
           </nav>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+          <button
+            class="theme-toggle"
+            onclick="toggleTheme()"
+            title="temayı değiştir"
+            aria-label="🌙"
+          >
             🌙
           </button>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">📈</span>
-              租金回报率计算器
-            </h1>
-            <p class="desc">计算房产租金回报率、租售比，评估投资价值</p>
+            <h1>kira getirisi hesaplayıcı</h1>
+            <p class="desc">
+              Gayrimenkul kira getiri oranını, kira/satış oranını hesaplayın ve yatırım değerini
+              değerlendirin
+            </p>
           </div>
         </div>
 
         <div class="main-card">
           <div class="input-row">
             <div class="form-group">
-              <label for="input---------">房屋总价（万元）</label>
+              <label for="input---------">Toplam ev fiyatı (10.000 yuan))</label>
               <input
                 type="number"
                 id="housePrice"
@@ -735,12 +748,12 @@
                 min="0"
                 step="1"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------">月租金（元）</label>
+              <label for="input-------">Aylık kira (yuan)</label>
               <input
                 type="number"
                 id="monthlyRent"
@@ -748,15 +761,15 @@
                 min="0"
                 step="100"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="input-row">
             <div class="form-group">
-              <label for="input--------">年物业费（元）</label>
+              <label for="input--------">Yıllık mülk ücreti (yuan)</label>
               <input
                 type="number"
                 id="propertyFee"
@@ -764,12 +777,12 @@
                 min="0"
                 step="100"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">年维护费用（元）</label>
+              <label for="input---------">Yıllık bakım maliyeti (yuan)</label>
               <input
                 type="number"
                 id="maintenanceFee"
@@ -777,15 +790,15 @@
                 min="0"
                 step="100"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="input-row">
             <div class="form-group">
-              <label for="input------">年空置月数</label>
+              <label for="input------">Yıllık boş aylar</label>
               <input
                 type="number"
                 id="vacancyMonths"
@@ -794,12 +807,12 @@
                 max="12"
                 step="0.5"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input--------">中介费率（%）</label>
+              <label for="input--------">Ajans ücreti(%)</label>
               <input
                 type="number"
                 id="agencyRate"
@@ -808,52 +821,56 @@
                 max="20"
                 step="0.5"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="btn-row">
-            <button class="btn btn-primary" onclick="calculate()" aria-label="计算">计算</button>
-            <button class="btn btn-secondary" onclick="clearAll()" aria-label="清空">清空</button>
+            <button class="btn btn-primary" onclick="calculate()" aria-label="Hesapla">
+              Hesapla
+            </button>
+            <button class="btn btn-secondary" onclick="clearAll()" aria-label="Temizle">
+              Temizle
+            </button>
           </div>
 
           <div id="result" class="result-section">
             <div class="result-grid">
               <div class="result-card highlight">
-                <div class="result-label">毛租金回报率</div>
+                <div class="result-label">brüt kira getirisi</div>
                 <div class="result-value cyan" id="grossYield">-</div>
-                <div class="result-sub">年租金 / 房价</div>
+                <div class="result-sub">yıllık kira / ev fiyatı</div>
               </div>
               <div class="result-card highlight">
-                <div class="result-label">净租金回报率</div>
+                <div class="result-label">net kira getirisi</div>
                 <div class="result-value" id="netYield">-</div>
-                <div class="result-sub">扣除各项成本</div>
+                <div class="result-sub">Çeşitli maliyetleri düşürün</div>
               </div>
               <div class="result-card">
-                <div class="result-label">租售比</div>
+                <div class="result-label">kira/satış oranı</div>
                 <div class="result-value" id="rentToPrice">-</div>
-                <div class="result-sub">月租金 / 房价</div>
+                <div class="result-sub">aylık kira / ev fiyatı</div>
               </div>
               <div class="result-card">
-                <div class="result-label">回本年限</div>
+                <div class="result-label">Geri ödeme süresi</div>
                 <div class="result-value" id="paybackYears">-</div>
-                <div class="result-sub">房价 / 年净收益</div>
+                <div class="result-sub">ev fiyatı / yıllık net gelir</div>
               </div>
             </div>
 
             <div class="rating-section">
-              <div class="rating-title">📊 投资评级</div>
+              <div class="rating-title">📊 yatırım notu</div>
               <div class="rating-bar">
                 <div class="rating-fill" id="ratingBar"></div>
               </div>
               <div class="rating-labels">
-                <span>较差 (&lt; 2%)</span>
-                <span>一般 (2-3%)</span>
-                <span>良好 (3-4%)</span>
-                <span>优秀 (4-5%)</span>
-                <span>极佳 (&gt; 5%)</span>
+                <span>Zayıf (&lt; 2%)</span>
+                <span>Ortalama (2-3%)</span>
+                <span>iyi (3-4%)</span>
+                <span>Mükemmel (4-5%)</span>
+                <span>Mükemmel (&gt; 5%)</span>
               </div>
               <div class="rating-grade">
                 <div class="grade-badge" id="gradeBadge">-</div>
@@ -862,52 +879,52 @@
             </div>
 
             <div class="info-section">
-              <div class="info-title">📋 收益明细</div>
+              <div class="info-title">📋 Gelir ayrıntıları</div>
               <ul class="info-list">
                 <li>
-                  <span class="label">年毛租金收入</span>
+                  <span class="label">brüt yıllık kira geliri</span>
                   <span class="value" id="grossIncome">-</span>
                 </li>
                 <li>
-                  <span class="label">空置损失</span>
+                  <span class="label">boşluk kaybı</span>
                   <span class="value" id="vacancyLoss">-</span>
                 </li>
                 <li>
-                  <span class="label">物业费支出</span>
+                  <span class="label">Mülkiyet ücreti giderleri</span>
                   <span class="value" id="propertyFeeOut">-</span>
                 </li>
                 <li>
-                  <span class="label">维护费支出</span>
+                  <span class="label">Bakım giderleri</span>
                   <span class="value" id="maintenanceFeeOut">-</span>
                 </li>
                 <li>
-                  <span class="label">中介费支出</span>
+                  <span class="label">Acente ücreti harcaması</span>
                   <span class="value" id="agencyFeeOut">-</span>
                 </li>
                 <li>
-                  <span class="label">年净租金收入</span>
+                  <span class="label">yıllık net kira geliri</span>
                   <span class="value" id="netIncome">-</span>
                 </li>
               </ul>
             </div>
 
             <div class="info-section">
-              <div class="info-title">💡 投资建议参考</div>
+              <div class="info-title">💡 Yatırım tavsiyesi referansı</div>
               <ul class="info-list">
                 <li>
-                  <span class="label">国际惯例合理租售比</span>
+                  <span class="label">Uluslararası uygulamalara göre makul kira/satış oranı</span>
                   <span class="value">1:200 ~ 1:300</span>
                 </li>
                 <li>
-                  <span class="label">一线城市平均租金回报率</span>
+                  <span class="label">Birinci kademe şehirlerde ortalama kira getirisi oranı</span>
                   <span class="value">1.5% ~ 2%</span>
                 </li>
                 <li>
-                  <span class="label">二线城市平均租金回报率</span>
+                  <span class="label">İkinci kademe şehirlerde ortalama kira getirisi oranı</span>
                   <span class="value">2% ~ 3%</span>
                 </li>
                 <li>
-                  <span class="label">银行存款年利率（参考）</span>
+                  <span class="label">Banka mevduatı yıllık faiz oranı (referans)</span>
                   <span class="value">2% ~ 3%</span>
                 </li>
               </ul>
@@ -917,13 +934,17 @@
 
         <footer>
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

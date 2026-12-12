@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS Clip-path 生成器 - WebUtils</title>
+    <title>CSS Clip-path oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="CSS Clip-path 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Clip-path Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="css clip-path 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="css clip-path Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-clip-path" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-clip-path" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS Clip-path 生成器 - WebUtils" />
+    <meta property="og:title" content="CSS Clip-path Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="CSS Clip-path 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Clip-path Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/css-clip-path" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/css-clip-path" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS Clip-path 生成器 - WebUtils" />
+    <meta name="twitter:title" content="CSS Clip-path Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="CSS Clip-path 生成器，一键在线生成，开发工具，浏览器本地运行无需上传"
+      content="CSS Clip-path Jeneratör, tek tıklamayla çevrimiçi oluşturma, geliştirme araçları, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS Clip-path 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-clip-path"
+            "name": "CSS Clip-path Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/dev/css-clip-path"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS Clip-path 生成器 - WebUtils",
+        "name": "CSS Clip-path Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -723,58 +723,60 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>✂️ CSS Clip-Path 生成器</h1>
-          <p>可视化创建 CSS clip-path 裁剪路径</p>
-          <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓 切换主题">
-            🌓 切换主题
+          <h1>CSS Clip-path oluşturucu</h1>
+          <p>Görsel yaratım CSS clip-path kırpma yolu</p>
+          <button class="theme-toggle" onclick="toggleTheme()" aria-label="🌓 temayı değiştir">
+            🌓 temayı değiştir
           </button>
         </div>
 
         <div class="main-grid">
           <div class="panel">
-            <div class="panel-title">🔷 选择形状</div>
+            <div class="panel-title">🔷 Şekli seçin</div>
             <div class="shape-grid">
               <div class="shape-btn active" data-shape="polygon" onclick="selectShape('polygon')">
                 <div
                   class="shape-preview"
                   style="clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%)"
                 ></div>
-                <div class="shape-name">多边形</div>
+                <div class="shape-name">Çokgen</div>
               </div>
               <div class="shape-btn" data-shape="circle" onclick="selectShape('circle')">
                 <div class="shape-preview" style="clip-path: circle(50%)"></div>
-                <div class="shape-name">圆形</div>
+                <div class="shape-name">yuvarlak</div>
               </div>
               <div class="shape-btn" data-shape="ellipse" onclick="selectShape('ellipse')">
                 <div class="shape-preview" style="clip-path: ellipse(50% 35% at 50% 50%)"></div>
-                <div class="shape-name">椭圆</div>
+                <div class="shape-name">elips</div>
               </div>
               <div class="shape-btn" data-shape="inset" onclick="selectShape('inset')">
                 <div
                   class="shape-preview"
                   style="clip-path: inset(10% 10% 10% 10% round 10px)"
                 ></div>
-                <div class="shape-name">内嵌矩形</div>
+                <div class="shape-name">Satır içi dikdörtgen</div>
               </div>
             </div>
 
             <div class="preset-section">
-              <div class="panel-title">⭐ 预设形状</div>
+              <div class="panel-title">⭐ Varsayılan şekil</div>
               <div class="preset-grid" id="presetGrid"></div>
             </div>
           </div>
 
           <div class="panel">
-            <div class="panel-title">👁️ 预览</div>
+            <div class="panel-title">👁️ Önizleme</div>
 
             <div class="tabs">
-              <div class="tab active" data-tab="color" onclick="switchTab('color')">纯色</div>
-              <div class="tab" data-tab="image" onclick="switchTab('image')">图片</div>
+              <div class="tab active" data-tab="color" onclick="switchTab('color')">düz renk</div>
+              <div class="tab" data-tab="image" onclick="switchTab('image')">resimler</div>
             </div>
 
             <div id="colorTab">
@@ -789,7 +791,7 @@
             <div id="imageTab" style="display: none">
               <div class="upload-area" onclick="document.getElementById('imageInput').click()">
                 <input type="file" id="imageInput" accept="image/*" onchange="loadImage(event)" />
-                <p>点击或拖拽上传图片</p>
+                <p>Resimleri yüklemek için tıklayın veya sürükleyin</p>
               </div>
               <div class="preview-area">
                 <div class="preview-content">
@@ -800,11 +802,11 @@
           </div>
 
           <div class="panel">
-            <div class="panel-title">⚙️ 参数调整</div>
+            <div class="panel-title">⚙️ Parametre ayarı</div>
 
             <div id="circleControls" style="display: none">
               <div class="control-group">
-                <label class="control-label">半径</label>
+                <label class="control-label">yarıçap</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -818,7 +820,7 @@
                 </div>
               </div>
               <div class="control-group">
-                <label class="control-label">中心 X</label>
+                <label class="control-label">Merkez X</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -832,7 +834,7 @@
                 </div>
               </div>
               <div class="control-group">
-                <label class="control-label">中心 Y</label>
+                <label class="control-label">Merkez Y</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -849,7 +851,7 @@
 
             <div id="ellipseControls" style="display: none">
               <div class="control-group">
-                <label class="control-label">X 半径</label>
+                <label class="control-label">X yarıçap</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -863,7 +865,7 @@
                 </div>
               </div>
               <div class="control-group">
-                <label class="control-label">Y 半径</label>
+                <label class="control-label">Y yarıçap</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -877,7 +879,7 @@
                 </div>
               </div>
               <div class="control-group">
-                <label class="control-label">中心 X</label>
+                <label class="control-label">Merkez X</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -891,7 +893,7 @@
                 </div>
               </div>
               <div class="control-group">
-                <label class="control-label">中心 Y</label>
+                <label class="control-label">Merkez Y</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -908,7 +910,7 @@
 
             <div id="insetControls" style="display: none">
               <div class="control-group">
-                <label class="control-label">上边距</label>
+                <label class="control-label">üst kenar boşluğu</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -922,7 +924,7 @@
                 </div>
               </div>
               <div class="control-group">
-                <label class="control-label">右边距</label>
+                <label class="control-label">sağ kenar boşluğu</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -936,7 +938,7 @@
                 </div>
               </div>
               <div class="control-group">
-                <label class="control-label">下边距</label>
+                <label class="control-label">alt kenar boşluğu</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -950,7 +952,7 @@
                 </div>
               </div>
               <div class="control-group">
-                <label class="control-label">左边距</label>
+                <label class="control-label">sol kenar boşluğu</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -964,7 +966,7 @@
                 </div>
               </div>
               <div class="control-group">
-                <label class="control-label">圆角</label>
+                <label class="control-label">yuvarlatılmış köşeler</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -981,7 +983,7 @@
 
             <div id="polygonControls">
               <div class="control-group">
-                <label class="control-label">顶点数量</label>
+                <label class="control-label">Köşe sayısı</label>
                 <div class="control-row">
                   <input
                     type="range"
@@ -995,20 +997,20 @@
                 </div>
               </div>
               <p style="font-size: 12px; opacity: 0.7; margin-top: 10px">
-                拖拽预览区域的顶点调整形状
+                Şekli ayarlamak için önizleme alanının köşelerini sürükleyin
               </p>
             </div>
 
-            <div class="panel-title" style="margin-top: 20px">📋 生成代码</div>
+            <div class="panel-title" style="margin-top: 20px">📋 Kod oluştur</div>
             <div class="code-output" id="codeOutput">
               clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
             </div>
             <div class="buttons-row">
-              <button class="btn btn-primary" onclick="copyCode()" aria-label="📋 复制代码">
-                📋 复制代码
+              <button class="btn btn-primary" onclick="copyCode()" aria-label="📋 Kodu kopyala">
+                📋 Kodu kopyala
               </button>
-              <button class="btn btn-secondary" onclick="resetShape()" aria-label="🔄 重置">
-                🔄 重置
+              <button class="btn btn-secondary" onclick="resetShape()" aria-label="🔄 Sıfırla">
+                🔄 Sıfırla
               </button>
             </div>
           </div>

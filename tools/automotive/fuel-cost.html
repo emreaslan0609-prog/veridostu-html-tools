@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>油费计算器 - WebUtils</title>
+    <title>yakıt maliyeti hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算行车油费和油耗" />
-    <meta name="keywords" content="油费 油耗 fuel cost car calculator" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Sürüş yakıt maliyetlerini ve yakıt tüketimini hesaplayın" />
+    <meta name="keywords" content="yakıt tüketimi yakıt tüketimi fuel cost car calculator" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/automotive/fuel-cost" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/automotive/fuel-cost" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="油费计算器 - WebUtils" />
-    <meta property="og:description" content="计算行车油费和油耗" />
+    <meta property="og:title" content="yakıt maliyeti hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Sürüş yakıt maliyetlerini ve yakıt tüketimini hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/automotive/fuel-cost" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/automotive/fuel-cost" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="油费计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算行车油费和油耗" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="yakıt maliyeti hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Sürüş yakıt maliyetlerini ve yakıt tüketimini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "油费计算器",
-            "item": "https://tools.realtime-ai.chat/tools/automotive/fuel-cost"
+            "name": "yakıt maliyeti hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/automotive/fuel-cost"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "油费计算器 - WebUtils",
+        "name": "yakıt maliyeti hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -598,38 +604,52 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">油费计算器</span>
+          <span class="breadcrumb-current">yakıt maliyeti hesaplayıcı</span>
         </nav>
 
-        <h1>⛽ 油费计算器</h1>
-        <p class="subtitle">计算行车油费和油耗，对比用车成本</p>
+        <h1>yakıt maliyeti hesaplayıcı</h1>
+        <p class="subtitle">
+          Sürüş yakıt maliyetlerini ve yakıt tüketimini hesaplayın ve araç maliyetlerini
+          karşılaştırın
+        </p>
 
         <div class="tabs">
-          <button class="tab active" onclick="switchTab('trip')" aria-label="单次行程">
-            单次行程
+          <button class="tab active" onclick="switchTab('trip')" aria-label="tek yolculuk">
+            tek yolculuk
           </button>
-          <button class="tab" onclick="switchTab('monthly')" aria-label="月度成本">月度成本</button>
-          <button class="tab" onclick="switchTab('compare')" aria-label="车型对比">车型对比</button>
+          <button class="tab" onclick="switchTab('monthly')" aria-label="aylık maliyet">
+            aylık maliyet
+          </button>
+          <button class="tab" onclick="switchTab('compare')" aria-label="Model karşılaştırması">
+            Model karşılaştırması
+          </button>
         </div>
 
         <!-- Tab 1: Trip Calculator -->
         <div class="tab-content active" id="tripTab">
           <div class="card">
-            <div class="card-title">🚗 行程信息</div>
+            <div class="card-title">🚗 Seyahat planı bilgileri</div>
             <div class="form-grid">
               <div class="form-group">
-                <label for="input-------km-">行驶距离 (km)</label>
+                <label for="input-------km-">Sürüş mesafesi (km)</label>
                 <input
                   type="number"
                   id="tripDistance"
@@ -637,12 +657,12 @@
                   min="0"
                   step="1"
                   oninput="calculateTrip()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input-----l-100km-">油耗 (L/100km)</label>
+                <label for="input-----l-100km-">Yakıt tüketimi (L/100km)</label>
                 <input
                   type="number"
                   id="tripConsumption"
@@ -650,15 +670,15 @@
                   min="0"
                   step="0.1"
                   oninput="calculateTrip()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <div class="presets">
                   <button class="preset-btn" onclick="setConsumption('tripConsumption', 5)">
-                    经济 5L
+                    ekonomi 5L
                   </button>
                   <button class="preset-btn" onclick="setConsumption('tripConsumption', 7)">
-                    适中 7L
+                    Orta 7L
                   </button>
                   <button class="preset-btn" onclick="setConsumption('tripConsumption', 10)">
                     SUV 10L
@@ -666,7 +686,7 @@
                 </div>
               </div>
               <div class="form-group">
-                <label for="input-------l-">油价 (元/L)</label>
+                <label for="input-------l-">petrol fiyatı (yuan/L)</label>
                 <input
                   type="number"
                   id="tripPrice"
@@ -674,8 +694,8 @@
                   min="0"
                   step="0.1"
                   oninput="calculateTrip()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <div class="presets">
                   <button
@@ -706,16 +726,16 @@
 
           <div class="result-card">
             <div class="result-main">
-              <div class="result-label">本次行程油费</div>
+              <div class="result-label">Bu yolculuk için yakıt maliyeti</div>
               <div class="result-value" id="tripCost">¥0.00</div>
             </div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-item-label">消耗汽油</div>
+                <div class="result-item-label">benzin tüketmek</div>
                 <div class="result-item-value" id="tripFuel">0 L</div>
               </div>
               <div class="result-item">
-                <div class="result-item-label">每公里成本</div>
+                <div class="result-item-label">kilometre başına maliyet</div>
                 <div class="result-item-value" id="tripPerKm">¥0.00</div>
               </div>
             </div>
@@ -725,10 +745,10 @@
         <!-- Tab 2: Monthly Cost -->
         <div class="tab-content" id="monthlyTab">
           <div class="card">
-            <div class="card-title">📅 月度用车</div>
+            <div class="card-title">📅 aylık araba</div>
             <div class="form-grid">
               <div class="form-group">
-                <label for="input--------km-">月行驶里程 (km)</label>
+                <label for="input--------km-">Aylık kilometre (km)</label>
                 <input
                   type="number"
                   id="monthlyDistance"
@@ -736,12 +756,12 @@
                   min="0"
                   step="100"
                   oninput="calculateMonthly()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input-----l-100km-">油耗 (L/100km)</label>
+                <label for="input-----l-100km-">Yakıt tüketimi (L/100km)</label>
                 <input
                   type="number"
                   id="monthlyConsumption"
@@ -749,12 +769,12 @@
                   min="0"
                   step="0.1"
                   oninput="calculateMonthly()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input-------l-">油价 (元/L)</label>
+                <label for="input-------l-">petrol fiyatı (yuan/L)</label>
                 <input
                   type="number"
                   id="monthlyPrice"
@@ -762,8 +782,8 @@
                   min="0"
                   step="0.1"
                   oninput="calculateMonthly()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
@@ -771,20 +791,20 @@
 
           <div class="result-card">
             <div class="result-main">
-              <div class="result-label">月度油费</div>
+              <div class="result-label">aylık yakıt maliyetleri</div>
               <div class="result-value" id="monthlyCost">¥0.00</div>
             </div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-item-label">年度油费</div>
+                <div class="result-item-label">Yıllık yakıt maliyetleri</div>
                 <div class="result-item-value" id="yearlyCost">¥0</div>
               </div>
               <div class="result-item">
-                <div class="result-item-label">月消耗汽油</div>
+                <div class="result-item-label">Aylık benzin tüketimi</div>
                 <div class="result-item-value" id="monthlyFuel">0 L</div>
               </div>
               <div class="result-item">
-                <div class="result-item-label">年消耗汽油</div>
+                <div class="result-item-label">Yıllık benzin tüketimi</div>
                 <div class="result-item-value" id="yearlyFuel">0 L</div>
               </div>
             </div>
@@ -794,9 +814,9 @@
         <!-- Tab 3: Compare -->
         <div class="tab-content" id="compareTab">
           <div class="card">
-            <div class="card-title">🔄 车型对比</div>
+            <div class="card-title">🔄 Model karşılaştırması</div>
             <div class="form-group">
-              <label for="input--------km-">月行驶里程 (km)</label>
+              <label for="input--------km-">Aylık kilometre (km)</label>
               <input
                 type="number"
                 id="compareDistance"
@@ -804,12 +824,12 @@
                 min="0"
                 step="100"
                 oninput="calculateCompare()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------l-">油价 (元/L)</label>
+              <label for="input-------l-">petrol fiyatı (yuan/L)</label>
               <input
                 type="number"
                 id="comparePrice"
@@ -817,18 +837,20 @@
                 min="0"
                 step="0.1"
                 oninput="calculateCompare()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="comparison">
-            <div class="comparison-title">💰 不同油耗车型月度成本对比</div>
+            <div class="comparison-title">
+              💰 Farklı yakıt tüketimi modellerinin aylık maliyet karşılaştırması
+            </div>
             <div class="comparison-row">
-              <div class="comparison-label">车型类型</div>
-              <div class="comparison-label" style="text-align: right">油耗</div>
-              <div class="comparison-label" style="text-align: right">月油费</div>
+              <div class="comparison-label">Araç tipi</div>
+              <div class="comparison-label" style="text-align: right">Yakıt tüketimi</div>
+              <div class="comparison-label" style="text-align: right">Aylık yakıt maliyeti</div>
             </div>
             <div id="comparisonContent"></div>
           </div>

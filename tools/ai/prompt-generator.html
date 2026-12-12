@@ -1,18 +1,21 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>AI 提示词生成器 - WebUtils</title>
+    <title>Yapılandırılmış istem sözcüğü oluşturucu | Veridostu Araçlar</title>
 
     <meta
       name="description"
-      content="结构化 AI 提示词生成器，通过角色、背景、任务、要求等维度生成高质量 Prompt，提升 AI 输出准确率。"
+      content="yapılandırılmış AI Bilgi istemi kelime oluşturucu; rol, arka plan, görev ve gereksinimler gibi boyutlar aracılığıyla yüksek kaliteli bilgiler üretir Prompt, teşvik etmek AI Çıkış doğruluğu."
     />
-    <meta name="keywords" content="ai 提示词生成器, prompt generator, prompt 工程, 提示词结构化" />
-    <meta name="author" content="WebUtils" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/ai/prompt-generator" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/ai/prompt-generator" />
+    <meta
+      name="keywords"
+      content="ai istemi kelime oluşturucu, prompt generator, prompt Mühendislik, Hızlı kelime yapılandırması"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/ai/prompt-generator" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/ai/prompt-generator" />
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32x32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="../../favicon-16x16.png" />
@@ -180,88 +183,97 @@
         color: var(--accent-purple);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="./" data-file-href="index.html" class="back-link">← 返回 AI 工具</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
-        <h1>✨ 结构化提示词生成器</h1>
+        <a href="./" data-file-href="index.html" class="back-link">← Dönüş AI Araçlar</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
+        <h1>Yapılandırılmış istem sözcüğü oluşturucu</h1>
         <p class="subtitle">
-          根据 CREATE 框架 (Context, Role, Task, Format...) 快速生成高质量的 AI Prompt
+          göre CREATE çerçeve (Context, Role, Task, Format...) Hızla yüksek kalite oluşturun AI
+          Prompt
         </p>
 
         <div class="example-pills">
           <span style="font-size: 0.85rem; color: var(--text-muted); align-self: center">
-            快捷模板：
+            Hızlı şablon:
           </span>
-          <button class="example-pill" onclick="loadTemplate('dev')">👨‍💻 程序员专家</button>
-          <button class="example-pill" onclick="loadTemplate('translate')">🌍 专业翻译</button>
-          <button class="example-pill" onclick="loadTemplate('writer')">✍️ 文案大师</button>
-          <button class="example-pill" onclick="loadTemplate('clear')">🗑️ 清空重置</button>
+          <button class="example-pill" onclick="loadTemplate('dev')">👨‍💻 Programcı Uzmanı</button>
+          <button class="example-pill" onclick="loadTemplate('translate')">
+            🌍 Profesyonel çeviri
+          </button>
+          <button class="example-pill" onclick="loadTemplate('writer')">
+            ✍️ Metin Yazarlığı Ustası
+          </button>
+          <button class="example-pill" onclick="loadTemplate('clear')">
+            🗑️ Sıfırlamayı temizle
+          </button>
         </div>
 
         <div class="generator-layout">
           <!-- 左侧输入区 -->
           <div class="input-card">
             <div class="form-group">
-              <label>🎭 设定角色 (Role)</label>
+              <label>🎭 Bir rol ayarlama (Role)</label>
               <input
                 type="text"
                 id="prompt-role"
-                placeholder="例如：你是一个拥有 10 年经验的资深前端架构师"
+                placeholder="Örneğin: siz sahip bir kişisiniz 10 Yılların tecrübesine sahip kıdemli ön uç mimar"
                 oninput="generatePrompt()"
               />
             </div>
 
             <div class="form-group">
               <label>
-                🎯 核心任务 (Task)
-                <span class="badge">必填</span>
+                🎯 temel görev (Task)
+                <span class="badge">Gerekli</span>
               </label>
               <textarea
                 id="prompt-task"
-                placeholder="例如：请帮我用 React 和 Tailwind CSS 编写一个响应式的数据表格组件..."
+                placeholder="Örneğin: Lütfen kullanmama yardım edin React ve Tailwind CSS Duyarlı bir veri tablosu bileşeni yazın..."
                 oninput="generatePrompt()"
               ></textarea>
             </div>
 
             <div class="form-group">
-              <label>📖 背景信息 (Context)</label>
+              <label>📖 Arka plan bilgisi (Context)</label>
               <textarea
                 id="prompt-context"
-                placeholder="例如：我们的项目是在 Next.js 14 的 App Router 环境下运行的，需要处理大量分页数据..."
+                placeholder="Örneğin: Projemiz şu anda Next.js 14 arasında App Router ortam ve büyük miktarda disk belleği verisini işleme ihtiyacı..."
                 oninput="generatePrompt()"
               ></textarea>
             </div>
 
             <div class="form-group">
-              <label>📋 输出格式 (Format)</label>
+              <label>📋 Çıkış formatı (Format)</label>
               <input
                 type="text"
                 id="prompt-format"
-                placeholder="例如：请直接输出完整的可运行代码，不要包含多余的解释"
+                placeholder="Örneğin: Lütfen gereksiz açıklamalar eklemeden çalıştırılabilir kodun tamamını doğrudan çıktılayın."
                 oninput="generatePrompt()"
               />
             </div>
 
             <div class="form-group">
-              <label>⚠️ 约束条件 (Constraints/Rules)</label>
+              <label>⚠️ Kısıtlamalar (Constraints/Rules)</label>
               <textarea
                 id="prompt-rules"
-                placeholder="例如：1. 必须使用 TypeScript&#10;2. 避免使用 class 组件，必须使用 hooks"
+                placeholder="örneğin:1. Kullanmalı TypeScript&#10;2. kullanmaktan kaçının class Bileşen kullanılmalıdır hooks"
                 oninput="generatePrompt()"
               ></textarea>
             </div>
 
             <div class="form-group">
-              <label>🗣️ 语气风格 (Tone)</label>
+              <label>🗣️ ton stili (Tone)</label>
               <select id="prompt-tone" onchange="generatePrompt()">
-                <option value="">默认/中立</option>
-                <option value="专业、严谨">专业、严谨</option>
-                <option value="友好、鼓励">友好、鼓励</option>
-                <option value="简洁、直接，没有废话">简洁、直接，没有废话</option>
-                <option value="幽默风趣">幽默风趣</option>
+                <option value="">Varsayılan/nötr</option>
+                <option value="专业、严谨">Profesyonel ve titiz</option>
+                <option value="友好、鼓励">dost canlısı, teşvik edici</option>
+                <option value="简洁、直接，没有废话">Kısa, doğrudan, saçmalık yok</option>
+                <option value="幽默风趣">esprili</option>
               </select>
             </div>
           </div>
@@ -269,7 +281,7 @@
           <!-- 右侧预览区 -->
           <div class="result-card">
             <div class="actions">
-              <h3 style="margin: 0; font-size: 1.1rem">生成的 Prompt</h3>
+              <h3 style="margin: 0; font-size: 1.1rem">oluşturulan Prompt</h3>
               <button class="btn btn-primary" onclick="copyPrompt()" id="copy-btn">
                 <svg
                   width="16"
@@ -284,10 +296,12 @@
                   <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                   <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                 </svg>
-                复制提示词
+                istem kelimesini kopyala
               </button>
             </div>
-            <div id="result-display" class="result-area">请在左侧填写内容以生成提示词...</div>
+            <div id="result-display" class="result-area">
+              Bilgi istemi kelimesini oluşturmak için lütfen soldaki içeriği doldurun...
+            </div>
           </div>
         </div>
       </div>

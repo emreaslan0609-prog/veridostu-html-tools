@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>发酵计时器 - WebUtils</title>
+    <title>Fermantasyon zamanlayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="面团发酵计时" />
-    <meta name="keywords" content="发酵 面团 酵母 时间" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Hamur fermantasyon zamanlaması" />
+    <meta name="keywords" content="mayalanma hamurunun mayalanma süresi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/food/fermentation-timer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/food/fermentation-timer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="发酵计时器 - WebUtils" />
-    <meta property="og:description" content="面团发酵计时" />
+    <meta property="og:title" content="Fermantasyon zamanlayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Hamur fermantasyon zamanlaması" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/food/fermentation-timer"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/food/fermentation-timer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="发酵计时器 - WebUtils" />
-    <meta name="twitter:description" content="面团发酵计时" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Fermantasyon zamanlayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Hamur fermantasyon zamanlaması" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "餐饮食品",
-            "item": "https://tools.realtime-ai.chat/tools/food/"
+            "name": "Yemek",
+            "item": "https://tools.veridostu.com/tools/food/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "发酵计时器",
-            "item": "https://tools.realtime-ai.chat/tools/food/fermentation-timer"
+            "name": "Fermantasyon zamanlayıcısı",
+            "item": "https://tools.veridostu.com/tools/food/fermentation-timer"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "发酵计时器 - WebUtils",
+        "name": "Fermantasyon zamanlayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -601,46 +598,48 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>发酵计时器</h1>
-        <p class="subtitle">精确控制发酵时间</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Fermantasyon zamanlayıcısı</h1>
+        <p class="subtitle">Fermantasyon süresinin hassas kontrolü</p>
 
         <div class="card">
-          <h3 style="margin-bottom: 16px">选择发酵类型</h3>
+          <h3 style="margin-bottom: 16px">Fermantasyon türünü seçin</h3>
           <div class="preset-grid">
             <button class="preset-btn" data-type="bread" onclick="selectPreset('bread')">
-              <div class="name">面包一发</div>
-              <div class="time">60-90分钟</div>
+              <div class="name">Ekmek kabarınca</div>
+              <div class="time">60-90dakika</div>
             </button>
             <button class="preset-btn" data-type="bread2" onclick="selectPreset('bread2')">
-              <div class="name">面包二发</div>
-              <div class="time">30-45分钟</div>
+              <div class="name">İkinci parti ekmek</div>
+              <div class="time">30-45dakika</div>
             </button>
             <button class="preset-btn" data-type="yogurt" onclick="selectPreset('yogurt')">
-              <div class="name">酸奶</div>
-              <div class="time">8-12小时</div>
+              <div class="name">yoğurt</div>
+              <div class="time">8-12saat</div>
             </button>
             <button class="preset-btn" data-type="sourdough" onclick="selectPreset('sourdough')">
-              <div class="name">酵母</div>
-              <div class="time">4-8小时</div>
+              <div class="name">Maya</div>
+              <div class="time">4-8saat</div>
             </button>
             <button class="preset-btn" data-type="kimchi" onclick="selectPreset('kimchi')">
-              <div class="name">泡菜</div>
-              <div class="time">1-3天</div>
+              <div class="name">kimçi</div>
+              <div class="time">1-3gün</div>
             </button>
             <button class="preset-btn" data-type="kombucha" onclick="selectPreset('kombucha')">
-              <div class="name">康普茶</div>
-              <div class="time">7-14天</div>
+              <div class="name">kombu çayı</div>
+              <div class="time">7-14gün</div>
             </button>
           </div>
 
           <div class="custom-time">
             <div class="form-group">
-              <label for="input--">天</label>
+              <label for="input--">gün</label>
               <input
                 type="number"
                 id="days"
@@ -648,12 +647,12 @@
                 min="0"
                 max="30"
                 onchange="updateCustomTime()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---">小时</label>
+              <label for="input---">saat</label>
               <input
                 type="number"
                 id="hours"
@@ -661,12 +660,12 @@
                 min="0"
                 max="23"
                 onchange="updateCustomTime()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---">分钟</label>
+              <label for="input---">dakika</label>
               <input
                 type="number"
                 id="minutes"
@@ -674,16 +673,16 @@
                 min="0"
                 max="59"
                 onchange="updateCustomTime()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="temp-adjust">
-            <label>环境温度调整 (影响发酵速度)</label>
+            <label>Ortam sıcaklığı ayarı (Fermantasyon hızını etkiler)</label>
             <div class="temp-slider">
-              <span>冷</span>
+              <span>soğuk</span>
               <input
                 type="range"
                 id="tempSlider"
@@ -692,7 +691,7 @@
                 value="25"
                 oninput="updateTemp()"
               />
-              <span>热</span>
+              <span>sıcak</span>
               <span class="temp-value" id="tempValue">25°C</span>
             </div>
           </div>
@@ -713,7 +712,7 @@
               ></circle>
             </svg>
             <div class="timer-value" id="timerDisplay">01:00:00</div>
-            <div class="timer-label" id="timerLabel">面包一发</div>
+            <div class="timer-label" id="timerLabel">Ekmek kabarınca</div>
           </div>
 
           <div class="timer-controls">
@@ -721,26 +720,28 @@
               class="timer-btn primary"
               id="startBtn"
               onclick="toggleTimer()"
-              aria-label="开始"
+              aria-label="başlangıç"
             >
-              开始
+              başlangıç
             </button>
-            <button class="timer-btn secondary" onclick="resetTimer()" aria-label="重置">
-              重置
+            <button class="timer-btn secondary" onclick="resetTimer()" aria-label="Sıfırla">
+              Sıfırla
             </button>
           </div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 12px">发酵技巧</h3>
-          <div class="tips-box" id="tips">选择一个发酵类型查看相关技巧</div>
+          <h3 style="margin-bottom: 12px">Fermantasyon teknikleri</h3>
+          <div class="tips-box" id="tips">
+            İlgili ipuçlarını görmek için bir fermantasyon türü seçin
+          </div>
         </div>
 
         <div class="card">
-          <h3 style="margin-bottom: 12px">最近记录</h3>
+          <h3 style="margin-bottom: 12px">son kayıtlar</h3>
           <div class="history-list" id="historyList">
             <div style="color: var(--text-secondary); text-align: center; padding: 20px">
-              暂无记录
+              Henüz kayıt yok
             </div>
           </div>
         </div>

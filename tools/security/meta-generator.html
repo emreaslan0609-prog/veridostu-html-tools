@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Meta 标签生成器 - WebUtils</title>
+    <title>Meta etiket oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Meta 标签生成器，一键在线生成，安全工具，浏览器本地运行无需上传"
+      content="Meta Etiket oluşturucu, tek tıklamayla çevrimiçi oluşturma, güvenlik aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="meta 标签生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="meta etiket oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/security/meta-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/security/meta-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Meta 标签生成器 - WebUtils" />
+    <meta property="og:title" content="Meta etiket oluşturucu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Meta 标签生成器，一键在线生成，安全工具，浏览器本地运行无需上传"
+      content="Meta Etiket oluşturucu, tek tıklamayla çevrimiçi oluşturma, güvenlik aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/security/meta-generator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/security/meta-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Meta 标签生成器 - WebUtils" />
+    <meta name="twitter:title" content="Meta etiket oluşturucu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Meta 标签生成器，一键在线生成，安全工具，浏览器本地运行无需上传"
+      content="Meta Etiket oluşturucu, tek tıklamayla çevrimiçi oluşturma, güvenlik aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "安全工具",
-            "item": "https://tools.realtime-ai.chat/tools/security/"
+            "name": "Güvenlik araçları",
+            "item": "https://tools.veridostu.com/tools/security/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Meta 标签生成器",
-            "item": "https://tools.realtime-ai.chat/tools/security/meta-generator"
+            "name": "Meta etiket oluşturucu",
+            "item": "https://tools.veridostu.com/tools/security/meta-generator"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Meta 标签生成器 - WebUtils",
+        "name": "Meta etiket oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -596,32 +593,36 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>🏷️ Meta 标签生成器</h1>
-          <p>生成 SEO 优化的 Meta 标签，支持 Open Graph 和 Twitter Cards</p>
+          <h1>Meta etiket oluşturucu</h1>
+          <p>Oluştur SEO Optimize edilmiş Meta etiketler, destek Open Graph ve Twitter Cards</p>
         </header>
 
         <div class="config-section">
-          <h3>📝 基本信息</h3>
+          <h3>📝 Temel bilgiler</h3>
           <div class="form-grid">
             <div class="form-group">
-              <label for="pageTitle">页面标题</label>
+              <label for="pageTitle">Sayfa başlığı</label>
               <input
                 type="text"
                 id="pageTitle"
-                placeholder="您的页面标题"
+                placeholder="sayfa başlığınız"
                 oninput="updateAll()"
                 maxlength="70"
               />
-              <div class="char-counter" id="titleCounter">0 / 60 字符</div>
-              <small>推荐 50-60 字符，显示在搜索结果和浏览器标签</small>
+              <div class="char-counter" id="titleCounter">0 / 60 karakter</div>
+              <small>
+                Önerilen 50-60 arama sonuçlarında ve tarayıcı sekmelerinde görüntülenen karakterler
+              </small>
             </div>
             <div class="form-group">
-              <label for="pageUrl">页面 URL</label>
+              <label for="pageUrl">Sayfa URL</label>
               <input
                 type="text"
                 id="pageUrl"
@@ -631,92 +632,99 @@
             </div>
           </div>
           <div class="form-group">
-            <label for="pageDesc">页面描述</label>
+            <label for="pageDesc">Sayfa açıklaması</label>
             <textarea
               id="pageDesc"
-              placeholder="简洁描述您的页面内容..."
+              placeholder="Sayfanızın neyle ilgili olduğunu kısaca açıklayın..."
               oninput="updateAll()"
               maxlength="170"
               rows="3"
             ></textarea>
-            <div class="char-counter" id="descCounter">0 / 160 字符</div>
-            <small>推荐 150-160 字符，显示在搜索结果中</small>
+            <div class="char-counter" id="descCounter">0 / 160 karakter</div>
+            <small>Önerilen 150-160 arama sonuçlarında gösterilen karakterler</small>
           </div>
           <div class="form-grid">
             <div class="form-group">
-              <label for="pageKeywords">关键词</label>
+              <label for="pageKeywords">anahtar kelimeler</label>
               <input
                 type="text"
                 id="pageKeywords"
-                placeholder="关键词1, 关键词2, 关键词3"
+                placeholder="anahtar kelimeler1, anahtar kelimeler2, anahtar kelimeler3"
                 oninput="updateAll()"
               />
-              <small>用逗号分隔，现代搜索引擎已不太重视此标签</small>
+              <small>
+                Virgülle ayırın. Modern arama motorları artık bu etikete pek önem vermiyor.
+              </small>
             </div>
             <div class="form-group">
-              <label for="pageAuthor">作者</label>
-              <input type="text" id="pageAuthor" placeholder="作者名称" oninput="updateAll()" />
+              <label for="pageAuthor">Yazar</label>
+              <input type="text" id="pageAuthor" placeholder="Yazar adı" oninput="updateAll()" />
             </div>
           </div>
         </div>
 
         <div class="config-section">
-          <h3>🖼️ Open Graph (Facebook/微信)</h3>
+          <h3>🖼️ Open Graph (Facebook/WeChat)</h3>
           <div class="form-grid">
             <div class="form-group">
-              <label for="ogTitle">OG 标题</label>
+              <label for="ogTitle">OG Başlık</label>
               <input
                 type="text"
                 id="ogTitle"
-                placeholder="留空使用页面标题"
+                placeholder="Sayfa başlığını kullanmak için boş bırakın"
                 oninput="updateAll()"
               />
             </div>
             <div class="form-group">
-              <label for="ogType">类型</label>
+              <label for="ogType">Tür</label>
               <select id="ogType" onchange="updateAll()">
-                <option value="website">website (网站)</option>
-                <option value="article">article (文章)</option>
-                <option value="product">product (产品)</option>
-                <option value="profile">profile (个人主页)</option>
-                <option value="video.other">video (视频)</option>
-                <option value="music.song">music (音乐)</option>
+                <option value="website">website (web sitesi)</option>
+                <option value="article">article (Makale)</option>
+                <option value="product">product (Ürünler)</option>
+                <option value="profile">profile (Kişisel ana sayfa)</option>
+                <option value="video.other">video (video)</option>
+                <option value="music.song">music (müzik)</option>
               </select>
             </div>
           </div>
           <div class="form-group">
-            <label for="ogDesc">OG 描述</label>
+            <label for="ogDesc">OG Açıklama</label>
             <textarea
               id="ogDesc"
-              placeholder="留空使用页面描述"
+              placeholder="Sayfa açıklamasını kullanmak için boş bırakın"
               oninput="updateAll()"
               rows="2"
             ></textarea>
           </div>
           <div class="form-grid">
             <div class="form-group">
-              <label for="ogImage">图片 URL</label>
+              <label for="ogImage">resimler URL</label>
               <input
                 type="text"
                 id="ogImage"
                 placeholder="https://example.com/image.jpg"
                 oninput="updateAll()"
               />
-              <small>推荐尺寸 1200x630 像素</small>
+              <small>Önerilen boyut 1200x630 Piksel</small>
             </div>
             <div class="form-group">
-              <label for="ogSiteName">网站名称</label>
-              <input type="text" id="ogSiteName" placeholder="您的网站名称" oninput="updateAll()" />
+              <label for="ogSiteName">Web sitesi adı</label>
+              <input
+                type="text"
+                id="ogSiteName"
+                placeholder="web sitenizin adı"
+                oninput="updateAll()"
+              />
             </div>
           </div>
           <div class="form-group">
-            <label for="ogLocale">语言区域</label>
+            <label for="ogLocale">yerel ayar</label>
             <select id="ogLocale" onchange="updateAll()">
-              <option value="zh_CN">简体中文 (zh_CN)</option>
-              <option value="zh_TW">繁体中文 (zh_TW)</option>
-              <option value="en_US">英语 (en_US)</option>
-              <option value="ja_JP">日语 (ja_JP)</option>
-              <option value="ko_KR">韩语 (ko_KR)</option>
+              <option value="tr_TR">Basitleştirilmiş Çince (tr_TR)</option>
+              <option value="zh_TW">Geleneksel Çince (zh_TW)</option>
+              <option value="en_US">İngilizce (en_US)</option>
+              <option value="ja_JP">Japonca (ja_JP)</option>
+              <option value="ko_KR">Korece (ko_KR)</option>
             </select>
           </div>
         </div>
@@ -725,16 +733,16 @@
           <h3>🐦 Twitter Cards</h3>
           <div class="form-grid">
             <div class="form-group">
-              <label for="twitterCard">卡片类型</label>
+              <label for="twitterCard">Kart türü</label>
               <select id="twitterCard" onchange="updateAll()">
-                <option value="summary_large_image">大图摘要 (summary_large_image)</option>
-                <option value="summary">摘要 (summary)</option>
-                <option value="app">应用 (app)</option>
-                <option value="player">播放器 (player)</option>
+                <option value="summary_large_image">Büyük Resim Özeti (summary_large_image)</option>
+                <option value="summary">Özet (summary)</option>
+                <option value="app">Başvuru (app)</option>
+                <option value="player">oyuncu (player)</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="twitterSite">Twitter 账号</label>
+              <label for="twitterSite">Twitter Hesap numarası</label>
               <input
                 type="text"
                 id="twitterSite"
@@ -744,84 +752,84 @@
             </div>
           </div>
           <div class="form-group">
-            <label for="twitterTitle">Twitter 标题</label>
+            <label for="twitterTitle">Twitter Başlık</label>
             <input
               type="text"
               id="twitterTitle"
-              placeholder="留空使用 OG 标题"
+              placeholder="Kullanmak için boş bırakın OG Başlık"
               oninput="updateAll()"
             />
           </div>
           <div class="form-group">
-            <label for="twitterDesc">Twitter 描述</label>
+            <label for="twitterDesc">Twitter Açıklama</label>
             <textarea
               id="twitterDesc"
-              placeholder="留空使用 OG 描述"
+              placeholder="Kullanmak için boş bırakın OG Açıklama"
               oninput="updateAll()"
               rows="2"
             ></textarea>
           </div>
           <div class="form-group">
-            <label for="twitterImage">Twitter 图片</label>
+            <label for="twitterImage">Twitter resimler</label>
             <input
               type="text"
               id="twitterImage"
-              placeholder="留空使用 OG 图片"
+              placeholder="Kullanmak için boş bırakın OG resimler"
               oninput="updateAll()"
             />
           </div>
         </div>
 
         <div class="config-section">
-          <h3>⚙️ 其他设置</h3>
+          <h3>⚙️ Diğer ayarlar</h3>
           <div class="form-grid">
             <div class="form-group">
-              <label for="robots">搜索引擎指令</label>
+              <label for="robots">arama motoru direktifleri</label>
               <select id="robots" onchange="updateAll()">
-                <option value="index, follow">index, follow (默认)</option>
+                <option value="index, follow">index, follow (Varsayılan)</option>
                 <option value="noindex, follow">noindex, follow</option>
                 <option value="index, nofollow">index, nofollow</option>
                 <option value="noindex, nofollow">noindex, nofollow</option>
               </select>
             </div>
             <div class="form-group">
-              <label for="viewport">视口设置</label>
+              <label for="viewport">Görünüm ayarları</label>
               <select id="viewport" onchange="updateAll()">
-                <option value="width=device-width, initial-scale=1.0">响应式 (推荐)</option>
+                <option value="width=device-width, initial-scale=1.0">duyarlı (Önerilen)</option>
                 <option value="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-                  禁止缩放
+                  Yakınlaştırmayı devre dışı bırak
                 </option>
-                <option value="width=1024">固定宽度 1024</option>
+                <option value="width=1024">sabit genişlik 1024</option>
               </select>
             </div>
           </div>
           <div class="form-group">
-            <label for="canonical">规范链接 (Canonical URL)</label>
+            <label for="canonical">kanonik bağlantı (Canonical URL)</label>
             <input
               type="text"
               id="canonical"
               placeholder="https://example.com/canonical-page"
               oninput="updateAll()"
             />
-            <small>指定页面的首选 URL，避免重复内容问题</small>
+            <small>Sayfa tercihini belirtin URL, Yinelenen içerik sorunlarından kaçının</small>
           </div>
         </div>
 
         <div class="preview-card">
-          <h3>👁️ 预览</h3>
+          <h3>👁️ Önizleme</h3>
           <div class="preview-tabs">
-            <button class="preview-tab active" onclick="switchPreview('google')">
-              Google 搜索
-            </button>
+            <button class="preview-tab active" onclick="switchPreview('google')">Google Ara</button>
             <button class="preview-tab" onclick="switchPreview('facebook')">Facebook</button>
             <button class="preview-tab" onclick="switchPreview('twitter')">Twitter</button>
           </div>
 
           <div class="preview-content active" id="googlePreview">
             <div class="google-preview">
-              <div class="google-preview-title" id="previewGoogleTitle">页面标题</div>
+              <div class="google-preview-title" id="previewGoogleTitle">Sayfa başlığı</div>
               <div class="google-preview-url" id="previewGoogleUrl">https://example.com</div>
-              <div class="google-preview-desc" id="previewGoogleDesc">页面描述将显示在这里...</div>
+              <div class="google-preview-desc" id="previewGoogleDesc">
+                Sayfa açıklaması burada görünecek...
+              </div>
             </div>
           </div>
 
@@ -830,8 +838,8 @@
               <div class="social-preview-image" id="previewFbImage">1200 x 630</div>
               <div class="social-preview-content">
                 <div class="social-preview-site" id="previewFbSite">EXAMPLE.COM</div>
-                <div class="social-preview-title" id="previewFbTitle">页面标题</div>
-                <div class="social-preview-desc" id="previewFbDesc">页面描述</div>
+                <div class="social-preview-title" id="previewFbTitle">Sayfa başlığı</div>
+                <div class="social-preview-desc" id="previewFbDesc">Sayfa açıklaması</div>
               </div>
             </div>
           </div>
@@ -840,8 +848,8 @@
             <div class="social-preview twitter-preview">
               <div class="social-preview-image" id="previewTwitterImage">1200 x 600</div>
               <div class="social-preview-content">
-                <div class="social-preview-title" id="previewTwitterTitle">页面标题</div>
-                <div class="social-preview-desc" id="previewTwitterDesc">页面描述</div>
+                <div class="social-preview-title" id="previewTwitterTitle">Sayfa başlığı</div>
+                <div class="social-preview-desc" id="previewTwitterDesc">Sayfa açıklaması</div>
                 <div class="social-preview-site" id="previewTwitterSite">example.com</div>
               </div>
             </div>
@@ -849,11 +857,11 @@
         </div>
 
         <section class="output-section">
-          <h3>📄 生成的 Meta 标签</h3>
+          <h3>📄 oluşturulan Meta etiket</h3>
           <div class="output-content" id="outputContent"></div>
           <div class="btn-group">
-            <button onclick="copyOutput()">📋 复制代码</button>
-            <button class="secondary" onclick="downloadOutput()">💾 下载 HTML</button>
+            <button onclick="copyOutput()">📋 Kodu kopyala</button>
+            <button class="secondary" onclick="downloadOutput()">💾 İndir HTML</button>
           </div>
         </section>
       </main>
@@ -993,7 +1001,7 @@
         output += '<meta name="viewport" content="' + viewport + '">\n';
 
         if (title) {
-          output += "<title>" + escapeHtml(title) + " - WebUtils</title>\n";
+          output += "<title>" + escapeHtml(title) + " - Veridostu Araçlar</title>\n";
         }
         if (desc) {
           output += '<meta name="description" content="' + escapeHtml(desc) + '">\n';
@@ -1074,7 +1082,7 @@
         const output = document.getElementById("outputContent").textContent;
         const title = getValue("pageTitle") || "Untitled";
 
-        let html = '<!DOCTYPE html>\n<html lang="zh-CN">\n<head>\n';
+        let html = '<!DOCTYPE html>\n<html lang="tr">\n<head>\n';
         html += output
           .split("\n")
           .map(function (line) {

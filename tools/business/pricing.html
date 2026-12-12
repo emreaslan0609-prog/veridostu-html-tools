@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>定价策略计算器 - WebUtils</title>
+    <title>Fiyatlandırma Stratejisi Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算产品定价策略" />
-    <meta name="keywords" content="定价 成本加成 目标利润" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Ürün fiyatlandırma stratejisini hesaplayın" />
+    <meta name="keywords" content="Fiyatlandırma Maliyet Artı Hedef Kar" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/business/pricing" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/business/pricing" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="定价策略计算器 - WebUtils" />
-    <meta property="og:description" content="计算产品定价策略" />
+    <meta property="og:title" content="Fiyatlandırma Stratejisi Hesaplayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Ürün fiyatlandırma stratejisini hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/business/pricing" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/business/pricing" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="定价策略计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算产品定价策略" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Fiyatlandırma Stratejisi Hesaplayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Ürün fiyatlandırma stratejisini hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "商业工具",
-            "item": "https://tools.realtime-ai.chat/tools/business/"
+            "name": "İş araçları",
+            "item": "https://tools.veridostu.com/tools/business/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "定价策略计算器",
-            "item": "https://tools.realtime-ai.chat/tools/business/pricing"
+            "name": "Fiyatlandırma Stratejisi Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/business/pricing"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "定价策略计算器 - WebUtils",
+        "name": "Fiyatlandırma Stratejisi Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -520,104 +520,111 @@
         z-index: 100;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌓"
+        >
           🌓
         </button>
-        <h1>💰 定价策略计算器</h1>
-        <p class="subtitle">根据不同策略计算最优定价方案</p>
+        <h1>Fiyatlandırma Stratejisi Hesaplayıcı</h1>
+        <p class="subtitle">Farklı stratejilere göre en uygun fiyatlandırma planını hesaplayın</p>
 
         <div class="card">
-          <div class="card-title">📦 产品成本</div>
+          <div class="card-title">📦 ürün maliyeti</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input---------">单位成本 (元)</label>
+              <label for="input---------">birim maliyet (yuan)</label>
               <input
                 type="number"
                 id="unitCost"
                 value="80"
                 min="0"
                 step="0.01"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">目标利润率 (%)</label>
+              <label for="input----------">hedef kar marjı (%)</label>
               <input
                 type="number"
                 id="targetMargin"
                 value="30"
                 min="0"
                 max="100"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📊 市场信息</div>
+          <div class="card-title">📊 piyasa bilgisi</div>
           <div class="grid">
             <div class="form-group">
-              <label for="input----------">竞品最低价 (元)</label>
+              <label for="input----------">Rakip ürünlerin en düşük fiyatı (yuan)</label>
               <input
                 type="number"
                 id="competitorLow"
                 value="100"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input----------">竞品最高价 (元)</label>
+              <label for="input----------">Rakip ürünlerin en yüksek fiyatı (yuan)</label>
               <input
                 type="number"
                 id="competitorHigh"
                 value="150"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input---------">市场均价 (元)</label>
+              <label for="input---------">ortalama piyasa fiyatı (yuan)</label>
               <input
                 type="number"
                 id="marketAvg"
                 value="120"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">顾客心理价位 (元)</label>
+              <label for="input-----------">Müşteri psikolojik fiyatı (yuan)</label>
               <input
                 type="number"
                 id="customerExpect"
                 value="99"
                 min="0"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">🎯 选择定价策略</div>
+          <div class="card-title">🎯 Bir fiyatlandırma stratejisi seçin</div>
           <div class="strategy-cards">
             <div class="strategy-card active" data-strategy="cost" onclick="selectStrategy('cost')">
               <div class="strategy-icon">🧮</div>
-              <div class="strategy-name">成本加成定价</div>
-              <div class="strategy-desc">基于成本加上目标利润率</div>
+              <div class="strategy-name">maliyet artı fiyatlandırma</div>
+              <div class="strategy-desc">Maliyet artı hedef kar marjına dayalı</div>
             </div>
             <div
               class="strategy-card"
@@ -625,13 +632,15 @@
               onclick="selectStrategy('competition')"
             >
               <div class="strategy-icon">⚔️</div>
-              <div class="strategy-name">竞争导向定价</div>
-              <div class="strategy-desc">参考竞品价格区间定价</div>
+              <div class="strategy-name">rekabet odaklı fiyatlandırma</div>
+              <div class="strategy-desc">
+                Fiyatlandırma için rakip ürünlerin fiyat aralığına bakın
+              </div>
             </div>
             <div class="strategy-card" data-strategy="value" onclick="selectStrategy('value')">
               <div class="strategy-icon">💎</div>
-              <div class="strategy-name">价值导向定价</div>
-              <div class="strategy-desc">基于顾客感知价值定价</div>
+              <div class="strategy-name">değere dayalı fiyatlandırma</div>
+              <div class="strategy-desc">Müşterinin algıladığı değere dayalı fiyatlandırma</div>
             </div>
             <div
               class="strategy-card"
@@ -639,36 +648,36 @@
               onclick="selectStrategy('psychological')"
             >
               <div class="strategy-icon">🧠</div>
-              <div class="strategy-name">心理定价</div>
-              <div class="strategy-desc">运用价格心理学技巧</div>
+              <div class="strategy-name">psikolojik fiyatlandırma</div>
+              <div class="strategy-desc">Fiyat Psikolojisi Tekniklerini Kullanın</div>
             </div>
           </div>
           <button class="btn btn-primary" style="margin-top: 16px" onclick="calculate()">
-            计算定价
+            Fiyatlandırmayı hesapla
           </button>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="price-result">
-            <div class="price-label">推荐定价</div>
+            <div class="price-label">Önerilen fiyatlandırma</div>
             <div class="price-value" id="recommendedPrice"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">📈 价格方案对比</div>
+            <div class="card-title">📈 Fiyat planı karşılaştırması</div>
             <div class="price-grid">
               <div class="price-option">
-                <div class="price-option-name">低价策略</div>
+                <div class="price-option-name">düşük fiyat stratejisi</div>
                 <div class="price-option-value" id="lowPrice"></div>
                 <div class="price-option-margin" id="lowMargin"></div>
               </div>
               <div class="price-option">
-                <div class="price-option-name">中价策略</div>
+                <div class="price-option-name">orta fiyat stratejisi</div>
                 <div class="price-option-value" id="midPrice"></div>
                 <div class="price-option-margin" id="midMargin"></div>
               </div>
               <div class="price-option">
-                <div class="price-option-name">高价策略</div>
+                <div class="price-option-name">yüksek fiyat stratejisi</div>
                 <div class="price-option-value" id="highPrice"></div>
                 <div class="price-option-margin" id="highMargin"></div>
               </div>
@@ -676,34 +685,34 @@
           </div>
 
           <div class="card">
-            <div class="card-title">📊 定价分析</div>
+            <div class="card-title">📊 Fiyatlandırma analizi</div>
             <div class="grid">
               <div class="form-group">
-                <label style="color: var(--text-primary)">实际利润率</label>
+                <label style="color: var(--text-primary)">gerçek kar oranı</label>
                 <div
                   style="font-size: 1.5rem; font-weight: 700; color: var(--accent-green)"
                   id="actualMargin"
                 ></div>
               </div>
               <div class="form-group">
-                <label style="color: var(--text-primary)">单位利润</label>
+                <label style="color: var(--text-primary)">birim kar</label>
                 <div
                   style="font-size: 1.5rem; font-weight: 700; color: var(--accent-cyan)"
                   id="unitProfit"
                 ></div>
               </div>
               <div class="form-group">
-                <label style="color: var(--text-primary)">相对市场均价</label>
+                <label style="color: var(--text-primary)">Piyasa ortalama fiyatına göre</label>
                 <div style="font-size: 1.5rem; font-weight: 700" id="vsMarket"></div>
               </div>
               <div class="form-group">
-                <label style="color: var(--text-primary)">价格竞争力</label>
+                <label style="color: var(--text-primary)">fiyat rekabetçiliği</label>
                 <div style="font-size: 1.5rem; font-weight: 700" id="competitiveness"></div>
               </div>
             </div>
 
             <div class="analysis">
-              <div class="analysis-title">💡 定价建议</div>
+              <div class="analysis-title">💡 Fiyatlandırma tavsiyesi</div>
               <div class="analysis-text" id="analysisText"></div>
             </div>
           </div>

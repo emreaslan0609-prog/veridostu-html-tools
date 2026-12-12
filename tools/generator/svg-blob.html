@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>SVG Blob形状生成器 - WebUtils</title>
+    <title>SVG Blobşekil üreteci | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="SVG Blob形状生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="SVG BlobŞekil oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="svg blob svg blob形状生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="svg blob svg blobşekil üreteci" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/svg-blob" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/svg-blob" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="SVG Blob形状生成器 - WebUtils" />
+    <meta property="og:title" content="SVG Blobşekil üreteci - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="SVG Blob形状生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="SVG BlobŞekil oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/svg-blob" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/svg-blob" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="SVG Blob形状生成器 - WebUtils" />
+    <meta name="twitter:title" content="SVG Blobşekil üreteci - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="SVG Blob形状生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="SVG BlobŞekil oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SVG Blob形状生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/svg-blob"
+            "name": "SVG Blobşekil üreteci",
+            "item": "https://tools.veridostu.com/tools/generator/svg-blob"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "SVG Blob形状生成器 - WebUtils",
+        "name": "SVG Blobşekil üreteci - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -490,20 +490,22 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>SVG Blob形状生成器</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>SVG Blobşekil üreteci</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </header>
 
         <div class="main-content">
           <div class="controls">
             <div class="control-group">
               <label>
-                复杂度
+                karmaşıklık
                 <span class="range-value" id="complexityValue">6</span>
               </label>
               <input type="range" id="complexity" min="3" max="12" value="6" />
@@ -511,7 +513,7 @@
 
             <div class="control-group">
               <label>
-                随机度
+                Rastgelelik
                 <span class="range-value" id="randomnessValue">50</span>
                 %
               </label>
@@ -520,7 +522,7 @@
 
             <div class="control-group">
               <label>
-                大小
+                boyut
                 <span class="range-value" id="sizeValue">200</span>
                 px
               </label>
@@ -528,63 +530,63 @@
             </div>
 
             <div class="control-group">
-              <label>填充类型</label>
+              <label>Doldurma türü</label>
               <div class="gradient-type">
-                <button id="solidBtn" class="active outline">纯色</button>
-                <button id="gradientBtn" class="outline">渐变</button>
+                <button id="solidBtn" class="active outline">düz renk</button>
+                <button id="gradientBtn" class="outline">Gradyan</button>
               </div>
             </div>
 
             <div class="control-group" id="solidColorGroup">
-              <label>颜色</label>
+              <label>renk</label>
               <div class="color-row">
                 <input
                   type="color"
                   id="fillColor"
                   value="#6366f1"
                   class="color-input"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
                 <input
                   type="text"
                   id="fillColorText"
                   value="#6366f1"
                   style="width: 100px"
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
               </div>
               <div class="preset-colors" id="presetColors"></div>
             </div>
 
             <div class="control-group" id="gradientColorGroup" style="display: none">
-              <label>渐变颜色</label>
+              <label>degrade rengi</label>
               <div class="color-row">
-                <span>起始:</span>
-                <input type="color" id="gradientStart" value="#6366f1" aria-label="颜色选择器" />
+                <span>başlangıç:</span>
+                <input type="color" id="gradientStart" value="#6366f1" aria-label="renk seçici" />
                 <input
                   type="text"
                   id="gradientStartText"
                   value="#6366f1"
                   style="width: 80px"
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
               </div>
               <div class="color-row">
-                <span>结束:</span>
-                <input type="color" id="gradientEnd" value="#ec4899" aria-label="颜色选择器" />
+                <span>son:</span>
+                <input type="color" id="gradientEnd" value="#ec4899" aria-label="renk seçici" />
                 <input
                   type="text"
                   id="gradientEndText"
                   value="#ec4899"
                   style="width: 80px"
-                  aria-label="文本输入框"
-                  placeholder="请输入文本输入框"
+                  aria-label="Metin giriş kutusu"
+                  placeholder="Lütfen metin giriş kutusuna girin"
                 />
               </div>
               <label style="margin-top: 0.5rem">
-                渐变角度
+                gradyan açısı
                 <span class="range-value" id="gradientAngleValue">45</span>
                 °
               </label>
@@ -592,25 +594,25 @@
             </div>
 
             <div class="control-group">
-              <label>边框</label>
+              <label>sınır</label>
               <div class="color-row">
                 <input type="checkbox" id="enableStroke" />
-                <span>启用边框</span>
+                <span>Kenarlıkları etkinleştir</span>
               </div>
               <div id="strokeOptions" style="display: none; margin-top: 0.5rem">
                 <div class="color-row">
-                  <input type="color" id="strokeColor" value="#4f46e5" aria-label="颜色选择器" />
+                  <input type="color" id="strokeColor" value="#4f46e5" aria-label="renk seçici" />
                   <input
                     type="text"
                     id="strokeColorText"
                     value="#4f46e5"
                     style="width: 80px"
-                    aria-label="文本输入框"
-                    placeholder="请输入文本输入框"
+                    aria-label="Metin giriş kutusu"
+                    placeholder="Lütfen metin giriş kutusuna girin"
                   />
                 </div>
                 <label>
-                  边框宽度
+                  kenarlık genişliği
                   <span class="range-value" id="strokeWidthValue">2</span>
                   px
                 </label>
@@ -619,8 +621,8 @@
             </div>
 
             <div class="btn-group">
-              <button id="regenerateBtn">重新生成</button>
-              <button id="randomBtn" class="secondary">随机样式</button>
+              <button id="regenerateBtn">Yenile</button>
+              <button id="randomBtn" class="secondary">Rastgele stil</button>
             </div>
           </div>
 
@@ -630,12 +632,12 @@
             </div>
 
             <div class="output-section">
-              <h3>SVG代码</h3>
+              <h3>SVGkod</h3>
               <pre class="code-output" id="svgCode"></pre>
               <div class="btn-group">
-                <button id="copySvgBtn">复制SVG代码</button>
-                <button id="downloadSvgBtn" class="secondary">下载SVG</button>
-                <button id="downloadPngBtn" class="outline">下载PNG</button>
+                <button id="copySvgBtn">KopyalaSVGkod</button>
+                <button id="downloadSvgBtn" class="secondary">İndirSVG</button>
+                <button id="downloadPngBtn" class="outline">İndirPNG</button>
               </div>
             </div>
           </div>

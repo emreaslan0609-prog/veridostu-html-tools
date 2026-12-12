@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Base64 编解码 - WebUtils</title>
+    <title>Base64 kodlayıcı ve çözücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Base64 编码与解码，支持文本和文件" />
-    <meta name="keywords" content="base64 编码 解码 encode decode" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Base64 Kodlama ve kod çözme, metin ve dosyaları destekler" />
+    <meta name="keywords" content="base64 kodlama kod çözme encode decode" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/base64" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/base64" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Base64 编解码 - WebUtils" />
-    <meta property="og:description" content="Base64 编码与解码，支持文本和文件" />
+    <meta property="og:title" content="Base64 Kodlayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Base64 Kodlama ve kod çözme, metin ve dosyaları destekler"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/base64" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/base64" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Base64 编解码 - WebUtils" />
-    <meta name="twitter:description" content="Base64 编码与解码，支持文本和文件" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Base64 Kodlayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Base64 Kodlama ve kod çözme, metin ve dosyaları destekler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Base64 编解码",
-            "item": "https://tools.realtime-ai.chat/tools/dev/base64"
+            "name": "Base64 Kodlayıcı",
+            "item": "https://tools.veridostu.com/tools/dev/base64"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Base64 编解码 - WebUtils",
+        "name": "Base64 Kodlayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -876,43 +882,45 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Base64 编解码</h1>
+    <h1 class="tool-page-heading">Base64 kodlayıcı ve çözücü</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <!-- Encode/Decode Card -->
           <div class="card">
-            <h2 class="card-title">编码 / 解码</h2>
+            <h2 class="card-title">kodlama / Kod Çöz</h2>
 
             <div class="input-group">
-              <h3 class="input-group-label">操作</h3>
+              <h3 class="input-group-label">Operasyon</h3>
               <div class="input-row">
-                <button id="btnPaste">粘贴</button>
-                <button id="btnEncode" class="primary">编码 (Text → Base64)</button>
-                <button id="btnDecode" class="primary">解码 (Base64 → Text)</button>
+                <button id="btnPaste">Yapıştır</button>
+                <button id="btnEncode" class="primary">kodlama (Text → Base64)</button>
+                <button id="btnDecode" class="primary">Kod Çöz (Base64 → Text)</button>
               </div>
             </div>
 
             <div class="panels">
               <div class="panel">
-                <label for="input">输入</label>
+                <label for="input">Girdi</label>
                 <textarea
                   id="input"
                   name="base64-input"
-                  placeholder="输入文本或 Base64 字符串…"
+                  placeholder="Metni girin veya Base64 dize…"
                   autocomplete="off"
                   spellcheck="false"
                 ></textarea>
               </div>
               <div class="panel">
-                <label for="output">输出</label>
+                <label for="output">Çıktı</label>
                 <textarea
                   id="output"
                   name="base64-output"
                   readonly=""
-                  placeholder="结果将显示在这里…"
+                  placeholder="Sonuçlar burada görüntülenecek…"
                   autocomplete="off"
                   spellcheck="false"
                 ></textarea>
@@ -922,76 +930,84 @@
             <div id="status" class="status" role="status" aria-live="polite"></div>
 
             <div class="input-group" style="margin-top: var(--space-5)">
-              <h3 class="input-group-label">工具</h3>
+              <h3 class="input-group-label">Araçlar</h3>
               <div class="input-row">
-                <button id="btnCopy">复制输出</button>
-                <button id="btnShare">分享链接</button>
-                <button id="btnClear">清空</button>
+                <button id="btnCopy">Çıktıyı kopyala</button>
+                <button id="btnShare">bağlantıyı paylaş</button>
+                <button id="btnClear">Temizle</button>
               </div>
             </div>
           </div>
 
           <!-- File Encoding Card -->
           <div class="card">
-            <h2 class="card-title">文件编码</h2>
+            <h2 class="card-title">Dosya kodlama</h2>
 
             <div class="input-group">
-              <label for="fileInput">选择文件</label>
+              <label for="fileInput">Dosya seç</label>
               <input type="file" id="fileInput" name="file-input" aria-describedby="fileName" />
               <span id="fileName" class="file-name" aria-live="polite"></span>
             </div>
 
-            <div class="info">选择文件后将自动编码为 Base64，输出在编码卡片的右侧文本框</div>
+            <div class="info">
+              Dosyayı seçtikten sonra otomatik olarak şu şekilde kodlanacaktır: Base64, Kodlama
+              kartının sağ tarafındaki metin kutusuna çıktı
+            </div>
           </div>
 
           <!-- Footer -->
           <footer>
             <a
-              href="https://github.com/chicogong/html-tools/blob/main/tools/dev/base64.html"
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools/blob/main/tools/dev/base64.html"
               target="_blank"
               rel="noreferrer"
             >
               View source
             </a>
-            · 纯前端工具 · 无服务器 ·
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            · Saf ön uç araçları · Sunucusuz ·
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </footer>
         </div>
         <section class="faq-section">
-          <h2>常见问题</h2>
+          <h2>SSS</h2>
           <details class="faq-item">
-            <summary>Base64 编解码工具安全吗？数据会上传服务器吗？</summary>
+            <summary>Base64 Codec araçları güvenli midir? Veriler sunucuya yüklenecek mi??</summary>
             <p>
-              完全安全。所有 Base64
-              编码和解码都在你的浏览器本地完成，文本和文件内容不会上传到任何服务器，也不会被记录。
+              Tamamen güvenli. hepsi Base64 Kodlama ve kod çözme, tarayıcınızda yerel olarak yapılır
+              ve metin ve dosya içeriği herhangi bir sunucuya yüklenmez veya günlüğe kaydedilmez..
             </p>
           </details>
           <details class="faq-item">
-            <summary>Base64 编码后数据会变大多少？</summary>
+            <summary>Base64 Kodlamadan sonra veriler ne kadar büyüyecek??</summary>
             <p>
-              Base64 编码会将原始数据体积增加约 33%，因为每 3 字节原始数据会被转换为 4 个 ASCII
-              字符。例如 100 字节的文件编码后约为 136 字符。
+              Base64 Kodlama, orijinal veri boyutunu yaklaşık olarak artırır. 33%, Çünkü her 3 Bayt
+              ham verileri şuna dönüştürülecek: 4 bir ASCII karakterler. örneğin 100 Bayt dosyası
+              kodlandı 136 karakter.
             </p>
           </details>
           <details class="faq-item">
-            <summary>为什么解码失败，提示「无效的 Base64 字符串」？</summary>
+            <summary>Kod çözme neden başarısız oldu, istem「Geçersiz Base64 dize」?</summary>
             <p>
-              常见原因包括：字符串中混入了空格或换行、使用了 URL-safe Base64（含 - 和 _
-              字符）而非标准 Base64（含 + 和 /）、末尾缺少填充字符 = 。请检查并修正输入后重试。
+              Yaygın nedenler arasında şunlar yer alır: dizede karıştırılmış boşluklar veya yeni
+              satırlar. URL-safe Base64(İçerir - ve _ standart yerine karakterler) Base64(İçerir +
+              ve /), Sonunda dolgu karakteri eksik = .Lütfen girişinizi kontrol edip düzeltin ve
+              tekrar deneyin.
             </p>
           </details>
           <details class="faq-item">
-            <summary>如何对文件进行 Base64 编码？</summary>
+            <summary>Bir dosya nasıl yapılır Base64 kodlama?</summary>
             <p>
-              在「文件编码」卡片中点击「选择文件」，选取任意文件后工具会自动将其编码为
-              Base64，结果显示在右侧输出框中，可直接复制使用。
+              içinde「Dosya kodlama」Karta tıklayın「Dosya seç」, Herhangi bir dosyayı seçtikten
+              sonra araç, dosyayı otomatik olarak kodlayacaktır. Base64, Sonuçlar sağdaki çıktı
+              kutusunda görüntülenir ve doğrudan kopyalanıp kullanılabilir..
             </p>
           </details>
           <details class="faq-item">
-            <summary>Base64 编码支持中文和 Unicode 字符吗？</summary>
+            <summary>Base64 Kodlama Çince'yi destekler ve Unicode Karakter mi??</summary>
             <p>
-              支持。本工具在编码前会先进行 UTF-8 转换，确保中文、日文、emoji 等 Unicode
-              字符都能正确编码和还原，不会出现乱码。
+              Destek. Bu araç öncelikle şunları gerçekleştirecektir: UTF-8 Dönüşüm, Çince, Japonca
+              olmasını sağlayın, emoji Bekle Unicode Karakterler, bozuk karakterler olmadan doğru
+              şekilde kodlanabilir ve geri yüklenebilir..
             </p>
           </details>
         </section>
@@ -1006,20 +1022,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/#dev"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/#dev"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Base64 编解码",
-            "item": "https://tools.realtime-ai.chat/tools/dev/base64"
+            "name": "Base64 Kodlayıcı",
+            "item": "https://tools.veridostu.com/tools/dev/base64"
           }
         ]
       }
@@ -1031,42 +1047,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Base64 编解码工具安全吗？数据会上传服务器吗？",
+            "name": "Base64 Codec araçları güvenli midir? Veriler sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有 Base64 编码和解码都在你的浏览器本地完成，文本和文件内容不会上传到任何服务器，也不会被记录。"
+              "text": "Tamamen güvenli. hepsi Base64 Kodlama ve kod çözme, tarayıcınızda yerel olarak yapılır ve metin ve dosya içeriği herhangi bir sunucuya yüklenmez veya günlüğe kaydedilmez.。"
             }
           },
           {
             "@type": "Question",
-            "name": "Base64 编码后数据会变大多少？",
+            "name": "Base64 Kodlamadan sonra veriler ne kadar büyüyecek?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Base64 编码会将原始数据体积增加约 33%，因为每 3 字节原始数据会被转换为 4 个 ASCII 字符。例如 100 字节的文件编码后约为 136 字符。"
+              "text": "Base64 Kodlama, orijinal veri boyutunu yaklaşık olarak artırır. 33%，Çünkü her 3 Bayt ham verileri şuna dönüştürülecek: 4 bir ASCII karakterler. örneğin 100 Bayt dosyası kodlandı 136 karakter。"
             }
           },
           {
             "@type": "Question",
-            "name": "为什么解码失败，提示「无效的 Base64 字符串」？",
+            "name": "Kod çözme neden başarısız oldu, istem「Geçersiz Base64 dize」？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "常见原因包括：字符串中混入了空格或换行、使用了 URL-safe Base64（含 - 和 _ 字符）而非标准 Base64（含 + 和 /）、末尾缺少填充字符 = 。请检查并修正输入后重试。"
+              "text": "Yaygın nedenler arasında şunlar yer alır: dizede karıştırılmış boşluklar veya yeni satırlar. URL-safe Base64（İçerir - ve _ standart yerine karakterler) Base64（İçerir + ve /）、Sonunda dolgu karakteri eksik = 。Lütfen girişinizi kontrol edip düzeltin ve tekrar deneyin。"
             }
           },
           {
             "@type": "Question",
-            "name": "如何对文件进行 Base64 编码？",
+            "name": "Bir dosya nasıl yapılır Base64 kodlama？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "在「文件编码」卡片中点击「选择文件」，选取任意文件后工具会自动将其编码为 Base64，结果显示在右侧输出框中，可直接复制使用。"
+              "text": "içinde「Dosya kodlama」Karta tıklayın「Dosya seç」，Herhangi bir dosyayı seçtikten sonra araç, dosyayı otomatik olarak kodlayacaktır. Base64，Sonuçlar sağdaki çıktı kutusunda görüntülenir ve doğrudan kopyalanıp kullanılabilir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "Base64 编码支持中文和 Unicode 字符吗？",
+            "name": "Base64 Kodlama Çince'yi destekler ve Unicode Karakter mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "支持。本工具在编码前会先进行 UTF-8 转换，确保中文、日文、emoji 等 Unicode 字符都能正确编码和还原，不会出现乱码。"
+              "text": "Destek. Bu araç öncelikle şunları gerçekleştirecektir: UTF-8 Dönüşüm, Çince, Japonca olmasını sağlayın、emoji Bekle Unicode Karakterler, bozuk karakterler olmadan doğru şekilde kodlanabilir ve geri yüklenebilir.。"
             }
           }
         ]

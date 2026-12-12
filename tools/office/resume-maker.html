@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Resume Maker - WebUtils</title>
+    <title>Özgeçmiş Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Resume Maker，在线使用，办公效率，浏览器本地运行无需上传" />
+    <meta
+      name="description"
+      content="Resume Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
+    />
     <meta name="keywords" content="resume maker" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/resume-maker" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/resume-maker" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Resume Maker - WebUtils" />
+    <meta property="og:title" content="Resume Maker - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Resume Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Resume Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/resume-maker" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/resume-maker" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Resume Maker - WebUtils" />
+    <meta name="twitter:title" content="Resume Maker - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Resume Maker，在线使用，办公效率，浏览器本地运行无需上传"
+      content="Resume Maker, Çevrimiçi kullanım, ofis verimliliği, tarayıcıda yükleme yapmadan yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Resume Maker",
-            "item": "https://tools.realtime-ai.chat/tools/office/resume-maker"
+            "item": "https://tools.veridostu.com/tools/office/resume-maker"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Resume Maker - WebUtils",
+        "name": "Resume Maker - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -588,22 +591,24 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">简历生成器</span>
+            <span class="breadcrumb-current">özgeçmiş oluşturucu</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">📄</span>
-              简历生成器
-            </h1>
-            <p>创建专业简历，支持个人信息、教育背景、工作经验、技能展示</p>
+            <h1>Özgeçmiş Oluşturucu</h1>
+            <p>
+              Kişisel bilgileri, eğitim geçmişini, iş deneyimini ve beceri gösterimini destekleyen
+              profesyonel bir özgeçmiş oluşturun
+            </p>
           </div>
         </header>
 
@@ -616,30 +621,30 @@
 
           <!-- Personal Info -->
           <div class="tool-section">
-            <div class="section-title">个人信息</div>
+            <div class="section-title">kişisel bilgiler</div>
             <div class="form-grid">
               <div class="input-group">
-                <label class="input-label">姓名</label>
-                <input type="text" id="fullName" placeholder="您的姓名" />
+                <label class="input-label">isim</label>
+                <input type="text" id="fullName" placeholder="adınız" />
               </div>
               <div class="input-group">
-                <label class="input-label">求职意向</label>
-                <input type="text" id="jobTitle" placeholder="目标职位" />
+                <label class="input-label">İş niyeti</label>
+                <input type="text" id="jobTitle" placeholder="hedef konumu" />
               </div>
               <div class="input-group">
-                <label class="input-label">电子邮箱</label>
+                <label class="input-label">E-posta</label>
                 <input type="email" id="email" placeholder="your@email.com" />
               </div>
               <div class="input-group">
-                <label class="input-label">联系电话</label>
-                <input type="tel" id="phone" placeholder="手机号码" />
+                <label class="input-label">İletişim numarası</label>
+                <input type="tel" id="phone" placeholder="Cep telefonu numarası" />
               </div>
               <div class="input-group">
-                <label class="input-label">所在城市</label>
-                <input type="text" id="location" placeholder="城市" />
+                <label class="input-label">Şehir</label>
+                <input type="text" id="location" placeholder="şehir" />
               </div>
               <div class="input-group">
-                <label class="input-label">个人网站/作品集</label>
+                <label class="input-label">kişisel web sitesi/Portföy</label>
                 <input type="text" id="website" placeholder="https://..." />
               </div>
             </div>
@@ -647,44 +652,44 @@
 
           <!-- Summary -->
           <div class="tool-section">
-            <div class="section-title">个人简介</div>
+            <div class="section-title">Profil</div>
             <div class="input-group">
               <textarea
                 id="summary"
-                placeholder="简要介绍自己的专业背景、核心优势和职业目标..."
+                placeholder="Profesyonel geçmişinizi, temel güçlü yönlerinizi ve kariyer hedeflerinizi kısaca tanıtın..."
               ></textarea>
             </div>
           </div>
 
           <!-- Education -->
           <div class="tool-section">
-            <div class="section-title">教育经历</div>
+            <div class="section-title">Eğitim deneyimi</div>
             <div id="educationList">
               <!-- Education entries will be added here -->
             </div>
             <div class="btn-row no-print">
               <button class="btn btn-secondary btn-sm" onclick="addEducation()">
-                + 添加教育经历
+                + Eğitim ekle
               </button>
             </div>
           </div>
 
           <!-- Work Experience -->
           <div class="tool-section">
-            <div class="section-title">工作经验</div>
+            <div class="section-title">iş deneyimi</div>
             <div id="experienceList">
               <!-- Experience entries will be added here -->
             </div>
             <div class="btn-row no-print">
               <button class="btn btn-secondary btn-sm" onclick="addExperience()">
-                + 添加工作经验
+                + İş deneyimi ekleyin
               </button>
             </div>
           </div>
 
           <!-- Skills -->
           <div class="tool-section">
-            <div class="section-title">专业技能</div>
+            <div class="section-title">Profesyonel beceriler</div>
             <div class="skills-container" id="skillsContainer">
               <!-- Skill tags will be added here -->
             </div>
@@ -692,18 +697,18 @@
               <input
                 type="text"
                 id="skillInput"
-                placeholder="输入技能名称"
+                placeholder="Beceri adını girin"
                 onkeypress="handleSkillKeypress(event)"
               />
-              <button class="btn btn-secondary btn-sm" onclick="addSkill()">添加</button>
+              <button class="btn btn-secondary btn-sm" onclick="addSkill()">Ekle</button>
             </div>
           </div>
 
           <!-- Actions -->
           <div class="tool-section no-print">
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="printResume()">🖨️ 打印简历</button>
-              <button class="btn btn-secondary" onclick="clearAll()">🔄 清空重置</button>
+              <button class="btn btn-primary" onclick="printResume()">🖨️ Özgeçmişi yazdır</button>
+              <button class="btn btn-secondary" onclick="clearAll()">🔄 Sıfırlamayı temizle</button>
             </div>
           </div>
         </main>
@@ -718,20 +723,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公工具",
-            "item": "https://tools.realtime-ai.chat/#office"
+            "name": "ofis araçları",
+            "item": "https://tools.veridostu.com/#office"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "简历生成器",
-            "item": "https://tools.realtime-ai.chat/tools/office/resume-maker"
+            "name": "özgeçmiş oluşturucu",
+            "item": "https://tools.veridostu.com/tools/office/resume-maker"
           }
         ]
       }

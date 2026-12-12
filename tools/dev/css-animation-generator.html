@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CSS 动画生成器 - WebUtils</title>
+    <title>CSS animasyon oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="可视化生成 CSS 动画和关键帧代码" />
-    <meta name="keywords" content="css animation keyframes 动画 关键帧 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Görsel nesil CSS Animasyon ve ana kare kodu" />
+    <meta name="keywords" content="css animation keyframes animasyon ana kare oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/css-animation-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/css-animation-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CSS 动画生成器 - WebUtils" />
-    <meta property="og:description" content="可视化生成 CSS 动画和关键帧代码" />
+    <meta property="og:title" content="CSS animasyon oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="Görsel nesil CSS Animasyon ve ana kare kodu" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/dev/css-animation-generator"
+      content="https://tools.veridostu.com/tools/dev/css-animation-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CSS 动画生成器 - WebUtils" />
-    <meta name="twitter:description" content="可视化生成 CSS 动画和关键帧代码" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="CSS animasyon oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Görsel nesil CSS Animasyon ve ana kare kodu" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CSS 动画生成器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/css-animation-generator"
+            "name": "CSS animasyon oluşturucu",
+            "item": "https://tools.veridostu.com/tools/dev/css-animation-generator"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CSS 动画生成器 - WebUtils",
+        "name": "CSS animasyon oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -616,17 +616,19 @@
 
       /* Dynamic styles will be injected here */
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🎬 CSS 动画生成器</h1>
-          <p class="subtitle">可视化创建 CSS 动画，实时预览效果</p>
+          <h1>CSS animasyon oluşturucu</h1>
+          <p class="subtitle">Görsel yaratım CSS Animasyon, gerçek zamanlı önizleme efekti</p>
         </header>
 
         <div class="card">
-          <div class="card-title">动画预览</div>
+          <div class="card-title">Animasyon önizlemesi</div>
           <div class="preview-area">
             <div class="preview-box" id="previewBox"></div>
           </div>
@@ -636,28 +638,28 @@
         </div>
 
         <div class="card">
-          <div class="card-title">预设动画</div>
+          <div class="card-title">Önceden ayarlanmış animasyon</div>
           <div class="presets">
-            <button class="preset-btn active" onclick="loadPreset('bounce')">弹跳</button>
-            <button class="preset-btn" onclick="loadPreset('shake')">抖动</button>
-            <button class="preset-btn" onclick="loadPreset('pulse')">脉冲</button>
-            <button class="preset-btn" onclick="loadPreset('rotate')">旋转</button>
-            <button class="preset-btn" onclick="loadPreset('fade')">淡入淡出</button>
-            <button class="preset-btn" onclick="loadPreset('slide')">滑动</button>
-            <button class="preset-btn" onclick="loadPreset('flip')">翻转</button>
-            <button class="preset-btn" onclick="loadPreset('swing')">摇摆</button>
+            <button class="preset-btn active" onclick="loadPreset('bounce')">sıçrama</button>
+            <button class="preset-btn" onclick="loadPreset('shake')">Titreşim</button>
+            <button class="preset-btn" onclick="loadPreset('pulse')">nabız</button>
+            <button class="preset-btn" onclick="loadPreset('rotate')">döndürmek</button>
+            <button class="preset-btn" onclick="loadPreset('fade')">İçeri ve dışarı solma</button>
+            <button class="preset-btn" onclick="loadPreset('slide')">Slayt</button>
+            <button class="preset-btn" onclick="loadPreset('flip')">çevir</button>
+            <button class="preset-btn" onclick="loadPreset('swing')">salıncak</button>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">动画设置</div>
+          <div class="card-title">animasyon ayarları</div>
           <div class="settings-grid">
             <div class="setting-item">
-              <label>动画名称</label>
+              <label>Animasyon adı</label>
               <input type="text" id="animName" value="myAnimation" oninput="updateAnimation()" />
             </div>
             <div class="setting-item">
-              <label>持续时间</label>
+              <label>süre</label>
               <div class="range-row">
                 <input
                   type="range"
@@ -672,7 +674,7 @@
               </div>
             </div>
             <div class="setting-item">
-              <label>延迟时间</label>
+              <label>Gecikme süresi</label>
               <div class="range-row">
                 <input
                   type="range"
@@ -687,7 +689,7 @@
               </div>
             </div>
             <div class="setting-item">
-              <label>缓动函数</label>
+              <label>Yavaşlatma işlevi</label>
               <select id="easing" onchange="updateAnimation()">
                 <option value="ease">ease</option>
                 <option value="linear">linear</option>
@@ -698,25 +700,25 @@
               </select>
             </div>
             <div class="setting-item">
-              <label>循环次数</label>
+              <label>Döngü sayısı</label>
               <select id="iteration" onchange="updateAnimation()">
                 <option value="1">1</option>
                 <option value="2">2</option>
                 <option value="3">3</option>
-                <option value="infinite" selected="">无限</option>
+                <option value="infinite" selected="">sınırsız</option>
               </select>
             </div>
             <div class="setting-item">
-              <label>播放方向</label>
+              <label>Oynatma yönü</label>
               <select id="direction" onchange="updateAnimation()">
-                <option value="normal">正向</option>
-                <option value="reverse">反向</option>
-                <option value="alternate">交替</option>
-                <option value="alternate-reverse">反向交替</option>
+                <option value="normal">ileri</option>
+                <option value="reverse">ters</option>
+                <option value="alternate">Alternatif</option>
+                <option value="alternate-reverse">ters dönüşüm</option>
               </select>
             </div>
             <div class="setting-item">
-              <label>填充模式</label>
+              <label>Doldurma modu</label>
               <select id="fillMode" onchange="updateAnimation()">
                 <option value="none">none</option>
                 <option value="forwards">forwards</option>
@@ -729,18 +731,20 @@
 
         <div class="card">
           <div class="card-title" style="display: flex; justify-content: space-between">
-            <span>关键帧</span>
-            <button class="btn btn-secondary" onclick="addKeyframe()">+ 添加关键帧</button>
+            <span>ana kare</span>
+            <button class="btn btn-secondary" onclick="addKeyframe()">
+              + Anahtar kareler ekleyin
+            </button>
           </div>
           <div class="keyframe-list" id="keyframeList"></div>
         </div>
 
         <div class="card">
-          <div class="card-title">生成代码</div>
+          <div class="card-title">Kod oluştur</div>
           <div class="code-output" id="codeOutput"></div>
           <div class="actions">
-            <button class="btn btn-primary" onclick="copyCode()">📋 复制代码</button>
-            <button class="btn btn-secondary" onclick="resetAnimation()">🔄 重置</button>
+            <button class="btn btn-primary" onclick="copyCode()">📋 Kodu kopyala</button>
+            <button class="btn btn-secondary" onclick="resetAnimation()">🔄 Sıfırla</button>
           </div>
         </div>
       </div>

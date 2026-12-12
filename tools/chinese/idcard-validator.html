@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>身份证号码验证器 - WebUtils</title>
+    <title>Kimlik numarası doğrulayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="验证和解析身份证号码" />
-    <meta name="keywords" content="身份证 验证 解析 校验" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kimlik numarasını doğrulayın ve ayrıştırın" />
+    <meta name="keywords" content="Kimlik kartı doğrulama ayrıştırma doğrulaması" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/chinese/idcard-validator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/chinese/idcard-validator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="身份证号码验证器 - WebUtils" />
-    <meta property="og:description" content="验证和解析身份证号码" />
+    <meta property="og:title" content="Kimlik numarası doğrulayıcı - Veridostu Araçlar" />
+    <meta property="og:description" content="Kimlik numarasını doğrulayın ve ayrıştırın" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/chinese/idcard-validator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/chinese/idcard-validator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="身份证号码验证器 - WebUtils" />
-    <meta name="twitter:description" content="验证和解析身份证号码" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kimlik numarası doğrulayıcı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Kimlik numarasını doğrulayın ve ayrıştırın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "中文工具",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/"
+            "name": "Çince araçları",
+            "item": "https://tools.veridostu.com/tools/chinese/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "身份证号码验证器",
-            "item": "https://tools.realtime-ai.chat/tools/chinese/idcard-validator"
+            "name": "Kimlik numarası doğrulayıcı",
+            "item": "https://tools.veridostu.com/tools/chinese/idcard-validator"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "身份证号码验证器 - WebUtils",
+        "name": "Kimlik numarası doğrulayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -579,26 +576,30 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>身份证号码验证解析器</h1>
-        <p class="subtitle">验证身份证号码有效性，解析其中包含的信息</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Kimlik numarası doğrulayıcı</h1>
+        <p class="subtitle">
+          Kimlik numarasının geçerliliğini doğrulayın ve içerdiği bilgileri ayrıştırın
+        </p>
 
         <div class="card">
-          <div class="card-title">输入身份证号码</div>
+          <div class="card-title">Kimlik numarasını girin</div>
           <div class="input-group">
             <input
               type="text"
               id="idInput"
-              placeholder="请输入18位身份证号码"
+              placeholder="Lütfen girin18kimlik numarası"
               maxlength="18"
               oninput="validateInput()"
             />
-            <button class="btn btn-secondary" onclick="pasteFromClipboard()">粘贴</button>
-            <button class="btn btn-primary" onclick="validate()">验证</button>
+            <button class="btn btn-secondary" onclick="pasteFromClipboard()">Yapıştır</button>
+            <button class="btn btn-primary" onclick="validate()">Doğrula</button>
           </div>
           <div class="error-msg hidden" id="errorMsg"></div>
         </div>
@@ -610,53 +611,53 @@
           </div>
 
           <div class="card" id="infoCard">
-            <div class="card-title">解析信息</div>
+            <div class="card-title">bilgileri ayrıştırmak</div>
             <div class="info-grid">
               <div class="info-item">
-                <div class="label">户籍所在地</div>
+                <div class="label">Hane kayıt yeri</div>
                 <div class="value" id="region">-</div>
               </div>
               <div class="info-item">
-                <div class="label">出生日期</div>
+                <div class="label">doğum tarihi</div>
                 <div class="value" id="birthDate">-</div>
               </div>
               <div class="info-item">
-                <div class="label">性别</div>
+                <div class="label">cinsiyet</div>
                 <div class="value" id="gender">-</div>
               </div>
               <div class="info-item">
-                <div class="label">年龄</div>
+                <div class="label">yaş</div>
                 <div class="value highlight" id="age">-</div>
               </div>
               <div class="info-item">
-                <div class="label">生肖</div>
+                <div class="label">burç</div>
                 <div class="value" id="zodiac">-</div>
               </div>
               <div class="info-item">
-                <div class="label">星座</div>
+                <div class="label">takımyıldızı</div>
                 <div class="value" id="constellation">-</div>
               </div>
             </div>
 
             <div class="id-breakdown">
-              <div class="title">号码结构解析</div>
+              <div class="title">Sayı yapısı analizi</div>
               <div class="id-parts" id="idParts"></div>
               <div class="legend">
                 <div class="legend-item">
                   <div class="legend-dot" style="background: rgba(99, 102, 241, 0.5)"></div>
-                  地区码
+                  alan kodu
                 </div>
                 <div class="legend-item">
                   <div class="legend-dot" style="background: rgba(16, 185, 129, 0.5)"></div>
-                  出生日期
+                  doğum tarihi
                 </div>
                 <div class="legend-item">
                   <div class="legend-dot" style="background: rgba(245, 158, 11, 0.5)"></div>
-                  顺序码
+                  sıra kodu
                 </div>
                 <div class="legend-item">
                   <div class="legend-dot" style="background: rgba(236, 72, 153, 0.5)"></div>
-                  校验码
+                  Kodu kontrol et
                 </div>
               </div>
             </div>

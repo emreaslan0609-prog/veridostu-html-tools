@@ -1,52 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>胆固醇比率计算器 - WebUtils</title>
+    <title>Kolesterol Oranı Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="输入总胆固醇、LDL、HDL、甘油三酯，计算 LDL/HDL 比值和非 HDL 胆固醇，给出心血管风险评估。"
+      content="Toplam kolesterolü girin, LDL, HDL, Trigliseritler, hesaplama LDL/HDL oran ve olmayan HDL Kolesterol, kardiyovasküler risk değerlendirmesi veriyor."
     />
     <meta
       name="keywords"
-      content="胆固醇 hdl ldl 甘油三酯 cholesterol ratio 心血管风险 血脂 non-hdl"
+      content="kolesterol hdl ldl Trigliseritler cholesterol ratio kardiyovasküler risk kan lipitleri non-hdl"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/health/cholesterol-ratio-calculator"
+      href="https://tools.veridostu.com/tools/health/cholesterol-ratio-calculator"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="胆固醇比率计算器 - WebUtils" />
+    <meta property="og:title" content="Kolesterol Oranı Hesaplayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="输入总胆固醇、LDL、HDL、甘油三酯，计算 LDL/HDL 比值和非 HDL 胆固醇，给出心血管风险评估。"
+      content="Toplam kolesterolü girin, LDL, HDL, Trigliseritler, hesaplama LDL/HDL oran ve olmayan HDL Kolesterol, kardiyovasküler risk değerlendirmesi veriyor."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/health/cholesterol-ratio-calculator"
+      content="https://tools.veridostu.com/tools/health/cholesterol-ratio-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="胆固醇比率计算器 - WebUtils" />
+    <meta name="twitter:title" content="Kolesterol Oranı Hesaplayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="输入总胆固醇、LDL、HDL、甘油三酯，计算 LDL/HDL 比值和非 HDL 胆固醇，给出心血管风险评估。"
+      content="Toplam kolesterolü girin, LDL, HDL, Trigliseritler, hesaplama LDL/HDL oran ve olmayan HDL Kolesterol, kardiyovasküler risk değerlendirmesi veriyor."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/tools/health/"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/tools/health/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "胆固醇比率计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/cholesterol-ratio-calculator"
+            "name": "Kolesterol Oranı Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/health/cholesterol-ratio-calculator"
           }
         ]
       }
@@ -87,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "胆固醇比率计算器 - WebUtils",
+        "name": "Kolesterol Oranı Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1028,6 +1028,8 @@
         margin-bottom: var(--space-3);
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1036,26 +1038,29 @@
           <div class="tool-header">
             <div class="tool-icon">🫀</div>
             <div class="tool-info">
-              <h1>胆固醇比率计算器</h1>
-              <p class="desc">输入血脂指标，计算 LDL/HDL 比值与非 HDL 胆固醇，评估心血管风险</p>
+              <h1>Kolesterol Oranı Hesaplayıcı</h1>
+              <p class="desc">
+                Kan lipit indeksini girin ve hesaplayın LDL/HDL oran ve olmayan HDL Kolesterol,
+                kardiyovasküler riski değerlendirmek için
+              </p>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnCalc" class="btn btn-primary">计算</button>
-              <button id="btnClear" class="btn">清空</button>
+              <button id="btnCalc" class="btn btn-primary">Hesapla</button>
+              <button id="btnClear" class="btn">Temizle</button>
             </div>
             <div class="btn-group">
-              <button id="btnUnit" class="btn">切换单位 (mmol/L ⇄ mg/dL)</button>
+              <button id="btnUnit" class="btn">Anahtar üniteleri (mmol/L ⇄ mg/dL)</button>
             </div>
           </div>
 
-          <p class="section-title">输入血脂数据</p>
+          <p class="section-title">Kan lipid verilerini girin</p>
           <div class="input-grid">
             <div class="input-group">
               <label for="inTotal">
-                总胆固醇 TC
+                toplam kolesterol TC
                 <span class="unit" id="unitLabel1">(mmol/L)</span>
               </label>
               <input
@@ -1064,12 +1069,12 @@
                 type="number"
                 min="0"
                 step="0.01"
-                placeholder="如 5.2"
+                placeholder="Mesela 5.2"
               />
             </div>
             <div class="input-group">
               <label for="inLDL">
-                低密度脂蛋白 LDL
+                düşük yoğunluklu lipoprotein LDL
                 <span class="unit" id="unitLabel2">(mmol/L)</span>
               </label>
               <input
@@ -1078,12 +1083,12 @@
                 type="number"
                 min="0"
                 step="0.01"
-                placeholder="如 3.1"
+                placeholder="Mesela 3.1"
               />
             </div>
             <div class="input-group">
               <label for="inHDL">
-                高密度脂蛋白 HDL
+                HDL HDL
                 <span class="unit" id="unitLabel3">(mmol/L)</span>
               </label>
               <input
@@ -1092,12 +1097,12 @@
                 type="number"
                 min="0"
                 step="0.01"
-                placeholder="如 1.2"
+                placeholder="Mesela 1.2"
               />
             </div>
             <div class="input-group">
               <label for="inTG">
-                甘油三酯 TG
+                Trigliseritler TG
                 <span class="unit" id="unitLabel4">(mmol/L)</span>
               </label>
               <input
@@ -1106,7 +1111,7 @@
                 type="number"
                 min="0"
                 step="0.01"
-                placeholder="如 1.5"
+                placeholder="Mesela 1.5"
               />
             </div>
           </div>
@@ -1114,7 +1119,7 @@
           <div id="resultsArea">
             <div class="placeholder-hint">
               <div class="hint-icon">🩺</div>
-              <div>填入血脂化验数值后点击「计算」</div>
+              <div>Kan lipit testi değerlerini girin ve tıklayın.「Hesapla」</div>
             </div>
           </div>
 
@@ -1123,19 +1128,25 @@
           </div>
 
           <div class="disclaimer">
-            <strong>免责声明：</strong>
-            本工具仅供健康参考，不构成医疗建议。血脂异常的诊断与治疗请遵从执业医师的专业意见。
+            <strong>Sorumluluk reddi beyanı:</strong>
+            Bu araç yalnızca sağlık açısından referans amaçlıdır ve tıbbi tavsiye niteliğinde
+            değildir. Dislipideminin tanı ve tedavisi için lütfen lisanslı bir doktorun profesyonel
+            tavsiyelerine uyun..
           </div>
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1149,20 +1160,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "医疗健康",
-            "item": "https://tools.realtime-ai.chat/#health"
+            "name": "Sağlık",
+            "item": "https://tools.veridostu.com/#health"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "胆固醇比率计算器",
-            "item": "https://tools.realtime-ai.chat/tools/health/cholesterol-ratio-calculator"
+            "name": "Kolesterol Oranı Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/health/cholesterol-ratio-calculator"
           }
         ]
       }

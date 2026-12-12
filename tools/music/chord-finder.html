@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>和弦查询 - WebUtils</title>
+    <title>Akor sorgusu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="吉他和弦指法查询，常用和弦指南" />
-    <meta name="keywords" content="和弦 吉他 指法 音乐 chord guitar music" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Gitar akoru parmakla arama sorgusu, ortak akor kılavuzu" />
+    <meta name="keywords" content="akor gitar parmak müzik chord guitar music" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/music/chord-finder" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/music/chord-finder" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="和弦查询 - WebUtils" />
-    <meta property="og:description" content="吉他和弦指法查询，常用和弦指南" />
+    <meta property="og:title" content="Akor sorgusu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Gitar akoru parmakla arama sorgusu, ortak akor kılavuzu"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/music/chord-finder" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/music/chord-finder" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="和弦查询 - WebUtils" />
-    <meta name="twitter:description" content="吉他和弦指法查询，常用和弦指南" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Akor sorgusu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Gitar akoru parmakla arama sorgusu, ortak akor kılavuzu"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "和弦查询",
-            "item": "https://tools.realtime-ai.chat/tools/music/chord-finder"
+            "name": "Akor sorgusu",
+            "item": "https://tools.veridostu.com/tools/music/chord-finder"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "和弦查询 - WebUtils",
+        "name": "Akor sorgusu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -149,11 +155,13 @@
         font-size: 3rem;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>🎸 和弦查询</h1>
+        <h1>Akor sorgusu</h1>
         <div class="chord-grid">
           <button class="chord-btn" onclick="show('C')">C</button>
           <button class="chord-btn" onclick="show('D')">D</button>

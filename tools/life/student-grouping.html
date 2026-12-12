@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>学生分组工具 - WebUtils</title>
+    <title>Öğrenci gruplandırma araçları | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="学生分组工具，支持随机/性别均衡/成绩均衡分组" />
-    <meta name="keywords" content="分组 学生 班级 小组 随机 性别均衡 成绩均衡 教师" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Öğrenci gruplandırma aracı rastgele seçimi destekler/cinsiyet dengesi/Dengeli gruplama"
+    />
+    <meta
+      name="keywords"
+      content="Grup öğrencileri sınıf grubu rastgele cinsiyet dengesi not dengesi öğretmeni"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/student-grouping" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/student-grouping" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="学生分组工具 - WebUtils" />
-    <meta property="og:description" content="学生分组工具，支持随机/性别均衡/成绩均衡分组" />
+    <meta property="og:title" content="Öğrenci gruplandırma araçları - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Öğrenci gruplandırma aracı rastgele seçimi destekler/cinsiyet dengesi/Dengeli gruplama"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/life/student-grouping" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/student-grouping" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="学生分组工具 - WebUtils" />
-    <meta name="twitter:description" content="学生分组工具，支持随机/性别均衡/成绩均衡分组" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Öğrenci gruplandırma araçları - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Öğrenci gruplandırma aracı rastgele seçimi destekler/cinsiyet dengesi/Dengeli gruplama"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "学生分组工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/student-grouping"
+            "name": "Öğrenci gruplandırma araçları",
+            "item": "https://tools.veridostu.com/tools/life/student-grouping"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "学生分组工具 - WebUtils",
+        "name": "Öğrenci gruplandırma araçları - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -807,12 +819,17 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>📋 学生分组工具</h1>
-        <p class="subtitle">支持随机分组、按性别均衡、按成绩均衡等多种分组方式</p>
+        <h1>Öğrenci gruplandırma araçları</h1>
+        <p class="subtitle">
+          Rastgele gruplama, cinsiyet dengesi, performans dengesi vb. gibi çoklu gruplama
+          yöntemlerini destekler.
+        </p>
 
         <div class="main-layout">
           <!-- 左侧输入区 -->
@@ -820,105 +837,117 @@
             <div class="card">
               <div class="card-title">
                 <span>👥</span>
-                输入学生名单
+                Öğrenci listesine girin
               </div>
               <div class="input-section">
                 <div class="form-group">
-                  <label>学生名单</label>
+                  <label>öğrenci listesi</label>
                   <textarea
                     id="studentInput"
-                    placeholder="输入学生名单，每行一个学生
-格式1（仅姓名）：张三
-格式2（带性别）：张三,男 或 张三 男
-格式3（带成绩）：张三,男,85 或 张三 男 85"
+                    placeholder="Her satıra bir öğrenci gelecek şekilde öğrenci listesine girin
+Biçim1(Yalnızca isim): Zhang San
+Biçim2((cinsiyetle birlikte): Zhang San,Erkek veya Zhang San erkek
+Biçim3(Sonuçlarla birlikte): Zhang San,erkek,85 veya Zhang San erkek 85"
                   ></textarea>
                 </div>
 
                 <div class="format-hint">
-                  💡 支持多种格式：
+                  💡 Birden fazla formatı destekleyin:
                   <br />
-                  • 仅姓名：
+                  • Yalnızca ad:
                   <code>张三</code>
                   <br />
-                  • 带性别：
+                  • cinsiyetlendirilmiş:
                   <code>张三,男</code>
-                  或
+                  veya
                   <code>张三 男</code>
                   <br />
-                  • 带成绩：
+                  • Sonuçlarla:
                   <code>张三,男,85</code>
-                  或
+                  veya
                   <code>张三 男 85</code>
                 </div>
 
                 <div class="form-group">
-                  <label>分组模式</label>
+                  <label>grup modu</label>
                   <div class="mode-selector">
-                    <button class="mode-btn active" data-mode="random">随机分组</button>
-                    <button class="mode-btn" data-mode="gender">性别均衡</button>
-                    <button class="mode-btn" data-mode="score">成绩均衡</button>
+                    <button class="mode-btn active" data-mode="random">rastgele grup</button>
+                    <button class="mode-btn" data-mode="gender">cinsiyet dengesi</button>
+                    <button class="mode-btn" data-mode="score">Dengeli sonuçlar</button>
                   </div>
                 </div>
 
                 <div class="input-row">
                   <div class="form-group">
-                    <label>分组方式</label>
+                    <label>Gruplandırma yöntemi</label>
                     <select id="groupMethod">
-                      <option value="count">按组数分</option>
-                      <option value="size">按人数分</option>
+                      <option value="count">Grup sayısına göre</option>
+                      <option value="size">Kişi sayısına göre</option>
                     </select>
                   </div>
                   <div class="form-group">
-                    <label id="groupValueLabel">组数</label>
+                    <label id="groupValueLabel">Grup sayısı</label>
                     <input type="number" id="groupValue" min="2" max="20" value="4" />
                   </div>
                 </div>
 
                 <span class="toggle-advanced" onclick="toggleAdvanced()">
-                  ⚙️ 高级选项
+                  ⚙️ Gelişmiş seçenekler
                   <span id="advancedArrow">▼</span>
                 </span>
 
                 <div class="advanced-options" id="advancedOptions">
                   <div class="form-group">
-                    <label>组长选择方式</label>
+                    <label>Grup lideri seçim yöntemi</label>
                     <select id="leaderMethod">
-                      <option value="none">不指定组长</option>
-                      <option value="first">每组第一个为组长</option>
-                      <option value="highscore">成绩最高者为组长</option>
-                      <option value="random">随机选择组长</option>
+                      <option value="none">Ekip lideri belirlenmedi</option>
+                      <option value="first">Her grupta ilk kişi liderdir</option>
+                      <option value="highscore">En yüksek puana sahip kişi takım lideridir</option>
+                      <option value="random">Takım liderini rastgele seç</option>
                     </select>
                   </div>
                   <div class="form-group">
-                    <label>组名前缀</label>
-                    <input type="text" id="groupPrefix" value="第" placeholder="如：第、组、Team" />
+                    <label>Grup adı öneki</label>
+                    <input
+                      type="text"
+                      id="groupPrefix"
+                      value="第"
+                      placeholder="Mesela: Hayır, grup, Team"
+                    />
                   </div>
                   <div class="form-group">
-                    <label>组名后缀</label>
-                    <input type="text" id="groupSuffix" value="组" placeholder="如：组、队、Team" />
+                    <label>Grup adı son eki</label>
+                    <input
+                      type="text"
+                      id="groupSuffix"
+                      value="组"
+                      placeholder="Mesela: grup, takım, Team"
+                    />
                   </div>
                 </div>
 
                 <div class="btn-group">
-                  <button class="btn btn-primary" onclick="doGrouping()">🎲 开始分组</button>
+                  <button class="btn btn-primary" onclick="doGrouping()">
+                    🎲 Gruplandırmayı başlat
+                  </button>
                 </div>
 
                 <div class="stats" id="inputStats" style="display: none">
                   <div class="stat-item">
                     <span class="stat-value" id="totalCount">0</span>
-                    <span class="stat-label">总人数</span>
+                    <span class="stat-label">toplam kişi sayısı</span>
                   </div>
                   <div class="stat-item">
                     <span class="stat-value" id="maleCount">0</span>
-                    <span class="stat-label">男生</span>
+                    <span class="stat-label">erkek çocuklar</span>
                   </div>
                   <div class="stat-item">
                     <span class="stat-value" id="femaleCount">0</span>
-                    <span class="stat-label">女生</span>
+                    <span class="stat-label">Kızlar</span>
                   </div>
                   <div class="stat-item">
                     <span class="stat-value" id="avgScore">-</span>
-                    <span class="stat-label">平均分</span>
+                    <span class="stat-label">ortalama puan</span>
                   </div>
                 </div>
               </div>
@@ -932,14 +961,16 @@
                 <div class="result-header">
                   <div class="card-title">
                     <span>📊</span>
-                    分组结果
+                    Grup sonuçları
                   </div>
                   <div class="result-actions" id="resultActions" style="display: none">
                     <button class="btn btn-secondary" onclick="reshuffleGroups()">
-                      🔄 重新分组
+                      🔄 yeniden gruplanmak
                     </button>
-                    <button class="btn btn-secondary" onclick="exportResult()">📥 导出结果</button>
-                    <button class="btn btn-secondary" onclick="printResult()">🖨️ 打印</button>
+                    <button class="btn btn-secondary" onclick="exportResult()">
+                      📥 Sonuçları dışa aktar
+                    </button>
+                    <button class="btn btn-secondary" onclick="printResult()">🖨️ Yazdır</button>
                   </div>
                 </div>
 
@@ -951,7 +982,7 @@
                       <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
                       <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
                     </svg>
-                    <p>输入学生名单后点击"开始分组"</p>
+                    <p>Öğrenci listesine girin ve tıklayın"Gruplandırmayı başlat"</p>
                   </div>
                 </div>
               </div>

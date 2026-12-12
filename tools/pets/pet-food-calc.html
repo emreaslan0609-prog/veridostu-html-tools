@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>宠物喂食量计算 - WebUtils</title>
+    <title>Evcil hayvan besleme miktarı hesabı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="根据体重计算宠物每日喂食量" />
-    <meta name="keywords" content="宠物 喂食 food pet dog cat" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Evcil hayvanınızın günlük beslenme miktarını vücut ağırlığına göre hesaplayın"
+    />
+    <meta name="keywords" content="evcil hayvan besleme food pet dog cat" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/pets/pet-food-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/pets/pet-food-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="宠物喂食量计算 - WebUtils" />
-    <meta property="og:description" content="根据体重计算宠物每日喂食量" />
+    <meta property="og:title" content="Evcil hayvan besleme miktarı hesabı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Evcil hayvanınızın günlük beslenme miktarını vücut ağırlığına göre hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/pets/pet-food-calc" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/pets/pet-food-calc" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="宠物喂食量计算 - WebUtils" />
-    <meta name="twitter:description" content="根据体重计算宠物每日喂食量" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Evcil hayvan besleme miktarı hesabı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Evcil hayvanınızın günlük beslenme miktarını vücut ağırlığına göre hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "宠物工具",
-            "item": "https://tools.realtime-ai.chat/tools/pets/"
+            "name": "Evcil hayvanlar",
+            "item": "https://tools.veridostu.com/tools/pets/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "宠物喂食量计算",
-            "item": "https://tools.realtime-ai.chat/tools/pets/pet-food-calc"
+            "name": "Evcil hayvan besleme miktarı hesabı",
+            "item": "https://tools.veridostu.com/tools/pets/pet-food-calc"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "宠物喂食量计算 - WebUtils",
+        "name": "Evcil hayvan besleme miktarı hesabı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -565,42 +574,52 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">宠物喂食量计算器</span>
+          <span class="breadcrumb-current">Evcil hayvan besleme miktarı hesaplayıcısı</span>
         </nav>
 
-        <h1>宠物喂食量计算器</h1>
-        <p class="subtitle">科学计算每日喂食量，守护毛孩健康</p>
+        <h1>Evcil hayvan besleme miktarı hesabı</h1>
+        <p class="subtitle">
+          Tüylü çocuklarınızın sağlığını korumak için günlük beslenme miktarını bilimsel olarak
+          hesaplayın
+        </p>
 
         <div class="card">
-          <div class="card-title">🐾 选择宠物类型</div>
+          <div class="card-title">🐾 Evcil hayvan türünü seçin</div>
           <div class="pet-selector">
             <div class="pet-btn active" onclick="setPetType('dog')">
               <div class="pet-icon">🐕</div>
-              <div class="pet-name">狗狗</div>
+              <div class="pet-name">köpek</div>
             </div>
             <div class="pet-btn" onclick="setPetType('cat')">
               <div class="pet-icon">🐱</div>
-              <div class="pet-name">猫咪</div>
+              <div class="pet-name">kedi</div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">📋 宠物信息</div>
+          <div class="card-title">📋 evcil hayvan bilgileri</div>
           <div class="form-row">
             <div class="form-group">
-              <label for="input-----kg-">体重 (kg)</label>
+              <label for="input-----kg-">ağırlık (kg)</label>
               <input
                 type="number"
                 id="weight"
@@ -609,39 +628,43 @@
                 max="100"
                 step="0.5"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label>年龄阶段</label>
+              <label>yaş aşaması</label>
               <select id="age" onchange="calculate()">
-                <option value="puppy">幼年 (&lt; 1岁)</option>
-                <option value="adult" selected="">成年 (1-7岁)</option>
-                <option value="senior">老年 (&gt; 7岁)</option>
+                <option value="puppy">çocukluk (&lt; 1yaşında)</option>
+                <option value="adult" selected="">Yetişkin (1-7yaşında)</option>
+                <option value="senior">yaşlılık (&gt; 7yaşında)</option>
               </select>
             </div>
           </div>
           <div class="form-row">
             <div class="form-group">
-              <label>活动量</label>
+              <label>Etkinlik düzeyi</label>
               <select id="activity" onchange="calculate()">
-                <option value="low">较少运动（室内为主）</option>
-                <option value="moderate" selected="">适中运动（每天散步）</option>
-                <option value="high">大量运动（工作犬/运动犬）</option>
+                <option value="low">Daha az egzersiz (çoğunlukla iç mekanda))</option>
+                <option value="moderate" selected="">
+                  Orta derecede egzersiz (her gün yürüyüş))
+                </option>
+                <option value="high">Çok fazla egzersiz (çalışan köpekler/spor köpeği)</option>
               </select>
             </div>
             <div class="form-group">
-              <label>体型状态</label>
+              <label>fiziksel durum</label>
               <select id="condition" onchange="calculate()">
-                <option value="underweight">偏瘦（需增重）</option>
-                <option value="normal" selected="">正常</option>
-                <option value="overweight">偏胖（需减重）</option>
+                <option value="underweight">Zayıf (kilo almam gerekiyor))</option>
+                <option value="normal" selected="">normal</option>
+                <option value="overweight">Obez (kilo verme ihtiyacı duyan))</option>
               </select>
             </div>
           </div>
           <div class="form-group">
-            <label for="input-------kcal-100g-----">粮食热量 (kcal/100g) - 参见包装说明</label>
+            <label for="input-------kcal-100g-----">
+              Gıda kalorileri (kcal/100g) - Paketleme talimatlarına bakın
+            </label>
             <input
               type="number"
               id="calories"
@@ -650,23 +673,23 @@
               max="500"
               step="10"
               oninput="calculate()"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
           </div>
         </div>
 
         <div class="card result-card">
-          <div class="card-title">📊 喂食建议</div>
+          <div class="card-title">📊 Beslenme tavsiyesi</div>
           <div class="result-main">
             <div class="result-icon" id="resultIcon">🍽️</div>
             <div class="result-value" id="dailyAmount">0</div>
-            <div class="result-unit">克/天</div>
-            <div class="result-label" id="caloriesNeeded">每日所需热量: 0 kcal</div>
+            <div class="result-unit">gram/gün</div>
+            <div class="result-label" id="caloriesNeeded">Günlük kalori gereksinimleri: 0 kcal</div>
           </div>
 
           <div class="schedule">
-            <div class="schedule-title">建议喂食安排</div>
+            <div class="schedule-title">Önerilen besleme düzenlemeleri</div>
             <div class="schedule-grid" id="scheduleGrid">
               <!-- Schedule will be rendered here -->
             </div>
@@ -674,14 +697,17 @@
         </div>
 
         <div class="tips">
-          <div class="tips-title">💡 喂养建议</div>
-          <div class="tips-content" id="tips">计算后显示喂养建议...</div>
+          <div class="tips-title">💡 Beslenme tavsiyesi</div>
+          <div class="tips-content" id="tips">
+            Besleme önerileri hesaplamadan sonra görüntülenir...
+          </div>
         </div>
 
         <footer>
           <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
           <p style="margin-top: 0.5rem; font-size: 0.75rem">
-            * 本工具仅供参考，具体喂食量请参考宠物粮包装说明或咨询兽医
+            * Bu araç yalnızca referans amaçlıdır. Belirli besleme miktarları için lütfen evcil
+            hayvan maması ambalaj talimatlarına bakın veya veterinerinize danışın.
           </p>
         </footer>
       </div>

@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>证件照裁剪 - WebUtils</title>
+    <title>Kimlik fotoğrafı kırpma | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="裁剪标准尺寸证件照" />
-    <meta name="keywords" content="证件照 一寸 二寸 裁剪 id photo" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Standart boyutlu kimlik fotoğrafını kesin" />
+    <meta name="keywords" content="Kimlik fotoğrafı 1 inç 2 inç kırpılmış id photo" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/id-photo" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/id-photo" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="证件照裁剪 - WebUtils" />
-    <meta property="og:description" content="裁剪标准尺寸证件照" />
+    <meta property="og:title" content="Kimlik fotoğrafı kırpma - Veridostu Araçlar" />
+    <meta property="og:description" content="Standart boyutlu kimlik fotoğrafını kesin" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/id-photo" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/id-photo" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="证件照裁剪 - WebUtils" />
-    <meta name="twitter:description" content="裁剪标准尺寸证件照" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kimlik fotoğrafı kırpma - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Standart boyutlu kimlik fotoğrafını kesin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "证件照裁剪",
-            "item": "https://tools.realtime-ai.chat/tools/media/id-photo"
+            "name": "Kimlik fotoğrafı kırpma",
+            "item": "https://tools.veridostu.com/tools/media/id-photo"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "证件照裁剪 - WebUtils",
+        "name": "Kimlik fotoğrafı kırpma - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -574,9 +574,11 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">证件照裁剪</h1>
+    <h1 class="tool-page-heading">Kimlik fotoğrafı kırpma</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
@@ -592,12 +594,12 @@
               onchange="handleFile(this.files[0])"
             />
             <div style="font-size: 3rem">📷</div>
-            <p>点击选择照片或拖放照片到此处</p>
+            <p>Bir fotoğraf seçmek için tıklayın veya fotoğrafı buraya sürükleyip bırakın</p>
           </div>
         </div>
 
         <div class="card hidden" id="editSection">
-          <h3 style="margin-bottom: 1rem">选择证件照尺寸</h3>
+          <h3 style="margin-bottom: 1rem">Kimlik fotoğrafı boyutunu seçin</h3>
           <div class="size-options">
             <button
               class="size-btn active"
@@ -605,32 +607,32 @@
               data-h="413"
               onclick="setSize(295, 413, this)"
             >
-              <div class="name">一寸</div>
+              <div class="name">bir inç</div>
               <div class="dim">25×35mm (295×413px)</div>
             </button>
             <button class="size-btn" data-w="413" data-h="579" onclick="setSize(413, 579, this)">
-              <div class="name">二寸</div>
+              <div class="name">İki inç</div>
               <div class="dim">35×49mm (413×579px)</div>
             </button>
             <button class="size-btn" data-w="390" data-h="567" onclick="setSize(390, 567, this)">
-              <div class="name">小二寸</div>
+              <div class="name">Küçük iki inç</div>
               <div class="dim">33×48mm (390×567px)</div>
             </button>
             <button class="size-btn" data-w="358" data-h="441" onclick="setSize(358, 441, this)">
-              <div class="name">护照</div>
+              <div class="name">Pasaport</div>
               <div class="dim">33×48mm (358×441px)</div>
             </button>
             <button class="size-btn" data-w="354" data-h="472" onclick="setSize(354, 472, this)">
-              <div class="name">签证</div>
+              <div class="name">vize</div>
               <div class="dim">30×40mm (354×472px)</div>
             </button>
             <button class="size-btn" data-w="260" data-h="378" onclick="setSize(260, 378, this)">
-              <div class="name">驾照</div>
+              <div class="name">sürücü belgesi</div>
               <div class="dim">22×32mm (260×378px)</div>
             </button>
           </div>
 
-          <h3 style="margin: 1rem 0">背景颜色</h3>
+          <h3 style="margin: 1rem 0">arka plan rengi</h3>
           <div class="bg-colors">
             <div class="bg-color white active" onclick="setBgColor('#ffffff', this)"></div>
             <div class="bg-color blue" onclick="setBgColor('#438edb', this)"></div>
@@ -647,10 +649,14 @@
             <div class="preview-section">
               <div class="preview-box">
                 <canvas id="previewCanvas"></canvas>
-                <p id="sizeInfo">一寸 295×413px</p>
+                <p id="sizeInfo">bir inç 295×413px</p>
               </div>
-              <button class="btn btn-success" onclick="download()" aria-label="💾 下载证件照">
-                💾 下载证件照
+              <button
+                class="btn btn-success"
+                onclick="download()"
+                aria-label="💾 Kimlik fotoğrafını indir"
+              >
+                💾 Kimlik fotoğrafını indir
               </button>
             </div>
           </div>

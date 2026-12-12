@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Travel Insurance - WebUtils</title>
+    <title>Seyahat Sigortası | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Travel Insurance，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Travel Insurance, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="travel insurance" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/travel-insurance" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/travel-insurance" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Travel Insurance - WebUtils" />
+    <meta property="og:title" content="Travel Insurance - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Travel Insurance，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Travel Insurance, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/travel/travel-insurance"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/travel-insurance" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Travel Insurance - WebUtils" />
+    <meta name="twitter:title" content="Travel Insurance - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Travel Insurance，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Travel Insurance, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Travel Insurance",
-            "item": "https://tools.realtime-ai.chat/tools/travel/travel-insurance"
+            "item": "https://tools.veridostu.com/tools/travel/travel-insurance"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Travel Insurance - WebUtils",
+        "name": "Travel Insurance - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -679,17 +676,19 @@
         outline-offset: 2px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Travel Insurance</h1>
+    <h1 class="tool-page-heading">Seyahat Sigortası</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <div class="card">
-            <h2 class="card-title">🛫 行程信息</h2>
+            <h2 class="card-title">🛫 Seyahat planı bilgileri</h2>
             <div class="input-row">
               <div class="input-group">
-                <label for="duration">行程天数</label>
+                <label for="duration">Seyahat günleri</label>
                 <input
                   type="number"
                   id="duration"
@@ -700,21 +699,21 @@
                 />
               </div>
               <div class="input-group">
-                <label for="tripCost">行程总费用 (元)</label>
+                <label for="tripCost">Toplam yolculuk maliyeti (yuan)</label>
                 <input type="number" id="tripCost" min="0" value="10000" oninput="calculate()" />
               </div>
               <div class="input-group">
-                <label for="destination">目的地类型</label>
+                <label for="destination">hedef türü</label>
                 <select id="destination" onchange="calculate()">
-                  <option value="domestic">国内</option>
-                  <option value="asia">亚洲</option>
-                  <option value="europe">欧洲/澳洲</option>
-                  <option value="america">美洲</option>
-                  <option value="adventure">探险/极限运动</option>
+                  <option value="domestic">Yurtiçi</option>
+                  <option value="asia">Asya</option>
+                  <option value="europe">Avrupa/Avustralya</option>
+                  <option value="america">Amerika</option>
+                  <option value="adventure">macera/ekstrem sporlar</option>
                 </select>
               </div>
               <div class="input-group">
-                <label for="travelers">旅行人数</label>
+                <label for="travelers">Yolcu sayısı</label>
                 <input
                   type="number"
                   id="travelers"
@@ -728,68 +727,75 @@
           </div>
 
           <div class="card">
-            <h2 class="card-title">🛡️ 保险项目清单</h2>
+            <h2 class="card-title">🛡️ Sigorta listesi</h2>
             <div class="checklist" id="checklist"></div>
 
             <div class="summary-card">
               <div class="summary-grid">
                 <div class="summary-item">
                   <div class="summary-value" id="totalCoverage">¥0</div>
-                  <div class="summary-label">建议总保额</div>
+                  <div class="summary-label">Önerilen toplam garanti edilen tutar</div>
                 </div>
                 <div class="summary-item">
                   <div class="summary-value" id="checkedCount">0/0</div>
-                  <div class="summary-label">已勾选项目</div>
+                  <div class="summary-label">İşaretlenen öğeler</div>
                 </div>
                 <div class="summary-item">
                   <div class="summary-value" id="estimatedPremium">¥0</div>
-                  <div class="summary-label">预估保费</div>
+                  <div class="summary-label">Tahmini prim</div>
                 </div>
               </div>
             </div>
 
             <div class="button-group">
-              <button onclick="checkAll()">全选</button>
-              <button onclick="checkEssential()">仅选必备</button>
-              <button onclick="clearAllChecks()">清除</button>
-              <button onclick="copyChecklist()" class="primary">复制清单</button>
+              <button onclick="checkAll()">Tümünü seç</button>
+              <button onclick="checkEssential()">Yalnızca temel öğeleri seçin</button>
+              <button onclick="clearAllChecks()">Temizle</button>
+              <button onclick="copyChecklist()" class="primary">Listeyi kopyala</button>
             </div>
           </div>
 
           <div class="card">
-            <h2 class="card-title">💡 购买保险注意事项</h2>
+            <h2 class="card-title">💡 Sigorta alırken dikkat edilmesi gerekenler</h2>
             <ul class="tips-list">
               <li>
                 <span class="tip-icon">💡</span>
-                出行前至少提前1-3天购买，部分保险有等待期
+                En azından seyahate çıkmadan önce1-3Birkaç gün içinde satın alın, bazı sigortaların
+                bekleme süresi vardır
               </li>
               <li>
                 <span class="tip-icon">💡</span>
-                仔细阅读免责条款，了解哪些情况不在保障范围内
+                Neyin kapsam dışında olduğunu anlamak için sorumluluk reddi beyanını dikkatlice
+                okuyun
               </li>
               <li>
                 <span class="tip-icon">💡</span>
-                保留所有医疗收据和报告，理赔时需要提供
+                Talepte bulunurken gerekli olacak tüm tıbbi makbuzları ve raporları saklayın
               </li>
               <li>
                 <span class="tip-icon">💡</span>
-                高风险活动（潜水、滑雪等）需单独确认是否承保
+                Yüksek riskli aktivitelerin (dalış, kayak vb.) kapsam dahilinde olup olmadığı ayrı
+                ayrı doğrulanmalıdır.
               </li>
               <li>
                 <span class="tip-icon">💡</span>
-                既往病症通常不在保障范围内，需如实告知
+                Önceden var olan koşullar genellikle kapsanmaz ve doğru bir şekilde rapor
+                edilmelidir
               </li>
               <li>
                 <span class="tip-icon">💡</span>
-                比较多家保险公司的产品，选择性价比最高的
+                Birden fazla sigorta şirketinin ürünlerini karşılaştırın ve en iyi fiyat/performans
+                oranına sahip olanı seçin
               </li>
               <li>
                 <span class="tip-icon">💡</span>
-                确认紧急救援服务的联系方式，保存到手机中
+                Acil kurtarma servisinin iletişim bilgilerini doğrulayın ve cep telefonunuza
+                kaydedin.
               </li>
               <li>
                 <span class="tip-icon">💡</span>
-                境外旅行建议选择有全球救援网络的保险公司
+                Yurtdışına seyahat ederken küresel kurtarma ağına sahip bir sigorta şirketini
+                seçmeniz önerilir.
               </li>
             </ul>
           </div>
@@ -805,20 +811,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "旅行保险清单",
-            "item": "https://tools.realtime-ai.chat/tools/travel/travel-insurance"
+            "name": "Seyahat Sigortası Kontrol Listesi",
+            "item": "https://tools.veridostu.com/tools/travel/travel-insurance"
           }
         ]
       }

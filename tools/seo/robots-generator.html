@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Robots.txt 生成器 - WebUtils</title>
+    <title>Robots.txt Oluşturucular | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Robots.txt 生成器，一键在线生成，SEO 工具，浏览器本地运行无需上传"
+      content="Robots.txt Jeneratör, tek tıklamayla çevrimiçi nesil, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="robots.txt 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="robots.txt Oluşturucular" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/seo/robots-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/seo/robots-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Robots.txt 生成器 - WebUtils" />
+    <meta property="og:title" content="Robots.txt Oluşturucular - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Robots.txt 生成器，一键在线生成，SEO 工具，浏览器本地运行无需上传"
+      content="Robots.txt Jeneratör, tek tıklamayla çevrimiçi nesil, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/seo/robots-generator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/seo/robots-generator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Robots.txt 生成器 - WebUtils" />
+    <meta name="twitter:title" content="Robots.txt Oluşturucular - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Robots.txt 生成器，一键在线生成，SEO 工具，浏览器本地运行无需上传"
+      content="Robots.txt Jeneratör, tek tıklamayla çevrimiçi nesil, SEO Araç, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "SEO 工具",
-            "item": "https://tools.realtime-ai.chat/tools/seo/"
+            "name": "SEO Araçlar",
+            "item": "https://tools.veridostu.com/tools/seo/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Robots.txt 生成器",
-            "item": "https://tools.realtime-ai.chat/tools/seo/robots-generator"
+            "name": "Robots.txt Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/seo/robots-generator"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Robots.txt 生成器 - WebUtils",
+        "name": "Robots.txt Oluşturucular - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -678,48 +678,56 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🤖 Robots.txt 生成器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+          <h1>Robots.txt Oluşturucular</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
         </header>
 
         <div class="card">
-          <div class="card-title">⚡ 快速预设</div>
+          <div class="card-title">⚡ Hızlı ön ayar</div>
           <div class="preset-buttons">
-            <button class="preset-btn" onclick="applyPreset('allowAll')">✅ 允许所有</button>
-            <button class="preset-btn" onclick="applyPreset('blockAll')">🚫 禁止所有</button>
-            <button class="preset-btn" onclick="applyPreset('standard')">📋 标准配置</button>
+            <button class="preset-btn" onclick="applyPreset('allowAll')">
+              ✅ hepsine izin ver
+            </button>
+            <button class="preset-btn" onclick="applyPreset('blockAll')">🚫 hepsini yasakla</button>
+            <button class="preset-btn" onclick="applyPreset('standard')">
+              📋 Standart konfigürasyon
+            </button>
             <button class="preset-btn" onclick="applyPreset('wordpress')">📝 WordPress</button>
-            <button class="preset-btn" onclick="applyPreset('ecommerce')">🛒 电商网站</button>
-            <button class="preset-btn" onclick="applyPreset('spa')">⚛️ SPA 应用</button>
+            <button class="preset-btn" onclick="applyPreset('ecommerce')">
+              🛒 E-ticaret sitesi
+            </button>
+            <button class="preset-btn" onclick="applyPreset('spa')">⚛️ SPA Başvuru</button>
           </div>
         </div>
 
         <div class="layout">
           <div class="config-panel">
             <div class="card">
-              <div class="card-title">🎯 选择爬虫</div>
+              <div class="card-title">🎯 Bir tarayıcı seçin</div>
               <div class="bot-list" id="botList"></div>
               <div class="form-group" style="margin-top: 1rem">
-                <label>自定义 User-agent</label>
+                <label>Özelleştir User-agent</label>
                 <input
                   type="text"
                   id="customBot"
-                  placeholder="输入自定义爬虫名称"
+                  placeholder="Özel tarayıcı adını girin"
                   onkeypress="handleCustomBot(event)"
                 />
-                <small>按 Enter 添加自定义爬虫</small>
+                <small>basın Enter Özel bir tarayıcı ekleyin</small>
               </div>
             </div>
 
             <div class="card">
-              <div class="card-title">📜 爬取规则</div>
+              <div class="card-title">📜 Tarama kuralları</div>
               <div class="rule-list" id="ruleList"></div>
-              <button class="btn btn-secondary btn-sm" onclick="addRule()">+ 添加规则</button>
+              <button class="btn btn-secondary btn-sm" onclick="addRule()">+ Kural ekle</button>
             </div>
 
             <div class="card">
@@ -735,81 +743,83 @@
               </div>
               <div class="checkbox-row">
                 <input type="checkbox" id="addSitemapIndex" onchange="generateRobots()" />
-                <label for="addSitemapIndex">同时添加 sitemap_index.xml</label>
+                <label for="addSitemapIndex">Ayrıca ekle sitemap_index.xml</label>
               </div>
             </div>
 
             <div class="card">
-              <div class="card-title">⚙️ 高级选项</div>
+              <div class="card-title">⚙️ Gelişmiş seçenekler</div>
               <div class="form-group">
-                <label>Crawl-delay (秒)</label>
+                <label>Crawl-delay (saniye)</label>
                 <input
                   type="number"
                   id="crawlDelay"
                   min="0"
                   max="60"
-                  placeholder="不设置"
+                  placeholder="Ayarlanmadı"
                   oninput="generateRobots()"
                 />
-                <small>建议爬虫两次请求之间的间隔时间</small>
+                <small>Tarayıcı istekleri arasında önerilen aralık</small>
               </div>
               <div class="form-group">
-                <label>Host (主域名)</label>
+                <label>Host (Birincil alan adı)</label>
                 <input
                   type="text"
                   id="hostDirective"
                   placeholder="example.com"
                   oninput="generateRobots()"
                 />
-                <small>指定主域名 (Yandex 特有)</small>
+                <small>Birincil alan adını belirtin (Yandex benzersiz)</small>
               </div>
             </div>
           </div>
 
           <div class="output-panel">
             <div class="card">
-              <div class="card-title">📄 生成的 robots.txt</div>
+              <div class="card-title">📄 oluşturulan robots.txt</div>
               <div class="code-block">
                 <div class="code-header">
                   <span>robots.txt</span>
-                  <button onclick="copyCode()">📋 复制</button>
+                  <button onclick="copyCode()">📋 Kopyala</button>
                 </div>
                 <pre><code id="output"></code></pre>
               </div>
               <div class="actions" style="margin-top: 1rem">
-                <button class="btn btn-primary" onclick="downloadFile()">⬇️ 下载文件</button>
-                <button class="btn btn-secondary" onclick="resetAll()">🔄 重置</button>
+                <button class="btn btn-primary" onclick="downloadFile()">⬇️ Dosyayı indir</button>
+                <button class="btn btn-secondary" onclick="resetAll()">🔄 Sıfırla</button>
               </div>
             </div>
 
             <div class="info-box">
-              <h4>💡 robots.txt 说明</h4>
+              <h4>💡 robots.txt Açıklama</h4>
               <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.8125rem">
                 <li>
                   <strong>User-agent</strong>
-                  : 指定规则适用的爬虫
+                  : Kuralın uygulanacağı tarayıcıları belirtin
                 </li>
                 <li>
                   <strong>Disallow</strong>
-                  : 禁止爬取的路径
+                  : Yasaklanan tarama yolları
                 </li>
                 <li>
                   <strong>Allow</strong>
-                  : 允许爬取的路径 (优先级更高)
+                  : Taranmasına izin verilen yollar (daha yüksek öncelik)
                 </li>
                 <li>
                   <strong>Sitemap</strong>
-                  : 网站地图位置
+                  : Site haritası konumu
                 </li>
-                <li>文件应放在网站根目录: example.com/robots.txt</li>
+                <li>
+                  Dosya web sitesinin kök dizinine yerleştirilmelidir.: example.com/robots.txt
+                </li>
               </ul>
             </div>
 
             <div class="warning-box">
-              <h4>⚠️ 注意事项</h4>
+              <h4>⚠️ Dikkat edilmesi gerekenler</h4>
               <p style="margin: 0; font-size: 0.8125rem">
-                robots.txt
-                只是一个建议，恶意爬虫可能会忽略它。对于敏感内容，应使用服务器端的访问控制。
+                robots.txt Sadece bir öneri, kötü niyetli tarayıcılar bunu görmezden gelebilir.
+                Hassas içerik için sunucu tarafı erişim kontrolü kullanılmalıdır.
               </p>
             </div>
           </div>

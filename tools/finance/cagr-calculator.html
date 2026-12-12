@@ -1,49 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>CAGR 复合年增长率计算器 - WebUtils</title>
+    <title>CAGR bileşik yıllık büyüme oranı hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="输入初始值、终值和年数，计算 CAGR；或由目标增长率反推所需终值，广泛用于投资和业务分析。"
+      content="Hesaplanacak başlangıç değerini, nihai değeri ve yıl sayısını girin CAGR;Veya gerekli nihai değer, yatırım ve iş analizinde yaygın olarak kullanılan hedef büyüme oranından çıkarılabilir.."
     />
     <meta
       name="keywords"
-      content="cagr compound annual growth rate 复合增长 年化 投资 业务 revenue 复合年增长率"
+      content="cagr compound annual growth rate Bileşik büyüme yıllık yatırım işi revenue CAGR"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/finance/cagr-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/finance/cagr-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="CAGR 复合年增长率计算器 - WebUtils" />
+    <meta
+      property="og:title"
+      content="CAGR bileşik yıllık büyüme oranı hesaplayıcısı - Veridostu Araçlar"
+    />
     <meta
       property="og:description"
-      content="输入初始值、终值和年数，计算 CAGR；或由目标增长率反推所需终值，广泛用于投资和业务分析。"
+      content="Hesaplanacak başlangıç değerini, nihai değeri ve yıl sayısını girin CAGR;Veya gerekli nihai değer, yatırım ve iş analizinde yaygın olarak kullanılan hedef büyüme oranından çıkarılabilir.."
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/finance/cagr-calculator"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/finance/cagr-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="CAGR 复合年增长率计算器 - WebUtils" />
+    <meta
+      name="twitter:title"
+      content="CAGR bileşik yıllık büyüme oranı hesaplayıcısı - Veridostu Araçlar"
+    />
     <meta
       name="twitter:description"
-      content="输入初始值、终值和年数，计算 CAGR；或由目标增长率反推所需终值，广泛用于投资和业务分析。"
+      content="Hesaplanacak başlangıç değerini, nihai değeri ve yıl sayısını girin CAGR;Veya gerekli nihai değer, yatırım ve iş analizinde yaygın olarak kullanılan hedef büyüme oranından çıkarılabilir.."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -62,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/tools/finance/"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/tools/finance/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CAGR 复合年增长率计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/cagr-calculator"
+            "name": "CAGR bileşik yıllık büyüme oranı hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/finance/cagr-calculator"
           }
         ]
       }
@@ -84,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "CAGR 复合年增长率计算器 - WebUtils",
+        "name": "CAGR bileşik yıllık büyüme oranı hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1086,6 +1089,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1094,79 +1099,82 @@
           <div class="tool-header">
             <div class="tool-icon">📈</div>
             <div class="tool-info">
-              <h1>CAGR 复合年增长率计算器</h1>
-              <p class="desc">计算投资或业务的复合年增长率，支持正向计算与反推终值，纯本地处理</p>
+              <h1>CAGR bileşik yıllık büyüme oranı hesaplayıcısı</h1>
+              <p class="desc">
+                Yatırımın veya işletmenin bileşik yıllık büyüme oranını hesaplayın, nihai değerin
+                ileri hesaplamasını ve ters hesaplamasını destekleyin, tamamen yerel işleme
+              </p>
             </div>
           </div>
 
           <div class="mode-tabs">
-            <button id="tabCalcCagr" class="mode-tab active">计算 CAGR</button>
-            <button id="tabCalcEndValue" class="mode-tab">反推终值</button>
-            <button id="tabCalcYears" class="mode-tab">反推年数</button>
+            <button id="tabCalcCagr" class="mode-tab active">Hesapla CAGR</button>
+            <button id="tabCalcEndValue" class="mode-tab">son değeri tersine çevir</button>
+            <button id="tabCalcYears" class="mode-tab">Yıl sayısını tersine çevir</button>
           </div>
 
           <div class="cagr-layout">
             <div class="cagr-inputs">
               <div id="inputsCalcCagr">
                 <div class="input-group">
-                  <label for="startValueCagr">初始值（Beginning Value）</label>
+                  <label for="startValueCagr">başlangıç değeri(Beginning Value)</label>
                   <div class="input-row">
                     <input
                       type="number"
                       id="startValueCagr"
-                      placeholder="例如 100000"
+                      placeholder="örneğin 100000"
                       min="0.01"
                       step="any"
                     />
                   </div>
                 </div>
                 <div class="input-group" style="margin-top: var(--space-4)">
-                  <label for="endValueCagr">终值（Ending Value）</label>
+                  <label for="endValueCagr">gelecekteki değer(Ending Value)</label>
                   <div class="input-row">
                     <input
                       type="number"
                       id="endValueCagr"
-                      placeholder="例如 200000"
+                      placeholder="örneğin 200000"
                       min="0.01"
                       step="any"
                     />
                   </div>
                 </div>
                 <div class="input-group" style="margin-top: var(--space-4)">
-                  <label for="yearsCagr">年数（Years）</label>
+                  <label for="yearsCagr">yıllar(Years)</label>
                   <div class="input-row">
                     <input
                       type="number"
                       id="yearsCagr"
-                      placeholder="例如 5"
+                      placeholder="örneğin 5"
                       min="0.01"
                       step="any"
                     />
-                    <span class="input-unit">年</span>
+                    <span class="input-unit">yıl</span>
                   </div>
                 </div>
               </div>
 
               <div id="inputsCalcEndValue" style="display: none">
                 <div class="input-group">
-                  <label for="startValueEnd">初始值（Beginning Value）</label>
+                  <label for="startValueEnd">başlangıç değeri(Beginning Value)</label>
                   <div class="input-row">
                     <input
                       type="number"
                       id="startValueEnd"
-                      placeholder="例如 100000"
+                      placeholder="örneğin 100000"
                       min="0.01"
                       step="any"
                     />
                   </div>
                 </div>
                 <div class="input-group" style="margin-top: var(--space-4)">
-                  <label for="cagrRate">目标 CAGR</label>
+                  <label for="cagrRate">hedef CAGR</label>
                   <div class="input-row">
                     <input
                       type="number"
                       id="cagrRate"
-                      placeholder="例如 12"
+                      placeholder="örneğin 12"
                       min="-99"
                       max="10000"
                       step="any"
@@ -1175,46 +1183,52 @@
                   </div>
                 </div>
                 <div class="input-group" style="margin-top: var(--space-4)">
-                  <label for="yearsEnd">年数（Years）</label>
+                  <label for="yearsEnd">yıllar(Years)</label>
                   <div class="input-row">
-                    <input type="number" id="yearsEnd" placeholder="例如 5" min="0.01" step="any" />
-                    <span class="input-unit">年</span>
+                    <input
+                      type="number"
+                      id="yearsEnd"
+                      placeholder="örneğin 5"
+                      min="0.01"
+                      step="any"
+                    />
+                    <span class="input-unit">yıl</span>
                   </div>
                 </div>
               </div>
 
               <div id="inputsCalcYears" style="display: none">
                 <div class="input-group">
-                  <label for="startValueYears">初始值（Beginning Value）</label>
+                  <label for="startValueYears">başlangıç değeri(Beginning Value)</label>
                   <div class="input-row">
                     <input
                       type="number"
                       id="startValueYears"
-                      placeholder="例如 100000"
+                      placeholder="örneğin 100000"
                       min="0.01"
                       step="any"
                     />
                   </div>
                 </div>
                 <div class="input-group" style="margin-top: var(--space-4)">
-                  <label for="endValueYears">终值（Ending Value）</label>
+                  <label for="endValueYears">gelecekteki değer(Ending Value)</label>
                   <div class="input-row">
                     <input
                       type="number"
                       id="endValueYears"
-                      placeholder="例如 200000"
+                      placeholder="örneğin 200000"
                       min="0.01"
                       step="any"
                     />
                   </div>
                 </div>
                 <div class="input-group" style="margin-top: var(--space-4)">
-                  <label for="cagrRateYears">目标 CAGR</label>
+                  <label for="cagrRateYears">hedef CAGR</label>
                   <div class="input-row">
                     <input
                       type="number"
                       id="cagrRateYears"
-                      placeholder="例如 12"
+                      placeholder="örneğin 12"
                       min="-99"
                       max="10000"
                       step="any"
@@ -1226,9 +1240,9 @@
 
               <div class="toolbar" style="margin-top: var(--space-4); margin-bottom: 0">
                 <div class="btn-group">
-                  <button id="btnCalculate" class="btn btn-primary">计算</button>
-                  <button id="btnClear" class="btn">清空</button>
-                  <button id="btnCopy" class="btn">复制结果</button>
+                  <button id="btnCalculate" class="btn btn-primary">Hesapla</button>
+                  <button id="btnClear" class="btn">Temizle</button>
+                  <button id="btnCopy" class="btn">Sonuçları kopyala</button>
                 </div>
               </div>
 
@@ -1245,7 +1259,7 @@
             <div class="cagr-result" id="resultPanel">
               <div class="empty-state" id="emptyState">
                 <div class="empty-icon">📊</div>
-                <div>填写左侧数值后点击「计算」</div>
+                <div>Soldaki değeri girin ve tıklayın「Hesapla」</div>
               </div>
               <div
                 id="resultContent"
@@ -1258,23 +1272,23 @@
                 </div>
                 <div id="statsCards" style="display: flex; gap: var(--space-3); flex-wrap: wrap">
                   <div class="result-card" style="flex: 1; min-width: 120px">
-                    <div class="result-label">总增长</div>
+                    <div class="result-label">toplam büyüme</div>
                     <div class="result-value" id="totalGrowthValue">—</div>
                   </div>
                   <div class="result-card" style="flex: 1; min-width: 120px">
-                    <div class="result-label" id="absGrowthLabel">绝对增长</div>
+                    <div class="result-label" id="absGrowthLabel">mutlak büyüme</div>
                     <div class="result-value" id="absGrowthValue">—</div>
                   </div>
                 </div>
                 <div class="growth-table" id="growthTableContainer">
-                  <div class="growth-table-title">逐年增长明细</div>
+                  <div class="growth-table-title">Yıllık büyüme ayrıntıları</div>
                   <div style="overflow-x: auto">
                     <table>
                       <thead>
                         <tr>
-                          <th>年份</th>
-                          <th>期末值</th>
-                          <th>当年增长</th>
+                          <th>Yıl</th>
+                          <th>dönem sonu değeri</th>
+                          <th>Yıl boyunca büyüme</th>
                         </tr>
                       </thead>
                       <tbody id="growthTableBody"></tbody>
@@ -1287,13 +1301,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1307,20 +1325,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/#finance"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/#finance"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "CAGR 复合年增长率计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/cagr-calculator"
+            "name": "CAGR bileşik yıllık büyüme oranı hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/finance/cagr-calculator"
           }
         ]
       }

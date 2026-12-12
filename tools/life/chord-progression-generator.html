@@ -1,52 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>和弦进行生成器 - WebUtils</title>
+    <title>akor ilerleme üreteci | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="在选定调性中生成常用和弦进行（I-IV-V-I、ii-V-I 等），显示每个和弦的音符，并可切换不同调。"
+      content="Seçilen tuşlarda ortak akor ilerlemeleri oluşturun(I-IV-V-I, ii-V-I vb.), her akorun notalarını görüntüler ve farklı tuşlar arasında geçiş yapabilir.."
     />
     <meta
       name="keywords"
-      content="chord progression 和弦进行 ii-V-I I-IV-V-I 调性 调式 music theory 乐理 guitar piano"
+      content="chord progression akor ilerlemesi ii-V-I I-IV-V-I tonalite modu music theory müzik teorisi guitar piano"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/life/chord-progression-generator"
+      href="https://tools.veridostu.com/tools/life/chord-progression-generator"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="和弦进行生成器 - WebUtils" />
+    <meta property="og:title" content="akor ilerleme üreteci - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="在选定调性中生成常用和弦进行（I-IV-V-I、ii-V-I 等），显示每个和弦的音符，并可切换不同调。"
+      content="Seçilen tuşlarda ortak akor ilerlemeleri oluşturun(I-IV-V-I, ii-V-I vb.), her akorun notalarını görüntüler ve farklı tuşlar arasında geçiş yapabilir.."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/life/chord-progression-generator"
+      content="https://tools.veridostu.com/tools/life/chord-progression-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="和弦进行生成器 - WebUtils" />
+    <meta name="twitter:title" content="akor ilerleme üreteci - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="在选定调性中生成常用和弦进行（I-IV-V-I、ii-V-I 等），显示每个和弦的音符，并可切换不同调。"
+      content="Seçilen tuşlarda ortak akor ilerlemeleri oluşturun(I-IV-V-I, ii-V-I vb.), her akorun notalarını görüntüler ve farklı tuşlar arasında geçiş yapabilir.."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "和弦进行生成器",
-            "item": "https://tools.realtime-ai.chat/tools/life/chord-progression-generator"
+            "name": "akor ilerleme üreteci",
+            "item": "https://tools.veridostu.com/tools/life/chord-progression-generator"
           }
         ]
       }
@@ -87,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "和弦进行生成器 - WebUtils",
+        "name": "akor ilerleme üreteci - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -918,6 +918,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -926,67 +928,70 @@
           <div class="tool-header">
             <div class="tool-icon">🎵</div>
             <div class="tool-info">
-              <h1>和弦进行生成器</h1>
-              <p class="desc">选择调性，生成常用和弦进行，查看每个和弦的音符组成</p>
+              <h1>akor ilerleme üreteci</h1>
+              <p class="desc">
+                Bir anahtar seçin, ortak akor ilerlemeleri oluşturun ve her akorun nota
+                kompozisyonunu görün
+              </p>
             </div>
           </div>
 
           <div class="options-bar">
             <div class="option-item">
-              <span>调性:</span>
+              <span>Tonalite:</span>
               <select id="selKey">
-                <option value="C">C 大调</option>
-                <option value="G">G 大调</option>
-                <option value="D">D 大调</option>
-                <option value="A">A 大调</option>
-                <option value="E">E 大调</option>
-                <option value="B">B 大调</option>
-                <option value="F#">F# 大调</option>
-                <option value="F">F 大调</option>
-                <option value="Bb">Bb 大调</option>
-                <option value="Eb">Eb 大调</option>
-                <option value="Ab">Ab 大调</option>
-                <option value="Db">Db 大调</option>
-                <option value="Gb">Gb 大调</option>
-                <option value="Am">A 小调</option>
-                <option value="Em">E 小调</option>
-                <option value="Bm">B 小调</option>
-                <option value="F#m">F# 小调</option>
-                <option value="C#m">C# 小调</option>
-                <option value="G#m">G# 小调</option>
-                <option value="Dm">D 小调</option>
-                <option value="Gm">G 小调</option>
-                <option value="Cm">C 小调</option>
-                <option value="Fm">F 小调</option>
-                <option value="Bbm">Bb 小调</option>
-                <option value="Ebm">Eb 小调</option>
+                <option value="C">C büyük anahtar</option>
+                <option value="G">G büyük anahtar</option>
+                <option value="D">D büyük anahtar</option>
+                <option value="A">A büyük anahtar</option>
+                <option value="E">E büyük anahtar</option>
+                <option value="B">B büyük anahtar</option>
+                <option value="F#">F# büyük anahtar</option>
+                <option value="F">F büyük anahtar</option>
+                <option value="Bb">Bb büyük anahtar</option>
+                <option value="Eb">Eb büyük anahtar</option>
+                <option value="Ab">Ab büyük anahtar</option>
+                <option value="Db">Db büyük anahtar</option>
+                <option value="Gb">Gb büyük anahtar</option>
+                <option value="Am">A küçük anahtar</option>
+                <option value="Em">E küçük anahtar</option>
+                <option value="Bm">B küçük anahtar</option>
+                <option value="F#m">F# küçük anahtar</option>
+                <option value="C#m">C# küçük anahtar</option>
+                <option value="G#m">G# küçük anahtar</option>
+                <option value="Dm">D küçük anahtar</option>
+                <option value="Gm">G küçük anahtar</option>
+                <option value="Cm">C küçük anahtar</option>
+                <option value="Fm">F küçük anahtar</option>
+                <option value="Bbm">Bb küçük anahtar</option>
+                <option value="Ebm">Eb küçük anahtar</option>
               </select>
             </div>
             <div class="option-item">
-              <span>和弦类型:</span>
+              <span>Akor türü:</span>
               <select id="selChordType">
-                <option value="triad">三和弦</option>
-                <option value="seventh">七和弦</option>
+                <option value="triad">üçlü</option>
+                <option value="seventh">yedinci akor</option>
               </select>
             </div>
           </div>
 
-          <div class="section-title">选择和弦进行</div>
+          <div class="section-title">Bir akor ilerlemesi seçin</div>
           <div id="progressionCatalog" class="progression-catalog"></div>
 
-          <div class="section-title">当前和弦进行详情</div>
+          <div class="section-title">Güncel akor ilerleme ayrıntıları</div>
           <div id="progressionGrid" class="progression-grid"></div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnCopy" class="btn btn-primary">复制文本</button>
-              <button id="btnClear" class="btn">重置</button>
+              <button id="btnCopy" class="btn btn-primary">metni kopyala</button>
+              <button id="btnClear" class="btn">Sıfırla</button>
             </div>
           </div>
 
           <div class="panel">
             <div class="panel-header">
-              <span class="panel-label">导出文本</span>
+              <span class="panel-label">Metni dışa aktar</span>
             </div>
             <textarea id="outputText" class="output-box" readonly="" spellcheck="false"></textarea>
           </div>
@@ -997,13 +1002,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1017,20 +1026,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/#life"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/#life"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "和弦进行生成器",
-            "item": "https://tools.realtime-ai.chat/tools/life/chord-progression-generator"
+            "name": "akor ilerleme üreteci",
+            "item": "https://tools.veridostu.com/tools/life/chord-progression-generator"
           }
         ]
       }

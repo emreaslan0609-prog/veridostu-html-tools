@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>化学方程式配平 - WebUtils</title>
+    <title>kimyasal denklem dengeleme | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="化学方程式配平工具" />
-    <meta name="keywords" content="化学 方程式 配平 反应" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kimyasal Denklem Dengeleme Aracı" />
+    <meta name="keywords" content="kimyasal denklem dengeleme reaksiyonu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/education/chemical-equation" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/education/chemical-equation" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="化学方程式配平 - WebUtils" />
-    <meta property="og:description" content="化学方程式配平工具" />
+    <meta property="og:title" content="kimyasal denklem dengeleme - Veridostu Araçlar" />
+    <meta property="og:description" content="Kimyasal Denklem Dengeleme Aracı" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/education/chemical-equation"
+      content="https://tools.veridostu.com/tools/education/chemical-equation"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="化学方程式配平 - WebUtils" />
-    <meta name="twitter:description" content="化学方程式配平工具" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="kimyasal denklem dengeleme - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Kimyasal Denklem Dengeleme Aracı" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "化学方程式配平",
-            "item": "https://tools.realtime-ai.chat/tools/education/chemical-equation"
+            "name": "kimyasal denklem dengeleme",
+            "item": "https://tools.veridostu.com/tools/education/chemical-equation"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "化学方程式配平 - WebUtils",
+        "name": "kimyasal denklem dengeleme - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -554,33 +554,35 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>⚗️ 化学方程式配平</h1>
-        <p class="subtitle">自动配平化学方程式</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>kimyasal denklem dengeleme</h1>
+        <p class="subtitle">Kimyasal denklemleri otomatik olarak dengeleyin</p>
 
         <div class="card">
-          <div class="card-title">输入化学方程式</div>
+          <div class="card-title">Kimyasal denklemi girin</div>
           <div class="form-group">
-            <label>方程式（使用 = 或 -&gt; 分隔反应物和生成物）</label>
+            <label>denklem (kullanarak = veya -&gt; Reaktifleri ve ürünleri ayırın)</label>
             <input
               type="text"
               id="equation"
-              placeholder="例如: H2 + O2 = H2O"
+              placeholder="örneğin: H2 + O2 = H2O"
               oninput="balance()"
             />
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="balance()">配平</button>
-            <button class="btn btn-outline" onclick="clearInput()">清空</button>
+            <button class="btn btn-primary" onclick="balance()">düzeltme</button>
+            <button class="btn btn-outline" onclick="clearInput()">Temizle</button>
           </div>
 
           <div class="examples">
-            <div class="card-title">常见方程式示例</div>
+            <div class="card-title">Ortak denklem örnekleri</div>
             <button class="example-btn" onclick="setExample('H2 + O2 = H2O')">H2 + O2 = H2O</button>
             <button class="example-btn" onclick="setExample('Fe + O2 = Fe2O3')">
               Fe + O2 = Fe2O3
@@ -607,7 +609,7 @@
         </div>
 
         <div class="card" id="resultCard" style="display: none">
-          <div class="card-title">配平结果</div>
+          <div class="card-title">Sonuçları kırp</div>
           <div class="result-box">
             <div class="result-equation" id="resultEquation"></div>
             <div class="element-count" id="elementCount"></div>
@@ -617,18 +619,18 @@
         </div>
 
         <div class="card">
-          <div class="card-title">使用说明</div>
+          <div class="card-title">Kullanım</div>
           <div class="note">
-            <p><strong>输入格式：</strong></p>
-            <p>• 元素符号首字母大写，如 H、O、Fe、Ca</p>
-            <p>• 下标数字直接写在元素后面，如 H2O、H2SO4</p>
-            <p>• 用 + 连接多个物质</p>
-            <p>• 用 = 或 -&gt; 分隔反应物和生成物</p>
+            <p><strong>Giriş formatı:</strong></p>
+            <p>• Element sembolünün ilk harfi büyük harfle yazılır, örneğin H, O, Fe, Ca</p>
+            <p>• Alt simge numarası, örneğin öğenin hemen sonrasına yazılır. H2O, H2SO4</p>
+            <p>• kullanmak + Birden fazla maddeyi bağlayın</p>
+            <p>• kullanmak = veya -&gt; Reaktifleri ve ürünleri ayırın</p>
             <br />
-            <p><strong>示例：</strong></p>
-            <p>• 氢气燃烧: H2 + O2 = H2O</p>
-            <p>• 铁生锈: Fe + O2 = Fe2O3</p>
-            <p>• 中和反应: NaOH + HCl = NaCl + H2O</p>
+            <p><strong>Örnek:</strong></p>
+            <p>• Hidrojen yanması: H2 + O2 = H2O</p>
+            <p>• demir paslı: Fe + O2 = Fe2O3</p>
+            <p>• Nötralizasyon reaksiyonu: NaOH + HCl = NaCl + H2O</p>
           </div>
         </div>
       </div>

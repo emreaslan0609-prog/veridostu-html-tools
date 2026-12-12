@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>SQL 转 MongoDB 查询 - WebUtils</title>
+    <title>SQL dönüş MongoDB Sorgu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="SQL 转 MongoDB 查询，便捷查询，开发工具，浏览器本地运行无需上传"
+      content="SQL dönüş MongoDB Sorgulama, kullanışlı sorgulama, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="sql 转 mongodb 查询" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="sql dönüş mongodb Sorgu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/sql-to-mongo" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/sql-to-mongo" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="SQL 转 MongoDB 查询 - WebUtils" />
+    <meta property="og:title" content="SQL dönüş MongoDB Sorgu - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="SQL 转 MongoDB 查询，便捷查询，开发工具，浏览器本地运行无需上传"
+      content="SQL dönüş MongoDB Sorgulama, kullanışlı sorgulama, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/sql-to-mongo" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/sql-to-mongo" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="SQL 转 MongoDB 查询 - WebUtils" />
+    <meta name="twitter:title" content="SQL dönüş MongoDB Sorgu - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="SQL 转 MongoDB 查询，便捷查询，开发工具，浏览器本地运行无需上传"
+      content="SQL dönüş MongoDB Sorgulama, kullanışlı sorgulama, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "SQL 转 MongoDB 查询",
-            "item": "https://tools.realtime-ai.chat/tools/dev/sql-to-mongo"
+            "name": "SQL dönüş MongoDB Sorgu",
+            "item": "https://tools.veridostu.com/tools/dev/sql-to-mongo"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "SQL 转 MongoDB 查询 - WebUtils",
+        "name": "SQL dönüş MongoDB Sorgu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -443,105 +443,107 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>SQL转MongoDB查询语法</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌓</button>
+          <h1>SQL dönüş MongoDB Sorgu</h1>
+          <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌓</button>
         </header>
 
         <div class="editor-container">
           <div class="editor-box">
-            <label for="sqlInput">SQL查询语句</label>
+            <label for="sqlInput">SQLsorgu ifadesi</label>
             <textarea
               id="sqlInput"
-              placeholder="输入SQL查询语句，例如：
+              placeholder="GirdiSQLÖrneğin sorgu ifadesi:
 SELECT * FROM users WHERE age > 18 AND status = 'active'
 SELECT name, email FROM users WHERE age >= 21 ORDER BY name ASC LIMIT 10"
             ></textarea>
           </div>
           <div class="editor-box">
-            <label for="mongoOutput">MongoDB查询语法</label>
+            <label for="mongoOutput">MongoDBSorgu sözdizimi</label>
             <textarea
               id="mongoOutput"
               readonly=""
-              placeholder="转换后的MongoDB查询将显示在这里"
+              placeholder="dönüştürülmüşMongoDBSorgu burada görünecek"
             ></textarea>
           </div>
         </div>
 
         <div class="btn-group">
-          <button onclick="convertSQL()">转换</button>
-          <button class="secondary" onclick="clearAll()">清空</button>
-          <button class="secondary" onclick="copyResult()">复制结果</button>
-          <button class="secondary" onclick="formatSQL()">格式化SQL</button>
+          <button onclick="convertSQL()">Dönüştür</button>
+          <button class="secondary" onclick="clearAll()">Temizle</button>
+          <button class="secondary" onclick="copyResult()">Sonuçları kopyala</button>
+          <button class="secondary" onclick="formatSQL()">BiçimSQL</button>
         </div>
 
         <div id="message"></div>
 
         <details class="examples">
-          <summary>示例查询（点击使用）</summary>
+          <summary>Örnek sorgu (kullanmak için tıklayın))</summary>
           <div class="example-item" onclick="useExample(this)">
-            <strong>基本查询</strong>
+            <strong>Temel sorgu</strong>
             <code>SELECT * FROM users WHERE age &gt; 18</code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>多条件查询</strong>
+            <strong>Çok koşullu sorgu</strong>
             <code>
               SELECT * FROM users WHERE age &gt;= 18 AND status = 'active' AND city = 'Beijing'
             </code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>OR条件</strong>
+            <strong>ORKoşullar</strong>
             <code>SELECT * FROM users WHERE status = 'active' OR role = 'admin'</code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>IN查询</strong>
+            <strong>INSorgu</strong>
             <code>
               SELECT * FROM products WHERE category IN ('electronics', 'books', 'clothing')
             </code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>LIKE查询</strong>
+            <strong>LIKESorgu</strong>
             <code>SELECT * FROM users WHERE name LIKE '%john%'</code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>排序和分页</strong>
+            <strong>Sıralama ve sayfalama</strong>
             <code>
               SELECT name, email FROM users WHERE active = 1 ORDER BY created_at DESC LIMIT 10
               OFFSET 20
             </code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>NULL检查</strong>
+            <strong>NULLKontrol et</strong>
             <code>SELECT * FROM orders WHERE shipped_at IS NULL</code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>NOT NULL检查</strong>
+            <strong>NOT NULLKontrol et</strong>
             <code>SELECT * FROM orders WHERE shipped_at IS NOT NULL</code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>BETWEEN查询</strong>
+            <strong>BETWEENSorgu</strong>
             <code>SELECT * FROM products WHERE price BETWEEN 100 AND 500</code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>COUNT聚合</strong>
+            <strong>COUNTtoplama</strong>
             <code>SELECT COUNT(*) FROM users WHERE status = 'active'</code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>GROUP BY聚合</strong>
+            <strong>GROUP BYtoplama</strong>
             <code>SELECT city, COUNT(*) as count FROM users GROUP BY city</code>
           </div>
           <div class="example-item" onclick="useExample(this)">
-            <strong>NOT IN查询</strong>
+            <strong>NOT INSorgu</strong>
             <code>SELECT * FROM users WHERE role NOT IN ('guest', 'banned')</code>
           </div>
         </details>
 
         <details class="reference">
-          <summary>SQL到MongoDB对照表</summary>
+          <summary>SQLvarışMongoDBkarşılaştırma tablosu</summary>
           <table>
             <thead>
               <tr>

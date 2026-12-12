@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>工时统计 - WebUtils</title>
+    <title>Çalışma saatleri istatistikleri | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="记录和统计工作时间" />
-    <meta name="keywords" content="工时 统计 work hours timesheet" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Çalışma saatlerini kaydedin ve sayın" />
+    <meta name="keywords" content="Çalışma saatleri istatistikleri work hours timesheet" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/office/work-hours" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/office/work-hours" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="工时统计 - WebUtils" />
-    <meta property="og:description" content="记录和统计工作时间" />
+    <meta property="og:title" content="Çalışma saatleri istatistikleri - Veridostu Araçlar" />
+    <meta property="og:description" content="Çalışma saatlerini kaydedin ve sayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/office/work-hours" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/office/work-hours" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="工时统计 - WebUtils" />
-    <meta name="twitter:description" content="记录和统计工作时间" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Çalışma saatleri istatistikleri - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Çalışma saatlerini kaydedin ve sayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "办公效率",
-            "item": "https://tools.realtime-ai.chat/tools/office/"
+            "name": "Ofis araçları",
+            "item": "https://tools.veridostu.com/tools/office/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "工时统计",
-            "item": "https://tools.realtime-ai.chat/tools/office/work-hours"
+            "name": "Çalışma saatleri istatistikleri",
+            "item": "https://tools.veridostu.com/tools/office/work-hours"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "工时统计 - WebUtils",
+        "name": "Çalışma saatleri istatistikleri - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -630,41 +630,54 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">工时计算器</span>
+          <span class="breadcrumb-current">Saat Hesaplayıcı</span>
         </nav>
 
-        <h1>工时计算器</h1>
-        <p class="subtitle">计算工作时长、加班时间、时薪收入</p>
+        <h1>Çalışma saatleri istatistikleri</h1>
+        <p class="subtitle">
+          Çalışma saatlerini, fazla mesai saatlerini ve saatlik ücretleri hesaplayın
+        </p>
 
         <div class="tabs">
-          <button class="tab active" onclick="switchTab('calc')" aria-label="快速计算">
-            快速计算
+          <button class="tab active" onclick="switchTab('calc')" aria-label="Hızlı hesaplama">
+            Hızlı hesaplama
           </button>
-          <button class="tab" onclick="switchTab('records')" aria-label="打卡记录">打卡记录</button>
-          <button class="tab" onclick="switchTab('salary')" aria-label="时薪计算">时薪计算</button>
+          <button class="tab" onclick="switchTab('records')" aria-label="Delgi kaydı">
+            Delgi kaydı
+          </button>
+          <button class="tab" onclick="switchTab('salary')" aria-label="saatlik ücret hesaplama">
+            saatlik ücret hesaplama
+          </button>
         </div>
 
         <div id="calcTab" class="tab-content active">
           <div class="card">
-            <div class="card-title">⏰ 工作时间</div>
+            <div class="card-title">⏰ çalışma saatleri</div>
             <div class="quick-calc">
               <button
                 class="quick-btn"
                 onclick="setQuickTime('09:00', '18:00')"
-                aria-label="标准 9-18"
+                aria-label="Standart 9-18"
               >
-                标准 9-18
+                Standart 9-18
               </button>
               <button class="quick-btn" onclick="setQuickTime('09:00', '21:00')" aria-label="996">
                 996
@@ -672,43 +685,43 @@
               <button
                 class="quick-btn"
                 onclick="setQuickTime('10:00', '19:00')"
-                aria-label="弹性 10-19"
+                aria-label="Esneklik 10-19"
               >
-                弹性 10-19
+                Esneklik 10-19
               </button>
               <button
                 class="quick-btn"
                 onclick="setQuickTime('09:00', '17:30')"
-                aria-label="早下班"
+                aria-label="İşten erken çık"
               >
-                早下班
+                İşten erken çık
               </button>
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label for="input-----">上班时间</label>
+                <label for="input-----">Çalışma saatleri</label>
                 <input
                   type="time"
                   id="startTime"
                   value="09:00"
                   onchange="calculateHours()"
-                  aria-label="输入框"
+                  aria-label="Giriş kutusu"
                 />
               </div>
               <div class="form-group">
-                <label for="input-----">下班时间</label>
+                <label for="input-----">mesai dışı zaman</label>
                 <input
                   type="time"
                   id="endTime"
                   value="18:00"
                   onchange="calculateHours()"
-                  aria-label="输入框"
+                  aria-label="Giriş kutusu"
                 />
               </div>
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label for="input----------">午休时长 (小时)</label>
+                <label for="input----------">öğle yemeği molası uzunluğu (saat)</label>
                 <input
                   type="number"
                   id="lunchBreak"
@@ -717,12 +730,12 @@
                   max="3"
                   step="0.5"
                   onchange="calculateHours()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input----------">标准工时 (小时)</label>
+                <label for="input----------">Standart çalışma saatleri (saat)</label>
                 <input
                   type="number"
                   id="standardHours"
@@ -730,30 +743,30 @@
                   min="1"
                   max="12"
                   onchange="calculateHours()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
           </div>
 
           <div class="card result-card">
-            <div class="card-title">📊 计算结果</div>
+            <div class="card-title">📊 Hesaplama sonucu</div>
             <div class="result-grid">
               <div class="result-item highlight">
-                <div class="result-label">实际工作时长</div>
-                <div class="result-value" id="totalHours">8.0 小时</div>
+                <div class="result-label">Gerçek çalışma saatleri</div>
+                <div class="result-value" id="totalHours">8.0 saat</div>
               </div>
               <div class="result-item">
-                <div class="result-label">加班时长</div>
+                <div class="result-label">Fazla mesai saatleri</div>
                 <div class="result-value" id="overtimeHours" style="color: var(--accent-orange)">
-                  0.0 小时
+                  0.0 saat
                 </div>
               </div>
               <div class="result-item">
-                <div class="result-label">工作状态</div>
+                <div class="result-label">çalışma durumu</div>
                 <div class="result-value" id="workStatus" style="color: var(--accent-green)">
-                  正常
+                  normal
                 </div>
               </div>
             </div>
@@ -764,58 +777,58 @@
             style="width: 100%; padding: 1rem; font-size: 1rem"
             onclick="saveRecord()"
           >
-            💾 保存今日打卡记录
+            💾 Bugünün check-in kaydını kaydedin
           </button>
         </div>
 
         <div id="recordsTab" class="tab-content">
           <div class="card">
-            <div class="card-title">📅 本周打卡记录</div>
+            <div class="card-title">📅 Bu haftanın check-in kaydı</div>
             <div class="records-list" id="recordsList">
-              <div class="empty-state">暂无打卡记录</div>
+              <div class="empty-state">Henüz check-in kaydı yok</div>
             </div>
 
             <div class="weekly-summary" id="weeklySummary" style="display: none">
               <div class="weekly-row">
-                <span class="weekly-label">本周总工时</span>
-                <span class="weekly-value" id="weeklyTotal">0 小时</span>
+                <span class="weekly-label">Bu hafta toplam çalışılan saat</span>
+                <span class="weekly-value" id="weeklyTotal">0 saat</span>
               </div>
               <div class="weekly-row">
-                <span class="weekly-label">本周加班</span>
+                <span class="weekly-label">Bu hafta fazla mesai yapın</span>
                 <span class="weekly-value" id="weeklyOvertime" style="color: var(--accent-orange)">
-                  0 小时
+                  0 saat
                 </span>
               </div>
               <div class="weekly-row">
-                <span class="weekly-label">日均工时</span>
-                <span class="weekly-value" id="dailyAverage">0 小时</span>
+                <span class="weekly-label">ortalama günlük çalışma saatleri</span>
+                <span class="weekly-value" id="dailyAverage">0 saat</span>
               </div>
             </div>
           </div>
 
           <button class="quick-btn" style="width: 100%; padding: 1rem" onclick="clearRecords()">
-            🗑️ 清空所有记录
+            🗑️ Tüm kayıtları temizle
           </button>
         </div>
 
         <div id="salaryTab" class="tab-content">
           <div class="card">
-            <div class="card-title">💰 薪资信息</div>
+            <div class="card-title">💰 Maaş bilgileri</div>
             <div class="form-row">
               <div class="form-group">
-                <label for="input-------">月薪 (元)</label>
+                <label for="input-------">aylık maaş (yuan)</label>
                 <input
                   type="number"
                   id="monthlySalary"
                   value="15000"
                   min="0"
                   oninput="calculateSalary()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input------">每月工作日</label>
+                <label for="input------">Aylık çalışma günleri</label>
                 <input
                   type="number"
                   id="workDays"
@@ -823,14 +836,14 @@
                   min="1"
                   max="31"
                   oninput="calculateSalary()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label for="input-----">每日工时</label>
+                <label for="input-----">Günlük çalışma saatleri</label>
                 <input
                   type="number"
                   id="dailyHours"
@@ -838,12 +851,12 @@
                   min="1"
                   max="16"
                   oninput="calculateSalary()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input-----">加班倍率</label>
+                <label for="input-----">Fazla mesai oranı</label>
                 <input
                   type="number"
                   id="overtimeRate"
@@ -852,32 +865,32 @@
                   max="3"
                   step="0.5"
                   oninput="calculateSalary()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
           </div>
 
           <div class="card result-card">
-            <div class="card-title">📊 薪资明细</div>
+            <div class="card-title">📊 Maaş ayrıntıları</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="result-label">日薪</div>
+                <div class="result-label">günlük maaş</div>
                 <div class="result-value" id="dailySalary">¥0</div>
               </div>
               <div class="result-item">
-                <div class="result-label">时薪</div>
+                <div class="result-label">Saatlik ücret</div>
                 <div class="result-value" id="hourlySalary">¥0</div>
               </div>
               <div class="result-item">
-                <div class="result-label">加班时薪</div>
+                <div class="result-label">Fazla mesai saatlik ücreti</div>
                 <div class="result-value" id="overtimeSalary" style="color: var(--accent-orange)">
                   ¥0
                 </div>
               </div>
               <div class="result-item">
-                <div class="result-label">分钟薪资</div>
+                <div class="result-label">Dakika maaşı</div>
                 <div class="result-value" id="minuteSalary">¥0</div>
               </div>
             </div>

@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Svg Path Editor - WebUtils</title>
+    <title>Svg Yolu Düzenleyicisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Svg Path Editor，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Svg Path Editor, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta name="keywords" content="svg path editor" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/design/svg-path-editor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/svg-path-editor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Svg Path Editor - WebUtils" />
+    <meta property="og:title" content="Svg Path Editor - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Svg Path Editor，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Svg Path Editor, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/design/svg-path-editor" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/design/svg-path-editor" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Svg Path Editor - WebUtils" />
+    <meta name="twitter:title" content="Svg Path Editor - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Svg Path Editor，在线使用，设计工具，浏览器本地运行无需上传"
+      content="Svg Path Editor, Çevrimiçi kullanım, tasarım aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Svg Path Editor",
-            "item": "https://tools.realtime-ai.chat/tools/design/svg-path-editor"
+            "item": "https://tools.veridostu.com/tools/design/svg-path-editor"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Svg Path Editor - WebUtils",
+        "name": "Svg Path Editor - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -510,14 +510,16 @@
         text-decoration: none;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
         <button class="theme-toggle" onclick="toggleTheme()">☀️</button>
-        <h1>SVG 路径编辑器</h1>
-        <p class="desc">可视化编辑 SVG 路径</p>
+        <h1>Svg Yolu Düzenleyicisi</h1>
+        <p class="desc">Görsel düzenleme SVG yol</p>
 
         <div class="card">
           <div class="editor-grid">
@@ -539,18 +541,18 @@
 
             <div>
               <div class="path-input">
-                <label>路径数据 (d 属性)</label>
+                <label>yol verileri (d Özellikler)</label>
                 <textarea id="pathInput" placeholder="M 20 80 Q 100 20 180 80 T 180 180">
 M 20 80 Q 100 20 180 80 T 180 180</textarea>
               </div>
 
               <div class="btn-row">
-                <button class="btn primary" onclick="applyPath()">应用路径</button>
-                <button class="btn" onclick="copyPath()">复制</button>
-                <button class="btn" onclick="clearPath()">清空</button>
+                <button class="btn primary" onclick="applyPath()">uygulama yolu</button>
+                <button class="btn" onclick="copyPath()">Kopyala</button>
+                <button class="btn" onclick="clearPath()">Temizle</button>
               </div>
 
-              <h4 style="margin: 16px 0 8px">预设形状</h4>
+              <h4 style="margin: 16px 0 8px">Varsayılan şekil</h4>
               <div class="presets">
                 <div class="preset-btn" onclick="setPreset('line')">
                   <svg viewBox="0 0 40 40">
@@ -563,7 +565,7 @@ M 20 80 Q 100 20 180 80 T 180 180</textarea>
                       stroke-width="2"
                     ></line>
                   </svg>
-                  直线
+                  düz çizgi
                 </div>
                 <div class="preset-btn" onclick="setPreset('curve')">
                   <svg viewBox="0 0 40 40">
@@ -574,7 +576,7 @@ M 20 80 Q 100 20 180 80 T 180 180</textarea>
                       stroke-width="2"
                     ></path>
                   </svg>
-                  曲线
+                  Eğri
                 </div>
                 <div class="preset-btn" onclick="setPreset('wave')">
                   <svg viewBox="0 0 40 40">
@@ -585,7 +587,7 @@ M 20 80 Q 100 20 180 80 T 180 180</textarea>
                       stroke-width="2"
                     ></path>
                   </svg>
-                  波浪
+                  dalga
                 </div>
                 <div class="preset-btn" onclick="setPreset('heart')">
                   <svg viewBox="0 0 40 40">
@@ -596,7 +598,7 @@ M 20 80 Q 100 20 180 80 T 180 180</textarea>
                       stroke-width="2"
                     ></path>
                   </svg>
-                  心形
+                  kalp şekli
                 </div>
                 <div class="preset-btn" onclick="setPreset('circle')">
                   <svg viewBox="0 0 40 40">
@@ -609,7 +611,7 @@ M 20 80 Q 100 20 180 80 T 180 180</textarea>
                       stroke-width="2"
                     ></circle>
                   </svg>
-                  圆形
+                  yuvarlak
                 </div>
                 <div class="preset-btn" onclick="setPreset('star')">
                   <svg viewBox="0 0 40 40">
@@ -620,7 +622,7 @@ M 20 80 Q 100 20 180 80 T 180 180</textarea>
                       stroke-width="2"
                     ></polygon>
                   </svg>
-                  星形
+                  yıldız şekli
                 </div>
                 <div class="preset-btn" onclick="setPreset('arrow')">
                   <svg viewBox="0 0 40 40">
@@ -631,7 +633,7 @@ M 20 80 Q 100 20 180 80 T 180 180</textarea>
                       stroke-width="2"
                     ></path>
                   </svg>
-                  箭头
+                  ok
                 </div>
                 <div class="preset-btn" onclick="setPreset('check')">
                   <svg viewBox="0 0 40 40">
@@ -642,38 +644,38 @@ M 20 80 Q 100 20 180 80 T 180 180</textarea>
                       stroke-width="2"
                     ></path>
                   </svg>
-                  勾选
+                  Kontrol et
                 </div>
               </div>
 
               <div class="info">
-                <strong>路径命令:</strong>
+                <strong>yol komutu:</strong>
                 <br />
                 <code>M</code>
-                移动到 ·
+                taşınmak ·
                 <code>L</code>
-                直线 ·
+                düz çizgi ·
                 <code>H</code>
-                水平线 ·
+                yatay çizgi ·
                 <code>V</code>
-                垂直线
+                dikey çizgi
                 <br />
                 <code>Q</code>
-                二次贝塞尔 ·
+                İkinci Dereceden Bezier ·
                 <code>C</code>
-                三次贝塞尔 ·
+                Kübik Bezier ·
                 <code>A</code>
-                弧线 ·
+                yay ·
                 <code>Z</code>
-                闭合
+                kapalı
               </div>
             </div>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

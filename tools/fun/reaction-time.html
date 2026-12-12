@@ -1,34 +1,40 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>反应时间测试 - WebUtils</title>
+    <title>reaksiyon süresi testi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="测试你的反应速度，记录最佳成绩" />
-    <meta name="keywords" content="反应时间 reaction time 测试 速度 脑力" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Tepki hızınızı test edin ve en iyi skorunuzu kaydedin" />
+    <meta name="keywords" content="tepki süresi reaction time test hızı beyin gücü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fun/reaction-time" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fun/reaction-time" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="反应时间测试 - WebUtils" />
-    <meta property="og:description" content="测试你的反应速度，记录最佳成绩" />
+    <meta property="og:title" content="reaksiyon süresi testi - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Tepki hızınızı test edin ve en iyi skorunuzu kaydedin"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fun/reaction-time" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fun/reaction-time" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="反应时间测试 - WebUtils" />
-    <meta name="twitter:description" content="测试你的反应速度，记录最佳成绩" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="reaksiyon süresi testi - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Tepki hızınızı test edin ve en iyi skorunuzu kaydedin"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +53,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "趣味工具",
-            "item": "https://tools.realtime-ai.chat/tools/fun/"
+            "name": "Eğlence",
+            "item": "https://tools.veridostu.com/tools/fun/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "反应时间测试",
-            "item": "https://tools.realtime-ai.chat/tools/fun/reaction-time"
+            "name": "reaksiyon süresi testi",
+            "item": "https://tools.veridostu.com/tools/fun/reaction-time"
           }
         ]
       }
@@ -69,7 +75,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "反应时间测试 - WebUtils",
+        "name": "reaksiyon süresi testi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -592,37 +598,39 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">反应时间测试</h1>
+    <h1 class="tool-page-heading">reaksiyon süresi testi</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="stats-row">
           <div class="stat-box">
-            <div class="stat-label">尝试次数</div>
+            <div class="stat-label">deneme sayısı</div>
             <div class="stat-value" id="attempts">0</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">平均反应</div>
+            <div class="stat-label">ortalama yanıt</div>
             <div class="stat-value" id="average">-- ms</div>
           </div>
           <div class="stat-box">
-            <div class="stat-label">最佳成绩</div>
+            <div class="stat-label">En iyi skor</div>
             <div class="stat-value best" id="best">-- ms</div>
           </div>
         </div>
 
         <div class="game-area waiting" id="gameArea" onclick="handleClick()">
           <div class="game-text" id="gameText">
-            等待绿色出现后点击！
-            <div class="game-subtext">点击任意位置开始</div>
+            Yeşil rengin görünmesini bekleyin ve ardından tıklayın.!
+            <div class="game-subtext">Başlamak için herhangi bir yeri tıklayın</div>
           </div>
         </div>
 
         <div class="history-section">
           <div class="history-title">
-            <span>最近记录</span>
-            <button class="clear-btn" onclick="clearHistory()">清除记录</button>
+            <span>son kayıtlar</span>
+            <button class="clear-btn" onclick="clearHistory()">geçmişi temizle</button>
           </div>
           <div class="history-grid" id="historyGrid">
             <div class="history-item">
@@ -649,26 +657,26 @@
         </div>
 
         <div class="info-box">
-          <h3>反应时间评级</h3>
+          <h3>reaksiyon süresi derecelendirmesi</h3>
           <div class="rating-list">
             <div class="rating-item">
-              <span class="label">极速</span>
+              <span class="label">Aşırı hız</span>
               <span class="range">&lt; 150ms</span>
             </div>
             <div class="rating-item">
-              <span class="label">非常快</span>
+              <span class="label">çok hızlı</span>
               <span class="range">150-200ms</span>
             </div>
             <div class="rating-item">
-              <span class="label">快速</span>
+              <span class="label">hızlı</span>
               <span class="range">200-250ms</span>
             </div>
             <div class="rating-item">
-              <span class="label">平均</span>
+              <span class="label">ortalama</span>
               <span class="range">250-300ms</span>
             </div>
             <div class="rating-item">
-              <span class="label">较慢</span>
+              <span class="label">daha yavaş</span>
               <span class="range">300-350ms</span>
             </div>
             <div class="rating-item">

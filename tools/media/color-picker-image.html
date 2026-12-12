@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片取色器 - WebUtils</title>
+    <title>Resim rengi seçici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="图片取色器，在线使用，媒体工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="图片取色器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Resim rengi seçici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="Resim rengi seçici" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/color-picker-image" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/color-picker-image" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片取色器 - WebUtils" />
+    <meta property="og:title" content="Resim rengi seçici - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="图片取色器，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Resim rengi seçici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/media/color-picker-image"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/color-picker-image" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片取色器 - WebUtils" />
+    <meta name="twitter:title" content="Resim rengi seçici - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="图片取色器，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Resim rengi seçici, çevrimiçi kullanım, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片取色器",
-            "item": "https://tools.realtime-ai.chat/tools/media/color-picker-image"
+            "name": "Resim rengi seçici",
+            "item": "https://tools.veridostu.com/tools/media/color-picker-image"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片取色器 - WebUtils",
+        "name": "Resim rengi seçici - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -516,36 +516,40 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>🎨 图片取色器</h1>
-          <button id="themeToggle" class="outline">🌙 暗色模式</button>
+          <h1>Resim rengi seçici</h1>
+          <button id="themeToggle" class="outline">🌙 karanlık mod</button>
         </header>
 
         <div class="drop-zone" id="dropZone">
-          <p>拖拽图片到此处，或点击选择文件</p>
+          <p>Resmi buraya sürükleyin veya dosyayı seçmek için tıklayın</p>
           <input type="file" id="fileInput" accept="image/*" style="display: none" />
-          <button onclick="document.getElementById('fileInput').click()" aria-label="选择图片">
-            选择图片
+          <button onclick="document.getElementById('fileInput').click()" aria-label="Resim seç">
+            Resim seç
           </button>
         </div>
 
         <div class="zoom-controls" style="display: none" id="zoomControls">
-          <button onclick="zoomCanvas(1.2)" aria-label="🔍 放大">🔍 放大</button>
-          <button onclick="zoomCanvas(0.8)" aria-label="🔍 缩小">🔍 缩小</button>
-          <button onclick="zoomCanvas(1, true)" aria-label="↺ 重置">↺ 重置</button>
+          <button onclick="zoomCanvas(1.2)" aria-label="🔍 Yakınlaştır">🔍 Yakınlaştır</button>
+          <button onclick="zoomCanvas(0.8)" aria-label="🔍 uzaklaştırmak">🔍 uzaklaştırmak</button>
+          <button onclick="zoomCanvas(1, true)" aria-label="↺ Sıfırla">↺ Sıfırla</button>
           <label style="display: flex; align-items: center; gap: 0.5rem">
             <input type="checkbox" id="magnifierToggle" checked="" />
-            放大镜
+            büyüteç
           </label>
         </div>
 
         <div class="canvas-container" id="canvasContainer">
           <canvas id="imageCanvas"></canvas>
-          <div class="placeholder" id="placeholder">请上传图片开始取色</div>
+          <div class="placeholder" id="placeholder">
+            Renk seçmeye başlamak için lütfen bir resim yükleyin
+          </div>
         </div>
 
         <div class="color-preview">
@@ -558,10 +562,10 @@
                 id="hexValue"
                 value="#FFFFFF"
                 readonly=""
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <button onclick="copyColor('hex')" aria-label="复制">复制</button>
+              <button onclick="copyColor('hex')" aria-label="Kopyala">Kopyala</button>
             </div>
             <div class="color-value">
               <label for="input-rgb-">RGB:</label>
@@ -570,10 +574,10 @@
                 id="rgbValue"
                 value="rgb(255, 255, 255)"
                 readonly=""
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <button onclick="copyColor('rgb')" aria-label="复制">复制</button>
+              <button onclick="copyColor('rgb')" aria-label="Kopyala">Kopyala</button>
             </div>
             <div class="color-value">
               <label for="input-hsl-">HSL:</label>
@@ -582,18 +586,18 @@
                 id="hslValue"
                 value="hsl(0, 0%, 100%)"
                 readonly=""
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <button onclick="copyColor('hsl')" aria-label="复制">复制</button>
+              <button onclick="copyColor('hsl')" aria-label="Kopyala">Kopyala</button>
             </div>
           </div>
         </div>
 
-        <h3 class="history-title">📋 取色历史</h3>
+        <h3 class="history-title">📋 renk geçmişi</h3>
         <div class="color-history" id="colorHistory"></div>
         <button onclick="clearHistory()" class="secondary outline" style="margin-top: 1rem">
-          清空历史
+          Geçmişi temizle
         </button>
 
         <div class="magnifier" id="magnifier">

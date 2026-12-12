@@ -1,37 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>二维码生成器 - WebUtils</title>
+    <title>QR kod oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="生成自定义颜色和大小的二维码" />
-    <meta name="keywords" content="二维码 qrcode 生成 扫码" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Özel renk ve boyutlarda QR kodları oluşturun" />
+    <meta name="keywords" content="QR kodu qrcode Tarama kodu oluştur" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/qrcode-generator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/qrcode-generator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="二维码生成器 - WebUtils" />
-    <meta property="og:description" content="生成自定义颜色和大小的二维码" />
+    <meta property="og:title" content="QR kod oluşturucu - Veridostu Araçlar" />
+    <meta property="og:description" content="Özel renk ve boyutlarda QR kodları oluşturun" />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/qrcode-generator"
+      content="https://tools.veridostu.com/tools/generator/qrcode-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="二维码生成器 - WebUtils" />
-    <meta name="twitter:description" content="生成自定义颜色和大小的二维码" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="QR kod oluşturucu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Özel renk ve boyutlarda QR kodları oluşturun" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "二维码生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/qrcode-generator"
+            "name": "QR kod oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/qrcode-generator"
           }
         ]
       }
@@ -72,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "二维码生成器 - WebUtils",
+        "name": "QR kod oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -847,9 +847,11 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">二维码生成器</h1>
+    <h1 class="tool-page-heading">QR kod oluşturucu</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
@@ -857,20 +859,20 @@
           <div class="grid-2col">
             <!-- Input Panel -->
             <div class="card">
-              <h2 class="card-title">输入内容</h2>
+              <h2 class="card-title">İçeriği girin</h2>
 
               <div class="input-group">
-                <label for="textInput">文本或 URL</label>
+                <label for="textInput">metin veya URL</label>
                 <textarea
                   id="textInput"
                   name="qr-text"
-                  placeholder="输入要编码的文本或 URL…"
+                  placeholder="Kodlanacak metni girin veya URL…"
                   autocomplete="off"
                 ></textarea>
               </div>
 
               <div class="input-group">
-                <label for="qrSize">二维码大小 (px)</label>
+                <label for="qrSize">QR kodu boyutu (px)</label>
                 <input
                   type="number"
                   id="qrSize"
@@ -879,16 +881,16 @@
                   min="64"
                   max="1024"
                   step="32"
-                  placeholder="例如 256"
+                  placeholder="örneğin 256"
                   autocomplete="off"
                 />
               </div>
 
               <div class="input-group">
-                <span class="input-label">颜色</span>
+                <span class="input-label">renk</span>
                 <div class="color-row">
                   <div class="color-group">
-                    <label for="fgColor">前景色</label>
+                    <label for="fgColor">ön plan rengi</label>
                     <input
                       type="color"
                       id="fgColor"
@@ -898,7 +900,7 @@
                     />
                   </div>
                   <div class="color-group">
-                    <label for="bgColor">背景色</label>
+                    <label for="bgColor">arka plan rengi</label>
                     <input
                       type="color"
                       id="bgColor"
@@ -915,27 +917,27 @@
                   class="primary"
                   type="button"
                   onclick="generateQR()"
-                  aria-label="生成二维码"
+                  aria-label="QR kodu oluştur"
                 >
-                  生成二维码
+                  QR kodu oluştur
                 </button>
-                <button type="button" onclick="clearInput()" aria-label="清空">清空</button>
+                <button type="button" onclick="clearInput()" aria-label="Temizle">Temizle</button>
               </div>
             </div>
 
             <!-- Preview Panel -->
             <div class="card">
-              <h2 class="card-title">预览</h2>
+              <h2 class="card-title">Önizleme</h2>
 
               <div class="qr-canvas">
                 <canvas id="qrCanvas" width="256" height="256"></canvas>
               </div>
 
               <div class="btn-row">
-                <button class="success" onclick="downloadQR()" aria-label="下载 PNG">
-                  下载 PNG
+                <button class="success" onclick="downloadQR()" aria-label="İndir PNG">
+                  İndir PNG
                 </button>
-                <button onclick="copyQR()" aria-label="复制到剪贴板">复制到剪贴板</button>
+                <button onclick="copyQR()" aria-label="panoya kopyala">panoya kopyala</button>
               </div>
 
               <div class="qr-info" id="qrInfo"></div>
@@ -943,40 +945,48 @@
           </div>
         </div>
         <section class="faq-section">
-          <h2>常见问题</h2>
+          <h2>SSS</h2>
           <details class="faq-item">
-            <summary>二维码生成器安全吗？输入的内容会上传服务器吗？</summary>
+            <summary>QR kod oluşturucu güvenli mi? Girilen içerik sunucuya yüklenecek mi??</summary>
             <p>
-              完全安全。所有二维码生成都在你的浏览器本地完成，输入的文本或 URL
-              不会上传到任何服务器，也不会被记录。
+              Tamamen güvenli. Tüm QR kodu oluşturma işlemi yerel olarak tarayıcınızda, girilen
+              metinde veya URL Hiçbir sunucuya yüklenmeyecek ve oturum açılmayacak.
             </p>
           </details>
           <details class="faq-item">
-            <summary>生成的二维码图片可以下载保存吗？</summary>
+            <summary>Oluşturulan QR kod görseli indirilip kaydedilebilir mi??</summary>
             <p>
-              可以。点击「下载 PNG」按钮即可将二维码保存为高清 PNG
-              图片到本地；也可以点击「复制到剪贴板」直接粘贴使用。
+              Evet. Tıklayın「İndir PNG」QR kodunu yüksek çözünürlüklü olarak kaydetmek için düğmeye
+              tıklayın PNG Yerele resim; Ayrıca tıklayabilirsiniz「panoya kopyala」Doğrudan
+              yapıştırın ve kullanın.
             </p>
           </details>
           <details class="faq-item">
-            <summary>二维码的大小和颜色可以自定义吗？</summary>
+            <summary>QR kodun boyutu ve rengi özelleştirilebilir mi??</summary>
             <p>
-              可以。在左侧设置面板中，可以自由调整二维码的像素尺寸（64 px 到 1024
-              px），以及前景色和背景色，实时预览效果。
+              Evet. Soldaki ayarlar panelinde QR kodunun piksel boyutunu serbestçe
+              ayarlayabilirsiniz(64 px varış 1024 px), Ön plan rengi ve arka plan renginin yanı sıra
+              gerçek zamanlı önizleme efekti.
             </p>
           </details>
           <details class="faq-item">
-            <summary>二维码能存储多少内容？有字符数限制吗？</summary>
+            <summary>
+              Bir QR kodu ne kadar içerik depolayabilir? Karakter sınırlaması var mı??
+            </summary>
             <p>
-              二维码的容量取决于纠错级别和内容类型。纯数字最多约 7089 字符，字母数字约 4296
-              字符，UTF-8 文本（含中文）约 1817
-              字节。内容越多，二维码越复杂，扫描难度也越大，建议尽量精简。
+              Bir QR kodunun kapasitesi, hata düzeltme düzeyine ve içerik türüne bağlıdır. Saf
+              sayılar en fazla yaklaşıktır. 7089 Karakterler, alfanümerik yakl. 4296 karakter, UTF-8
+              Metin (Çince dahil) yakl. 1817 Bayt. İçerik ne kadar fazla olursa, QR kodu o kadar
+              karmaşık olacak ve taranması da o kadar zor olacaktır. Mümkün olduğu kadar kısa
+              tutulması tavsiye edilir..
             </p>
           </details>
           <details class="faq-item">
-            <summary>二维码生成器可以离线使用吗？</summary>
+            <summary>QR kod oluşturucu çevrimdışı olarak kullanılabilir mi??</summary>
             <p>
-              可以。本工具是单文件 HTML，把页面保存到本地后即使断网也能正常使用，无需安装或注册。
+              Evet. Bu araç tek bir dosyadır HTML, Sayfayı yerel olarak kaydettikten sonra İnternet
+              bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli
+              değildir..
             </p>
           </details>
         </section>
@@ -1021,20 +1031,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/#generator"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/#generator"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "二维码生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/qrcode-generator"
+            "name": "QR kod oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/qrcode-generator"
           }
         ]
       }
@@ -1046,42 +1056,42 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "二维码生成器安全吗？输入的内容会上传服务器吗？",
+            "name": "QR kod oluşturucu güvenli mi? Girilen içerik sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有二维码生成都在你的浏览器本地完成，输入的文本或 URL 不会上传到任何服务器，也不会被记录。"
+              "text": "Tamamen güvenli. Tüm QR kodu oluşturma işlemi yerel olarak tarayıcınızda, girilen metinde veya URL Hiçbir sunucuya yüklenmeyecek ve oturum açılmayacak。"
             }
           },
           {
             "@type": "Question",
-            "name": "生成的二维码图片可以下载保存吗？",
+            "name": "Oluşturulan QR kod görseli indirilip kaydedilebilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。点击「下载 PNG」按钮即可将二维码保存为高清 PNG 图片到本地；也可以点击「复制到剪贴板」直接粘贴使用。"
+              "text": "Evet. Tıklayın「İndir PNG」QR kodunu yüksek çözünürlüklü olarak kaydetmek için düğmeye tıklayın PNG Yerele resim; Ayrıca tıklayabilirsiniz「panoya kopyala」Doğrudan yapıştırın ve kullanın。"
             }
           },
           {
             "@type": "Question",
-            "name": "二维码的大小和颜色可以自定义吗？",
+            "name": "QR kodun boyutu ve rengi özelleştirilebilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。在左侧设置面板中，可以自由调整二维码的像素尺寸（64 px 到 1024 px），以及前景色和背景色，实时预览效果。"
+              "text": "Evet. Soldaki ayarlar panelinde QR kodunun piksel boyutunu serbestçe ayarlayabilirsiniz（64 px varış 1024 px），Ön plan rengi ve arka plan renginin yanı sıra gerçek zamanlı önizleme efekti。"
             }
           },
           {
             "@type": "Question",
-            "name": "二维码能存储多少内容？有字符数限制吗？",
+            "name": "Bir QR kodu ne kadar içerik depolayabilir? Karakter sınırlaması var mı?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "二维码的容量取决于纠错级别和内容类型。纯数字最多约 7089 字符，字母数字约 4296 字符，UTF-8 文本（含中文）约 1817 字节。内容越多，二维码越复杂，扫描难度也越大，建议尽量精简。"
+              "text": "Bir QR kodunun kapasitesi, hata düzeltme düzeyine ve içerik türüne bağlıdır. Saf sayılar en fazla yaklaşıktır. 7089 Karakterler, alfanümerik yakl. 4296 karakter，UTF-8 Metin (Çince dahil) yakl. 1817 Bayt. İçerik ne kadar fazla olursa, QR kodu o kadar karmaşık olacak ve taranması da o kadar zor olacaktır. Mümkün olduğu kadar kısa tutulması tavsiye edilir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "二维码生成器可以离线使用吗？",
+            "name": "QR kod oluşturucu çevrimdışı olarak kullanılabilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。本工具是单文件 HTML，把页面保存到本地后即使断网也能正常使用，无需安装或注册。"
+              "text": "Evet. Bu araç tek bir dosyadır HTML，Sayfayı yerel olarak kaydettikten sonra İnternet bağlantısı kesilse bile normal şekilde kullanılabilir. Kurulum veya kayıt gerekli değildir.。"
             }
           }
         ]

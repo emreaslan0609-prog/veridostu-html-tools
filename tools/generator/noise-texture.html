@@ -1,46 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>噪点纹理生成器 - WebUtils</title>
+    <title>Gürültü dokusu üreteci | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="噪点纹理生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Gürültü dokusu oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="keywords" content="噪点纹理生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="Gürültü dokusu üreteci" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/noise-texture" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/noise-texture" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="噪点纹理生成器 - WebUtils" />
+    <meta property="og:title" content="Gürültü dokusu üreteci - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="噪点纹理生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Gürültü dokusu oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/noise-texture"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/noise-texture" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="噪点纹理生成器 - WebUtils" />
+    <meta name="twitter:title" content="Gürültü dokusu üreteci - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="噪点纹理生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Gürültü dokusu oluşturucu, tek tıklamayla çevrimiçi oluşturma, oluşturucu, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -59,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "噪点纹理生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/noise-texture"
+            "name": "Gürültü dokusu üreteci",
+            "item": "https://tools.veridostu.com/tools/generator/noise-texture"
           }
         ]
       }
@@ -81,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "噪点纹理生成器 - WebUtils",
+        "name": "Gürültü dokusu üreteci - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -477,13 +474,15 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>噪点纹理生成器</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>Gürültü dokusu üreteci</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </header>
 
         <div class="preview-area">
@@ -492,50 +491,50 @@
 
         <div class="controls">
           <div class="control-group">
-            <label>噪点类型</label>
+            <label>Gürültü türü</label>
             <div class="noise-types">
-              <div class="noise-type active" data-type="random">随机噪点</div>
-              <div class="noise-type" data-type="perlin">柏林噪声</div>
-              <div class="noise-type" data-type="grain">胶片颗粒</div>
-              <div class="noise-type" data-type="static">静态噪声</div>
-              <div class="noise-type" data-type="clouds">云彩纹理</div>
-              <div class="noise-type" data-type="marble">大理石</div>
+              <div class="noise-type active" data-type="random">rastgele gürültü</div>
+              <div class="noise-type" data-type="perlin">Berlin gürültüsü</div>
+              <div class="noise-type" data-type="grain">film tanesi</div>
+              <div class="noise-type" data-type="static">Statik gürültü</div>
+              <div class="noise-type" data-type="clouds">bulut dokusu</div>
+              <div class="noise-type" data-type="marble">Mermer</div>
             </div>
           </div>
 
           <div class="control-group">
-            <label>前景颜色</label>
+            <label>ön plan rengi</label>
             <div class="color-inputs">
-              <input type="color" id="fgColor" value="#000000" aria-label="颜色选择器" />
+              <input type="color" id="fgColor" value="#000000" aria-label="renk seçici" />
               <input
                 type="text"
                 id="fgColorText"
                 value="#000000"
                 maxlength="7"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="control-group">
-            <label>背景颜色</label>
+            <label>arka plan rengi</label>
             <div class="color-inputs">
-              <input type="color" id="bgColor" value="#ffffff" aria-label="颜色选择器" />
+              <input type="color" id="bgColor" value="#ffffff" aria-label="renk seçici" />
               <input
                 type="text"
                 id="bgColorText"
                 value="#ffffff"
                 maxlength="7"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
             </div>
           </div>
 
           <div class="control-group">
             <label>
-              噪点强度:
+              Gürültü yoğunluğu:
               <span class="range-value" id="intensityValue">50</span>
               %
             </label>
@@ -544,7 +543,7 @@
 
           <div class="control-group">
             <label>
-              噪点密度:
+              Gürültü yoğunluğu:
               <span class="range-value" id="densityValue">50</span>
               %
             </label>
@@ -553,7 +552,7 @@
 
           <div class="control-group">
             <label>
-              噪点大小:
+              Gürültü boyutu:
               <span class="range-value" id="grainSizeValue">1</span>
             </label>
             <input type="range" id="grainSize" min="1" max="10" value="1" />
@@ -561,14 +560,14 @@
 
           <div class="control-group">
             <label>
-              缩放比例:
+              Yakınlaştırma oranı:
               <span class="range-value" id="scaleValue">50</span>
             </label>
             <input type="range" id="scale" min="10" max="200" value="50" />
           </div>
 
           <div class="control-group">
-            <label>画布尺寸</label>
+            <label>tuval boyutu</label>
             <div class="size-presets">
               <button class="size-preset outline" data-size="256">256</button>
               <button class="size-preset outline" data-size="512">512</button>
@@ -580,20 +579,20 @@
           <div class="control-group">
             <label>
               <input type="checkbox" id="monochrome" checked="" />
-              单色模式
+              Tek renkli mod
             </label>
             <label>
               <input type="checkbox" id="seamless" />
-              无缝平铺
+              Kusursuz döşeme
             </label>
           </div>
         </div>
 
         <div class="btn-group">
-          <button id="generateBtn">生成噪点</button>
-          <button id="randomBtn" class="secondary">随机生成</button>
-          <button id="downloadPng" class="outline">下载 PNG</button>
-          <button id="downloadJpg" class="outline">下载 JPG</button>
+          <button id="generateBtn">gürültü yaratmak</button>
+          <button id="randomBtn" class="secondary">rastgele oluşturulmuş</button>
+          <button id="downloadPng" class="outline">İndir PNG</button>
+          <button id="downloadJpg" class="outline">İndir JPG</button>
         </div>
       </div>
     </div>

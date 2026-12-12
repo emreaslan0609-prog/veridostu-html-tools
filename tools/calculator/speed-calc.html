@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>网速计算器 - WebUtils</title>
+    <title>İnternet hızı hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="网速计算器，快速计算结果，计算器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="网速计算器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="İnternet hızı hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcı yerel işlemi"
+    />
+    <meta name="keywords" content="İnternet hızı hesaplayıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/calculator/speed-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/calculator/speed-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="网速计算器 - WebUtils" />
+    <meta property="og:title" content="İnternet hızı hesaplayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="网速计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="İnternet hızı hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcı yerel işlemi"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/calculator/speed-calc" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/calculator/speed-calc" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="网速计算器 - WebUtils" />
+    <meta name="twitter:title" content="İnternet hızı hesaplayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="网速计算器，快速计算结果，计算器，浏览器本地运行无需上传"
+      content="İnternet hızı hesaplayıcı, hızlı hesaplama sonuçları, hesap makinesi, yüklemeden tarayıcı yerel işlemi"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "网速计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/speed-calc"
+            "name": "İnternet hızı hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/calculator/speed-calc"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "网速计算器 - WebUtils",
+        "name": "İnternet hızı hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -421,31 +424,35 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
         <header>
-          <h1>网速计算器</h1>
+          <h1>İnternet hızı hesaplayıcı</h1>
           <button id="themeToggle" class="outline" onclick="toggleTheme()" aria-label="🌙">
             🌙
           </button>
         </header>
 
         <div class="tabs">
-          <button class="active" onclick="showTab('convert')" aria-label="单位转换">
-            单位转换
+          <button class="active" onclick="showTab('convert')" aria-label="Birim dönüştürme">
+            Birim dönüştürme
           </button>
-          <button onclick="showTab('download')" aria-label="下载时间">下载时间</button>
-          <button onclick="showTab('bandwidth')" aria-label="带宽估算">带宽估算</button>
+          <button onclick="showTab('download')" aria-label="İndirme zamanı">İndirme zamanı</button>
+          <button onclick="showTab('bandwidth')" aria-label="Bant genişliği tahmini">
+            Bant genişliği tahmini
+          </button>
         </div>
 
         <div id="convert" class="tab-content active">
           <div class="calc-box">
-            <h3>网速单位转换</h3>
+            <h3>İnternet hızı birimi dönüşümü</h3>
             <div class="input-row">
               <div>
-                <label for="input---">数值</label>
+                <label for="input---">sayısal değer</label>
                 <input
                   type="number"
                   id="speedValue"
@@ -453,19 +460,19 @@
                   min="0"
                   step="any"
                   oninput="convertSpeed()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label>单位</label>
+                <label>birim</label>
                 <select id="speedUnit" onchange="convertSpeed()">
-                  <option value="Mbps" selected="">Mbps (兆比特/秒)</option>
-                  <option value="Kbps">Kbps (千比特/秒)</option>
-                  <option value="Gbps">Gbps (吉比特/秒)</option>
-                  <option value="MBps">MB/s (兆字节/秒)</option>
-                  <option value="KBps">KB/s (千字节/秒)</option>
-                  <option value="GBps">GB/s (吉字节/秒)</option>
+                  <option value="Mbps" selected="">Mbps (megabit/saniye)</option>
+                  <option value="Kbps">Kbps (Kilobit/saniye)</option>
+                  <option value="Gbps">Gbps (Gigabit/saniye)</option>
+                  <option value="MBps">MB/s (megabayt/saniye)</option>
+                  <option value="KBps">KB/s (Kilobayt/saniye)</option>
+                  <option value="GBps">GB/s (gigabayt/saniye)</option>
                 </select>
               </div>
             </div>
@@ -501,22 +508,22 @@
 
         <div id="download" class="tab-content">
           <div class="calc-box">
-            <h3>下载时间计算</h3>
+            <h3>İndirme süresi hesaplaması</h3>
             <div class="input-row">
               <div>
-                <label for="input-----">文件大小</label>
+                <label for="input-----">dosya boyutu</label>
                 <input
                   type="number"
                   id="fileSize"
                   value="1"
                   min="0"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label>大小单位</label>
+                <label>boyut birimi</label>
                 <select id="sizeUnit">
                   <option value="GB" selected="">GB</option>
                   <option value="MB">MB</option>
@@ -527,19 +534,19 @@
             </div>
             <div class="input-row" style="margin-top: 1rem">
               <div>
-                <label for="input-----">下载速度</label>
+                <label for="input-----">İndirme hızı</label>
                 <input
                   type="number"
                   id="downloadSpeed"
                   value="100"
                   min="0"
                   step="any"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div>
-                <label>速度单位</label>
+                <label>hız ünitesi</label>
                 <select id="downloadSpeedUnit">
                   <option value="Mbps" selected="">Mbps</option>
                   <option value="MBps">MB/s</option>
@@ -548,27 +555,31 @@
                 </select>
               </div>
             </div>
-            <button onclick="calcDownloadTime()" style="margin-top: 1rem" aria-label="计算下载时间">
-              计算下载时间
+            <button
+              onclick="calcDownloadTime()"
+              style="margin-top: 1rem"
+              aria-label="İndirme süresini hesaplayın"
+            >
+              İndirme süresini hesaplayın
             </button>
 
-            <div class="result-highlight" id="downloadTime">0 秒</div>
+            <div class="result-highlight" id="downloadTime">0 saniye</div>
 
             <div class="result-grid">
               <div class="result-card">
-                <h5>秒</h5>
+                <h5>saniye</h5>
                 <div class="value" id="timeSec">0</div>
               </div>
               <div class="result-card">
-                <h5>分钟</h5>
+                <h5>dakika</h5>
                 <div class="value" id="timeMin">0</div>
               </div>
               <div class="result-card">
-                <h5>小时</h5>
+                <h5>saat</h5>
                 <div class="value" id="timeHour">0</div>
               </div>
               <div class="result-card">
-                <h5>实际下载速度</h5>
+                <h5>gerçek indirme hızı</h5>
                 <div class="value" id="actualSpeed">0 MB/s</div>
               </div>
             </div>
@@ -577,79 +588,85 @@
 
         <div id="bandwidth" class="tab-content">
           <div class="calc-box">
-            <h3>带宽需求估算</h3>
-            <p style="color: var(--pico-muted-color)">估算不同场景所需的网络带宽</p>
+            <h3>Bant Genişliği Gereksinimi Tahmini</h3>
+            <p style="color: var(--pico-muted-color)">
+              Farklı senaryolar için gereken ağ bant genişliğini tahmin edin
+            </p>
 
-            <label for="input--------">同时在线设备数</label>
+            <label for="input--------">Aynı anda çevrimiçi olan cihaz sayısı</label>
             <input
               type="number"
               id="deviceCount"
               value="5"
               min="1"
-              aria-label="数字输入框"
-              placeholder="请输入数字输入框"
+              aria-label="Numara giriş kutusu"
+              placeholder="Lütfen numara giriş kutusuna girin"
             />
 
-            <label>主要用途</label>
+            <label>Ana amaç</label>
             <select id="mainUsage">
-              <option value="browse">网页浏览/办公 (2 Mbps/设备)</option>
-              <option value="video720">720P视频 (5 Mbps/设备)</option>
-              <option value="video1080" selected="">1080P视频 (10 Mbps/设备)</option>
-              <option value="video4k">4K视频 (25 Mbps/设备)</option>
-              <option value="gaming">在线游戏 (5 Mbps/设备)</option>
-              <option value="videocall">视频会议 (8 Mbps/设备)</option>
+              <option value="browse">web'de gezinme/ofis (2 Mbps/Ekipman)</option>
+              <option value="video720">720Pvideo (5 Mbps/Ekipman)</option>
+              <option value="video1080" selected="">1080Pvideo (10 Mbps/Ekipman)</option>
+              <option value="video4k">4Kvideo (25 Mbps/Ekipman)</option>
+              <option value="gaming">çevrimiçi oyunlar (5 Mbps/Ekipman)</option>
+              <option value="videocall">video konferans (8 Mbps/Ekipman)</option>
             </select>
 
-            <button onclick="calcBandwidth()" style="margin-top: 1rem" aria-label="计算推荐带宽">
-              计算推荐带宽
+            <button
+              onclick="calcBandwidth()"
+              style="margin-top: 1rem"
+              aria-label="Önerilen bant genişliğini hesaplayın"
+            >
+              Önerilen bant genişliğini hesaplayın
             </button>
 
             <div class="result-highlight" id="recommendedBandwidth">0 Mbps</div>
 
             <div class="result-grid">
               <div class="result-card">
-                <h5>基础需求</h5>
+                <h5>Temel ihtiyaçlar</h5>
                 <div class="value" id="baseBandwidth">0 Mbps</div>
               </div>
               <div class="result-card">
-                <h5>推荐冗余 (1.5x)</h5>
+                <h5>Artıklık önerilir (1.5x)</h5>
                 <div class="value" id="bufferBandwidth">0 Mbps</div>
               </div>
               <div class="result-card">
-                <h5>每设备分配</h5>
+                <h5>Cihaz başına atandı</h5>
                 <div class="value" id="perDeviceBandwidth">0 Mbps</div>
               </div>
             </div>
 
-            <h4 style="margin-top: 1.5rem">常见宽带套餐对比</h4>
+            <h4 style="margin-top: 1.5rem">Yaygın geniş bant paketlerinin karşılaştırılması</h4>
             <table>
               <thead>
                 <tr>
-                  <th>套餐</th>
-                  <th>理论下载</th>
-                  <th>适合场景</th>
+                  <th>Paket</th>
+                  <th>Teori indir</th>
+                  <th>Sahne için uygun</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
                   <td>100M</td>
                   <td>12.5 MB/s</td>
-                  <td>小家庭，3-5设备</td>
+                  <td>küçük aile, 3-5Ekipman</td>
                 </tr>
                 <tr>
                   <td>200M</td>
                   <td>25 MB/s</td>
-                  <td>中等家庭，5-8设备</td>
+                  <td>orta sınıf aile, 5-8Ekipman</td>
                 </tr>
                 <tr>
                   <td>500M</td>
                   <td>62.5 MB/s</td>
-                  <td>大家庭/工作室</td>
+                  <td>büyük aile/stüdyo</td>
                 </tr>
                 <tr>
                   <td>1000M</td>
                   <td>125 MB/s</td>
-                  <td>高需求/小企业</td>
+                  <td>yüksek talep/küçük işletme</td>
                 </tr>
               </tbody>
             </table>
@@ -657,44 +674,44 @@
         </div>
 
         <div class="unit-table">
-          <h4>网速单位换算关系</h4>
+          <h4>İnternet hızı birimi dönüşüm ilişkisi</h4>
           <table>
             <thead>
               <tr>
-                <th>单位</th>
-                <th>全称</th>
-                <th>换算</th>
+                <th>birim</th>
+                <th>tam ad</th>
+                <th>Dönüşüm</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td>1 Byte</td>
-                <td>字节</td>
-                <td>= 8 bits (比特)</td>
+                <td>Bayt</td>
+                <td>= 8 bits (Bitler)</td>
               </tr>
               <tr>
                 <td>1 KB</td>
-                <td>千字节</td>
+                <td>Kilobayt</td>
                 <td>= 1024 Bytes</td>
               </tr>
               <tr>
                 <td>1 MB</td>
-                <td>兆字节</td>
+                <td>megabayt</td>
                 <td>= 1024 KB</td>
               </tr>
               <tr>
                 <td>1 GB</td>
-                <td>吉字节</td>
+                <td>gigabayt</td>
                 <td>= 1024 MB</td>
               </tr>
               <tr>
                 <td>1 Mbps</td>
-                <td>兆比特每秒</td>
+                <td>saniyede megabit</td>
                 <td>= 0.125 MB/s</td>
               </tr>
               <tr>
                 <td>100 Mbps</td>
-                <td>100兆宽带</td>
+                <td>100mega geniş bant</td>
                 <td>≈ 12.5 MB/s</td>
               </tr>
             </tbody>

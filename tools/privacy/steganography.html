@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>图片隐写术工具 - WebUtils</title>
+    <title>Görüntü Steganografi Aracı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="图片隐写术工具，在线使用，隐私安全，浏览器本地运行无需上传" />
-    <meta name="keywords" content="steganography 图片隐写术工具" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Görüntü steganografi aracı, çevrimiçi kullanım, gizlilik ve güvenlik, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
+    />
+    <meta name="keywords" content="steganography Görüntü Steganografi Aracı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/privacy/steganography" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/privacy/steganography" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="图片隐写术工具 - WebUtils" />
+    <meta property="og:title" content="Görüntü Steganografi Aracı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="图片隐写术工具，在线使用，隐私安全，浏览器本地运行无需上传"
+      content="Görüntü steganografi aracı, çevrimiçi kullanım, gizlilik ve güvenlik, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/privacy/steganography" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/privacy/steganography" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="图片隐写术工具 - WebUtils" />
+    <meta name="twitter:title" content="Görüntü Steganografi Aracı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="图片隐写术工具，在线使用，隐私安全，浏览器本地运行无需上传"
+      content="Görüntü steganografi aracı, çevrimiçi kullanım, gizlilik ve güvenlik, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "隐私安全",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/"
+            "name": "Gizlilik",
+            "item": "https://tools.veridostu.com/tools/privacy/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "图片隐写术工具",
-            "item": "https://tools.realtime-ai.chat/tools/privacy/steganography"
+            "name": "Görüntü Steganografi Aracı",
+            "item": "https://tools.veridostu.com/tools/privacy/steganography"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "图片隐写术工具 - WebUtils",
+        "name": "Görüntü Steganografi Aracı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -535,92 +538,107 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>图片隐写术工具</h1>
-          <button id="themeToggle" class="outline">切换主题</button>
+          <h1>Görüntü Steganografi Aracı</h1>
+          <button id="themeToggle" class="outline">temayı değiştir</button>
         </header>
 
         <div class="info-box">
-          <strong>什么是隐写术？</strong>
+          <strong>steganografi nedir?</strong>
           <br />
-          隐写术是一种将秘密信息隐藏在普通载体（如图片）中的技术。本工具使用LSB（最低有效位）算法，将信息编码到图片像素的最低位中，肉眼无法察觉变化。
+          Steganografi, gizli bilgilerin resim gibi ortak bir taşıyıcıda saklanmasına yönelik bir
+          tekniktir. Bu aracı kullanLSB(Bilgileri resim piksellerinin en düşük bitlerine kodlayan ve
+          değişiklikleri çıplak gözle görülemeyen hale getiren En Az Önemli Bit) algoritması..
         </div>
 
         <div class="tabs">
-          <button class="tab-btn active" data-tab="encode">隐藏信息</button>
-          <button class="tab-btn" data-tab="decode">提取信息</button>
+          <button class="tab-btn active" data-tab="encode">Bilgileri gizle</button>
+          <button class="tab-btn" data-tab="decode">Bilgiyi çıkarın</button>
         </div>
 
         <!-- 隐藏信息标签页 -->
         <div class="tab-content active" id="encodeTab">
           <div class="panel">
-            <h3>1. 选择载体图片</h3>
+            <h3>1. Taşıyıcı resmini seçin</h3>
             <div class="drop-zone" id="encodeDropZone">
               <input type="file" id="encodeFileInput" accept="image/png,image/bmp" />
-              <p>点击或拖拽图片到此处</p>
-              <small>支持 PNG 格式（推荐）</small>
+              <p>Resmi buraya tıklayın veya sürükleyin</p>
+              <small>destek PNG Biçim (önerilir))</small>
             </div>
-            <img id="encodePreview" class="image-preview" alt="编码预览图" style="display: none" />
+            <img
+              id="encodePreview"
+              class="image-preview"
+              alt="Kodlama önizlemesi"
+              style="display: none"
+            />
             <div class="stats-row" id="encodeStats" style="display: none">
               <div class="stat-item">
-                尺寸:
+                Boyut:
                 <span class="stat-value" id="imgSize">-</span>
               </div>
               <div class="stat-item">
-                可隐藏容量:
+                Gizli kapasite:
                 <span class="stat-value" id="maxCapacity">-</span>
               </div>
             </div>
           </div>
 
           <div class="panel">
-            <h3>2. 输入要隐藏的信息</h3>
+            <h3>2. Gizlemek istediğiniz bilgileri girin</h3>
             <textarea
               id="secretMessage"
               class="message-input"
-              placeholder="输入要隐藏的秘密信息..."
+              placeholder="Gizlemek istediğiniz gizli bilgileri girin..."
             ></textarea>
             <div class="stats-row">
               <div class="stat-item">
-                字符数:
+                Karakter sayısı:
                 <span class="stat-value" id="charCount">0</span>
               </div>
               <div class="stat-item">
-                所需容量:
+                gerekli kapasite:
                 <span class="stat-value" id="requiredCapacity">0</span>
-                位
+                Bit
               </div>
             </div>
 
             <div class="encryption-options">
               <label>
                 <input type="checkbox" id="useEncryption" />
-                使用密码加密
+                Şifre şifrelemeyi kullan
               </label>
               <div id="passwordSection" style="display: none">
                 <input
                   type="password"
                   id="encryptPassword"
                   class="password-input"
-                  placeholder="输入加密密码"
+                  placeholder="Şifreleme şifresini girin"
                 />
-                <small>密码将用于加密信息，提取时需要相同密码</small>
+                <small>
+                  Şifre bilgileri şifrelemek için kullanılacaktır, aynı şifre çıkarma için de
+                  gereklidir
+                </small>
               </div>
             </div>
           </div>
 
           <div class="warning-box">
-            <strong>注意：</strong>
-            生成的图片必须保存为 PNG 格式。JPEG 等有损压缩格式会破坏隐藏的信息。
+            <strong>Not:</strong>
+            Oluşturulan görüntü şu şekilde kaydedilmelidir: PNG Biçim.JPEG Bu tür kayıplı sıkıştırma
+            formatları gizli bilgileri yok eder.
           </div>
 
           <div class="action-row">
-            <button id="encodeBtn" disabled="">生成隐写图片</button>
-            <button id="downloadBtn" class="secondary" style="display: none">下载图片</button>
+            <button id="encodeBtn" disabled="">Steganografik görüntüler oluşturun</button>
+            <button id="downloadBtn" class="secondary" style="display: none">
+              Resimleri indir
+            </button>
           </div>
 
           <div class="progress-bar" id="encodeProgress">
@@ -628,40 +646,45 @@
           </div>
 
           <div class="result-panel" id="encodeResult" style="display: none">
-            <h4>生成成功</h4>
-            <img id="resultPreview" class="image-preview" alt="结果预览图" />
+            <h4>Başarıyla oluşturuldu</h4>
+            <img id="resultPreview" class="image-preview" alt="Sonuç önizlemesi" />
           </div>
         </div>
 
         <!-- 提取信息标签页 -->
         <div class="tab-content" id="decodeTab">
           <div class="panel">
-            <h3>选择包含隐藏信息的图片</h3>
+            <h3>Gizli bilgiler içeren görselleri seçin</h3>
             <div class="drop-zone" id="decodeDropZone">
               <input type="file" id="decodeFileInput" accept="image/png,image/bmp" />
-              <p>点击或拖拽图片到此处</p>
-              <small>仅支持 PNG 格式</small>
+              <p>Resmi buraya tıklayın veya sürükleyin</p>
+              <small>Yalnızca destekler PNG Biçim</small>
             </div>
-            <img id="decodePreview" class="image-preview" alt="解码预览图" style="display: none" />
+            <img
+              id="decodePreview"
+              class="image-preview"
+              alt="Kod çözme önizlemesi"
+              style="display: none"
+            />
 
             <div class="encryption-options" style="margin-top: 1rem">
               <label>
                 <input type="checkbox" id="needDecryption" />
-                需要密码解密
+                Şifre şifre çözme gerekli
               </label>
               <div id="decryptSection" style="display: none">
                 <input
                   type="password"
                   id="decryptPassword"
                   class="password-input"
-                  placeholder="输入解密密码"
+                  placeholder="Şifre çözme şifresini girin"
                 />
               </div>
             </div>
           </div>
 
           <div class="action-row">
-            <button id="decodeBtn" disabled="">提取隐藏信息</button>
+            <button id="decodeBtn" disabled="">Gizli bilgileri çıkarın</button>
           </div>
 
           <div class="progress-bar" id="decodeProgress">
@@ -669,10 +692,10 @@
           </div>
 
           <div class="result-panel" id="decodeResult" style="display: none">
-            <h4>提取的信息</h4>
+            <h4>Çıkarılan bilgiler</h4>
             <div class="decoded-message" id="decodedMessage"></div>
             <div class="action-row">
-              <button id="copyMessageBtn" class="secondary">复制信息</button>
+              <button id="copyMessageBtn" class="secondary">Bilgileri kopyala</button>
             </div>
           </div>
         </div>

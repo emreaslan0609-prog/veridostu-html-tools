@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Weather Planner - WebUtils</title>
+    <title>Hava Durumu Planlayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Weather Planner，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Weather Planner, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta name="keywords" content="weather planner" />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/weather-planner" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/weather-planner" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Weather Planner - WebUtils" />
+    <meta property="og:title" content="Weather Planner - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Weather Planner，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Weather Planner, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/weather-planner" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/weather-planner" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Weather Planner - WebUtils" />
+    <meta name="twitter:title" content="Weather Planner - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Weather Planner，在线使用，旅行工具，浏览器本地运行无需上传"
+      content="Weather Planner, Çevrimiçi kullanım, seyahat aracı, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
             "name": "Weather Planner",
-            "item": "https://tools.realtime-ai.chat/tools/travel/weather-planner"
+            "item": "https://tools.veridostu.com/tools/travel/weather-planner"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Weather Planner - WebUtils",
+        "name": "Weather Planner - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -715,54 +715,56 @@
         outline-offset: 2px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">Weather Planner</h1>
+    <h1 class="tool-page-heading">Hava Durumu Planlayıcısı</h1>
     <div class="tool-main" role="main">
       <main class="main-content">
         <div class="container">
           <div class="card">
-            <h2 class="card-title">🌍 选择目的地和月份</h2>
+            <h2 class="card-title">🌍 Hedefi ve ayı seçin</h2>
             <div class="input-row">
               <div class="input-group">
-                <label for="destination">目的地</label>
+                <label for="destination">hedef</label>
                 <select id="destination" onchange="showWeather()">
-                  <option value="">请选择目的地...</option>
+                  <option value="">Lütfen bir varış noktası seçin...</option>
                 </select>
               </div>
               <div class="input-group">
-                <label for="month">旅行月份</label>
+                <label for="month">Seyahat ayı</label>
                 <select id="month" onchange="showWeather()">
-                  <option value="0">一月</option>
-                  <option value="1">二月</option>
-                  <option value="2">三月</option>
-                  <option value="3">四月</option>
-                  <option value="4">五月</option>
-                  <option value="5">六月</option>
-                  <option value="6">七月</option>
-                  <option value="7">八月</option>
-                  <option value="8">九月</option>
-                  <option value="9">十月</option>
-                  <option value="10">十一月</option>
-                  <option value="11">十二月</option>
+                  <option value="0">Ocak</option>
+                  <option value="1">şubat</option>
+                  <option value="2">Mart</option>
+                  <option value="3">Nisan</option>
+                  <option value="4">Mayıs</option>
+                  <option value="5">Haziran</option>
+                  <option value="6">Temmuz</option>
+                  <option value="7">Ağustos</option>
+                  <option value="8">Eylül</option>
+                  <option value="9">Ekim</option>
+                  <option value="10">Kasım</option>
+                  <option value="11">Aralık</option>
                 </select>
               </div>
             </div>
           </div>
 
           <div class="card weather-display" id="weatherDisplay">
-            <h2 class="card-title" id="weatherTitle">🌤️ 天气概况</h2>
+            <h2 class="card-title" id="weatherTitle">🌤️ Hava durumuna genel bakış</h2>
 
             <div class="weather-summary" id="weatherSummary"></div>
 
             <div class="legend">
               <div class="legend-item">
                 <div class="legend-dot best"></div>
-                <span>最佳旅行时间</span>
+                <span>Seyahat etmek için en iyi zaman</span>
               </div>
               <div class="legend-item">
                 <div class="legend-dot good"></div>
-                <span>适合旅行</span>
+                <span>Seyahat için uygun</span>
               </div>
             </div>
 
@@ -771,7 +773,9 @@
             <div class="recommendation-box" id="recommendation"></div>
 
             <div class="button-group">
-              <button onclick="copyWeatherInfo()" class="primary">复制天气信息</button>
+              <button onclick="copyWeatherInfo()" class="primary">
+                Hava durumu bilgilerini kopyala
+              </button>
             </div>
           </div>
         </div>
@@ -786,20 +790,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "目的地天气规划",
-            "item": "https://tools.realtime-ai.chat/tools/travel/weather-planner"
+            "name": "Hedef hava durumu planlaması",
+            "item": "https://tools.veridostu.com/tools/travel/weather-planner"
           }
         ]
       }

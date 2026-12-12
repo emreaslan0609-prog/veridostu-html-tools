@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Markdown预览 - WebUtils</title>
+    <title>Markdown canlı önizleme | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="实时预览Markdown" />
-    <meta name="keywords" content="Markdown预览 dev" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Canlı önizlemeMarkdown" />
+    <meta name="keywords" content="MarkdownÖnizleme dev" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/markdown-preview" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/markdown-preview" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Markdown预览 - WebUtils" />
-    <meta property="og:description" content="实时预览Markdown" />
+    <meta property="og:title" content="MarkdownÖnizleme - Veridostu Araçlar" />
+    <meta property="og:description" content="Canlı önizlemeMarkdown" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/markdown-preview" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/markdown-preview" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Markdown预览 - WebUtils" />
-    <meta name="twitter:description" content="实时预览Markdown" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="MarkdownÖnizleme - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Canlı önizlemeMarkdown" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Markdown预览",
-            "item": "https://tools.realtime-ai.chat/tools/dev/markdown-preview"
+            "name": "MarkdownÖnizleme",
+            "item": "https://tools.veridostu.com/tools/dev/markdown-preview"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Markdown预览 - WebUtils",
+        "name": "MarkdownÖnizleme - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -508,15 +508,17 @@
         line-height: 1.6;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <nav class="breadcrumb">
-        <a href="../.." data-file-href="../../index.html">首页</a>
+        <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
         <span>›</span>
-        Markdown预览
+        MarkdownÖnizleme
       </nav>
-      <h1>📝 Markdown预览</h1>
+      <h1>Markdown canlı önizleme</h1>
       <div class="main">
         <div class="editor">
           <textarea id="md" oninput="render()">
@@ -549,40 +551,49 @@ function hello() {
         <div class="preview" id="preview"></div>
       </div>
       <section class="faq-section" style="padding: 20px">
-        <h2>常见问题</h2>
+        <h2>SSS</h2>
         <details class="faq-item">
-          <summary>Markdown 预览工具安全吗？我的文本会上传服务器吗？</summary>
+          <summary>Markdown Önizleme aracı güvenli mi? Metnim sunucuya yüklenecek mi??</summary>
           <p>
-            完全安全。所有 Markdown
-            渲染都在浏览器本地完成，你的文本内容不会上传到任何服务器，也不会被记录。
+            Tamamen güvenli. hepsi Markdown Oluşturma, tarayıcıda yerel olarak yapılır ve metin
+            içeriğiniz herhangi bir sunucuya yüklenmez veya kaydedilmez..
           </p>
         </details>
         <details class="faq-item">
-          <summary>这个预览器支持哪些 Markdown 语法？</summary>
+          <summary>Bu önizleyici neyi destekliyor? Markdown Dilbilgisi?</summary>
           <p>
-            支持标题（# ~
-            ###）、粗体（**）、斜体（*）、行内代码（`code`）、代码块（```）、引用（&gt;）、无序列表（-）、有序列表（1.）、链接、图片和分割线（---）等常见语法。
+            Destek başlığı(# ~ ###), Kalın(**), italik(*), satır içi kod(`code`), kod bloğu(```),
+            Alıntı(&gt;), sırasız liste(-), sıralı liste(1.), Bağlantılar, resimler ve
+            bölücüler(---)ve diğer ortak sözdizimi.
           </p>
         </details>
         <details class="faq-item">
-          <summary>左侧编辑区和右侧预览区会实时同步吗？</summary>
+          <summary>
+            Soldaki düzenleme alanı ve sağdaki önizleme alanı gerçek zamanlı olarak senkronize
+            edilecek mi??
+          </summary>
           <p>
-            是的。每次在左侧文本框输入时，右侧预览区都会立即更新，无需手动触发，实现所见即所得的编辑体验。
+            Evet. Soldaki metin kutusuna her yazdığınızda, sağdaki önizleme alanı manuel tetiklemeye
+            gerek kalmadan anında güncellenerek WYSIWYG düzenleme deneyimi elde edilir..
           </p>
         </details>
         <details class="faq-item">
-          <summary>为什么预览区的标题颜色和样式与普通 Markdown 渲染器不同？</summary>
+          <summary>
+            Önizleme alanının başlık rengi ve stili neden normalden farklı? Markdown Oluşturucular
+            farklı?
+          </summary>
           <p>
-            本工具使用了自定义 CSS
-            样式（标题为红色、代码块为深色背景）。这是工具本身的视觉风格，实际 HTML 结构符合标准
-            Markdown 规范，复制 HTML 源码可在其他平台正常使用。
+            Bu araç özel kullanır CSS Stil (başlıklar için kırmızı, kod blokları için koyu arka
+            plan). Bu, aracın kendisinin görsel stilidir, gerçek HTML Yapı standartları karşılıyor
+            Markdown spesifikasyon, kopya HTML Kaynak kodu diğer platformlarda normal şekilde
+            kullanılabilir.
           </p>
         </details>
         <details class="faq-item">
-          <summary>Markdown 预览工具可以离线使用吗？</summary>
+          <summary>Markdown Önizleme aracı çevrimdışı olarak kullanılabilir mi??</summary>
           <p>
-            可以。本工具是单文件
-            HTML，将页面保存到本地后即使断网也能正常运行，无需安装或注册任何账号。
+            Evet. Bu araç tek bir dosyadır HTML, Sayfayı yerel olarak kaydettikten sonra İnternet
+            bağlantısı kesilse bile normal şekilde çalışabilir. Kurulum veya hesap kaydı gerekmez..
           </p>
         </details>
       </section>
@@ -595,42 +606,42 @@ function hello() {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Markdown 预览工具安全吗？我的文本会上传服务器吗？",
+            "name": "Markdown Önizleme aracı güvenli mi? Metnim sunucuya yüklenecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "完全安全。所有 Markdown 渲染都在浏览器本地完成，你的文本内容不会上传到任何服务器，也不会被记录。"
+              "text": "Tamamen güvenli. hepsi Markdown Oluşturma, tarayıcıda yerel olarak yapılır ve metin içeriğiniz herhangi bir sunucuya yüklenmez veya kaydedilmez.。"
             }
           },
           {
             "@type": "Question",
-            "name": "这个预览器支持哪些 Markdown 语法？",
+            "name": "Bu önizleyici neyi destekliyor? Markdown Dilbilgisi？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "支持标题（# ~ ###）、粗体（**）、斜体（*）、行内代码（`code`）、代码块（```）、引用（>）、无序列表（-）、有序列表（1.）、链接、图片和分割线（---）等常见语法。"
+              "text": "Destek başlığı（# ~ ###）、Kalın（**）、italik（*）、satır içi kod（`code`）、kod bloğu（```）、Alıntı（>）、sırasız liste（-）、sıralı liste（1.）、Bağlantılar, resimler ve bölücüler（---）ve diğer ortak sözdizimi。"
             }
           },
           {
             "@type": "Question",
-            "name": "左侧编辑区和右侧预览区会实时同步吗？",
+            "name": "Soldaki düzenleme alanı ve sağdaki önizleme alanı gerçek zamanlı olarak senkronize edilecek mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "是的。每次在左侧文本框输入时，右侧预览区都会立即更新，无需手动触发，实现所见即所得的编辑体验。"
+              "text": "Evet. Soldaki metin kutusuna her yazdığınızda, sağdaki önizleme alanı manuel tetiklemeye gerek kalmadan anında güncellenerek WYSIWYG düzenleme deneyimi elde edilir.。"
             }
           },
           {
             "@type": "Question",
-            "name": "为什么预览区的标题颜色和样式与普通 Markdown 渲染器不同？",
+            "name": "Önizleme alanının başlık rengi ve stili neden normalden farklı? Markdown Oluşturucular farklı？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "本工具使用了自定义 CSS 样式（标题为红色、代码块为深色背景）。这是工具本身的视觉风格，实际 HTML 结构符合标准 Markdown 规范，复制 HTML 源码可在其他平台正常使用。"
+              "text": "Bu araç özel kullanır CSS Stil (başlıklar için kırmızı, kod blokları için koyu arka plan). Bu, aracın kendisinin görsel stilidir, gerçek HTML Yapı standartları karşılıyor Markdown spesifikasyon, kopya HTML Kaynak kodu diğer platformlarda normal şekilde kullanılabilir。"
             }
           },
           {
             "@type": "Question",
-            "name": "Markdown 预览工具可以离线使用吗？",
+            "name": "Markdown Önizleme aracı çevrimdışı olarak kullanılabilir mi?？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。本工具是单文件 HTML，将页面保存到本地后即使断网也能正常运行，无需安装或注册任何账号。"
+              "text": "Evet. Bu araç tek bir dosyadır HTML，Sayfayı yerel olarak kaydettikten sonra İnternet bağlantısı kesilse bile normal şekilde çalışabilir. Kurulum veya hesap kaydı gerekmez.。"
             }
           }
         ]

@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>利润率计算器 - WebUtils</title>
+    <title>kar marjı hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算毛利率、净利率、盈亏平衡点" />
-    <meta name="keywords" content="利润率 毛利率 净利率 成本 定价" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Brüt kar marjını, net kar marjını ve başabaş noktasını hesaplayın"
+    />
+    <meta
+      name="keywords"
+      content="Kâr marjı Brüt kâr marjı Net kâr marjı Maliyet Fiyatlandırması"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/finance/profit-margin" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/finance/profit-margin" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="利润率计算器 - WebUtils" />
-    <meta property="og:description" content="计算毛利率、净利率、盈亏平衡点" />
+    <meta property="og:title" content="kar marjı hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Brüt kar marjını, net kar marjını ve başabaş noktasını hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/finance/profit-margin" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/finance/profit-margin" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="利润率计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算毛利率、净利率、盈亏平衡点" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="kar marjı hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Brüt kar marjını, net kar marjını ve başabaş noktasını hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/tools/finance/"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/tools/finance/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "利润率计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/profit-margin"
+            "name": "kar marjı hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/finance/profit-margin"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "利润率计算器 - WebUtils",
+        "name": "kar marjı hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -511,95 +523,103 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>💵 利润率计算器</h1>
-        <p class="subtitle">计算毛利率、净利率、成本加成率等</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>kar marjı hesaplayıcı</h1>
+        <p class="subtitle">
+          Brüt kar marjını, net kar marjını, maliyet kar marjını vb. hesaplayın.
+        </p>
 
         <div class="tabs">
-          <div class="tab active" data-mode="margin" onclick="setMode('margin')">利润率计算</div>
-          <div class="tab" data-mode="pricing" onclick="setMode('pricing')">定价计算</div>
-          <div class="tab" data-mode="breakeven" onclick="setMode('breakeven')">盈亏平衡</div>
+          <div class="tab active" data-mode="margin" onclick="setMode('margin')">
+            Kâr oranı hesaplaması
+          </div>
+          <div class="tab" data-mode="pricing" onclick="setMode('pricing')">
+            Fiyatlandırma hesaplaması
+          </div>
+          <div class="tab" data-mode="breakeven" onclick="setMode('breakeven')">başa baş</div>
         </div>
 
         <div id="marginSection">
           <div class="grid">
             <div class="card">
-              <div class="card-title">输入数据</div>
+              <div class="card-title">Verileri girin</div>
               <div class="form-group">
-                <label for="input---------">销售收入 (元)</label>
+                <label for="input---------">satış geliri (yuan)</label>
                 <input
                   type="number"
                   id="revenue"
                   value="100000"
                   oninput="calculateMargin()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input-------">成本 (元)</label>
+                <label for="input-------">maliyet (yuan)</label>
                 <input
                   type="number"
                   id="cost"
                   value="60000"
                   oninput="calculateMargin()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input------------">运营费用 (元，可选)</label>
+                <label for="input------------">işletme giderleri (Yuan, isteğe bağlı)</label>
                 <input
                   type="number"
                   id="expenses"
                   value="20000"
                   oninput="calculateMargin()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
 
             <div class="card">
-              <div class="card-title">计算结果</div>
+              <div class="card-title">Hesaplama sonucu</div>
               <div class="result-grid">
                 <div class="result-item">
                   <div class="value" id="grossMargin">0%</div>
-                  <div class="label">毛利率</div>
+                  <div class="label">Brüt kar marjı</div>
                 </div>
                 <div class="result-item">
                   <div class="value" id="netMargin">0%</div>
-                  <div class="label">净利率</div>
+                  <div class="label">net kar marjı</div>
                 </div>
                 <div class="result-item">
                   <div class="value" id="markup">0%</div>
-                  <div class="label">成本加成率</div>
+                  <div class="label">maliyet işaretlemesi</div>
                 </div>
                 <div class="result-item">
                   <div class="value" id="grossProfit">¥0</div>
-                  <div class="label">毛利润</div>
+                  <div class="label">brüt kar</div>
                 </div>
               </div>
 
               <div class="result-row" style="margin-top: 16px">
-                <span>净利润</span>
+                <span>net kar</span>
                 <span id="netProfit">¥0</span>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="formula-title">公式说明</div>
+            <div class="formula-title">Formül açıklaması</div>
             <div class="formula">
-              毛利率 = (收入 - 成本) / 收入 × 100%
+              Brüt kar marjı = (gelir - maliyet) / gelir × 100%
               <br />
-              净利率 = (收入 - 成本 - 费用) / 收入 × 100%
+              net kar marjı = (gelir - maliyet - maliyet) / gelir × 100%
               <br />
-              成本加成率 = (收入 - 成本) / 成本 × 100%
+              maliyet işaretlemesi = (gelir - maliyet) / maliyet × 100%
             </div>
           </div>
         </div>
@@ -607,44 +627,44 @@
         <div id="pricingSection" style="display: none">
           <div class="grid">
             <div class="card">
-              <div class="card-title">定价参数</div>
+              <div class="card-title">Fiyatlandırma parametreleri</div>
               <div class="form-group">
-                <label for="input--------">成本价 (元)</label>
+                <label for="input--------">maliyet fiyatı (yuan)</label>
                 <input
                   type="number"
                   id="unitCost"
                   value="100"
                   oninput="calculatePricing()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input----------">目标利润率 (%)</label>
+                <label for="input----------">hedef kar marjı (%)</label>
                 <input
                   type="number"
                   id="targetMargin"
                   value="30"
                   oninput="calculatePricing()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
 
             <div class="card">
-              <div class="card-title">建议售价</div>
+              <div class="card-title">Önerilen satış fiyatı</div>
               <div class="result-item" style="padding: 24px">
                 <div class="value" id="suggestedPrice" style="font-size: 2rem">¥0</div>
-                <div class="label">基于目标利润率的售价</div>
+                <div class="label">Hedef kar marjına dayalı satış fiyatı</div>
               </div>
 
               <div class="result-row" style="margin-top: 16px">
-                <span>单件利润</span>
+                <span>Birim başına kar</span>
                 <span id="unitProfit">¥0</span>
               </div>
               <div class="result-row">
-                <span>实际加成率</span>
+                <span>Gerçek bonus oranı</span>
                 <span id="actualMarkup">0%</span>
               </div>
             </div>
@@ -654,73 +674,73 @@
         <div id="breakevenSection" style="display: none">
           <div class="grid">
             <div class="card">
-              <div class="card-title">成本结构</div>
+              <div class="card-title">maliyet yapısı</div>
               <div class="form-group">
-                <label for="input-----------">固定成本 (元/月)</label>
+                <label for="input-----------">sabit maliyetler (yuan/ay)</label>
                 <input
                   type="number"
                   id="fixedCost"
                   value="50000"
                   oninput="calculateBreakeven()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input-----------">单位可变成本 (元)</label>
+                <label for="input-----------">birim başına değişken maliyet (yuan)</label>
                 <input
                   type="number"
                   id="variableCost"
                   value="60"
                   oninput="calculateBreakeven()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
               <div class="form-group">
-                <label for="input---------">单位售价 (元)</label>
+                <label for="input---------">Birim satış fiyatı (yuan)</label>
                 <input
                   type="number"
                   id="sellingPrice"
                   value="100"
                   oninput="calculateBreakeven()"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
               </div>
             </div>
 
             <div class="card">
-              <div class="card-title">盈亏平衡分析</div>
+              <div class="card-title">Başabaş analizi</div>
               <div class="result-grid">
                 <div class="result-item">
                   <div class="value" id="breakevenUnits">0</div>
-                  <div class="label">盈亏平衡销量</div>
+                  <div class="label">başabaş satış hacmi</div>
                 </div>
                 <div class="result-item">
                   <div class="value" id="breakevenRevenue">¥0</div>
-                  <div class="label">盈亏平衡收入</div>
+                  <div class="label">başabaş geliri</div>
                 </div>
                 <div class="result-item">
                   <div class="value" id="contributionMargin">¥0</div>
-                  <div class="label">单位边际贡献</div>
+                  <div class="label">birim katkı marjı</div>
                 </div>
                 <div class="result-item">
                   <div class="value" id="contributionRatio">0%</div>
-                  <div class="label">边际贡献率</div>
+                  <div class="label">katkı payı</div>
                 </div>
               </div>
             </div>
           </div>
 
           <div class="card">
-            <div class="formula-title">公式说明</div>
+            <div class="formula-title">Formül açıklaması</div>
             <div class="formula">
-              盈亏平衡点(销量) = 固定成本 / (售价 - 可变成本)
+              başabaş noktası(Satış hacmi) = sabit maliyetler / (satış fiyatı - değişken maliyet)
               <br />
-              边际贡献 = 售价 - 可变成本
+              katkı payı = satış fiyatı - değişken maliyet
               <br />
-              边际贡献率 = 边际贡献 / 售价 × 100%
+              katkı payı = katkı payı / satış fiyatı × 100%
             </div>
           </div>
         </div>

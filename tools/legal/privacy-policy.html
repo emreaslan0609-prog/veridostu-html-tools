@@ -1,34 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>隐私政策生成器 - WebUtils</title>
+    <title>Gizlilik Politikası Oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="快速生成符合法规要求的隐私政策文档" />
-    <meta name="keywords" content="隐私政策 privacy policy GDPR 个人信息保护 合规" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Mevzuat gerekliliklerine uygun gizlilik politikası belgelerini hızla oluşturun"
+    />
+    <meta
+      name="keywords"
+      content="gizlilik politikası privacy policy GDPR Kişisel Bilgilerin Korunması Uyumluluğu"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/legal/privacy-policy" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/legal/privacy-policy" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="隐私政策生成器 - WebUtils" />
-    <meta property="og:description" content="快速生成符合法规要求的隐私政策文档" />
+    <meta property="og:title" content="Gizlilik Politikası Oluşturucu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Mevzuat gerekliliklerine uygun gizlilik politikası belgelerini hızla oluşturun"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/legal/privacy-policy" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/legal/privacy-policy" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="隐私政策生成器 - WebUtils" />
-    <meta name="twitter:description" content="快速生成符合法规要求的隐私政策文档" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Gizlilik Politikası Oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Mevzuat gerekliliklerine uygun gizlilik politikası belgelerini hızla oluşturun"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "法律合规",
-            "item": "https://tools.realtime-ai.chat/tools/legal/"
+            "name": "Hukuk ve uyum",
+            "item": "https://tools.veridostu.com/tools/legal/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "隐私政策生成器",
-            "item": "https://tools.realtime-ai.chat/tools/legal/privacy-policy"
+            "name": "Gizlilik Politikası Oluşturucu",
+            "item": "https://tools.veridostu.com/tools/legal/privacy-policy"
           }
         ]
       }
@@ -69,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "隐私政策生成器 - WebUtils",
+        "name": "Gizlilik Politikası Oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -541,70 +553,82 @@
         text-decoration: underline;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
-        <h1>隐私政策生成器</h1>
-        <p class="desc">根据您的业务信息快速生成符合法规要求的隐私政策文档</p>
+        <h1>Gizlilik Politikası Oluşturucu</h1>
+        <p class="desc">
+          İş bilgilerinize göre mevzuata uygunluk gizlilik politikası belgelerini hızla oluşturun
+        </p>
 
         <div class="card">
           <div class="form-row">
             <div class="form-group">
-              <label for="companyName">公司/网站名称 *</label>
-              <input type="text" id="companyName" placeholder="例如：示例科技有限公司" />
+              <label for="companyName">şirket/Web sitesi adı *</label>
+              <input
+                type="text"
+                id="companyName"
+                placeholder="Örneğin: Örnek Technology Co., Ltd."
+              />
             </div>
             <div class="form-group">
-              <label for="websiteUrl">网站地址</label>
-              <input type="text" id="websiteUrl" placeholder="例如：https://example.com" />
+              <label for="websiteUrl">web sitesi adresi</label>
+              <input type="text" id="websiteUrl" placeholder="örneğin:https://example.com" />
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="contactEmail">联系邮箱 *</label>
-              <input type="email" id="contactEmail" placeholder="例如：privacy@example.com" />
+              <label for="contactEmail">İletişim e-postası *</label>
+              <input type="email" id="contactEmail" placeholder="örneğin:privacy@example.com" />
             </div>
             <div class="form-group">
-              <label for="effectiveDate">生效日期</label>
+              <label for="effectiveDate">Geçerlilik tarihi</label>
               <input type="date" id="effectiveDate" />
             </div>
           </div>
 
           <div class="form-group">
-            <label for="companyAddress">公司地址</label>
-            <input type="text" id="companyAddress" placeholder="例如：北京市朝阳区xxx路xxx号" />
+            <label for="companyAddress">Şirket adresi</label>
+            <input
+              type="text"
+              id="companyAddress"
+              placeholder="Örneğin: Chaoyang Bölgesi, PekinxxxyolxxxHayır."
+            />
           </div>
 
           <div class="form-group">
-            <label>收集的数据类型</label>
+            <label>Toplanan veri türleri</label>
             <div class="checkbox-group">
               <label>
                 <input type="checkbox" id="dataName" checked="" />
-                姓名
+                isim
               </label>
               <label>
                 <input type="checkbox" id="dataEmail" checked="" />
-                邮箱
+                E-posta
               </label>
               <label>
                 <input type="checkbox" id="dataPhone" />
-                电话
+                telefon
               </label>
               <label>
                 <input type="checkbox" id="dataAddress" />
-                地址
+                adres
               </label>
               <label>
                 <input type="checkbox" id="dataPayment" />
-                支付信息
+                Ödeme bilgileri
               </label>
               <label>
                 <input type="checkbox" id="dataUsage" checked="" />
-                使用数据
+                kullanım verileri
               </label>
               <label>
                 <input type="checkbox" id="dataCookies" checked="" />
@@ -612,64 +636,64 @@
               </label>
               <label>
                 <input type="checkbox" id="dataLocation" />
-                位置信息
+                konum bilgisi
               </label>
               <label>
                 <input type="checkbox" id="dataDevice" checked="" />
-                设备信息
+                Cihaz bilgileri
               </label>
             </div>
           </div>
 
           <div class="form-group">
-            <label>适用法规</label>
+            <label>Geçerli düzenlemeler</label>
             <div class="checkbox-group">
               <label>
                 <input type="checkbox" id="lawGdpr" />
-                GDPR (欧盟)
+                GDPR (Avrupa Birliği)
               </label>
               <label>
                 <input type="checkbox" id="lawCcpa" />
-                CCPA (加州)
+                CCPA (Kaliforniya)
               </label>
               <label>
                 <input type="checkbox" id="lawPipl" checked="" />
-                个人信息保护法 (中国)
+                Kişisel Bilgilerin Korunması Kanunu (Çin)
               </label>
             </div>
           </div>
 
           <div class="form-group">
-            <label for="language">输出语言</label>
+            <label for="language">Çıkış dili</label>
             <select id="language">
-              <option value="zh">中文</option>
+              <option value="zh">Çince</option>
               <option value="en">English</option>
             </select>
           </div>
 
           <div class="btn-row">
-            <button class="primary" onclick="generatePolicy()">生成隐私政策</button>
-            <button onclick="copyOutput()">复制</button>
-            <button onclick="downloadPolicy()">下载</button>
-            <button onclick="clearForm()">清空</button>
+            <button class="primary" onclick="generatePolicy()">Gizlilik politikası oluştur</button>
+            <button onclick="copyOutput()">Kopyala</button>
+            <button onclick="downloadPolicy()">İndir</button>
+            <button onclick="clearForm()">Temizle</button>
           </div>
 
           <div id="status" class="status"></div>
 
           <div class="output-section">
-            <label for="output">生成的隐私政策</label>
+            <label for="output">Oluşturulan gizlilik politikası</label>
             <textarea
               id="output"
               class="output-area"
               readonly=""
-              placeholder="点击【生成隐私政策】按钮生成内容..."
+              placeholder="İçerik oluşturmak için [Gizlilik Politikası Oluştur] düğmesine tıklayın..."
             ></textarea>
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

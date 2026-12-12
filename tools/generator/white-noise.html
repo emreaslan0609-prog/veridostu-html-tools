@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>白噪音生成器 - WebUtils</title>
+    <title>beyaz gürültü jeneratörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="白噪音生成器，一键在线生成，生成器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="白噪音生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Beyaz gürültü oluşturucu, tek tıklamayla çevrimiçi oluşturma, jeneratör, yüklemeden tarayıcıda yerel olarak çalışan"
+    />
+    <meta name="keywords" content="beyaz gürültü jeneratörü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/white-noise" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/white-noise" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="白噪音生成器 - WebUtils" />
+    <meta property="og:title" content="beyaz gürültü jeneratörü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="白噪音生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Beyaz gürültü oluşturucu, tek tıklamayla çevrimiçi oluşturma, jeneratör, yüklemeden tarayıcıda yerel olarak çalışan"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/white-noise" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/white-noise" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="白噪音生成器 - WebUtils" />
+    <meta name="twitter:title" content="beyaz gürültü jeneratörü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="白噪音生成器，一键在线生成，生成器，浏览器本地运行无需上传"
+      content="Beyaz gürültü oluşturucu, tek tıklamayla çevrimiçi oluşturma, jeneratör, yüklemeden tarayıcıda yerel olarak çalışan"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "白噪音生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/white-noise"
+            "name": "beyaz gürültü jeneratörü",
+            "item": "https://tools.veridostu.com/tools/generator/white-noise"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "白噪音生成器 - WebUtils",
+        "name": "beyaz gürültü jeneratörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -552,13 +555,20 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🎧 白噪音生成器</h1>
-          <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌓">
+          <h1>beyaz gürültü jeneratörü</h1>
+          <button
+            class="theme-toggle"
+            onclick="toggleTheme()"
+            title="temayı değiştir"
+            aria-label="🌓"
+          >
             🌓
           </button>
         </header>
@@ -567,7 +577,7 @@
           <button class="play-button" id="playBtn" onclick="togglePlay()">
             <span id="playIcon">▶</span>
           </button>
-          <p id="statusText">点击播放</p>
+          <p id="statusText">Oynamak için tıklayın</p>
         </div>
 
         <div class="visualizer" id="visualizer"></div>
@@ -586,35 +596,35 @@
           <span id="volumeValue">50%</span>
         </div>
 
-        <h3>🎵 噪音类型</h3>
+        <h3>🎵 Gürültü türü</h3>
         <div class="noise-types">
           <div class="noise-card active" data-type="white" onclick="selectNoiseType('white')">
             <div class="icon">⚪</div>
-            <div class="name">白噪音</div>
-            <div class="desc">全频均衡</div>
+            <div class="name">beyaz gürültü</div>
+            <div class="desc">Tam frekans eşitleme</div>
           </div>
           <div class="noise-card" data-type="pink" onclick="selectNoiseType('pink')">
             <div class="icon">🩷</div>
-            <div class="name">粉噪音</div>
-            <div class="desc">低频丰富</div>
+            <div class="name">pembe gürültü</div>
+            <div class="desc">Zengin düşük frekans</div>
           </div>
           <div class="noise-card" data-type="brown" onclick="selectNoiseType('brown')">
             <div class="icon">🟤</div>
-            <div class="name">褐噪音</div>
-            <div class="desc">深沉低频</div>
+            <div class="name">kahverengi gürültü</div>
+            <div class="desc">Derin düşük frekans</div>
           </div>
           <div class="noise-card" data-type="blue" onclick="selectNoiseType('blue')">
             <div class="icon">🔵</div>
-            <div class="name">蓝噪音</div>
-            <div class="desc">高频明亮</div>
+            <div class="name">mavi gürültü</div>
+            <div class="desc">Yüksek frekanslı parlak</div>
           </div>
         </div>
 
         <div class="mixer-section">
-          <h3>🎛️ 环境音混合</h3>
+          <h3>🎛️ ortam sesi karışımı</h3>
           <div class="mixer-item">
             <span class="icon">🌧️</span>
-            <span class="name">雨声</span>
+            <span class="name">yağmur sesi</span>
             <input
               type="range"
               min="0"
@@ -627,7 +637,7 @@
           </div>
           <div class="mixer-item">
             <span class="icon">🌊</span>
-            <span class="name">海浪</span>
+            <span class="name">dalgalar</span>
             <input
               type="range"
               min="0"
@@ -640,7 +650,7 @@
           </div>
           <div class="mixer-item">
             <span class="icon">🔥</span>
-            <span class="name">篝火</span>
+            <span class="name">şenlik ateşi</span>
             <input
               type="range"
               min="0"
@@ -653,7 +663,7 @@
           </div>
           <div class="mixer-item">
             <span class="icon">🌲</span>
-            <span class="name">森林</span>
+            <span class="name">orman</span>
             <input
               type="range"
               min="0"
@@ -667,13 +677,15 @@
         </div>
 
         <div class="timer-section">
-          <h3>⏱️ 定时器</h3>
+          <h3>⏱️ zamanlayıcı</h3>
           <div class="timer-presets">
-            <button class="outline" onclick="setTimer(15)" aria-label="15分钟">15分钟</button>
-            <button class="outline" onclick="setTimer(30)" aria-label="30分钟">30分钟</button>
-            <button class="outline" onclick="setTimer(60)" aria-label="1小时">1小时</button>
-            <button class="outline" onclick="setTimer(120)" aria-label="2小时">2小时</button>
-            <button class="outline secondary" onclick="clearTimer()" aria-label="取消">取消</button>
+            <button class="outline" onclick="setTimer(15)" aria-label="15dakika">15dakika</button>
+            <button class="outline" onclick="setTimer(30)" aria-label="30dakika">30dakika</button>
+            <button class="outline" onclick="setTimer(60)" aria-label="1saat">1saat</button>
+            <button class="outline" onclick="setTimer(120)" aria-label="2saat">2saat</button>
+            <button class="outline secondary" onclick="clearTimer()" aria-label="İptal">
+              İptal
+            </button>
           </div>
           <div class="timer-display" id="timerDisplay">--:--</div>
         </div>

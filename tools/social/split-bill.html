@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>AA制分账 - WebUtils</title>
+    <title>AAAyrı hesaplar oluşturun | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="多人聚餐分账计算器" />
-    <meta name="keywords" content="AA制 分账 split bill payment" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Grup yemekleri için hesap paylaşımı hesaplayıcısı" />
+    <meta name="keywords" content="AAAyrı hesaplar oluşturun split bill payment" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/social/split-bill" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/social/split-bill" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="AA制分账 - WebUtils" />
-    <meta property="og:description" content="多人聚餐分账计算器" />
+    <meta property="og:title" content="AAAyrı hesaplar oluşturun - Veridostu Araçlar" />
+    <meta property="og:description" content="Grup yemekleri için hesap paylaşımı hesaplayıcısı" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/social/split-bill" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/social/split-bill" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="AA制分账 - WebUtils" />
-    <meta name="twitter:description" content="多人聚餐分账计算器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="AAAyrı hesaplar oluşturun - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Grup yemekleri için hesap paylaşımı hesaplayıcısı" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "AA制分账",
-            "item": "https://tools.realtime-ai.chat/tools/social/split-bill"
+            "name": "AAAyrı hesaplar oluşturun",
+            "item": "https://tools.veridostu.com/tools/social/split-bill"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "AA制分账 - WebUtils",
+        "name": "AAAyrı hesaplar oluşturun - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -680,23 +680,27 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
         <nav class="breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">AA制分账计算器</span>
+          <span class="breadcrumb-current">AASistem muhasebe hesaplayıcısı</span>
         </nav>
 
-        <h1>AA制分账计算器</h1>
-        <p class="subtitle">聚餐账单轻松算，谁该转谁一目了然</p>
+        <h1>AAAyrı hesaplar oluşturun</h1>
+        <p class="subtitle">
+          Akşam yemeği faturasını hesaplamak kolaydır ve kimin kime devredilmesi gerektiği açıktır.
+        </p>
 
         <div class="card">
-          <div class="card-title">💰 账单总额</div>
+          <div class="card-title">💰 toplam fatura</div>
           <div class="total-input">
             <span class="total-label">¥</span>
             <input
@@ -711,39 +715,39 @@
         </div>
 
         <div class="card">
-          <div class="card-title">👥 参与人员</div>
+          <div class="card-title">👥 Katılımcılar</div>
           <div class="people-list" id="peopleList">
             <!-- People will be rendered here -->
           </div>
           <button class="add-btn" onclick="addPerson()">
             <span>+</span>
-            添加参与者
+            Katılımcı ekle
           </button>
         </div>
 
         <div class="card summary-card">
-          <div class="card-title">📊 分账结果</div>
+          <div class="card-title">📊 Muhasebe sonuçları</div>
           <div class="summary-grid">
             <div class="summary-item">
-              <div class="summary-label">账单总额</div>
+              <div class="summary-label">toplam fatura</div>
               <div class="summary-value" id="summaryTotal">¥500</div>
             </div>
             <div class="summary-item">
-              <div class="summary-label">参与人数</div>
-              <div class="summary-value" id="summaryPeople">4人</div>
+              <div class="summary-label">Katılımcı sayısı</div>
+              <div class="summary-value" id="summaryPeople">4insanlar</div>
             </div>
             <div class="summary-item">
-              <div class="summary-label">人均应付</div>
+              <div class="summary-label">kişi başına</div>
               <div class="summary-value" id="summaryAvg">¥125</div>
             </div>
           </div>
 
-          <div class="result-title">💸 结算明细</div>
+          <div class="result-title">💸 Yerleşim ayrıntıları</div>
           <div class="result-list" id="resultList">
             <!-- Results will be rendered here -->
           </div>
 
-          <div class="result-title">📈 余额分布</div>
+          <div class="result-title">📈 Bakiye dağılımı</div>
           <div class="balance-list" id="balanceList">
             <!-- Balance bars will be rendered here -->
           </div>

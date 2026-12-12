@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>法律时限计算器 - WebUtils</title>
+    <title>Yasal Süre Sınırı Hesaplayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算各类法律时限和期限" />
-    <meta name="keywords" content="时限 期限 诉讼时效 法定期间" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Çeşitli yasal süre sınırlarını ve son teslim tarihlerini hesaplayın"
+    />
+    <meta name="keywords" content="zaman aşımı süresi zaman aşımı kanuni süre" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/legal/legal-deadline" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/legal/legal-deadline" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="法律时限计算器 - WebUtils" />
-    <meta property="og:description" content="计算各类法律时限和期限" />
+    <meta property="og:title" content="Yasal Süre Sınırı Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Çeşitli yasal süre sınırlarını ve son teslim tarihlerini hesaplayın"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/legal/legal-deadline" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/legal/legal-deadline" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="法律时限计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算各类法律时限和期限" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Yasal Süre Sınırı Hesaplayıcı - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Çeşitli yasal süre sınırlarını ve son teslim tarihlerini hesaplayın"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "法律合规",
-            "item": "https://tools.realtime-ai.chat/tools/legal/"
+            "name": "Hukuk ve uyum",
+            "item": "https://tools.veridostu.com/tools/legal/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "法律时限计算器",
-            "item": "https://tools.realtime-ai.chat/tools/legal/legal-deadline"
+            "name": "Yasal Süre Sınırı Hesaplayıcı",
+            "item": "https://tools.veridostu.com/tools/legal/legal-deadline"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "法律时限计算器 - WebUtils",
+        "name": "Yasal Süre Sınırı Hesaplayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -605,68 +614,75 @@
         text-decoration: underline;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题">🌙</button>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Araç listesine dön</a>
+        <button class="theme-toggle" onclick="toggleTheme()" title="temayı değiştir">🌙</button>
 
-        <h1>法律时限计算器</h1>
-        <p class="desc">计算诉讼时效、上诉期限、答辩期限等各类法律时限</p>
+        <h1>Yasal Süre Sınırı Hesaplayıcı</h1>
+        <p class="desc">
+          Zamanaşımı, itiraz son tarihi ve savunma son tarihi gibi çeşitli yasal süre sınırlarını
+          hesaplayın
+        </p>
 
         <div class="card">
           <div class="form-row">
             <div class="form-group">
-              <label for="deadlineType">时限类型</label>
+              <label for="deadlineType">zaman sınırı türü</label>
               <select id="deadlineType" onchange="updatePeriod()">
-                <option value="custom">自定义时限</option>
+                <option value="custom">Özel zaman sınırı</option>
                 <optgroup label="诉讼时效">
-                  <option value="limitation_3y">普通诉讼时效（3年）</option>
-                  <option value="limitation_1y">特殊诉讼时效（1年）</option>
-                  <option value="limitation_20y">最长保护期（20年）</option>
+                  <option value="limitation_3y">Olağan zamanaşımı(3yıl)</option>
+                  <option value="limitation_1y">özel zamanaşımı(1yıl)</option>
+                  <option value="limitation_20y">maksimum koruma süresi(20yıl)</option>
                 </optgroup>
                 <optgroup label="民事诉讼期限">
-                  <option value="appeal_civil">民事上诉期（15天）</option>
-                  <option value="defense_civil">民事答辩期（15天）</option>
-                  <option value="enforcement">申请强制执行（2年）</option>
+                  <option value="appeal_civil">sivil temyiz süresi(15gün)</option>
+                  <option value="defense_civil">sivil savunma dönemi(15gün)</option>
+                  <option value="enforcement">İcra başvurusunda bulunun(2yıl)</option>
                 </optgroup>
                 <optgroup label="刑事诉讼期限">
-                  <option value="appeal_criminal">刑事上诉期（10天）</option>
+                  <option value="appeal_criminal">cezai itiraz süresi(10gün)</option>
                 </optgroup>
                 <optgroup label="行政诉讼期限">
-                  <option value="appeal_admin">行政上诉期（15天）</option>
-                  <option value="admin_sue">行政诉讼起诉期（6个月）</option>
-                  <option value="admin_review">行政复议申请期（60天）</option>
+                  <option value="appeal_admin">İdari itiraz süresi(15gün)</option>
+                  <option value="admin_sue">İdari dava kovuşturma süresi(6aylar)</option>
+                  <option value="admin_review">İdari inceleme başvuru süresi(60gün)</option>
                 </optgroup>
                 <optgroup label="仲裁期限">
-                  <option value="arbitration_labor">劳动仲裁时效（1年）</option>
-                  <option value="arbitration_commercial">商事仲裁时效（参照诉讼时效）</option>
+                  <option value="arbitration_labor">İş tahkimi zamanaşımı(1yıl)</option>
+                  <option value="arbitration_commercial">
+                    Ticari tahkim zaman aşımı kanunu (dava için zaman aşımı kanununa bakınız))
+                  </option>
                 </optgroup>
                 <optgroup label="合同期限">
-                  <option value="contract_7d">7天冷静期</option>
-                  <option value="contract_30d">30天通知期</option>
-                  <option value="contract_90d">90天试用期</option>
+                  <option value="contract_7d">7soğuma süresi</option>
+                  <option value="contract_30d">30gün bildirim süresi</option>
+                  <option value="contract_90d">90gün deneme süresi</option>
                 </optgroup>
               </select>
             </div>
             <div class="form-group">
-              <label for="startDate">起算日期</label>
+              <label for="startDate">Başlangıç tarihi</label>
               <input type="date" id="startDate" />
             </div>
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="periodValue">期限数值</label>
+              <label for="periodValue">terim değeri</label>
               <input type="number" id="periodValue" value="15" min="1" />
             </div>
             <div class="form-group">
-              <label for="periodUnit">期限单位</label>
+              <label for="periodUnit">terim birimi</label>
               <select id="periodUnit">
-                <option value="day">天</option>
-                <option value="month">月</option>
-                <option value="year">年</option>
+                <option value="day">gün</option>
+                <option value="month">ay</option>
+                <option value="year">yıl</option>
               </select>
             </div>
           </div>
@@ -674,82 +690,94 @@
           <div class="form-group">
             <label>
               <input type="checkbox" id="excludeHolidays" />
-              节假日顺延（期限最后一天为节假日时顺延至工作日）
+              Tatil nedeniyle ertelenmek (son teslim tarihinin son gününün tatil gününe denk gelmesi
+              durumunda iş gününe ertelenir))
             </label>
           </div>
 
           <div class="btn-row">
-            <button class="primary" onclick="calculate()">计算截止日期</button>
-            <button onclick="setToday()">设为今天</button>
-            <button onclick="clearForm()">清空</button>
+            <button class="primary" onclick="calculate()">Son tarihi hesapla</button>
+            <button onclick="setToday()">bugüne ayarlandı</button>
+            <button onclick="clearForm()">Temizle</button>
           </div>
 
           <div id="status" class="status"></div>
 
           <div id="resultCard" class="result-card" style="display: none">
-            <div class="result-label">截止日期</div>
+            <div class="result-label">Son tarih</div>
             <div id="resultDate" class="result-date"></div>
             <div id="resultCountdown" class="result-countdown"></div>
 
             <div class="deadline-info">
               <div class="deadline-info-item">
-                <span class="deadline-info-label">起算日期</span>
+                <span class="deadline-info-label">Başlangıç tarihi</span>
                 <span id="infoStartDate"></span>
               </div>
               <div class="deadline-info-item">
-                <span class="deadline-info-label">期限</span>
+                <span class="deadline-info-label">dönem</span>
                 <span id="infoPeriod"></span>
               </div>
               <div class="deadline-info-item">
-                <span class="deadline-info-label">截止日期</span>
+                <span class="deadline-info-label">Son tarih</span>
                 <span id="infoEndDate"></span>
               </div>
               <div class="deadline-info-item">
-                <span class="deadline-info-label">剩余时间</span>
+                <span class="deadline-info-label">kalan süre</span>
                 <span id="infoRemaining"></span>
               </div>
             </div>
           </div>
 
           <div class="preset-list">
-            <div class="preset-title">常用时限快捷选择</div>
+            <div class="preset-title">Yaygın olarak kullanılan zaman sınırlarının hızlı seçimi</div>
             <div class="preset-grid">
               <div class="preset-item" onclick="selectPreset('limitation_3y')">
-                <div class="preset-item-name">普通诉讼时效</div>
-                <div class="preset-item-desc">3年 - 一般民事权利</div>
+                <div class="preset-item-name">Olağan zamanaşımı</div>
+                <div class="preset-item-desc">3yıl - genel sivil haklar</div>
               </div>
               <div class="preset-item" onclick="selectPreset('appeal_civil')">
-                <div class="preset-item-name">民事上诉期</div>
-                <div class="preset-item-desc">15天 - 一审判决</div>
+                <div class="preset-item-name">sivil temyiz süresi</div>
+                <div class="preset-item-desc">15gün - ilk derece kararı</div>
               </div>
               <div class="preset-item" onclick="selectPreset('admin_review')">
-                <div class="preset-item-name">行政复议</div>
-                <div class="preset-item-desc">60天 - 知道行政行为之日起</div>
+                <div class="preset-item-name">İdari inceleme</div>
+                <div class="preset-item-desc">
+                  60gün - İdari işlemin öğrenildiği tarihten itibaren
+                </div>
               </div>
               <div class="preset-item" onclick="selectPreset('arbitration_labor')">
-                <div class="preset-item-name">劳动仲裁</div>
-                <div class="preset-item-desc">1年 - 知道权益被侵害之日起</div>
+                <div class="preset-item-name">İş tahkimi</div>
+                <div class="preset-item-desc">
+                  1yıl - Hak ve menfaatlerin ihlal edildiğinin öğrenildiği tarihten itibaren
+                </div>
               </div>
               <div class="preset-item" onclick="selectPreset('enforcement')">
-                <div class="preset-item-name">申请执行</div>
-                <div class="preset-item-desc">2年 - 法律文书生效之日起</div>
+                <div class="preset-item-name">İcra başvurusu</div>
+                <div class="preset-item-desc">
+                  2yıl - Yasal belgenin yürürlüğe girdiği tarihten itibaren
+                </div>
               </div>
               <div class="preset-item" onclick="selectPreset('contract_7d')">
-                <div class="preset-item-name">冷静期</div>
-                <div class="preset-item-desc">7天 - 消费者无理由退货</div>
+                <div class="preset-item-name">soğuma süresi</div>
+                <div class="preset-item-desc">
+                  7gün - Tüketiciler malları sebepsiz yere iade ediyor
+                </div>
               </div>
             </div>
           </div>
 
           <div class="disclaimer">
-            <strong>免责声明：</strong>
-            本工具仅供参考，不构成法律建议。实际法律时限可能受多种因素影响（如中止、中断、节假日等），请以专业律师意见和最新法律规定为准。
+            <strong>Sorumluluk reddi beyanı:</strong>
+            Bu araç yalnızca bilgilendirme amaçlıdır ve hukuki tavsiye niteliğinde değildir. Gerçek
+            yasal süre sınırı çeşitli faktörlerden (askıya alma, kesinti, tatiller vb.)
+            etkilenebilir. Lütfen profesyonel avukatların görüşlerine ve güncel yasal düzenlemelere
+            başvurunuz..
           </div>
         </div>
 
         <footer>
-          纯前端工具 · 无服务器 ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          Saf ön uç araçları · Sunucusuz ·
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

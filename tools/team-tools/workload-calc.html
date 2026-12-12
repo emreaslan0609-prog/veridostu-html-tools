@@ -1,37 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>工作量评估器 - WebUtils</title>
+    <title>iş yükü tahmincisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="评估项目工作量和工时" />
-    <meta name="keywords" content="工作量 评估 人天 工时 估算" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Proje çabasını ve saatlerini değerlendirin" />
+    <meta name="keywords" content="Efor Tahmini Kişi-Gün Adam-Saat Tahmini" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/team-tools/workload-calc" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/team-tools/workload-calc" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="工作量评估器 - WebUtils" />
-    <meta property="og:description" content="评估项目工作量和工时" />
+    <meta property="og:title" content="iş yükü tahmincisi - Veridostu Araçlar" />
+    <meta property="og:description" content="Proje çabasını ve saatlerini değerlendirin" />
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/team-tools/workload-calc"
-    />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/team-tools/workload-calc" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="工作量评估器 - WebUtils" />
-    <meta name="twitter:description" content="评估项目工作量和工时" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="iş yükü tahmincisi - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Proje çabasını ve saatlerini değerlendirin" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "团队协作",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/"
+            "name": "Ekip çalışması",
+            "item": "https://tools.veridostu.com/tools/team-tools/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "工作量评估器",
-            "item": "https://tools.realtime-ai.chat/tools/team-tools/workload-calc"
+            "name": "iş yükü tahmincisi",
+            "item": "https://tools.veridostu.com/tools/team-tools/workload-calc"
           }
         ]
       }
@@ -72,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "工作量评估器 - WebUtils",
+        "name": "iş yükü tahmincisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -664,91 +661,97 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回工具列表</a>
-          <h1>工作量评估器</h1>
-          <p>敏捷估算与工作量计算</p>
-          <button class="theme-toggle" onclick="toggleTheme()">🌓 切换主题</button>
+          <a href="../.." data-file-href="../../index.html" class="back-link">
+            ← Araç listesine dön
+          </a>
+          <h1>iş yükü tahmincisi</h1>
+          <p>Çevik Tahmin ve İş Yükü Hesaplaması</p>
+          <button class="theme-toggle" onclick="toggleTheme()">🌓 temayı değiştir</button>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📐 评估方法</div>
+          <div class="panel-title">📐 Değerlendirme yöntemi</div>
           <div class="estimate-method">
             <button class="method-btn active" onclick="setMethod('storyPoints', this)">
-              故事点数 (SP)
+              hikaye noktaları (SP)
             </button>
-            <button class="method-btn" onclick="setMethod('hours', this)">工时估算</button>
-            <button class="method-btn" onclick="setMethod('tshirt', this)">T恤尺码</button>
-            <button class="method-btn" onclick="setMethod('threePoint', this)">三点估算</button>
+            <button class="method-btn" onclick="setMethod('hours', this)">Saat tahmini</button>
+            <button class="method-btn" onclick="setMethod('tshirt', this)">Tgömlek boyutu</button>
+            <button class="method-btn" onclick="setMethod('threePoint', this)">
+              üç nokta tahmini
+            </button>
           </div>
           <div class="form-row">
             <div class="form-group">
-              <label>团队速度 (每冲刺可完成)</label>
+              <label>takım hızı (Sprint başına tamamlanabilir)</label>
               <div class="velocity-input">
                 <input type="number" id="velocity" value="30" min="1" onchange="calculate()" />
                 <span id="velocityUnit">SP</span>
               </div>
             </div>
             <div class="form-group">
-              <label>冲刺长度 (天)</label>
+              <label>sürat uzunluğu (gün)</label>
               <input type="number" id="sprintLength" value="14" min="1" onchange="calculate()" />
             </div>
             <div class="form-group">
-              <label>团队人数</label>
+              <label>Takım büyüklüğü</label>
               <input type="number" id="teamSize" value="5" min="1" onchange="calculate()" />
             </div>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📝 任务列表</div>
+          <div class="panel-title">📝 görev listesi</div>
           <div class="task-header">
-            <span>任务名称</span>
-            <span id="estimateHeader">故事点数</span>
-            <span>复杂度</span>
-            <span>负责人</span>
+            <span>Görev adı</span>
+            <span id="estimateHeader">hikaye noktaları</span>
+            <span>karmaşıklık</span>
+            <span>sorumlu kişi</span>
             <span></span>
           </div>
           <div id="taskList"></div>
           <div class="btn-group">
-            <button class="btn btn-secondary" onclick="addTask()">+ 添加任务</button>
-            <button class="btn btn-secondary" onclick="importTasks()">📥 导入</button>
-            <button class="btn btn-secondary" onclick="clearTasks()">🗑️ 清空</button>
+            <button class="btn btn-secondary" onclick="addTask()">+ Görev ekle</button>
+            <button class="btn btn-secondary" onclick="importTasks()">📥 ithalat</button>
+            <button class="btn btn-secondary" onclick="clearTasks()">🗑️ Temizle</button>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">📊 评估结果</div>
+          <div class="panel-title">📊 Değerlendirme sonuçları</div>
           <div class="stats-grid">
             <div class="stat-card">
               <div class="stat-value" id="totalEstimate">0</div>
-              <div class="stat-label" id="totalLabel">总故事点</div>
+              <div class="stat-label" id="totalLabel">toplam hikaye puanı</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="sprintsNeeded">0</div>
-              <div class="stat-label">需要冲刺数</div>
+              <div class="stat-label">Gerekli sprint sayısı</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="estimatedDays">0</div>
-              <div class="stat-label">预计天数</div>
+              <div class="stat-label">Tahmini gün sayısı</div>
             </div>
             <div class="stat-card">
               <div class="stat-value" id="avgPerPerson">0</div>
-              <div class="stat-label">人均工作量</div>
+              <div class="stat-label">Kişi başına iş yükü</div>
             </div>
           </div>
 
           <table class="summary-table">
             <thead>
               <tr>
-                <th>复杂度</th>
-                <th>任务数</th>
-                <th>估算值</th>
-                <th>占比</th>
+                <th>karmaşıklık</th>
+                <th>Görev sayısı</th>
+                <th>Tahmin</th>
+                <th>Oran</th>
               </tr>
             </thead>
             <tbody id="summaryBody"></tbody>
@@ -756,16 +759,18 @@
         </div>
 
         <div class="panel">
-          <div class="panel-title">🎯 风险评估</div>
+          <div class="panel-title">🎯 risk değerlendirmesi</div>
           <div id="riskAnalysis"></div>
         </div>
 
         <div class="panel">
-          <div class="panel-title">💾 导出</div>
+          <div class="panel-title">💾 İhracat</div>
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="exportCSV()">📊 导出 CSV</button>
-            <button class="btn btn-secondary" onclick="exportMarkdown()">📝 导出 Markdown</button>
-            <button class="btn btn-secondary" onclick="shareLink()">🔗 分享链接</button>
+            <button class="btn btn-primary" onclick="exportCSV()">📊 İhracat CSV</button>
+            <button class="btn btn-secondary" onclick="exportMarkdown()">
+              📝 İhracat Markdown
+            </button>
+            <button class="btn btn-secondary" onclick="shareLink()">🔗 bağlantıyı paylaş</button>
           </div>
         </div>
       </div>

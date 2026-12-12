@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>像素画编辑器 - WebUtils</title>
+    <title>Piksel sanat editörü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="像素画编辑器，在线编辑，生成器，浏览器本地运行无需上传" />
-    <meta name="keywords" content="像素画编辑器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Pixel art editörü, çevrimiçi düzenleme, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışıyor"
+    />
+    <meta name="keywords" content="Piksel sanat editörü" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/generator/pixel-editor" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/generator/pixel-editor" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="像素画编辑器 - WebUtils" />
+    <meta property="og:title" content="Piksel sanat editörü - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="像素画编辑器，在线编辑，生成器，浏览器本地运行无需上传"
+      content="Pixel art editörü, çevrimiçi düzenleme, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışıyor"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/generator/pixel-editor" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/generator/pixel-editor" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="像素画编辑器 - WebUtils" />
+    <meta name="twitter:title" content="Piksel sanat editörü - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="像素画编辑器，在线编辑，生成器，浏览器本地运行无需上传"
+      content="Pixel art editörü, çevrimiçi düzenleme, oluşturucu, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışıyor"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "像素画编辑器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/pixel-editor"
+            "name": "Piksel sanat editörü",
+            "item": "https://tools.veridostu.com/tools/generator/pixel-editor"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "像素画编辑器 - WebUtils",
+        "name": "Piksel sanat editörü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -614,33 +617,35 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🎨 像素画编辑器</h1>
-          <p>创建复古风格的像素艺术作品</p>
+          <h1>Piksel sanat editörü</h1>
+          <p>Retro tarzı piksel sanatı yaratın</p>
         </header>
 
         <div class="main-content">
           <div class="controls">
             <div class="control-group">
-              <label>🛠️ 工具</label>
+              <label>🛠️ Araçlar</label>
               <div class="tools-grid">
-                <button class="tool-btn active" data-tool="pencil" title="画笔">✏️</button>
-                <button class="tool-btn" data-tool="eraser" title="橡皮擦">🧹</button>
-                <button class="tool-btn" data-tool="fill" title="填充">🪣</button>
-                <button class="tool-btn" data-tool="picker" title="取色">💉</button>
-                <button class="tool-btn" data-tool="line" title="直线">📏</button>
-                <button class="tool-btn" data-tool="rect" title="矩形">⬜</button>
-                <button class="tool-btn" data-tool="circle" title="圆形">⭕</button>
-                <button class="tool-btn" data-tool="move" title="移动">✋</button>
+                <button class="tool-btn active" data-tool="pencil" title="fırça">✏️</button>
+                <button class="tool-btn" data-tool="eraser" title="silgi">🧹</button>
+                <button class="tool-btn" data-tool="fill" title="dolgu">🪣</button>
+                <button class="tool-btn" data-tool="picker" title="Renk seç">💉</button>
+                <button class="tool-btn" data-tool="line" title="düz çizgi">📏</button>
+                <button class="tool-btn" data-tool="rect" title="Dikdörtgen">⬜</button>
+                <button class="tool-btn" data-tool="circle" title="yuvarlak">⭕</button>
+                <button class="tool-btn" data-tool="move" title="hareket etmek">✋</button>
               </div>
             </div>
 
             <div class="control-group">
-              <label>🎨 颜色</label>
+              <label>🎨 renk</label>
               <div class="color-picker-container">
                 <div class="current-colors">
                   <div class="color-box primary" id="primaryColor" style="background: #000"></div>
@@ -659,7 +664,7 @@
             </div>
 
             <div class="control-group">
-              <label>📐 画布大小</label>
+              <label>📐 tuval boyutu</label>
               <div class="size-presets">
                 <button class="size-btn" data-size="8">8×8</button>
                 <button class="size-btn active" data-size="16">16×16</button>
@@ -671,23 +676,23 @@
             </div>
 
             <div class="control-group">
-              <label>🖌️ 笔刷大小</label>
+              <label>🖌️ fırça boyutu</label>
               <input type="range" id="brushSize" min="1" max="8" value="1" />
-              <small id="brushSizeLabel">1 像素</small>
+              <small id="brushSizeLabel">1 Piksel</small>
             </div>
 
             <div class="btn-group">
-              <button class="btn-primary" onclick="downloadImage()">📥 下载 PNG</button>
-              <button onclick="clearCanvas()">🗑️ 清空</button>
+              <button class="btn-primary" onclick="downloadImage()">📥 İndir PNG</button>
+              <button onclick="clearCanvas()">🗑️ Temizle</button>
             </div>
 
             <div class="btn-group">
-              <button onclick="undo()">↩️ 撤销</button>
-              <button onclick="redo()">↪️ 重做</button>
+              <button onclick="undo()">↩️ İptal</button>
+              <button onclick="redo()">↪️ Yinele</button>
             </div>
 
             <div class="preview-small">
-              <label>实际大小预览</label>
+              <label>Gerçek boyut önizlemesi</label>
               <canvas id="previewCanvas"></canvas>
             </div>
           </div>
@@ -699,7 +704,7 @@
               <button class="zoom-btn" onclick="zoomIn()">➕</button>
               <label style="margin-left: 1rem">
                 <input type="checkbox" id="showGrid" checked="" />
-                显示网格
+                ızgarayı göster
               </label>
             </div>
             <div class="canvas-wrapper">

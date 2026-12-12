@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>IP 地址转换器 - WebUtils</title>
+    <title>IP adresi dönüştürücü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="IP 地址格式转换，支持点分十进制、整数、二进制等" />
-    <meta name="keywords" content="ip 地址 转换 十进制 二进制 十六进制" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="IP Adres biçimi dönüştürme, noktalı ondalık sayı, tam sayı, ikili sayı vb.'yi destekler."
+    />
+    <meta name="keywords" content="ip Adres dönüşümü ondalık ikili onaltılık" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/ip-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/ip-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="IP 地址转换器 - WebUtils" />
-    <meta property="og:description" content="IP 地址格式转换，支持点分十进制、整数、二进制等" />
+    <meta property="og:title" content="IP adres çevirmeni - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="IP Adres biçimi dönüştürme, noktalı ondalık sayı, tam sayı, ikili sayı vb.'yi destekler."
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/ip-converter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/ip-converter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="IP 地址转换器 - WebUtils" />
-    <meta name="twitter:description" content="IP 地址格式转换，支持点分十进制、整数、二进制等" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="IP adres çevirmeni - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="IP Adres biçimi dönüştürme, noktalı ondalık sayı, tam sayı, ikili sayı vb.'yi destekler."
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "IP 地址转换器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/ip-converter"
+            "name": "IP adres çevirmeni",
+            "item": "https://tools.veridostu.com/tools/dev/ip-converter"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "IP 地址转换器 - WebUtils",
+        "name": "IP adres çevirmeni - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -493,52 +502,56 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>IP 地址转换器</h1>
-        <p class="desc">IPv4 地址与十进制、十六进制、二进制格式互转</p>
+        <h1>IP adresi dönüştürücü</h1>
+        <p class="desc">IPv4 Adresleri ondalık, onaltılı ve ikili formatlara dönüştürün</p>
         <div class="card">
           <div class="btn-row">
-            <button id="btnPaste">粘贴</button>
-            <button id="btnConvert" class="primary">转换</button>
-            <button id="btnClear">清空</button>
+            <button id="btnPaste">Yapıştır</button>
+            <button id="btnConvert" class="primary">Dönüştür</button>
+            <button id="btnClear">Temizle</button>
           </div>
-          <label for="input">输入 IP 地址或数值</label>
-          <input type="text" id="input" placeholder="192.168.1.1 或 3232235777 或 0xC0A80101" />
+          <label for="input">Girdi IP adres veya değer</label>
+          <input type="text" id="input" placeholder="192.168.1.1 veya 3232235777 veya 0xC0A80101" />
           <div id="status" class="status"></div>
           <div class="result-grid">
             <div class="result-item">
-              <div class="result-label">点分十进制</div>
+              <div class="result-label">noktalı ondalık sayı</div>
               <div class="result-value" id="dotted">-</div>
             </div>
             <div class="result-item">
-              <div class="result-label">十进制</div>
+              <div class="result-label">ondalık sayı</div>
               <div class="result-value" id="decimal">-</div>
             </div>
             <div class="result-item">
-              <div class="result-label">十六进制</div>
+              <div class="result-label">onaltılık</div>
               <div class="result-value" id="hex">-</div>
             </div>
             <div class="result-item">
-              <div class="result-label">二进制</div>
+              <div class="result-label">ikili</div>
               <div class="result-value" id="binary">-</div>
             </div>
             <div class="result-item">
-              <div class="result-label">八进制</div>
+              <div class="result-label">sekizli</div>
               <div class="result-value" id="octal">-</div>
             </div>
             <div class="result-item">
-              <div class="result-label">分组二进制</div>
+              <div class="result-label">gruplandırılmış ikili</div>
               <div class="result-value" id="binaryGroup">-</div>
             </div>
           </div>
         </div>
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">View source</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            View source
+          </a>
           ·
-          <a href="../.." data-file-href="../../index.html">WebUtils</a>
+          <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
         </footer>
       </div>
     </div>

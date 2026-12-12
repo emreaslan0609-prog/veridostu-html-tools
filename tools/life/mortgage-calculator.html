@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>房贷计算器 2025 - WebUtils</title>
+    <title>İpotek Hesaplayıcı 2025 | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="2025 房贷计算器，支持商贷/公积金/组合贷，最新利率" />
-    <meta name="keywords" content="房贷 贷款 等额本息 等额本金 公积金 商业贷款 2025 利率" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="2025 İpotek hesaplayıcısı, ticari kredileri destekler/ihtiyat fonu/Portföy kredisi, son faiz oranı"
+    />
+    <meta
+      name="keywords"
+      content="Konut Kredisi Eşit anapara ve faiz Eşit anapara İhtiyat fonu Ticari kredi 2025 faiz oranı"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/life/mortgage-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/life/mortgage-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="房贷计算器 2025 - WebUtils" />
-    <meta property="og:description" content="2025 房贷计算器，支持商贷/公积金/组合贷，最新利率" />
-    <meta property="og:type" content="website" />
+    <meta property="og:title" content="İpotek Hesaplayıcı 2025 - Veridostu Araçlar" />
     <meta
-      property="og:url"
-      content="https://tools.realtime-ai.chat/tools/life/mortgage-calculator"
+      property="og:description"
+      content="2025 İpotek hesaplayıcısı, ticari kredileri destekler/ihtiyat fonu/Portföy kredisi, son faiz oranı"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/life/mortgage-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="房贷计算器 2025 - WebUtils" />
-    <meta name="twitter:description" content="2025 房贷计算器，支持商贷/公积金/组合贷，最新利率" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="İpotek Hesaplayıcı 2025 - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="2025 İpotek hesaplayıcısı, ticari kredileri destekler/ihtiyat fonu/Portföy kredisi, son faiz oranı"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生活工具",
-            "item": "https://tools.realtime-ai.chat/tools/life/"
+            "name": "Günlük yaşam",
+            "item": "https://tools.veridostu.com/tools/life/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "房贷计算器 2025",
-            "item": "https://tools.realtime-ai.chat/tools/life/mortgage-calculator"
+            "name": "İpotek Hesaplayıcı 2025",
+            "item": "https://tools.veridostu.com/tools/life/mortgage-calculator"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "房贷计算器 2025 - WebUtils",
+        "name": "İpotek Hesaplayıcı 2025 - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -685,29 +694,35 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
-    <h1 class="tool-page-heading">房贷计算器 2025</h1>
+    <h1 class="tool-page-heading">İpotek Hesaplayıcı 2025</h1>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="card">
-          <div class="card-title">📋 贷款信息</div>
+          <div class="card-title">📋 kredi bilgileri</div>
 
           <div class="tabs">
-            <button class="tab active" onclick="setLoanType('commercial')" aria-label="商业贷款">
-              商业贷款
+            <button
+              class="tab active"
+              onclick="setLoanType('commercial')"
+              aria-label="işletme kredisi"
+            >
+              işletme kredisi
             </button>
-            <button class="tab" onclick="setLoanType('fund')" aria-label="公积金贷款">
-              公积金贷款
+            <button class="tab" onclick="setLoanType('fund')" aria-label="İhtiyat Fonu Kredisi">
+              İhtiyat Fonu Kredisi
             </button>
-            <button class="tab" onclick="setLoanType('combined')" aria-label="组合贷款">
-              组合贷款
+            <button class="tab" onclick="setLoanType('combined')" aria-label="portföy kredisi">
+              portföy kredisi
             </button>
           </div>
 
           <div class="form-grid">
             <div class="form-group">
-              <label>贷款总额</label>
+              <label>toplam kredi tutarı</label>
               <div class="input-wrapper">
                 <input
                   type="number"
@@ -715,22 +730,22 @@
                   value="100"
                   min="1"
                   max="10000"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <span class="input-suffix">万元</span>
+                <span class="input-suffix">On bin yuan</span>
               </div>
             </div>
             <div class="form-group">
-              <label>贷款期限</label>
+              <label>kredi vadesi</label>
               <div class="input-wrapper">
                 <select id="loanYears">
-                  <option value="5">5年 (60期)</option>
-                  <option value="10">10年 (120期)</option>
-                  <option value="15">15年 (180期)</option>
-                  <option value="20">20年 (240期)</option>
-                  <option value="25">25年 (300期)</option>
-                  <option value="30" selected="">30年 (360期)</option>
+                  <option value="5">5yıl (60dönem)</option>
+                  <option value="10">10yıl (120dönem)</option>
+                  <option value="15">15yıl (180dönem)</option>
+                  <option value="20">20yıl (240dönem)</option>
+                  <option value="25">25yıl (300dönem)</option>
+                  <option value="30" selected="">30yıl (360dönem)</option>
                 </select>
               </div>
             </div>
@@ -738,7 +753,7 @@
 
           <div class="form-grid" id="commercialRateGroup">
             <div class="form-group">
-              <label>商贷年利率</label>
+              <label>Ticari kredi yıllık faiz oranı</label>
               <div class="input-wrapper">
                 <input
                   type="number"
@@ -747,23 +762,25 @@
                   min="0.1"
                   max="20"
                   step="0.01"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span class="input-suffix">%</span>
               </div>
               <div class="rate-presets" id="commercialPresets">
-                <span class="rate-preset" onclick="setRate('commercial', 2.9)">首套 2.9%</span>
+                <span class="rate-preset" onclick="setRate('commercial', 2.9)">ilk set 2.9%</span>
                 <span class="rate-preset active" onclick="setRate('commercial', 3.0)">3.0%</span>
                 <span class="rate-preset" onclick="setRate('commercial', 3.1)">3.1%</span>
-                <span class="rate-preset" onclick="setRate('commercial', 3.5)">二套 3.5%</span>
+                <span class="rate-preset" onclick="setRate('commercial', 3.5)">
+                  İkinci set 3.5%
+                </span>
               </div>
             </div>
           </div>
 
           <div class="form-grid" id="fundRateGroup" style="display: none">
             <div class="form-group">
-              <label>公积金年利率</label>
+              <label>Yardım fonu yıllık faiz oranı</label>
               <div class="input-wrapper">
                 <input
                   type="number"
@@ -772,52 +789,54 @@
                   min="0.1"
                   max="20"
                   step="0.01"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span class="input-suffix">%</span>
               </div>
               <div class="rate-presets" id="fundPresets">
-                <span class="rate-preset" onclick="setRate('fund', 2.6)">首套5年内 2.6%</span>
-                <span class="rate-preset active" onclick="setRate('fund', 2.85)">
-                  首套5年上 2.85%
+                <span class="rate-preset" onclick="setRate('fund', 2.6)">
+                  ilk set5yıl boyunca 2.6%
                 </span>
-                <span class="rate-preset" onclick="setRate('fund', 3.325)">二套 3.325%</span>
+                <span class="rate-preset active" onclick="setRate('fund', 2.85)">
+                  ilk set5yıl 2.85%
+                </span>
+                <span class="rate-preset" onclick="setRate('fund', 3.325)">İkinci set 3.325%</span>
               </div>
             </div>
           </div>
 
           <div class="form-grid" id="combinedRateGroup" style="display: none">
             <div class="form-group">
-              <label>商贷金额</label>
+              <label>Ticari kredi tutarı</label>
               <div class="input-wrapper">
                 <input
                   type="number"
                   id="commercialAmount"
                   value="60"
                   min="0"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <span class="input-suffix">万元</span>
+                <span class="input-suffix">On bin yuan</span>
               </div>
             </div>
             <div class="form-group">
-              <label>公积金金额</label>
+              <label>İhtiyat fonu tutarı</label>
               <div class="input-wrapper">
                 <input
                   type="number"
                   id="fundAmount"
                   value="40"
                   min="0"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
-                <span class="input-suffix">万元</span>
+                <span class="input-suffix">On bin yuan</span>
               </div>
             </div>
             <div class="form-group">
-              <label>商贷年利率</label>
+              <label>Ticari kredi yıllık faiz oranı</label>
               <div class="input-wrapper">
                 <input
                   type="number"
@@ -826,14 +845,14 @@
                   min="0.1"
                   max="20"
                   step="0.01"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span class="input-suffix">%</span>
               </div>
             </div>
             <div class="form-group">
-              <label>公积金年利率</label>
+              <label>Yardım fonu yıllık faiz oranı</label>
               <div class="input-wrapper">
                 <input
                   type="number"
@@ -842,33 +861,35 @@
                   min="0.1"
                   max="20"
                   step="0.01"
-                  aria-label="数字输入框"
-                  placeholder="请输入数字输入框"
+                  aria-label="Numara giriş kutusu"
+                  placeholder="Lütfen numara giriş kutusuna girin"
                 />
                 <span class="input-suffix">%</span>
               </div>
             </div>
           </div>
 
-          <button class="btn-calculate" onclick="calculate()" aria-label="🧮 开始计算">
-            🧮 开始计算
+          <button class="btn-calculate" onclick="calculate()" aria-label="🧮 Hesaplamaya başlayın">
+            🧮 Hesaplamaya başlayın
           </button>
 
           <div class="rate-info">
-            <strong>📢 2025年最新参考利率：</strong>
-            商贷LPR约3.0%左右；公积金首套5年以上2.85%，5年以下2.35%；二套公积金5年以上3.325%。具体以当地银行为准。
+            <strong>📢 2025En son yıllık referans faiz oranı:</strong>
+            ticari krediLPRyaklaşık.3.0%Sol ve sağ; ilk yardım fonu seti5yıl ve üzeri2.85%, 510
+            yaşın altında2.35%;İkinci yardım fonları seti5yıl ve üzeri3.325%.Ayrıntılar için lütfen
+            yerel bankaya başvurun..
           </div>
         </div>
 
         <div class="card" id="resultCard" style="display: none">
-          <div class="card-title">📊 计算结果</div>
+          <div class="card-title">📊 Hesaplama sonucu</div>
 
           <div class="result-summary" id="resultSummary"></div>
 
           <div class="compare-grid" id="compareGrid"></div>
 
           <div class="schedule-toggle" onclick="toggleSchedule()">
-            <span>📅 查看还款明细表</span>
+            <span>📅 Geri ödeme ayrıntılarını görüntüle</span>
             <span id="scheduleArrow">▼</span>
           </div>
           <div class="schedule-table" id="scheduleTable"></div>

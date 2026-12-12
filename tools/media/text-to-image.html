@@ -1,40 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>文字转图片 - WebUtils</title>
+    <title>Metinden resme | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="文字转图片，在线使用，媒体工具，浏览器本地运行无需上传" />
-    <meta name="keywords" content="文字转图片" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Metinden resme, çevrimiçi kullanım, medya aracı, yüklemeden tarayıcıda yerel olarak çalıştırma"
+    />
+    <meta name="keywords" content="Metinden resme" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/media/text-to-image" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/media/text-to-image" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="文字转图片 - WebUtils" />
+    <meta property="og:title" content="Metinden resme - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="文字转图片，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Metinden resme, çevrimiçi kullanım, medya aracı, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/media/text-to-image" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/media/text-to-image" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="文字转图片 - WebUtils" />
+    <meta name="twitter:title" content="Metinden resme - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="文字转图片，在线使用，媒体工具，浏览器本地运行无需上传"
+      content="Metinden resme, çevrimiçi kullanım, medya aracı, yüklemeden tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "媒体工具",
-            "item": "https://tools.realtime-ai.chat/tools/media/"
+            "name": "Medya araçları",
+            "item": "https://tools.veridostu.com/tools/media/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "文字转图片",
-            "item": "https://tools.realtime-ai.chat/tools/media/text-to-image"
+            "name": "Metinden resme",
+            "item": "https://tools.veridostu.com/tools/media/text-to-image"
           }
         ]
       }
@@ -75,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "文字转图片 - WebUtils",
+        "name": "Metinden resme - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -680,44 +683,50 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>文字转图片</h1>
-          <p class="subtitle">将文字渲染为可下载的图片</p>
+          <h1>Metinden resme</h1>
+          <p class="subtitle">Metni indirilebilir resimlere dönüştürün</p>
         </header>
 
         <div class="main-grid">
           <div class="panel">
-            <h2 class="panel-title">文字设置</h2>
+            <h2 class="panel-title">Metin ayarları</h2>
 
             <div class="form-group">
-              <label>输入文字</label>
-              <textarea id="textInput" placeholder="输入要转换的文字..." oninput="updatePreview()">
+              <label>Metni girin</label>
+              <textarea
+                id="textInput"
+                placeholder="Dönüştürülecek metni girin..."
+                oninput="updatePreview()"
+              >
 Hello World
 你好，世界</textarea>
             </div>
 
             <div class="form-row">
               <div class="form-group">
-                <label>字体</label>
+                <label>yazı tipi</label>
                 <select id="fontFamily" onchange="updatePreview()">
-                  <option value="sans-serif">无衬线 (Sans-serif)</option>
-                  <option value="serif">衬线 (Serif)</option>
-                  <option value="monospace">等宽 (Monospace)</option>
-                  <option value="cursive">手写 (Cursive)</option>
-                  <option value="'Microsoft YaHei', sans-serif">微软雅黑</option>
-                  <option value="'SimSun', serif">宋体</option>
-                  <option value="'KaiTi', serif">楷体</option>
+                  <option value="sans-serif">serifsiz (Sans-serif)</option>
+                  <option value="serif">serif (Serif)</option>
+                  <option value="monospace">Eşit genişlik (Monospace)</option>
+                  <option value="cursive">el yazısı (Cursive)</option>
+                  <option value="'Microsoft YaHei', sans-serif">Microsoft Yahei</option>
+                  <option value="'SimSun', serif">Şarkı Hanedanlığı</option>
+                  <option value="'KaiTi', serif">normal komut dosyası</option>
                   <option value="'Arial', sans-serif">Arial</option>
                   <option value="'Georgia', serif">Georgia</option>
                   <option value="'Courier New', monospace">Courier New</option>
                 </select>
               </div>
               <div class="form-group">
-                <label>字体大小</label>
+                <label>yazı tipi boyutu</label>
                 <div class="range-group">
                   <input
                     type="range"
@@ -734,7 +743,7 @@ Hello World
 
             <div class="form-row">
               <div class="form-group">
-                <label>文字颜色</label>
+                <label>metin rengi</label>
                 <div class="color-input">
                   <input
                     type="color"
@@ -744,7 +753,7 @@ Hello World
                       syncColor('text');
                       updatePreview();
                     "
-                    aria-label="颜色选择器"
+                    aria-label="renk seçici"
                   />
                   <input
                     type="text"
@@ -754,13 +763,13 @@ Hello World
                       syncColorPicker('text');
                       updatePreview();
                     "
-                    aria-label="文本输入框"
-                    placeholder="请输入文本输入框"
+                    aria-label="Metin giriş kutusu"
+                    placeholder="Lütfen metin giriş kutusuna girin"
                   />
                 </div>
               </div>
               <div class="form-group">
-                <label>背景颜色</label>
+                <label>arka plan rengi</label>
                 <div class="color-input">
                   <input
                     type="color"
@@ -770,7 +779,7 @@ Hello World
                       syncColor('bg');
                       updatePreview();
                     "
-                    aria-label="颜色选择器"
+                    aria-label="renk seçici"
                   />
                   <input
                     type="text"
@@ -780,8 +789,8 @@ Hello World
                       syncColorPicker('bg');
                       updatePreview();
                     "
-                    aria-label="文本输入框"
-                    placeholder="请输入文本输入框"
+                    aria-label="Metin giriş kutusu"
+                    placeholder="Lütfen metin giriş kutusuna girin"
                   />
                 </div>
               </div>
@@ -789,7 +798,7 @@ Hello World
 
             <div class="form-row">
               <div class="form-group">
-                <label>行高</label>
+                <label>satır yüksekliği</label>
                 <div class="range-group">
                   <input
                     type="range"
@@ -804,7 +813,7 @@ Hello World
                 </div>
               </div>
               <div class="form-group">
-                <label>内边距</label>
+                <label>dolgu</label>
                 <div class="range-group">
                   <input
                     type="range"
@@ -820,83 +829,87 @@ Hello World
             </div>
 
             <div class="form-group">
-              <label>文字对齐</label>
+              <label>metin hizalaması</label>
               <select id="textAlign" onchange="updatePreview()">
-                <option value="left">左对齐</option>
-                <option value="center" selected="">居中</option>
-                <option value="right">右对齐</option>
+                <option value="left">sola hizalanmış</option>
+                <option value="center" selected="">merkez</option>
+                <option value="right">Sağa hizala</option>
               </select>
             </div>
 
             <div class="form-group">
-              <label>字体样式</label>
+              <label>Yazı tipi stili</label>
               <div class="presets">
-                <button class="preset-btn" onclick="setStyle('normal')" aria-label="正常">
-                  正常
+                <button class="preset-btn" onclick="setStyle('normal')" aria-label="normal">
+                  normal
                 </button>
-                <button class="preset-btn" onclick="setStyle('bold')" aria-label="粗体">
-                  粗体
+                <button class="preset-btn" onclick="setStyle('bold')" aria-label="Kalın">
+                  Kalın
                 </button>
-                <button class="preset-btn" onclick="setStyle('italic')" aria-label="斜体">
-                  斜体
+                <button class="preset-btn" onclick="setStyle('italic')" aria-label="italik">
+                  italik
                 </button>
-                <button class="preset-btn" onclick="setStyle('bold italic')" aria-label="粗斜体">
-                  粗斜体
+                <button
+                  class="preset-btn"
+                  onclick="setStyle('bold italic')"
+                  aria-label="Kalın italik"
+                >
+                  Kalın italik
                 </button>
               </div>
             </div>
 
             <div class="form-group">
-              <label>颜色预设</label>
+              <label>Renk ön ayarları</label>
               <div class="presets">
                 <button
                   class="preset-btn"
                   onclick="setColors('#ffffff', '#1a1a2e')"
-                  aria-label="暗色"
+                  aria-label="koyu renk"
                 >
-                  暗色
+                  koyu renk
                 </button>
                 <button
                   class="preset-btn"
                   onclick="setColors('#333333', '#ffffff')"
-                  aria-label="亮色"
+                  aria-label="parlak renk"
                 >
-                  亮色
+                  parlak renk
                 </button>
                 <button
                   class="preset-btn"
                   onclick="setColors('#00d9ff', '#0f3460')"
-                  aria-label="科技蓝"
+                  aria-label="Teknoloji mavisi"
                 >
-                  科技蓝
+                  Teknoloji mavisi
                 </button>
                 <button
                   class="preset-btn"
                   onclick="setColors('#ffd700', '#1a1a1a')"
-                  aria-label="金色"
+                  aria-label="altın"
                 >
-                  金色
+                  altın
                 </button>
                 <button
                   class="preset-btn"
                   onclick="setColors('#ff6b6b', '#2d1f2f')"
-                  aria-label="红色"
+                  aria-label="kırmızı"
                 >
-                  红色
+                  kırmızı
                 </button>
                 <button
                   class="preset-btn"
                   onclick="setColors('#4ade80', '#1a2e1a')"
-                  aria-label="绿色"
+                  aria-label="yeşil"
                 >
-                  绿色
+                  yeşil
                 </button>
               </div>
             </div>
           </div>
 
           <div class="panel">
-            <h2 class="panel-title">预览</h2>
+            <h2 class="panel-title">Önizleme</h2>
 
             <div class="preview-area" id="previewArea">
               <canvas id="canvas"></canvas>
@@ -904,7 +917,7 @@ Hello World
 
             <div class="image-info" id="imageInfo">
               <span>
-                尺寸:
+                Boyut:
                 <strong id="sizeInfo">-</strong>
               </span>
             </div>
@@ -912,15 +925,15 @@ Hello World
             <div class="btn-row">
               <button class="btn btn-primary" onclick="downloadImage('png')">
                 <span>📥</span>
-                下载 PNG
+                İndir PNG
               </button>
               <button class="btn btn-secondary" onclick="downloadImage('jpg')">
                 <span>📥</span>
-                下载 JPG
+                İndir JPG
               </button>
               <button class="btn btn-secondary" onclick="copyImage()">
                 <span>📋</span>
-                复制
+                Kopyala
               </button>
             </div>
           </div>

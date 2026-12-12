@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>正则表达式可视化器 - WebUtils</title>
+    <title>Düzenli ifade görselleştiricisi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="正则表达式可视化器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Düzenli ifade görselleştiricisi, çevrimiçi kullanım, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="keywords" content="正则表达式可视化器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="Düzenli ifade görselleştiricisi" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/regex-visualizer" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/regex-visualizer" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="正则表达式可视化器 - WebUtils" />
+    <meta property="og:title" content="Düzenli ifade görselleştiricisi - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="正则表达式可视化器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Düzenli ifade görselleştiricisi, çevrimiçi kullanım, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/regex-visualizer" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/regex-visualizer" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="正则表达式可视化器 - WebUtils" />
+    <meta name="twitter:title" content="Düzenli ifade görselleştiricisi - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="正则表达式可视化器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Düzenli ifade görselleştiricisi, çevrimiçi kullanım, geliştirme aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "正则表达式可视化器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/regex-visualizer"
+            "name": "Düzenli ifade görselleştiricisi",
+            "item": "https://tools.veridostu.com/tools/dev/regex-visualizer"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "正则表达式可视化器 - WebUtils",
+        "name": "Düzenli ifade görselleştiricisi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -670,47 +670,59 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>🔍 正则表达式可视化</h1>
-          <p class="subtitle">实时测试正则表达式，高亮显示匹配结果和分组捕获</p>
+          <h1>Düzenli ifade görselleştiricisi</h1>
+          <p class="subtitle">
+            Eşleşme vurgulama ve grup yakalamayla normal ifadeleri gerçek zamanlı olarak test edin
+          </p>
         </header>
 
         <div class="card">
-          <div class="card-title">正则表达式</div>
+          <div class="card-title">düzenli ifade</div>
           <div class="presets">
-            <button class="preset-btn" onclick="setPreset('email')">邮箱</button>
-            <button class="preset-btn" onclick="setPreset('phone')">手机号</button>
+            <button class="preset-btn" onclick="setPreset('email')">E-posta</button>
+            <button class="preset-btn" onclick="setPreset('phone')">Cep telefonu numarası</button>
             <button class="preset-btn" onclick="setPreset('url')">URL</button>
-            <button class="preset-btn" onclick="setPreset('ip')">IP地址</button>
-            <button class="preset-btn" onclick="setPreset('date')">日期</button>
-            <button class="preset-btn" onclick="setPreset('chinese')">中文</button>
-            <button class="preset-btn" onclick="setPreset('html')">HTML标签</button>
+            <button class="preset-btn" onclick="setPreset('ip')">IPadres</button>
+            <button class="preset-btn" onclick="setPreset('date')">Tarih</button>
+            <button class="preset-btn" onclick="setPreset('chinese')">Çince</button>
+            <button class="preset-btn" onclick="setPreset('html')">HTMLetiket</button>
           </div>
           <div class="regex-input-group">
             <div class="regex-wrapper">
               <span class="slash">/</span>
-              <input type="text" id="regexInput" placeholder="输入正则表达式..." value="" />
+              <input type="text" id="regexInput" placeholder="Normal ifadeyi girin..." value="" />
               <span class="slash">/</span>
             </div>
             <input type="text" class="flags-input" id="flagsInput" placeholder="gi" value="g" />
           </div>
           <div class="flag-buttons">
-            <button class="flag-btn active" data-flag="g" onclick="toggleFlag('g')">g 全局</button>
-            <button class="flag-btn" data-flag="i" onclick="toggleFlag('i')">i 忽略大小写</button>
-            <button class="flag-btn" data-flag="m" onclick="toggleFlag('m')">m 多行</button>
-            <button class="flag-btn" data-flag="s" onclick="toggleFlag('s')">s 点匹配所有</button>
+            <button class="flag-btn active" data-flag="g" onclick="toggleFlag('g')">
+              g genel durum
+            </button>
+            <button class="flag-btn" data-flag="i" onclick="toggleFlag('i')">
+              i Büyük/küçük harf durumunu yoksay
+            </button>
+            <button class="flag-btn" data-flag="m" onclick="toggleFlag('m')">
+              m birden fazla satır
+            </button>
+            <button class="flag-btn" data-flag="s" onclick="toggleFlag('s')">
+              s nokta hepsiyle eşleşiyor
+            </button>
             <button class="flag-btn" data-flag="u" onclick="toggleFlag('u')">u Unicode</button>
           </div>
           <div class="error-message" id="errorMessage"></div>
         </div>
 
         <div class="card">
-          <div class="card-title">测试文本</div>
-          <textarea id="testText" placeholder="输入要测试的文本...">
+          <div class="card-title">test metni</div>
+          <textarea id="testText" placeholder="Test edilecek metni girin...">
 Hello, my email is test@example.com and another one is hello@world.org
 You can also reach me at +86 13812345678 or visit https://example.com
 Today is 2024-01-15, IP address: 192.168.1.1
@@ -719,120 +731,120 @@ Today is 2024-01-15, IP address: 192.168.1.1
 
         <div class="two-col">
           <div class="card">
-            <div class="card-title">高亮结果</div>
+            <div class="card-title">Sonuçları vurgulayın</div>
             <div class="result-area" id="highlightResult"></div>
             <div class="stats" id="stats"></div>
           </div>
 
           <div class="card">
-            <div class="card-title">匹配详情</div>
+            <div class="card-title">Maç ayrıntıları</div>
             <div class="matches-list" id="matchesList">
               <div
                 style="text-align: center; color: var(--text-color); opacity: 0.6; padding: 20px"
               >
-                输入正则表达式开始匹配
+                Eşleştirmeye başlamak için normal bir ifade girin
               </div>
             </div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">正则表达式参考</div>
+          <div class="card-title">Normal ifade referansı</div>
           <div class="reference">
             <div class="ref-group">
-              <h4>字符类</h4>
+              <h4>Karakter sınıfı</h4>
               <div class="ref-item">
                 <code>.</code>
-                任意字符
+                herhangi bir karakter
               </div>
               <div class="ref-item">
                 <code>\d</code>
-                数字 [0-9]
+                sayılar [0-9]
               </div>
               <div class="ref-item">
                 <code>\w</code>
-                单词字符
+                kelime karakteri
               </div>
               <div class="ref-item">
                 <code>\s</code>
-                空白字符
+                Beyaz boşluk karakterleri
               </div>
               <div class="ref-item">
                 <code>[abc]</code>
-                字符集
+                karakter seti
               </div>
               <div class="ref-item">
                 <code>[^abc]</code>
-                否定字符集
+                Negatif karakter seti
               </div>
             </div>
             <div class="ref-group">
-              <h4>量词</h4>
+              <h4>niceleyici</h4>
               <div class="ref-item">
                 <code>*</code>
-                0 或更多
+                0 veya daha fazlası
               </div>
               <div class="ref-item">
                 <code>+</code>
-                1 或更多
+                1 veya daha fazlası
               </div>
               <div class="ref-item">
                 <code>?</code>
-                0 或 1
+                0 veya 1
               </div>
               <div class="ref-item">
                 <code>{n}</code>
-                恰好 n 次
+                Aynen doğru n kez
               </div>
               <div class="ref-item">
                 <code>{n,}</code>
-                n 次或更多
+                n kez veya daha fazla
               </div>
               <div class="ref-item">
                 <code>{n,m}</code>
-                n 到 m 次
+                n varış m kez
               </div>
             </div>
             <div class="ref-group">
-              <h4>边界</h4>
+              <h4>sınır</h4>
               <div class="ref-item">
                 <code>^</code>
-                字符串开始
+                dize başlangıcı
               </div>
               <div class="ref-item">
                 <code>$</code>
-                字符串结束
+                dizenin sonu
               </div>
               <div class="ref-item">
                 <code>\b</code>
-                单词边界
+                kelime sınırları
               </div>
               <div class="ref-item">
                 <code>\B</code>
-                非单词边界
+                kelime dışı sınır
               </div>
             </div>
             <div class="ref-group">
-              <h4>分组</h4>
+              <h4>Grup</h4>
               <div class="ref-item">
                 <code>(abc)</code>
-                捕获组
+                Yakalama grubu
               </div>
               <div class="ref-item">
                 <code>(?:abc)</code>
-                非捕获组
+                yakalamayan grup
               </div>
               <div class="ref-item">
                 <code>(?&lt;name&gt;abc)</code>
-                命名捕获
+                adlandırılmış yakalama
               </div>
               <div class="ref-item">
                 <code>a|b</code>
-                或
+                veya
               </div>
               <div class="ref-item">
                 <code>\1</code>
-                反向引用
+                geri referans
               </div>
             </div>
           </div>

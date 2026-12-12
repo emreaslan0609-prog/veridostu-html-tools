@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>列处理工具 - WebUtils</title>
+    <title>Sütun işleme araçları | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="处理 CSV/TSV 格式的列数据" />
-    <meta name="keywords" content="column csv tsv 列 表格 提取 分隔符" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Süreç CSV/TSV Sütun verilerini biçimlendirme" />
+    <meta name="keywords" content="column csv tsv sütun tablosu özü ayırıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/text/text-columns" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/text/text-columns" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="列处理工具 - WebUtils" />
-    <meta property="og:description" content="处理 CSV/TSV 格式的列数据" />
+    <meta property="og:title" content="Sütun işleme araçları - Veridostu Araçlar" />
+    <meta property="og:description" content="Süreç CSV/TSV Sütun verilerini biçimlendirme" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/text/text-columns" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/text/text-columns" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="列处理工具 - WebUtils" />
-    <meta name="twitter:description" content="处理 CSV/TSV 格式的列数据" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Sütun işleme araçları - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Süreç CSV/TSV Sütun verilerini biçimlendirme" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "文本工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/"
+            "name": "Metin araçları",
+            "item": "https://tools.veridostu.com/tools/text/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "列处理工具",
-            "item": "https://tools.realtime-ai.chat/tools/text/text-columns"
+            "name": "Sütun işleme araçları",
+            "item": "https://tools.veridostu.com/tools/text/text-columns"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "列处理工具 - WebUtils",
+        "name": "Sütun işleme araçları - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -557,54 +557,56 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <h1>📊 列文本处理</h1>
-          <p>按列提取、删除、重排文本数据</p>
+          <h1>Sütun işleme araçları</h1>
+          <p>Metin verilerini sütunlara göre çıkarın, silin ve yeniden düzenleyin</p>
           <button class="theme-toggle" onclick="toggleTheme()">🌓</button>
         </div>
 
         <div class="card">
           <div class="options">
             <div class="form-group">
-              <label>操作类型</label>
+              <label>Operasyon türü</label>
               <select id="operation" onchange="process()">
-                <option value="extract">提取列</option>
-                <option value="remove">删除列</option>
-                <option value="reorder">重排列</option>
-                <option value="swap">交换两列</option>
+                <option value="extract">Sütunları çıkar</option>
+                <option value="remove">Sütunu sil</option>
+                <option value="reorder">yeniden düzenlemek</option>
+                <option value="swap">iki sütunu değiştir</option>
               </select>
             </div>
             <div class="form-group">
-              <label>输入分隔符</label>
+              <label>giriş ayırıcı</label>
               <select id="inputDelimiter">
                 <option value="\t">Tab</option>
-                <option value=",">逗号 (CSV)</option>
-                <option value=";">分号</option>
-                <option value="|">竖线</option>
-                <option value=" ">空格</option>
+                <option value=",">virgül (CSV)</option>
+                <option value=";">noktalı virgül</option>
+                <option value="|">dikey çizgi</option>
+                <option value=" ">uzay</option>
               </select>
             </div>
             <div class="form-group">
-              <label>输出分隔符</label>
+              <label>Çıkış sınırlayıcı</label>
               <select id="outputDelimiter">
                 <option value="\t">Tab</option>
-                <option value=",">逗号</option>
-                <option value=";">分号</option>
-                <option value="|">竖线</option>
-                <option value=" ">空格</option>
+                <option value=",">virgül</option>
+                <option value=";">noktalı virgül</option>
+                <option value="|">dikey çizgi</option>
+                <option value=" ">uzay</option>
               </select>
             </div>
             <div class="form-group">
-              <label>列号 (如: 1,3,5 或 1-3)</label>
+              <label>Sütun numarası (Mesela: 1,3,5 veya 1-3)</label>
               <input
                 type="text"
                 id="columns"
                 value="1"
-                placeholder="1,2,3 或 1-3"
+                placeholder="1,2,3 veya 1-3"
                 oninput="process()"
               />
             </div>
@@ -612,15 +614,15 @@
 
           <div class="text-panels">
             <div class="panel">
-              <label>输入数据</label>
-              <textarea id="input" oninput="process()" placeholder="粘贴CSV/TSV数据...">
+              <label>Verileri girin</label>
+              <textarea id="input" oninput="process()" placeholder="YapıştırCSV/TSVveri...">
 姓名	年龄	城市	职业
 张三	25	北京	工程师
 李四	30	上海	设计师
 王五	28	广州	产品经理</textarea>
             </div>
             <div class="panel">
-              <label>输出结果</label>
+              <label>Çıktı sonuçları</label>
               <textarea id="output" readonly=""></textarea>
             </div>
           </div>
@@ -628,9 +630,9 @@
           <div class="column-info" id="columnInfo"></div>
 
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="process()">🔄 处理</button>
-            <button class="btn btn-secondary" onclick="copyOutput()">📋 复制</button>
-            <button class="btn btn-secondary" onclick="clearAll()">🗑️ 清空</button>
+            <button class="btn btn-primary" onclick="process()">🔄 Süreç</button>
+            <button class="btn btn-secondary" onclick="copyOutput()">📋 Kopyala</button>
+            <button class="btn btn-secondary" onclick="clearAll()">🗑️ Temizle</button>
           </div>
         </div>
       </div>

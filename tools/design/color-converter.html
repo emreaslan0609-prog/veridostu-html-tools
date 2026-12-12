@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>颜色格式转换 - WebUtils</title>
+    <title>Renk formatı dönüşümü | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="HEX、RGB、HSL、CMYK 颜色格式互转" />
-    <meta name="keywords" content="color convert 颜色转换 hex rgb hsl cmyk" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="HEX, RGB, HSL, CMYK Renk formatı dönüşümü" />
+    <meta name="keywords" content="color convert renk dönüşümü hex rgb hsl cmyk" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/design/color-converter" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/design/color-converter" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="颜色格式转换 - WebUtils" />
-    <meta property="og:description" content="HEX、RGB、HSL、CMYK 颜色格式互转" />
+    <meta property="og:title" content="Renk formatı dönüşümü - Veridostu Araçlar" />
+    <meta property="og:description" content="HEX, RGB, HSL, CMYK Renk formatı dönüşümü" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/design/color-converter" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/design/color-converter" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="颜色格式转换 - WebUtils" />
-    <meta name="twitter:description" content="HEX、RGB、HSL、CMYK 颜色格式互转" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Renk formatı dönüşümü - Veridostu Araçlar" />
+    <meta name="twitter:description" content="HEX, RGB, HSL, CMYK Renk formatı dönüşümü" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/tools/design/"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/tools/design/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "颜色格式转换",
-            "item": "https://tools.realtime-ai.chat/tools/design/color-converter"
+            "name": "Renk formatı dönüşümü",
+            "item": "https://tools.veridostu.com/tools/design/color-converter"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "颜色格式转换 - WebUtils",
+        "name": "Renk formatı dönüşümü - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -664,29 +664,28 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">颜色格式转换</span>
+            <span class="breadcrumb-current">Renk formatı dönüşümü</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">🔄</span>
-              颜色格式转换
-            </h1>
-            <p>HEX、RGB、HSL、CMYK 颜色格式互转</p>
+            <h1>Renk formatı dönüşümü</h1>
+            <p>HEX, RGB, HSL, CMYK Renk formatı dönüşümü</p>
           </div>
         </header>
 
         <main class="main-content">
           <div class="panel">
             <div class="panel-header">
-              <span class="panel-title">预览</span>
+              <span class="panel-title">Önizleme</span>
             </div>
             <div class="preview-area">
               <div class="preview-box" id="preview"></div>
@@ -695,36 +694,36 @@
 
           <div class="panel">
             <div class="panel-header">
-              <span class="panel-title">控制</span>
+              <span class="panel-title">kontrol</span>
             </div>
             <div class="controls">
               <div class="control-group">
                 <label class="control-label">
-                  <span>主色调</span>
+                  <span>ana renk</span>
                 </label>
                 <input
                   type="color"
                   id="color1"
                   value="#a855f7"
                   onchange="updatePreview()"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
               </div>
               <div class="control-group">
                 <label class="control-label">
-                  <span>辅助色</span>
+                  <span>ikincil renk</span>
                 </label>
                 <input
                   type="color"
                   id="color2"
                   value="#00f5d4"
                   onchange="updatePreview()"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
               </div>
               <div class="control-group">
                 <label class="control-label">
-                  <span>大小</span>
+                  <span>boyut</span>
                   <span class="control-value" id="sizeValue">200px</span>
                 </label>
                 <input
@@ -738,7 +737,7 @@
               </div>
               <div class="control-group">
                 <label class="control-label">
-                  <span>圆角</span>
+                  <span>yuvarlatılmış köşeler</span>
                   <span class="control-value" id="radiusValue">8px</span>
                 </label>
                 <input
@@ -753,16 +752,16 @@
             </div>
 
             <div class="panel-header" style="margin-top: 20px">
-              <span class="panel-title">CSS 代码</span>
+              <span class="panel-title">CSS kod</span>
             </div>
             <div class="code-output" id="codeOutput"></div>
 
             <div class="btn-row">
-              <button class="btn btn-primary" onclick="copyCode()" aria-label="📋 复制代码">
-                📋 复制代码
+              <button class="btn btn-primary" onclick="copyCode()" aria-label="📋 Kodu kopyala">
+                📋 Kodu kopyala
               </button>
-              <button class="btn btn-secondary" onclick="resetAll()" aria-label="🔄 重置">
-                🔄 重置
+              <button class="btn btn-secondary" onclick="resetAll()" aria-label="🔄 Sıfırla">
+                🔄 Sıfırla
               </button>
             </div>
           </div>
@@ -778,20 +777,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "设计工具",
-            "item": "https://tools.realtime-ai.chat/#design"
+            "name": "Tasarım",
+            "item": "https://tools.veridostu.com/#design"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "颜色格式转换",
-            "item": "https://tools.realtime-ai.chat/tools/design/color-converter"
+            "name": "Renk formatı dönüşümü",
+            "item": "https://tools.veridostu.com/tools/design/color-converter"
           }
         ]
       }

@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>秒表计时器(简版) - WebUtils</title>
+    <title>kronometre zamanlayıcısı(Basitleştirilmiş versiyon) | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="精确秒表计时器" />
-    <meta name="keywords" content="秒表 计时 计次 秒表计时器(简版)" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Doğru kronometre zamanlayıcısı" />
+    <meta
+      name="keywords"
+      content="kronometre zamanlayıcı kronometre zamanlayıcı(Basitleştirilmiş versiyon)"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/fun/stopwatch" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/fun/stopwatch" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="秒表计时器(简版) - WebUtils" />
-    <meta property="og:description" content="精确秒表计时器" />
+    <meta
+      property="og:title"
+      content="kronometre zamanlayıcısı(Basitleştirilmiş versiyon) - Veridostu Araçlar"
+    />
+    <meta property="og:description" content="Doğru kronometre zamanlayıcısı" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/fun/stopwatch" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/fun/stopwatch" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="秒表计时器(简版) - WebUtils" />
-    <meta name="twitter:description" content="精确秒表计时器" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta
+      name="twitter:title"
+      content="kronometre zamanlayıcısı(Basitleştirilmiş versiyon) - Veridostu Araçlar"
+    />
+    <meta name="twitter:description" content="Doğru kronometre zamanlayıcısı" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "趣味工具",
-            "item": "https://tools.realtime-ai.chat/tools/fun/"
+            "name": "Eğlence",
+            "item": "https://tools.veridostu.com/tools/fun/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "秒表计时器(简版)",
-            "item": "https://tools.realtime-ai.chat/tools/fun/stopwatch"
+            "name": "kronometre zamanlayıcısı(Basitleştirilmiş versiyon)",
+            "item": "https://tools.veridostu.com/tools/fun/stopwatch"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "秒表计时器(简版) - WebUtils",
+        "name": "kronometre zamanlayıcısı(Basitleştirilmiş versiyon) - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -475,11 +484,13 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>⏱️ 秒表计时器</h1>
+        <h1>kronometre zamanlayıcısı(Basitleştirilmiş versiyon)</h1>
         <div class="display">
           <div class="time">
             <span id="display">00:00:00</span>
@@ -487,9 +498,9 @@
           </div>
         </div>
         <div class="buttons">
-          <button class="btn btn-start" id="startBtn" onclick="start()">开始</button>
-          <button class="btn btn-lap" id="lapBtn" onclick="lap()" disabled="">计次</button>
-          <button class="btn btn-reset" id="resetBtn" onclick="reset()">重置</button>
+          <button class="btn btn-start" id="startBtn" onclick="start()">başlangıç</button>
+          <button class="btn btn-lap" id="lapBtn" onclick="lap()" disabled="">saymak</button>
+          <button class="btn btn-reset" id="resetBtn" onclick="reset()">Sıfırla</button>
         </div>
         <div class="laps" id="laps"></div>
       </div>

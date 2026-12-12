@@ -1,37 +1,46 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>物理公式速查 - WebUtils</title>
+    <title>Fizik Formüllerine Hızlı Bakış | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="常用物理公式速查" />
-    <meta name="keywords" content="物理 公式 力学 电学" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Yaygın olarak kullanılan fiziksel formüllerin hızlı kontrolü"
+    />
+    <meta name="keywords" content="Fizik Formüller Mekanik Elektrik" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/education/physics-formulas" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/education/physics-formulas" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="物理公式速查 - WebUtils" />
-    <meta property="og:description" content="常用物理公式速查" />
+    <meta property="og:title" content="Fizik Formüllerine Hızlı Bakış - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Yaygın olarak kullanılan fiziksel formüllerin hızlı kontrolü"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/education/physics-formulas"
+      content="https://tools.veridostu.com/tools/education/physics-formulas"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="物理公式速查 - WebUtils" />
-    <meta name="twitter:description" content="常用物理公式速查" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Fizik Formüllerine Hızlı Bakış - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Yaygın olarak kullanılan fiziksel formüllerin hızlı kontrolü"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -50,20 +59,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "教育学习",
-            "item": "https://tools.realtime-ai.chat/tools/education/"
+            "name": "Eğitim",
+            "item": "https://tools.veridostu.com/tools/education/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "物理公式速查",
-            "item": "https://tools.realtime-ai.chat/tools/education/physics-formulas"
+            "name": "Fizik Formüllerine Hızlı Bakış",
+            "item": "https://tools.veridostu.com/tools/education/physics-formulas"
           }
         ]
       }
@@ -72,7 +81,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "物理公式速查 - WebUtils",
+        "name": "Fizik Formüllerine Hızlı Bakış - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -506,34 +515,38 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>⚛️ 物理公式速查</h1>
-        <p class="subtitle">高中物理常用公式大全</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Fizik Formüllerine Hızlı Bakış</h1>
+        <p class="subtitle">
+          Lise fiziğinde yaygın olarak kullanılan formüllerin eksiksiz bir koleksiyonu
+        </p>
 
         <div class="card">
           <div class="search-box">
             <input
               type="search"
               id="search"
-              placeholder="搜索公式（如：牛顿、动能、电场...）"
+              placeholder="Arama formülleri (ör. Newton, kinetik enerji, elektrik alanı)...)"
               oninput="searchFormulas(this.value)"
             />
           </div>
 
           <div class="tabs">
-            <button class="tab active" data-cat="all">全部</button>
-            <button class="tab" data-cat="mechanics">力学</button>
-            <button class="tab" data-cat="kinematics">运动学</button>
-            <button class="tab" data-cat="energy">功与能</button>
-            <button class="tab" data-cat="electricity">电学</button>
-            <button class="tab" data-cat="magnetism">磁学</button>
-            <button class="tab" data-cat="waves">波动与光</button>
-            <button class="tab" data-cat="thermal">热学</button>
-            <button class="tab" data-cat="modern">近代物理</button>
+            <button class="tab active" data-cat="all">Tümü</button>
+            <button class="tab" data-cat="mechanics">Mekanik</button>
+            <button class="tab" data-cat="kinematics">Kinesiyoloji</button>
+            <button class="tab" data-cat="energy">fonksiyon ve enerji</button>
+            <button class="tab" data-cat="electricity">Elektrik</button>
+            <button class="tab" data-cat="magnetism">Manyetizma</button>
+            <button class="tab" data-cat="waves">Dalgalar ve ışık</button>
+            <button class="tab" data-cat="thermal">Termal bilim</button>
+            <button class="tab" data-cat="modern">modern fizik</button>
           </div>
         </div>
 

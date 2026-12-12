@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>JSONPath 查询 - WebUtils</title>
+    <title>JSONPath sorgulayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="使用 JSONPath 表达式查询 JSON 数据" />
-    <meta name="keywords" content="jsonpath json 查询 path 提取 xpath" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Kullanım JSONPath İfade sorgusu JSON veri" />
+    <meta name="keywords" content="jsonpath json Sorgu path Çıkart xpath" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/jsonpath-query" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/jsonpath-query" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="JSONPath 查询 - WebUtils" />
-    <meta property="og:description" content="使用 JSONPath 表达式查询 JSON 数据" />
+    <meta property="og:title" content="JSONPath Sorgu - Veridostu Araçlar" />
+    <meta property="og:description" content="Kullanım JSONPath İfade sorgusu JSON veri" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/jsonpath-query" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/jsonpath-query" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="JSONPath 查询 - WebUtils" />
-    <meta name="twitter:description" content="使用 JSONPath 表达式查询 JSON 数据" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="JSONPath Sorgu - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Kullanım JSONPath İfade sorgusu JSON veri" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "JSONPath 查询",
-            "item": "https://tools.realtime-ai.chat/tools/dev/jsonpath-query"
+            "name": "JSONPath Sorgu",
+            "item": "https://tools.veridostu.com/tools/dev/jsonpath-query"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "JSONPath 查询 - WebUtils",
+        "name": "JSONPath Sorgu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -743,18 +743,19 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <div class="header">
-          <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
+          <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
           <div class="title-section">
-            <h1>
-              <span class="title-icon">$.</span>
-              JSONPath 查询器
-            </h1>
-            <p class="desc">使用 JSONPath 表达式查询 JSON 数据，支持常用语法</p>
+            <h1>JSONPath sorgulayıcı</h1>
+            <p class="desc">
+              Kullanım JSONPath İfade sorgusu JSON Veri, ortak sözdizimini destekler
+            </p>
           </div>
         </div>
 
@@ -764,56 +765,56 @@
               type="text"
               class="query-input"
               id="queryInput"
-              placeholder="输入 JSONPath 表达式，如: $.store.book[*].author"
+              placeholder="Girdi JSONPath Gibi ifadeler: $.store.book[*].author"
               value="$"
             />
-            <button class="primary" id="btnQuery">查询</button>
+            <button class="primary" id="btnQuery">Sorgu</button>
           </div>
 
           <div class="examples">
-            <div class="examples-title">常用表达式</div>
+            <div class="examples-title">Ortak ifadeler</div>
             <div class="example-list">
-              <button class="example-btn" data-query="$">$ (根节点)</button>
-              <button class="example-btn" data-query="$..*">$..* (所有值)</button>
-              <button class="example-btn" data-query="$..name">$..name (递归查找)</button>
-              <button class="example-btn" data-query="$[0]">$[0] (第一项)</button>
-              <button class="example-btn" data-query="$[-1]">$[-1] (最后一项)</button>
-              <button class="example-btn" data-query="$[0:3]">$[0:3] (切片)</button>
-              <button class="example-btn" data-query="$[*]">$[*] (所有元素)</button>
+              <button class="example-btn" data-query="$">$ (kök düğüm)</button>
+              <button class="example-btn" data-query="$..*">$..* (tüm değerler)</button>
+              <button class="example-btn" data-query="$..name">$..name (Yinelemeli arama)</button>
+              <button class="example-btn" data-query="$[0]">$[0] (ilk öğe)</button>
+              <button class="example-btn" data-query="$[-1]">$[-1] (son öğe)</button>
+              <button class="example-btn" data-query="$[0:3]">$[0:3] (dilim)</button>
+              <button class="example-btn" data-query="$[*]">$[*] (tüm unsurlar)</button>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnPaste">粘贴</button>
-              <button id="btnFormat">格式化</button>
-              <button id="btnSample">示例数据</button>
+              <button id="btnPaste">Yapıştır</button>
+              <button id="btnFormat">Biçimlendir</button>
+              <button id="btnSample">Örnek veriler</button>
             </div>
             <div class="btn-group">
-              <button id="btnCopy">复制结果</button>
-              <button id="btnClear">清空</button>
+              <button id="btnCopy">Sonuçları kopyala</button>
+              <button id="btnClear">Temizle</button>
             </div>
           </div>
 
           <div class="panels">
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">JSON 数据</span>
+                <span class="panel-label">JSON veri</span>
               </div>
               <textarea
                 id="input"
-                placeholder="在此粘贴 JSON 数据..."
+                placeholder="buraya yapıştır JSON veri..."
                 spellcheck="false"
               ></textarea>
             </div>
             <div class="panel">
               <div class="panel-header">
-                <span class="panel-label">查询结果</span>
+                <span class="panel-label">Sorgu sonuçları</span>
               </div>
               <textarea
                 id="output"
                 readonly=""
-                placeholder="查询结果..."
+                placeholder="Sorgu sonuçları..."
                 spellcheck="false"
               ></textarea>
             </div>
@@ -827,13 +828,17 @@
 
         <footer>
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </div>

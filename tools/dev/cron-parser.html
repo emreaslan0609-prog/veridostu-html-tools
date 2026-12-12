@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Cron 表达式解析器 - WebUtils</title>
+    <title>Cron ifade çözümleyici | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Cron 表达式解析器，在线分析，开发工具，浏览器本地运行无需上传"
+      content="Cron İfade ayrıştırıcı, çevrimiçi analiz, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="cron 表达式解析器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="cron ifade ayrıştırıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/cron-parser" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/cron-parser" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Cron 表达式解析器 - WebUtils" />
+    <meta property="og:title" content="Cron ifade ayrıştırıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Cron 表达式解析器，在线分析，开发工具，浏览器本地运行无需上传"
+      content="Cron İfade ayrıştırıcı, çevrimiçi analiz, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/cron-parser" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/cron-parser" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Cron 表达式解析器 - WebUtils" />
+    <meta name="twitter:title" content="Cron ifade ayrıştırıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Cron 表达式解析器，在线分析，开发工具，浏览器本地运行无需上传"
+      content="Cron İfade ayrıştırıcı, çevrimiçi analiz, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Cron 表达式解析器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/cron-parser"
+            "name": "Cron ifade ayrıştırıcı",
+            "item": "https://tools.veridostu.com/tools/dev/cron-parser"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Cron 表达式解析器 - WebUtils",
+        "name": "Cron ifade ayrıştırıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -518,19 +518,21 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <h1>⏰ Cron表达式解析器</h1>
+        <h1>Cron ifade çözümleyici</h1>
         <div class="card">
           <div class="full-cron">
             <input
               type="text"
               id="fullCron"
               value="0 0 * * *"
-              placeholder="输入完整Cron表达式"
-              aria-label="文本输入框"
+              placeholder="Tamamlandı girinCronifade"
+              aria-label="Metin giriş kutusu"
             />
           </div>
           <div class="cron-input">
@@ -539,92 +541,92 @@
                 type="text"
                 id="minute"
                 value="0"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <label>分钟</label>
+              <label>dakika</label>
             </div>
             <div class="cron-field">
               <input
                 type="text"
                 id="hour"
                 value="0"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <label>小时</label>
+              <label>saat</label>
             </div>
             <div class="cron-field">
               <input
                 type="text"
                 id="day"
                 value="*"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <label>日</label>
+              <label>gün</label>
             </div>
             <div class="cron-field">
               <input
                 type="text"
                 id="month"
                 value="*"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <label>月</label>
+              <label>ay</label>
             </div>
             <div class="cron-field">
               <input
                 type="text"
                 id="weekday"
                 value="*"
-                aria-label="文本输入框"
-                placeholder="请输入文本输入框"
+                aria-label="Metin giriş kutusu"
+                placeholder="Lütfen metin giriş kutusuna girin"
               />
-              <label>星期</label>
+              <label>hafta</label>
             </div>
           </div>
           <div class="description">
-            <div class="description-text" id="description">每天 00:00 执行</div>
+            <div class="description-text" id="description">her gün 00:00 yürütmek</div>
           </div>
           <div class="next-runs">
-            <h3>接下来5次执行时间</h3>
+            <h3>Sonraki5yürütme süresi</h3>
             <div id="nextRuns"></div>
           </div>
           <div class="presets">
-            <h3>常用表达式</h3>
+            <h3>Ortak ifadeler</h3>
             <div class="preset-grid">
               <div class="preset" onclick="setPreset('0 * * * *')">
-                <div>每小时</div>
+                <div>saatlik</div>
                 <div class="preset-cron">0 * * * *</div>
               </div>
               <div class="preset" onclick="setPreset('0 0 * * *')">
-                <div>每天午夜</div>
+                <div>her gün gece yarısı</div>
                 <div class="preset-cron">0 0 * * *</div>
               </div>
               <div class="preset" onclick="setPreset('0 0 * * 0')">
-                <div>每周日</div>
+                <div>her pazar</div>
                 <div class="preset-cron">0 0 * * 0</div>
               </div>
               <div class="preset" onclick="setPreset('0 0 1 * *')">
-                <div>每月1号</div>
+                <div>aylık1Hayır.</div>
                 <div class="preset-cron">0 0 1 * *</div>
               </div>
               <div class="preset" onclick="setPreset('*/5 * * * *')">
-                <div>每5分钟</div>
+                <div>her5dakika</div>
                 <div class="preset-cron">*/5 * * * *</div>
               </div>
               <div class="preset" onclick="setPreset('0 9-17 * * 1-5')">
-                <div>工作日9-17点整点</div>
+                <div>iş günü9-17Noktadan noktaya</div>
                 <div class="preset-cron">0 9-17 * * 1-5</div>
               </div>
               <div class="preset" onclick="setPreset('0 0 1 1 *')">
-                <div>每年1月1日</div>
+                <div>her yıl1ay1gün</div>
                 <div class="preset-cron">0 0 1 1 *</div>
               </div>
               <div class="preset" onclick="setPreset('30 4 * * *')">
-                <div>每天凌晨4:30</div>
+                <div>her sabah erkenden4:30</div>
                 <div class="preset-cron">30 4 * * *</div>
               </div>
             </div>

@@ -1,40 +1,49 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>进度条生成器 - WebUtils</title>
+    <title>İlerleme çubuğu oluşturucu | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="自定义样式生成 CSS 进度条，支持动画效果" />
-    <meta name="keywords" content="progress bar 进度条 css 动画 生成器" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Özel stil oluşturma CSS İlerleme çubuğu, animasyon efektlerini destekler"
+    />
+    <meta name="keywords" content="progress bar ilerleme çubuğu css animasyon oluşturucu" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/generator/progress-bar-generator"
+      href="https://tools.veridostu.com/tools/generator/progress-bar-generator"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="进度条生成器 - WebUtils" />
-    <meta property="og:description" content="自定义样式生成 CSS 进度条，支持动画效果" />
+    <meta property="og:title" content="İlerleme çubuğu oluşturucu - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Özel stil oluşturma CSS İlerleme çubuğu, animasyon efektlerini destekler"
+    />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/generator/progress-bar-generator"
+      content="https://tools.veridostu.com/tools/generator/progress-bar-generator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="进度条生成器 - WebUtils" />
-    <meta name="twitter:description" content="自定义样式生成 CSS 进度条，支持动画效果" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="İlerleme çubuğu oluşturucu - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Özel stil oluşturma CSS İlerleme çubuğu, animasyon efektlerini destekler"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -53,20 +62,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/"
+            "name": "Oluşturucular",
+            "item": "https://tools.veridostu.com/tools/generator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "进度条生成器",
-            "item": "https://tools.realtime-ai.chat/tools/generator/progress-bar-generator"
+            "name": "İlerleme çubuğu oluşturucu",
+            "item": "https://tools.veridostu.com/tools/generator/progress-bar-generator"
           }
         ]
       }
@@ -75,7 +84,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "进度条生成器 - WebUtils",
+        "name": "İlerleme çubuğu oluşturucu - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -624,53 +633,73 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header>
-          <h1>📊 进度条生成器</h1>
-          <p class="subtitle">自定义样式和动画效果，一键生成HTML/CSS代码</p>
+          <h1>İlerleme çubuğu oluşturucu</h1>
+          <p class="subtitle">
+            Tek tıklamayla oluşturulan özel stiller ve animasyon efektleriHTML/CSSkod
+          </p>
         </header>
 
         <div class="card">
-          <div class="card-title">实时预览</div>
+          <div class="card-title">Canlı önizleme</div>
           <div class="preview-area">
             <div class="progress-container" id="previewContainer"></div>
           </div>
         </div>
 
         <div class="card">
-          <div class="card-title">预设样式</div>
+          <div class="card-title">Varsayılan stil</div>
           <div class="presets">
-            <button class="preset-btn active" onclick="applyPreset('default')" aria-label="默认">
-              默认
+            <button
+              class="preset-btn active"
+              onclick="applyPreset('default')"
+              aria-label="Varsayılan"
+            >
+              Varsayılan
             </button>
-            <button class="preset-btn" onclick="applyPreset('gradient')" aria-label="渐变">
-              渐变
+            <button class="preset-btn" onclick="applyPreset('gradient')" aria-label="Gradyan">
+              Gradyan
             </button>
-            <button class="preset-btn" onclick="applyPreset('striped')" aria-label="条纹">
-              条纹
+            <button class="preset-btn" onclick="applyPreset('striped')" aria-label="çizgili">
+              çizgili
             </button>
-            <button class="preset-btn" onclick="applyPreset('animated')" aria-label="动画条纹">
-              动画条纹
+            <button
+              class="preset-btn"
+              onclick="applyPreset('animated')"
+              aria-label="animasyonlu çizgiler"
+            >
+              animasyonlu çizgiler
             </button>
-            <button class="preset-btn" onclick="applyPreset('glow')" aria-label="发光">发光</button>
-            <button class="preset-btn" onclick="applyPreset('rounded')" aria-label="圆角">
-              圆角
+            <button class="preset-btn" onclick="applyPreset('glow')" aria-label="parıltı">
+              parıltı
             </button>
-            <button class="preset-btn" onclick="applyPreset('thin')" aria-label="细线">细线</button>
-            <button class="preset-btn" onclick="applyPreset('thick')" aria-label="粗条">
-              粗条
+            <button
+              class="preset-btn"
+              onclick="applyPreset('rounded')"
+              aria-label="yuvarlatılmış köşeler"
+            >
+              yuvarlatılmış köşeler
+            </button>
+            <button class="preset-btn" onclick="applyPreset('thin')" aria-label="ince çizgi">
+              ince çizgi
+            </button>
+            <button class="preset-btn" onclick="applyPreset('thick')" aria-label="Kalın şeritler">
+              Kalın şeritler
             </button>
           </div>
         </div>
 
         <div class="two-col">
           <div class="card">
-            <div class="card-title">基本设置</div>
+            <div class="card-title">Temel ayarlar</div>
             <div class="setting-item">
-              <label>进度值</label>
+              <label>ilerleme değeri</label>
               <div class="range-row">
                 <input
                   type="range"
@@ -684,7 +713,7 @@
               </div>
             </div>
             <div class="setting-item">
-              <label>宽度</label>
+              <label>Genişlik</label>
               <div class="range-row">
                 <input
                   type="range"
@@ -698,7 +727,7 @@
               </div>
             </div>
             <div class="setting-item">
-              <label>高度</label>
+              <label>yükseklik</label>
               <div class="range-row">
                 <input
                   type="range"
@@ -712,7 +741,7 @@
               </div>
             </div>
             <div class="setting-item">
-              <label>圆角</label>
+              <label>yuvarlatılmış köşeler</label>
               <div class="range-row">
                 <input
                   type="range"
@@ -728,47 +757,47 @@
           </div>
 
           <div class="card">
-            <div class="card-title">颜色设置</div>
+            <div class="card-title">Renk ayarları</div>
             <div class="settings-grid">
               <div class="setting-item">
-                <label for="input------">进度条颜色</label>
+                <label for="input------">ilerleme çubuğu rengi</label>
                 <input
                   type="color"
                   id="barColor"
                   value="#00bcd4"
                   oninput="updatePreview()"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
               </div>
               <div class="setting-item">
-                <label for="input-----">背景颜色</label>
+                <label for="input-----">arka plan rengi</label>
                 <input
                   type="color"
                   id="bgColor"
                   value="#e0e0e0"
                   oninput="updatePreview()"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
               </div>
               <div class="setting-item">
-                <label for="input------">渐变结束色</label>
+                <label for="input------">Degrade bitiş rengi</label>
                 <input
                   type="color"
                   id="gradientColor"
                   value="#4caf50"
                   oninput="updatePreview()"
-                  aria-label="颜色选择器"
+                  aria-label="renk seçici"
                 />
               </div>
             </div>
             <div class="setting-item">
               <label class="checkbox-item">
                 <input type="checkbox" id="useGradient" onchange="updatePreview()" />
-                使用渐变
+                Degradeleri kullan
               </label>
               <label class="checkbox-item">
                 <input type="checkbox" id="showLabel" onchange="updatePreview()" checked="" />
-                显示百分比
+                Yüzdeyi göster
               </label>
             </div>
           </div>
@@ -776,19 +805,19 @@
 
         <div class="two-col">
           <div class="card">
-            <div class="card-title">动画效果</div>
+            <div class="card-title">Animasyon efektleri</div>
             <div class="setting-item">
-              <label>动画类型</label>
+              <label>animasyon türü</label>
               <select id="animation" onchange="updatePreview()">
-                <option value="none">无动画</option>
-                <option value="striped">条纹</option>
-                <option value="striped-animated">动画条纹</option>
-                <option value="pulse">脉冲</option>
-                <option value="glow">发光</option>
+                <option value="none">Animasyon yok</option>
+                <option value="striped">çizgili</option>
+                <option value="striped-animated">animasyonlu çizgiler</option>
+                <option value="pulse">nabız</option>
+                <option value="glow">parıltı</option>
               </select>
             </div>
             <div class="setting-item">
-              <label>动画速度</label>
+              <label>animasyon hızı</label>
               <div class="range-row">
                 <input
                   type="range"
@@ -803,7 +832,7 @@
               </div>
             </div>
             <div class="setting-item">
-              <label>过渡效果</label>
+              <label>geçiş efekti</label>
               <div class="range-row">
                 <input
                   type="range"
@@ -820,27 +849,27 @@
           </div>
 
           <div class="card">
-            <div class="card-title">文字设置</div>
+            <div class="card-title">Metin ayarları</div>
             <div class="setting-item">
-              <label>文字位置</label>
+              <label>metin konumu</label>
               <select id="labelPosition" onchange="updatePreview()">
-                <option value="inside">内部</option>
-                <option value="outside-right">右侧</option>
-                <option value="outside-top">上方</option>
+                <option value="inside">dahili</option>
+                <option value="outside-right">sağ taraf</option>
+                <option value="outside-top">yukarıda</option>
               </select>
             </div>
             <div class="setting-item">
-              <label for="input-----">文字颜色</label>
+              <label for="input-----">metin rengi</label>
               <input
                 type="color"
                 id="labelColor"
                 value="#ffffff"
                 oninput="updatePreview()"
-                aria-label="颜色选择器"
+                aria-label="renk seçici"
               />
             </div>
             <div class="setting-item">
-              <label>文字大小</label>
+              <label>metin boyutu</label>
               <div class="range-row">
                 <input
                   type="range"
@@ -857,18 +886,18 @@
         </div>
 
         <div class="card">
-          <div class="card-title">生成代码</div>
+          <div class="card-title">Kod oluştur</div>
           <div class="code-area">
             <div class="code-tabs">
               <button class="code-tab active" onclick="showTab('html')" aria-label="HTML">
                 HTML
               </button>
               <button class="code-tab" onclick="showTab('css')" aria-label="CSS">CSS</button>
-              <button class="code-tab" onclick="showTab('full')" aria-label="完整代码">
-                完整代码
+              <button class="code-tab" onclick="showTab('full')" aria-label="Kodu tamamla">
+                Kodu tamamla
               </button>
             </div>
-            <button class="copy-btn" onclick="copyCode()" aria-label="复制">复制</button>
+            <button class="copy-btn" onclick="copyCode()" aria-label="Kopyala">Kopyala</button>
             <pre id="codeOutput"></pre>
           </div>
         </div>

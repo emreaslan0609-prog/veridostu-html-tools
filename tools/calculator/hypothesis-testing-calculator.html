@@ -1,52 +1,52 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>假设检验计算器 - WebUtils</title>
+    <title>Hipotez testi hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="支持单样本/双样本 t 检验、卡方检验（χ²），输入样本数据后计算 t/χ² 统计量、p 值和检验结论。"
+      content="Tek numuneyi destekleyin/çift numune t testi, ki-kare testi(χ²), Örnek verileri girdikten sonra hesaplayın t/χ² İstatistikler, p Değerler ve test sonuçları."
     />
     <meta
       name="keywords"
-      content="hypothesis testing t-test chi-square p-value significance 假设检验 t检验 卡方检验 显著性 统计推断"
+      content="hypothesis testing t-test chi-square p-value significance Hipotez testi tTest Ki-kare testi Anlamlılık İstatistiksel çıkarım"
     />
-    <meta name="author" content="WebUtils" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
     <link
       rel="canonical"
-      href="https://tools.realtime-ai.chat/tools/calculator/hypothesis-testing-calculator"
+      href="https://tools.veridostu.com/tools/calculator/hypothesis-testing-calculator"
     />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="假设检验计算器 - WebUtils" />
+    <meta property="og:title" content="Hipotez testi hesaplayıcısı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="支持单样本/双样本 t 检验、卡方检验（χ²），输入样本数据后计算 t/χ² 统计量、p 值和检验结论。"
+      content="Tek numuneyi destekleyin/çift numune t testi, ki-kare testi(χ²), Örnek verileri girdikten sonra hesaplayın t/χ² İstatistikler, p Değerler ve test sonuçları."
     />
     <meta property="og:type" content="website" />
     <meta
       property="og:url"
-      content="https://tools.realtime-ai.chat/tools/calculator/hypothesis-testing-calculator"
+      content="https://tools.veridostu.com/tools/calculator/hypothesis-testing-calculator"
     />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="假设检验计算器 - WebUtils" />
+    <meta name="twitter:title" content="Hipotez testi hesaplayıcısı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="支持单样本/双样本 t 检验、卡方检验（χ²），输入样本数据后计算 t/χ² 统计量、p 值和检验结论。"
+      content="Tek numuneyi destekleyin/çift numune t testi, ki-kare testi(χ²), Örnek verileri girdikten sonra hesaplayın t/χ² İstatistikler, p Değerler ve test sonuçları."
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -65,20 +65,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/tools/calculator/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "假设检验计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/hypothesis-testing-calculator"
+            "name": "Hipotez testi hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/calculator/hypothesis-testing-calculator"
           }
         ]
       }
@@ -87,7 +87,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "假设检验计算器 - WebUtils",
+        "name": "Hipotez testi hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -1083,6 +1083,8 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -1091,40 +1093,41 @@
           <div class="tool-header">
             <div class="tool-icon">🔬</div>
             <div class="tool-info">
-              <h1>假设检验计算器</h1>
+              <h1>Hipotez testi hesaplayıcısı</h1>
               <p class="desc">
-                单样本 / 双样本 t 检验 · 卡方检验（χ²）· 计算统计量、p 值与检验结论
+                tek örnek / çift numune t Test · Ki-kare testi(χ²)· İstatistikleri hesapla, p Değer
+                ve test sonucu
               </p>
             </div>
           </div>
 
           <div class="toolbar">
             <div class="btn-group">
-              <button id="btnOneSample" class="btn btn-primary">单样本 t 检验</button>
-              <button id="btnTwoSample" class="btn">双样本 t 检验</button>
-              <button id="btnChiSquare" class="btn">卡方检验 χ²</button>
+              <button id="btnOneSample" class="btn btn-primary">tek örnek t İncele</button>
+              <button id="btnTwoSample" class="btn">çift numune t İncele</button>
+              <button id="btnChiSquare" class="btn">Ki-kare testi χ²</button>
             </div>
             <div class="btn-group">
-              <button id="btnReset" class="btn">重置</button>
-              <button id="btnCopyResult" class="btn">复制结果</button>
+              <button id="btnReset" class="btn">Sıfırla</button>
+              <button id="btnCopyResult" class="btn">Sonuçları kopyala</button>
             </div>
           </div>
 
           <div class="options-bar">
             <div class="option-item">
-              <span>显著性水平 α：</span>
+              <span>önem düzeyi α:</span>
               <select id="alphaSelect">
-                <option value="0.01">0.01（99% 置信区间）</option>
-                <option value="0.05" selected="">0.05（95% 置信区间）</option>
-                <option value="0.10">0.10（90% 置信区间）</option>
+                <option value="0.01">0.01(99% güven aralığı)</option>
+                <option value="0.05" selected="">0.05(95% güven aralığı)</option>
+                <option value="0.10">0.10(90% güven aralığı)</option>
               </select>
             </div>
             <div class="option-item" id="tailOption">
-              <span>检验方向：</span>
+              <span>Muayene yönü:</span>
               <select id="tailSelect">
-                <option value="two">双侧检验</option>
-                <option value="left">左侧检验（H₁: μ &lt; μ₀）</option>
-                <option value="right">右侧检验（H₁: μ &gt; μ₀）</option>
+                <option value="two">iki taraflı test</option>
+                <option value="left">sol el testi(H₁: μ &lt; μ₀)</option>
+                <option value="right">sağ taraf testi(H₁: μ &gt; μ₀)</option>
               </select>
             </div>
           </div>
@@ -1133,34 +1136,34 @@
           <div id="panelOneSample" class="ht-layout">
             <div class="ht-input-section">
               <div class="form-group">
-                <span class="form-label">样本数据</span>
+                <span class="form-label">örnek veri</span>
                 <textarea
                   id="oneSampleData"
                   class="panel-textarea"
                   style="min-height: 160px"
-                  placeholder="输入数据，用逗号、空格或换行分隔
-示例：12.5, 13.1, 11.8, 14.2, 12.9"
+                  placeholder="Verileri virgül, boşluk veya yeni satırlarla ayırarak girin
+Örnek:12.5, 13.1, 11.8, 14.2, 12.9"
                   spellcheck="false"
                 ></textarea>
-                <span class="form-hint">支持逗号、空格或换行分隔</span>
+                <span class="form-hint">Virgül, boşluk veya yeni satır ayırmayı destekler</span>
               </div>
               <div class="form-group">
-                <span class="form-label">假设总体均值 μ₀</span>
+                <span class="form-label">Nüfusun şu anlama geldiğini varsayalım: μ₀</span>
                 <input
                   type="number"
                   id="oneMu"
                   class="form-input"
-                  placeholder="例如：12.0"
+                  placeholder="örneğin:12.0"
                   step="any"
                 />
               </div>
               <button id="btnCalcOne" class="btn btn-primary" style="align-self: flex-start">
-                计算
+                Hesapla
               </button>
             </div>
             <div class="ht-result-section">
               <div class="result-box" id="resultOne">
-                <div class="result-empty">输入数据后点击「计算」</div>
+                <div class="result-empty">Verileri girdikten sonra tıklayın「Hesapla」</div>
               </div>
             </div>
           </div>
@@ -1169,40 +1172,42 @@
           <div id="panelTwoSample" class="ht-layout" style="display: none">
             <div class="ht-input-section">
               <div class="form-group">
-                <span class="form-label">样本 1 数据</span>
+                <span class="form-label">örnek 1 veri</span>
                 <textarea
                   id="twoSampleData1"
                   class="panel-textarea"
                   style="min-height: 120px"
-                  placeholder="输入样本 1，逗号/空格/换行分隔
-示例：5.1, 4.8, 5.3, 5.0"
+                  placeholder="giriş örneği 1, virgül/uzay/yeni satır ayrılmış
+Örnek:5.1, 4.8, 5.3, 5.0"
                   spellcheck="false"
                 ></textarea>
               </div>
               <div class="form-group">
-                <span class="form-label">样本 2 数据</span>
+                <span class="form-label">örnek 2 veri</span>
                 <textarea
                   id="twoSampleData2"
                   class="panel-textarea"
                   style="min-height: 120px"
-                  placeholder="输入样本 2，逗号/空格/换行分隔
-示例：4.7, 4.5, 4.9, 4.6"
+                  placeholder="giriş örneği 2, virgül/uzay/yeni satır ayrılmış
+Örnek:4.7, 4.5, 4.9, 4.6"
                   spellcheck="false"
                 ></textarea>
               </div>
               <div class="form-group">
                 <div class="option-item">
                   <input type="checkbox" id="equalVariance" />
-                  <label for="equalVariance">假设等方差（合并方差 t 检验）</label>
+                  <label for="equalVariance">
+                    Varyansların eşit olduğu varsayıldığında (birleştirilmiş varyanslar) t İncele)
+                  </label>
                 </div>
               </div>
               <button id="btnCalcTwo" class="btn btn-primary" style="align-self: flex-start">
-                计算
+                Hesapla
               </button>
             </div>
             <div class="ht-result-section">
               <div class="result-box" id="resultTwo">
-                <div class="result-empty">输入数据后点击「计算」</div>
+                <div class="result-empty">Verileri girdikten sonra tıklayın「Hesapla」</div>
               </div>
             </div>
           </div>
@@ -1211,35 +1216,37 @@
           <div id="panelChiSquare" class="ht-layout" style="display: none">
             <div class="ht-input-section">
               <div class="form-group">
-                <span class="form-label">观测频数（O）</span>
+                <span class="form-label">Gözlem sıklığı(O)</span>
                 <textarea
                   id="chiObserved"
                   class="panel-textarea"
                   style="min-height: 100px"
-                  placeholder="观测值，逗号/空格/换行分隔
-示例：45, 55, 30, 70"
+                  placeholder="gözlem, virgül/uzay/yeni satır ayrılmış
+Örnek:45, 55, 30, 70"
                   spellcheck="false"
                 ></textarea>
               </div>
               <div class="form-group">
-                <span class="form-label">期望频数（E）</span>
+                <span class="form-label">beklenen sıklık(E)</span>
                 <textarea
                   id="chiExpected"
                   class="panel-textarea"
                   style="min-height: 100px"
-                  placeholder="期望值（留空则按等比例自动计算）
-示例：50, 50, 50, 50"
+                  placeholder="Beklenen değer (eşit oranlarda otomatik olarak hesaplamak için boş bırakın))
+Örnek:50, 50, 50, 50"
                   spellcheck="false"
                 ></textarea>
-                <span class="form-hint">留空则自动按等分布期望（E = N/k）</span>
+                <span class="form-hint">
+                  Otomatik olarak eşit dağılım beklemek için boş bırakın(E = N/k)
+                </span>
               </div>
               <button id="btnCalcChi" class="btn btn-primary" style="align-self: flex-start">
-                计算
+                Hesapla
               </button>
             </div>
             <div class="ht-result-section">
               <div class="result-box" id="resultChi">
-                <div class="result-empty">输入数据后点击「计算」</div>
+                <div class="result-empty">Verileri girdikten sonra tıklayın「Hesapla」</div>
               </div>
             </div>
           </div>
@@ -1251,13 +1258,17 @@
         </div>
         <footer class="footer">
           <p>
-            <a href="https://github.com/chicogong/html-tools" target="_blank" rel="noreferrer">
+            <a
+              href="https://github.com/emreaslan0609-prog/veridostu-html-tools"
+              target="_blank"
+              rel="noreferrer"
+            >
               GitHub
             </a>
             <span>·</span>
-            <span>纯前端 · 无服务器</span>
+            <span>Saf ön uç · sunucusuz</span>
             <span>·</span>
-            <a href="../.." data-file-href="../../index.html">WebUtils</a>
+            <a href="../.." data-file-href="../../index.html">Veridostu Araçlar</a>
           </p>
         </footer>
       </main>
@@ -1271,20 +1282,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "计算器",
-            "item": "https://tools.realtime-ai.chat/#calculator"
+            "name": "Hesaplayıcılar",
+            "item": "https://tools.veridostu.com/#calculator"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "假设检验计算器",
-            "item": "https://tools.realtime-ai.chat/tools/calculator/hypothesis-testing-calculator"
+            "name": "Hipotez testi hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/calculator/hypothesis-testing-calculator"
           }
         ]
       }

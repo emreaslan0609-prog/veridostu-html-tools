@@ -1,34 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>旅行打包清单 - WebUtils</title>
+    <title>Seyahat paketleme listesi | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="智能旅行打包清单，按目的地和天数生成" />
-    <meta name="keywords" content="旅行 打包 清单 packing list travel" />
-    <meta name="author" content="WebUtils" />
+    <meta
+      name="description"
+      content="Varış noktasına ve günlere göre oluşturulan akıllı seyahat paketleme listesi"
+    />
+    <meta name="keywords" content="seyahat paketleme listesi packing list travel" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/packing-list" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/packing-list" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="旅行打包清单 - WebUtils" />
-    <meta property="og:description" content="智能旅行打包清单，按目的地和天数生成" />
+    <meta property="og:title" content="Seyahat paketleme listesi - Veridostu Araçlar" />
+    <meta
+      property="og:description"
+      content="Varış noktasına ve günlere göre oluşturulan akıllı seyahat paketleme listesi"
+    />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/packing-list" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/packing-list" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="旅行打包清单 - WebUtils" />
-    <meta name="twitter:description" content="智能旅行打包清单，按目的地和天数生成" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Seyahat paketleme listesi - Veridostu Araçlar" />
+    <meta
+      name="twitter:description"
+      content="Varış noktasına ve günlere göre oluşturulan akıllı seyahat paketleme listesi"
+    />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "旅行打包清单",
-            "item": "https://tools.realtime-ai.chat/tools/travel/packing-list"
+            "name": "Seyahat paketleme listesi",
+            "item": "https://tools.veridostu.com/tools/travel/packing-list"
           }
         ]
       }
@@ -69,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "旅行打包清单 - WebUtils",
+        "name": "Seyahat paketleme listesi - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -617,79 +626,88 @@
         border: 0;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <button class="theme-toggle" onclick="toggleTheme()" title="切换主题" aria-label="🌙">
+        <button
+          class="theme-toggle"
+          onclick="toggleTheme()"
+          title="temayı değiştir"
+          aria-label="🌙"
+        >
           🌙
         </button>
 
         <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="../.." data-file-href="../../index.html">首页</a>
+          <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
           <span class="breadcrumb-separator">/</span>
-          <span class="breadcrumb-current">行李清单生成器</span>
+          <span class="breadcrumb-current">Bagaj listesi oluşturucu</span>
         </nav>
 
-        <h1>行李清单生成器</h1>
-        <p class="subtitle">根据旅行类型和天数智能生成行李清单</p>
+        <h1>Seyahat paketleme listesi</h1>
+        <p class="subtitle">Seyahat türüne ve gün sayısına göre akıllıca bagaj listesi oluşturun</p>
 
         <div class="card">
-          <div class="card-title">🧳 旅行信息</div>
+          <div class="card-title">🧳 Seyahat bilgileri</div>
           <div class="form-row">
             <div class="form-group">
-              <label>旅行类型</label>
+              <label>yolculuk türü</label>
               <select id="tripType">
-                <option value="business">商务出差</option>
-                <option value="leisure" selected="">休闲度假</option>
-                <option value="beach">海滩度假</option>
-                <option value="hiking">徒步露营</option>
-                <option value="winter">冬季滑雪</option>
-                <option value="city">城市观光</option>
+                <option value="business">iş gezisi</option>
+                <option value="leisure" selected="">boş zaman tatili</option>
+                <option value="beach">plaj tatili</option>
+                <option value="hiking">Yürüyüş ve kamp</option>
+                <option value="winter">kış kayağı</option>
+                <option value="city">şehir turu</option>
               </select>
             </div>
             <div class="form-group">
-              <label>旅行天数</label>
+              <label>Seyahat günleri</label>
               <select id="tripDays">
-                <option value="1-3">1-3天</option>
-                <option value="4-7" selected="">4-7天</option>
-                <option value="8-14">8-14天</option>
-                <option value="15+">15天以上</option>
+                <option value="1-3">1-3gün</option>
+                <option value="4-7" selected="">4-7gün</option>
+                <option value="8-14">8-14gün</option>
+                <option value="15+">15Günlerden fazla</option>
               </select>
             </div>
             <div class="form-group">
-              <label>目的地气候</label>
+              <label>varış iklimi</label>
               <select id="climate">
-                <option value="hot">炎热</option>
-                <option value="warm" selected="">温暖</option>
-                <option value="cool">凉爽</option>
-                <option value="cold">寒冷</option>
+                <option value="hot">sıcak</option>
+                <option value="warm" selected="">sıcak</option>
+                <option value="cool">harika</option>
+                <option value="cold">soğuk</option>
               </select>
             </div>
           </div>
           <div class="btn-group">
-            <button class="btn btn-primary" onclick="generateList()" aria-label="生成清单">
-              生成清单
+            <button class="btn btn-primary" onclick="generateList()" aria-label="Bildirim oluştur">
+              Bildirim oluştur
             </button>
-            <button class="btn btn-secondary" onclick="clearAll()" aria-label="清空">清空</button>
+            <button class="btn btn-secondary" onclick="clearAll()" aria-label="Temizle">
+              Temizle
+            </button>
           </div>
         </div>
 
         <div id="resultSection" class="hidden">
           <div class="card">
-            <div class="card-title">📋 行李清单</div>
+            <div class="card-title">📋 bagaj listesi</div>
             <div class="stats">
               <div class="stat">
                 <div class="stat-value" id="totalItems">0</div>
-                <div class="stat-label">总物品</div>
+                <div class="stat-label">toplam öğe</div>
               </div>
               <div class="stat">
                 <div class="stat-value" id="packedItems">0</div>
-                <div class="stat-label">已打包</div>
+                <div class="stat-label">Paketlenmiş</div>
               </div>
               <div class="stat">
                 <div class="stat-value" id="progressPercent">0%</div>
-                <div class="stat-label">进度</div>
+                <div class="stat-label">İlerleme</div>
               </div>
             </div>
             <div id="checklist" class="checklist"></div>
@@ -697,26 +715,32 @@
               <input
                 type="text"
                 id="newItem"
-                placeholder="添加自定义物品..."
+                placeholder="Özel öğeler ekleyin..."
                 onkeypress="if (event.key === 'Enter') addCustomItem();"
-                aria-label="文本输入框"
+                aria-label="Metin giriş kutusu"
               />
-              <button onclick="addCustomItem()" aria-label="添加">添加</button>
+              <button onclick="addCustomItem()" aria-label="Ekle">Ekle</button>
             </div>
           </div>
 
           <div class="btn-group">
-            <button class="btn btn-secondary" onclick="exportList()" aria-label="导出清单">
-              导出清单
+            <button
+              class="btn btn-secondary"
+              onclick="exportList()"
+              aria-label="Listeyi dışa aktar"
+            >
+              Listeyi dışa aktar
             </button>
-            <button class="btn btn-secondary" onclick="copyList()" aria-label="复制到剪贴板">
-              复制到剪贴板
+            <button class="btn btn-secondary" onclick="copyList()" aria-label="panoya kopyala">
+              panoya kopyala
             </button>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/chicogong/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -729,20 +753,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/#travel"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/#travel"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "行李清单生成器",
-            "item": "https://tools.realtime-ai.chat/tools/travel/packing-list"
+            "name": "Bagaj listesi oluşturucu",
+            "item": "https://tools.veridostu.com/tools/travel/packing-list"
           }
         ]
       }

@@ -1,34 +1,37 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>个人所得税计算器 - WebUtils</title>
+    <title>Kişisel gelir vergisi hesaplayıcısı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="计算中国个人所得税" />
-    <meta name="keywords" content="个税 所得税 工资 五险一金 专项扣除" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Çin Kişisel Gelir Vergisini Hesaplayın" />
+    <meta
+      name="keywords"
+      content="Kişisel vergi, gelir vergisi, maaş, beş sosyal sigorta ve bir konut fonu, özel indirimler"
+    />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/finance/tax-calculator" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/finance/tax-calculator" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="个人所得税计算器 - WebUtils" />
-    <meta property="og:description" content="计算中国个人所得税" />
+    <meta property="og:title" content="Kişisel gelir vergisi hesaplayıcısı - Veridostu Araçlar" />
+    <meta property="og:description" content="Çin Kişisel Gelir Vergisini Hesaplayın" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/finance/tax-calculator" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/finance/tax-calculator" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="个人所得税计算器 - WebUtils" />
-    <meta name="twitter:description" content="计算中国个人所得税" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Kişisel gelir vergisi hesaplayıcısı - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Çin Kişisel Gelir Vergisini Hesaplayın" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +50,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "财务工具",
-            "item": "https://tools.realtime-ai.chat/tools/finance/"
+            "name": "Finans",
+            "item": "https://tools.veridostu.com/tools/finance/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "个人所得税计算器",
-            "item": "https://tools.realtime-ai.chat/tools/finance/tax-calculator"
+            "name": "Kişisel gelir vergisi hesaplayıcısı",
+            "item": "https://tools.veridostu.com/tools/finance/tax-calculator"
           }
         ]
       }
@@ -69,7 +72,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "个人所得税计算器 - WebUtils",
+        "name": "Kişisel gelir vergisi hesaplayıcısı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -504,91 +507,94 @@
         margin: 0 5px;
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
-        <a href="../.." data-file-href="../../index.html" class="back-link">← 返回</a>
-        <h1>💰 个人所得税计算器</h1>
-        <p class="subtitle">计算中国个人所得税（2024年税率）</p>
+        <a href="../.." data-file-href="../../index.html" class="back-link">← Dönüş</a>
+        <h1>Kişisel gelir vergisi hesaplayıcısı</h1>
+        <p class="subtitle">Çin Kişisel Gelir Vergisini Hesaplayın(2024yıllık vergi oranı)</p>
 
         <div class="grid">
           <div class="card">
-            <div class="card-title">收入信息</div>
+            <div class="card-title">gelir bilgisi</div>
             <div class="form-group">
-              <label for="input---------">税前月薪 (元)</label>
+              <label for="input---------">Vergi öncesi aylık maaş (yuan)</label>
               <input
                 type="number"
                 id="salary"
                 value="20000"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-----------">五险一金 (元/月)</label>
+              <label for="input-----------">Beş sigorta ve bir fon (yuan/ay)</label>
               <input
                 type="number"
                 id="insurance"
                 value="4000"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="form-group">
-              <label for="input-------------">专项附加扣除 (元/月)</label>
+              <label for="input-------------">Özel ek kesintiler (yuan/ay)</label>
               <input
                 type="number"
                 id="deductions"
                 value="2000"
                 oninput="calculate()"
-                aria-label="数字输入框"
-                placeholder="请输入数字输入框"
+                aria-label="Numara giriş kutusu"
+                placeholder="Lütfen numara giriş kutusuna girin"
               />
             </div>
             <div class="note">
-              <strong>专项附加扣除包括：</strong>
+              <strong>Özel ek kesintiler şunları içerir::</strong>
               <br />
-              子女教育、继续教育、大病医疗、住房贷款利息、住房租金、赡养老人、3岁以下婴幼儿照护
+              Çocukların eğitimi, sürekli eğitim, ağır hastalıkların tıbbi tedavisi, konut kredisi
+              faizi, konut kirası, yaşlılara destek, 3Yaş altı bebek ve küçük çocukların bakımı
             </div>
           </div>
 
           <div>
             <div class="result-hero">
-              <div class="label">应缴个税</div>
+              <div class="label">Ödenecek kişisel vergi</div>
               <div class="big" id="taxAmount">¥0</div>
             </div>
 
             <div class="card" style="margin-top: 20px">
-              <div class="card-title">计算明细</div>
+              <div class="card-title">Hesaplama ayrıntıları</div>
               <div class="result-row">
-                <span class="label">税前月薪</span>
+                <span class="label">Vergi öncesi aylık maaş</span>
                 <span class="value" id="grossSalary">¥0</span>
               </div>
               <div class="result-row">
-                <span class="label">起征点</span>
+                <span class="label">eşik</span>
                 <span class="value">¥5,000</span>
               </div>
               <div class="result-row">
-                <span class="label">五险一金</span>
+                <span class="label">Beş sigorta ve bir fon</span>
                 <span class="value" id="insuranceDisplay">¥0</span>
               </div>
               <div class="result-row">
-                <span class="label">专项附加扣除</span>
+                <span class="label">Özel ek kesintiler</span>
                 <span class="value" id="deductionsDisplay">¥0</span>
               </div>
               <div class="result-row">
-                <span class="label">应纳税所得额</span>
+                <span class="label">vergiye tabi gelir</span>
                 <span class="value" id="taxableIncome">¥0</span>
               </div>
               <div class="result-row">
-                <span class="label">适用税率</span>
+                <span class="label">Geçerli vergi oranı</span>
                 <span class="value" id="taxRate">0%</span>
               </div>
               <div class="result-row" style="background: rgba(245, 158, 11, 0.1)">
-                <span class="label">税后月薪</span>
+                <span class="label">Vergi sonrası aylık maaş</span>
                 <span class="value" style="color: var(--accent-cyan)" id="netSalary">¥0</span>
               </div>
             </div>
@@ -596,7 +602,7 @@
         </div>
 
         <div class="card">
-          <div class="card-title">个税税率表（综合所得适用）</div>
+          <div class="card-title">Kişisel vergi oranı tablosu (kapsamlı gelire uygulanabilir))</div>
           <div id="taxBrackets"></div>
         </div>
       </div>

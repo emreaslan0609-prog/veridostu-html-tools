@@ -1,34 +1,34 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>行李限制查询 - WebUtils</title>
+    <title>Bagaj limiti sorgulama | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="航空公司行李规定" />
-    <meta name="keywords" content="baggage limit 行李 限制" />
-    <meta name="author" content="WebUtils" />
+    <meta name="description" content="Havayolu bagaj düzenlemeleri" />
+    <meta name="keywords" content="baggage limit Bagaj kısıtlamaları" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/travel/baggage-limit" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/travel/baggage-limit" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="行李限制查询 - WebUtils" />
-    <meta property="og:description" content="航空公司行李规定" />
+    <meta property="og:title" content="Bagaj limiti sorgulama - Veridostu Araçlar" />
+    <meta property="og:description" content="Havayolu bagaj düzenlemeleri" />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/travel/baggage-limit" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/travel/baggage-limit" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="行李限制查询 - WebUtils" />
-    <meta name="twitter:description" content="航空公司行李规定" />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:title" content="Bagaj limiti sorgulama - Veridostu Araçlar" />
+    <meta name="twitter:description" content="Havayolu bagaj düzenlemeleri" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -47,20 +47,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "旅行工具",
-            "item": "https://tools.realtime-ai.chat/tools/travel/"
+            "name": "Seyahat",
+            "item": "https://tools.veridostu.com/tools/travel/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "行李限制查询",
-            "item": "https://tools.realtime-ai.chat/tools/travel/baggage-limit"
+            "name": "Bagaj limiti sorgulama",
+            "item": "https://tools.veridostu.com/tools/travel/baggage-limit"
           }
         ]
       }
@@ -69,7 +69,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "行李限制查询 - WebUtils",
+        "name": "Bagaj limiti sorgulama - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -400,22 +400,21 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <div class="container">
         <header class="header">
           <nav class="breadcrumb">
-            <a href="../.." data-file-href="../../index.html">首页</a>
+            <a href="../.." data-file-href="../../index.html">Ana sayfa</a>
             <span class="breadcrumb-separator">/</span>
-            <span class="breadcrumb-current">行李限制查询</span>
+            <span class="breadcrumb-current">Bagaj limiti sorgulama</span>
           </nav>
           <div class="title-section">
-            <h1>
-              <span class="icon">✈️</span>
-              行李限制查询
-            </h1>
-            <p>查询各航空公司行李尺寸和重量限制</p>
+            <h1>Bagaj limiti sorgulama</h1>
+            <p>Her havayolunun bagaj boyutunu ve ağırlık sınırlamalarını kontrol edin</p>
           </div>
         </header>
 
@@ -426,13 +425,13 @@
                 type="search"
                 class="search-input"
                 id="searchInput"
-                placeholder="搜索航空公司名称或代码..."
+                placeholder="Havayolu adını veya kodunu arayın..."
                 oninput="filterAirlines()"
               />
               <select class="cabin-select" id="cabinSelect" onchange="filterAirlines()">
-                <option value="economy">经济舱</option>
-                <option value="business">商务舱</option>
-                <option value="first">头等舱</option>
+                <option value="economy">Ekonomi sınıfı</option>
+                <option value="business">iş sınıfı</option>
+                <option value="first">birinci sınıf</option>
               </select>
             </div>
           </div>

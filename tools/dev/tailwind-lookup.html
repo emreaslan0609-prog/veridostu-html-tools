@@ -1,43 +1,43 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="tr">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>Tailwind CSS 查询器 - WebUtils</title>
+    <title>Tailwind CSS Sorgulayıcı | Veridostu Araçlar</title>
 
     <!-- SEO Meta Tags -->
     <meta
       name="description"
-      content="Tailwind CSS 查询器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Tailwind CSS Sorgulayıcı, çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="keywords" content="tailwind css 查询器" />
-    <meta name="author" content="WebUtils" />
+    <meta name="keywords" content="tailwind css Sorgulayıcı" />
+    <meta name="author" content="Veridostu Araçlar" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://tools.realtime-ai.chat/tools/dev/tailwind-lookup" />
+    <link rel="canonical" href="https://tools.veridostu.com/tools/dev/tailwind-lookup" />
 
     <!-- Open Graph -->
-    <meta property="og:title" content="Tailwind CSS 查询器 - WebUtils" />
+    <meta property="og:title" content="Tailwind CSS Sorgulayıcı - Veridostu Araçlar" />
     <meta
       property="og:description"
-      content="Tailwind CSS 查询器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Tailwind CSS Sorgulayıcı, çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://tools.realtime-ai.chat/tools/dev/tailwind-lookup" />
-    <meta property="og:site_name" content="WebUtils" />
-    <meta property="og:locale" content="zh_CN" />
-    <meta property="og:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta property="og:url" content="https://tools.veridostu.com/tools/dev/tailwind-lookup" />
+    <meta property="og:site_name" content="Veridostu Araçlar" />
+    <meta property="og:locale" content="tr_TR" />
+    <meta property="og:image" content="https://tools.veridostu.com/social-preview.png" />
     <meta property="og:image:width" content="1280" />
     <meta property="og:image:height" content="640" />
     <meta property="og:image:type" content="image/png" />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary" />
-    <meta name="twitter:title" content="Tailwind CSS 查询器 - WebUtils" />
+    <meta name="twitter:title" content="Tailwind CSS Sorgulayıcı - Veridostu Araçlar" />
     <meta
       name="twitter:description"
-      content="Tailwind CSS 查询器，在线使用，开发工具，浏览器本地运行无需上传"
+      content="Tailwind CSS Sorgulayıcı, çevrimiçi kullanım, geliştirme araçları, yükleme yapmadan tarayıcıda yerel olarak çalıştırma"
     />
-    <meta name="twitter:image" content="https://tools.realtime-ai.chat/social-preview.png" />
+    <meta name="twitter:image" content="https://tools.veridostu.com/social-preview.png" />
 
     <!-- Favicon & PWA -->
     <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
@@ -56,20 +56,20 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "首页",
-            "item": "https://tools.realtime-ai.chat/"
+            "name": "Ana sayfa",
+            "item": "https://tools.veridostu.com/"
           },
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "开发工具",
-            "item": "https://tools.realtime-ai.chat/tools/dev/"
+            "name": "Geliştirici araçları",
+            "item": "https://tools.veridostu.com/tools/dev/"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Tailwind CSS 查询器",
-            "item": "https://tools.realtime-ai.chat/tools/dev/tailwind-lookup"
+            "name": "Tailwind CSS Sorgulayıcı",
+            "item": "https://tools.veridostu.com/tools/dev/tailwind-lookup"
           }
         ]
       }
@@ -78,7 +78,7 @@
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
-        "name": "Tailwind CSS 查询器 - WebUtils",
+        "name": "Tailwind CSS Sorgulayıcı - Veridostu Araçlar",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Any",
         "offers": {
@@ -453,18 +453,20 @@
         }
       }
     </style>
+    <script src="../../i18n/tr-phrases.js" defer></script>
+    <script src="../../assets/js/locale-tr.js" defer></script>
   </head>
   <body>
     <div class="tool-main" role="main">
       <main class="container">
-        <h1>Tailwind CSS 类名速查</h1>
-        <p>搜索 Tailwind CSS 类名，查看对应的 CSS 属性</p>
+        <h1>Tailwind CSS Sorgulayıcı</h1>
+        <p>Ara Tailwind CSS Sınıf adı, karşılık gelenleri görüntüleyin CSS Özellikler</p>
 
         <div class="search-container">
           <input
             type="search"
             id="searchInput"
-            placeholder="搜索类名或 CSS 属性（如：flex, padding, #fff）..."
+            placeholder="Sınıf adını arayın veya CSS özellikler (örneğin:flex, padding, #fff)..."
             autofocus=""
           />
           <div class="category-tabs" id="categoryTabs"></div>
@@ -474,15 +476,15 @@
         <table class="result-table">
           <thead>
             <tr>
-              <th style="width: 30%">类名</th>
-              <th style="width: 55%">CSS 属性</th>
-              <th style="width: 15%">操作</th>
+              <th style="width: 30%">Sınıf adı</th>
+              <th style="width: 55%">CSS Özellikler</th>
+              <th style="width: 15%">Operasyon</th>
             </tr>
           </thead>
           <tbody id="resultsBody"></tbody>
         </table>
 
-        <div class="no-results" id="noResults" style="display: none">没有找到匹配的结果</div>
+        <div class="no-results" id="noResults" style="display: none">Eşleşen sonuç bulunamadı</div>
       </main>
     </div>
 
