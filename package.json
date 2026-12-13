@@ -15,7 +15,7 @@
     "audit:secrets": "gitleaks git . --log-opts=--all --redact=100 --no-banner",
     "audit:personal-paths": "node scripts/check-personal-paths.mjs",
     "lint": "npm run lint:html && npm run lint:css && npm run lint:js",
-    "lint:html": "htmlhint \"tools/**/*.html\" --ignore \"**/ByteDanceVerify.html,**/baidu_verify_*.html,**/js-playground.html,**/code-screenshot.html,**/generator/wave-bg.html\"",
+    "lint:html": "htmlhint \"tools/**/*.html\" --ignore \"**/ByteDanceVerify.html,**/baidu_verify_*.html,**/code-screenshot.html,**/generator/wave-bg.html\"",
     "lint:css": "npm run lint:css:tools && npm run lint:css:shared",
     "lint:css:tools": "stylelint \"tools/**/*.html\" --custom-syntax postcss-html",
     "lint:css:shared": "stylelint \"assets/css/{tool-base,claude-skills,mcp-guide,mcp-clients,iban-generator}.css\"",
@@ -36,7 +36,8 @@
     "postcss-html": "^1.8.1",
     "prettier": "^3.10.1",
     "stylelint": "^16.26.1",
-    "stylelint-config-standard": "^39.0.1"
+    "stylelint-config-standard": "^39.0.1",
+    "cheerio": "^1.2.0"
   },
   "keywords": [
     "html",
@@ -51,9 +52,5 @@
     "type": "git",
     "url": "https://github.com/emreaslan0609-prog/veridostu-html-tools.git"
   },
-  "homepage": "https://tools.veridostu.com/",
-  "dependencies": {
-    "cheerio": "^1.2.0",
-    "ejs": "^6.0.1"
-  }
+  "homepage": "https://tools.veridostu.com/"
 }

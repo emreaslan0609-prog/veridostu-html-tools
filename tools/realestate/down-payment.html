@@ -727,7 +727,7 @@
           <div>
             <div class="result-hero">
               <div class="label" id="heroLabel">Peşinat gerekli</div>
-              <div class="big" id="heroValue">¥60.00milyon</div>
+              <div class="big" id="heroValue">TL 60.00milyon</div>
               <div class="note" id="heroNote">Ev fiyatı hesabı 30%</div>
             </div>
 
@@ -740,15 +740,15 @@
 
               <div class="result-row highlight">
                 <span class="label">Peşinat tutarı</span>
-                <span class="value" id="resultDownPayment">¥60.00milyon</span>
+                <span class="value" id="resultDownPayment">TL 60.00milyon</span>
               </div>
               <div class="result-row">
                 <span class="label">kredi tutarı</span>
-                <span class="value" id="resultLoan">¥140.00milyon</span>
+                <span class="value" id="resultLoan">TL 140.00milyon</span>
               </div>
               <div class="result-row">
                 <span class="label">toplam ev fiyatı</span>
-                <span class="value" id="resultTotal">¥200.00milyon</span>
+                <span class="value" id="resultTotal">TL 200.00milyon</span>
               </div>
 
               <div
@@ -761,15 +761,15 @@
                 <div class="card-title">Tahmini aylık ödeme (eşit anapara ve faiz))</div>
                 <div class="result-row">
                   <span class="label">Tahmini aylık ödeme</span>
-                  <span class="value" id="monthlyPayment">¥5,982.45</span>
+                  <span class="value" id="monthlyPayment">TL 5,982.45</span>
                 </div>
                 <div class="result-row">
                   <span class="label">Toplam geri ödeme</span>
-                  <span class="value" id="totalPayment">¥215.37milyon</span>
+                  <span class="value" id="totalPayment">TL 215.37milyon</span>
                 </div>
                 <div class="result-row">
                   <span class="label">Faiz öde</span>
-                  <span class="value" id="totalInterest">¥75.37milyon</span>
+                  <span class="value" id="totalInterest">TL 75.37milyon</span>
                 </div>
               </div>
 
@@ -792,7 +792,7 @@
         // 格式化金额（万元）
         function formatWan(value) {
           return (
-            "¥" +
+            "TL " +
             value.toLocaleString("zh-CN", {
               minimumFractionDigits: 2,
               maximumFractionDigits: 2
@@ -804,7 +804,7 @@
         // 格式化金额（元）
         function formatYuan(value) {
           return (
-            "¥" +
+            "TL " +
             value.toLocaleString("zh-CN", {
               minimumFractionDigits: 2,
               maximumFractionDigits: 2

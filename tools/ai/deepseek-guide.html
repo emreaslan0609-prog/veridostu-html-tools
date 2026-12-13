@@ -167,7 +167,7 @@
               </div>
               <div class="info-item">
                 <label>Fiyatı girin (V3)</label>
-                <div class="value">¥1 / milyonlarca tokens</div>
+                <div class="value">TL 1 / milyonlarca tokens</div>
               </div>
             </div>
 
@@ -331,8 +331,8 @@ response = client.chat.completions.create(
                     <td><code>deepseek-chat</code></td>
                     <td>Evrensel konuşma, hızlı</td>
                     <td>128K</td>
-                    <td>¥1/M</td>
-                    <td>¥2/M</td>
+                    <td>TL 1/M</td>
+                    <td>TL 2/M</td>
                   </tr>
                   <tr>
                     <td>
@@ -342,16 +342,16 @@ response = client.chat.completions.create(
                     <td><code>deepseek-reasoner</code></td>
                     <td>derin düşünme, matematik/Güçlü kod</td>
                     <td>128K</td>
-                    <td>¥4/M</td>
-                    <td>¥16/M</td>
+                    <td>TL 4/M</td>
+                    <td>TL 16/M</td>
                   </tr>
                   <tr>
                     <td><strong>DeepSeek-Coder</strong></td>
                     <td><code>deepseek-coder</code></td>
                     <td>Kod oluşturma ve tamamlama</td>
                     <td>128K</td>
-                    <td>¥1/M</td>
-                    <td>¥2/M</td>
+                    <td>TL 1/M</td>
+                    <td>TL 2/M</td>
                   </tr>
                 </tbody>
               </table>
@@ -362,7 +362,7 @@ response = client.chat.completions.create(
               <p>
                 <strong>Önbellek isabetleri daha ucuzdur</strong>
                 :Giriş içeriği önceki bir isteğe benzer olduğunda önbellek isabeti oluşur token
-                Fiyat sadece ¥0.1/milyonlarca(V3)veya ¥1/milyonlarca(R1).
+                Fiyat sadece TL 0.1/milyonlarca(V3)veya TL 1/milyonlarca(R1).
               </p>
             </div>
           </div>
@@ -459,7 +459,7 @@ response = client.chat.completions.create(
                 </div>
               </div>
               <div class="calc-result">
-                <div class="price" id="totalPrice">¥0.00</div>
+                <div class="price" id="totalPrice">TL 0.00</div>
                 <div class="detail" id="priceDetail">Tahmini maliyet</div>
               </div>
             </div>
@@ -480,14 +480,14 @@ response = client.chat.completions.create(
                 <tbody>
                   <tr>
                     <td><strong>DeepSeek-V3</strong></td>
-                    <td>¥1 ($0.14)</td>
-                    <td>¥2 ($0.28)</td>
+                    <td>TL 1 ($0.14)</td>
+                    <td>TL 2 ($0.28)</td>
                     <td style="color: var(--success-color)">ucuz 97%</td>
                   </tr>
                   <tr>
                     <td><strong>DeepSeek-R1</strong></td>
-                    <td>¥4 ($0.55)</td>
-                    <td>¥16 ($2.19)</td>
+                    <td>TL 4 ($0.55)</td>
+                    <td>TL 16 ($2.19)</td>
                     <td style="color: var(--success-color)">ucuz 85%</td>
                   </tr>
                   <tr>
@@ -689,9 +689,9 @@ response = client.chat.completions.create(
         let totalPerDay = inputM * prices.input + outputM * prices.output;
         let total = period === "month" ? totalPerDay * 30 : totalPerDay;
 
-        document.getElementById("totalPrice").textContent = "¥" + total.toFixed(2);
+        document.getElementById("totalPrice").textContent = "TL " + total.toFixed(2);
         document.getElementById("priceDetail").textContent =
-          `输入: ${inputTokens}万 × ¥${prices.input}/百万 + 输出: ${outputTokens}万 × ¥${prices.output}/百万` +
+          `输入: ${inputTokens}万 × TL ${prices.input}/百万 + 输出: ${outputTokens}万 × TL ${prices.output}/百万` +
           (period === "month" ? " × 30天" : "");
       }
 

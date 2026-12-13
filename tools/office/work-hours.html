@@ -877,28 +877,30 @@
             <div class="result-grid">
               <div class="result-item">
                 <div class="result-label">günlük maaş</div>
-                <div class="result-value" id="dailySalary">¥0</div>
+                <div class="result-value" id="dailySalary">TL 0</div>
               </div>
               <div class="result-item">
                 <div class="result-label">Saatlik ücret</div>
-                <div class="result-value" id="hourlySalary">¥0</div>
+                <div class="result-value" id="hourlySalary">TL 0</div>
               </div>
               <div class="result-item">
                 <div class="result-label">Fazla mesai saatlik ücreti</div>
                 <div class="result-value" id="overtimeSalary" style="color: var(--accent-orange)">
-                  ¥0
+                  TL 0
                 </div>
               </div>
               <div class="result-item">
                 <div class="result-label">Dakika maaşı</div>
-                <div class="result-value" id="minuteSalary">¥0</div>
+                <div class="result-value" id="minuteSalary">TL 0</div>
               </div>
             </div>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -1058,10 +1060,10 @@
         const overtimeHourly = hourly * overtimeRate;
         const minute = hourly / 60;
 
-        document.getElementById("dailySalary").textContent = "¥" + daily.toFixed(2);
-        document.getElementById("hourlySalary").textContent = "¥" + hourly.toFixed(2);
-        document.getElementById("overtimeSalary").textContent = "¥" + overtimeHourly.toFixed(2);
-        document.getElementById("minuteSalary").textContent = "¥" + minute.toFixed(2);
+        document.getElementById("dailySalary").textContent = "TL " + daily.toFixed(2);
+        document.getElementById("hourlySalary").textContent = "TL " + hourly.toFixed(2);
+        document.getElementById("overtimeSalary").textContent = "TL " + overtimeHourly.toFixed(2);
+        document.getElementById("minuteSalary").textContent = "TL " + minute.toFixed(2);
       }
 
       // Initialize

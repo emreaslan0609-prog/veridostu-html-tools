@@ -609,14 +609,14 @@
 
         const netSalary = salary - totalInsurance - tax;
 
-        document.getElementById("netSalary").textContent = "¥" + netSalary.toFixed(2);
-        document.getElementById("gross").textContent = "¥" + salary.toFixed(2);
-        document.getElementById("pension").textContent = "-¥" + pension.toFixed(2);
-        document.getElementById("medical").textContent = "-¥" + medical.toFixed(2);
-        document.getElementById("unemployment").textContent = "-¥" + unemployment.toFixed(2);
-        document.getElementById("fund").textContent = "-¥" + fund.toFixed(2);
-        document.getElementById("tax").textContent = "-¥" + tax.toFixed(2);
-        document.getElementById("net").textContent = "¥" + netSalary.toFixed(2);
+        document.getElementById("netSalary").textContent = "TL " + netSalary.toFixed(2);
+        document.getElementById("gross").textContent = "TL " + salary.toFixed(2);
+        document.getElementById("pension").textContent = "-TL " + pension.toFixed(2);
+        document.getElementById("medical").textContent = "-TL " + medical.toFixed(2);
+        document.getElementById("unemployment").textContent = "-TL " + unemployment.toFixed(2);
+        document.getElementById("fund").textContent = "-TL " + fund.toFixed(2);
+        document.getElementById("tax").textContent = "-TL " + tax.toFixed(2);
+        document.getElementById("net").textContent = "TL " + netSalary.toFixed(2);
       }
 
       document

@@ -847,7 +847,7 @@
           <div>
             <div class="result-hero">
               <div class="label">Kombine aylık ödeme</div>
-              <div class="big" id="totalMonthly">¥0.00</div>
+              <div class="big" id="totalMonthly">TL 0.00</div>
               <div class="note" id="monthlyNote">Sabit aylık geri ödeme</div>
             </div>
 
@@ -856,11 +856,11 @@
               <div class="breakdown-grid">
                 <div class="breakdown-card commercial">
                   <div class="title">Ticari kredi aylık ödemesi</div>
-                  <div class="value" id="commercialMonthly">¥0.00</div>
+                  <div class="value" id="commercialMonthly">TL 0.00</div>
                 </div>
                 <div class="breakdown-card fund">
                   <div class="title">Yardım fonu aylık ödemesi</div>
-                  <div class="value" id="fundMonthly">¥0.00</div>
+                  <div class="value" id="fundMonthly">TL 0.00</div>
                 </div>
               </div>
 
@@ -870,22 +870,22 @@
                   <div class="legend-item">
                     <div class="legend-dot" style="background: var(--commercial)"></div>
                     <span>Ticari kredi anaparası</span>
-                    <span class="legend-value" id="legendCommercialPrincipal">¥0milyon</span>
+                    <span class="legend-value" id="legendCommercialPrincipal">TL 0milyon</span>
                   </div>
                   <div class="legend-item">
                     <div class="legend-dot" style="background: #818cf8"></div>
                     <span>Ticari kredi faizi</span>
-                    <span class="legend-value" id="legendCommercialInterest">¥0milyon</span>
+                    <span class="legend-value" id="legendCommercialInterest">TL 0milyon</span>
                   </div>
                   <div class="legend-item">
                     <div class="legend-dot" style="background: var(--fund)"></div>
                     <span>Yardım fonu müdürü</span>
-                    <span class="legend-value" id="legendFundPrincipal">¥0milyon</span>
+                    <span class="legend-value" id="legendFundPrincipal">TL 0milyon</span>
                   </div>
                   <div class="legend-item">
                     <div class="legend-dot" style="background: #6ee7b7"></div>
                     <span>İhtiyat fonu faizi</span>
-                    <span class="legend-value" id="legendFundInterest">¥0milyon</span>
+                    <span class="legend-value" id="legendFundInterest">TL 0milyon</span>
                   </div>
                 </div>
               </div>
@@ -893,25 +893,25 @@
               <div class="section-title">Geri Ödeme Özeti</div>
               <div class="result-row">
                 <span class="label">toplam kredi tutarı</span>
-                <span class="value" id="totalLoan">¥0.00milyon</span>
+                <span class="value" id="totalLoan">TL 0.00milyon</span>
               </div>
               <div class="result-row">
                 <span class="label">Toplam geri ödeme</span>
-                <span class="value" id="totalPayment">¥0.00milyon</span>
+                <span class="value" id="totalPayment">TL 0.00milyon</span>
               </div>
               <div class="result-row highlight">
                 <span class="label">Faiz öde</span>
-                <span class="value" id="totalInterest">¥0.00milyon</span>
+                <span class="value" id="totalInterest">TL 0.00milyon</span>
               </div>
 
               <div class="section-title">Ürün ayrıntıları</div>
               <div class="result-row">
                 <span class="label">Ticari kredi toplam faizi</span>
-                <span class="value" id="commercialInterest">¥0.00milyon</span>
+                <span class="value" id="commercialInterest">TL 0.00milyon</span>
               </div>
               <div class="result-row">
                 <span class="label">Toplam yardım fonu faizi</span>
-                <span class="value" id="fundInterest">¥0.00milyon</span>
+                <span class="value" id="fundInterest">TL 0.00milyon</span>
               </div>
 
               <div class="tip-box">
@@ -934,7 +934,7 @@
         // 格式化金额
         function formatMoney(value) {
           return (
-            "¥" +
+            "TL " +
             value.toLocaleString("zh-CN", {
               minimumFractionDigits: 2,
               maximumFractionDigits: 2
@@ -944,7 +944,7 @@
 
         function formatWan(value) {
           return (
-            "¥" +
+            "TL " +
             (value / 10000).toLocaleString("zh-CN", {
               minimumFractionDigits: 2,
               maximumFractionDigits: 2

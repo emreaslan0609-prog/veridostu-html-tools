@@ -572,11 +572,11 @@
             <div class="card-title">Hesaplama sonucu</div>
             <div class="result-grid">
               <div class="result-item">
-                <div class="value" id="annualDepreciation">¥0</div>
+                <div class="value" id="annualDepreciation">TL 0</div>
                 <div class="label">yıllık amortisman</div>
               </div>
               <div class="result-item">
-                <div class="value" id="monthlyDepreciation">¥0</div>
+                <div class="value" id="monthlyDepreciation">TL 0</div>
                 <div class="label">aylık amortisman tutarı</div>
               </div>
               <div class="result-item">
@@ -584,7 +584,7 @@
                 <div class="label">amortisman oranı</div>
               </div>
               <div class="result-item">
-                <div class="value" id="totalDepreciation">¥0</div>
+                <div class="value" id="totalDepreciation">TL 0</div>
                 <div class="label">Birikmiş amortisman</div>
               </div>
             </div>
@@ -705,7 +705,7 @@
         }
 
         const fmt = (n) =>
-          "¥" + n.toLocaleString("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+          "TL " + n.toLocaleString("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
         document.getElementById("annualDepreciation").textContent =
           fmt(firstYearDepreciation) + (method !== "straight" ? " (首年)" : "");

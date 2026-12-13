@@ -1024,8 +1024,8 @@
           if (entry.unit === "usd_per_hour") return "$" + entry.price + " / 音频小时";
           if (entry.unit === "usd_per_1m_chars") return "$" + entry.price + " / 百万字符";
           if (entry.unit === "usd_per_1k_chars") return "$" + entry.price + " / 千字符";
-          if (entry.unit === "cny_per_hour") return "¥" + entry.price + " / 小时";
-          if (entry.unit === "cny_per_10k_chars") return "¥" + entry.price + " / 万字符";
+          if (entry.unit === "cny_per_hour") return "TL " + entry.price + " / 小时";
+          if (entry.unit === "cny_per_10k_chars") return "TL " + entry.price + " / 万字符";
           if (entry.unit === "openai_audio_tokens") {
             return "音频输入 $" + entry.priceIn + "/1M · 输出 $" + entry.priceOut + "/1M";
           }
@@ -1034,7 +1034,7 @@
 
         function money(amount, currency) {
           if (amount == null || !isFinite(amount)) return "待核";
-          if (currency === "CNY") return "¥" + amount.toFixed(2) + " CNY";
+          if (currency === "CNY") return "TL " + amount.toFixed(2) + " CNY";
           return "$" + amount.toFixed(2);
         }
 

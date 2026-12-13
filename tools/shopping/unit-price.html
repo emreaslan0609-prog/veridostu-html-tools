@@ -751,7 +751,7 @@
           if (el) {
             if (p.price && p.quantity && parseFloat(p.price) > 0 && parseFloat(p.quantity) > 0) {
               const up = parseFloat(p.price) / parseFloat(p.quantity);
-              el.textContent = "¥" + up.toFixed(3) + "/" + currentUnitLabel;
+              el.textContent = "TL " + up.toFixed(3) + "/" + currentUnitLabel;
             } else {
               el.textContent = "--";
             }
@@ -762,7 +762,7 @@
         document.getElementById("resultCard").style.display = "block";
         document.getElementById("bestChoice").textContent = best.name;
         document.getElementById("bestDetail").textContent =
-          `¥${best.unitPrice.toFixed(3)}/${currentUnitLabel}`;
+          `TL ${best.unitPrice.toFixed(3)}/${currentUnitLabel}`;
 
         // Calculate savings
         if (worst.unitPrice > best.unitPrice) {

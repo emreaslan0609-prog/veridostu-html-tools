@@ -1,6 +1,6 @@
 # Veridostu Araçlar
 
-> 1091 ücretsiz tarayıcı aracı. Metin, geliştirici, görsel, hesaplama ve dönüştürme işlemleri için Türkçe arayüz.
+> 1079 ücretsiz tarayıcı aracı. Metin, geliştirici, görsel, hesaplama ve dönüştürme işlemleri için Türkçe arayüz.
 
 Çoğu araç verileri tarayıcınızda işler. Ağ istemcileri, API, CDN ve harici kaynak kullanan araçlar üçüncü taraf hizmetlere bağlanabilir. Çevrimdışı kullanım aracın bağımlılıklarına ve önbelleğe bağlıdır.
 
@@ -50,8 +50,8 @@
 - [resim kompresörü](https://tools.veridostu.com/tools/media/image-compressor): Tarayıcıdaki görüntüleri sıkıştırın
 - [renk seçici(medya)](https://tools.veridostu.com/tools/media/color-picker): Renkleri seçin ve dönüştürün
 - [Görüntü sıkıştırma karşılaştırması](https://tools.veridostu.com/tools/media/image-resize): Farklı kalite ayarlarında görüntü sıkıştırma efektlerini karşılaştırın
-- [SVG Oluşturucu](https://tools.veridostu.com/tools/media/svg-render): irade SVG Kod şu şekilde oluşturulur: PNG/JPEG resimler
 - [Favicon Oluşturucular](https://tools.veridostu.com/tools/media/favicon-generator): Favicon Jeneratör, tek tıklamayla çevrimiçi nesil, medya aracı, yüklemeye gerek kalmadan tarayıcıda yerel olarak çalışır
+- [GIFyapmak](https://tools.veridostu.com/tools/media/gif-maker): Birden fazla resmi birleştirinGIF
 
 ## Gizlilik
 
@@ -324,4 +324,4 @@
 ## Bağlantılar
 
 - [GitHub deposu](https://github.com/emreaslan0609-prog/veridostu-html-tools): Kaynak kod ve katkılar.
-- [Tüm araçlar](https://tools.veridostu.com/): 1091 aracı keşfedin.
+- [Tüm araçlar](https://tools.veridostu.com/): 1079 aracı keşfedin.

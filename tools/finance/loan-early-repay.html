@@ -704,7 +704,7 @@
         <div class="card result-card">
           <div class="card-title">📊 Hesaplama sonucu</div>
           <div class="savings">
-            <div class="savings-value" id="totalSavings">¥0</div>
+            <div class="savings-value" id="totalSavings">TL 0</div>
             <div class="savings-label">Faizden tasarruf edin</div>
           </div>
 
@@ -713,7 +713,7 @@
               <div class="compare-header">Erken ödemeden önce</div>
               <div class="compare-item">
                 <div class="compare-label">aylık ödeme</div>
-                <div class="compare-value" id="oldPayment">¥0</div>
+                <div class="compare-value" id="oldPayment">TL 0</div>
               </div>
               <div class="compare-item">
                 <div class="compare-label">Kalan dönem sayısı</div>
@@ -721,11 +721,11 @@
               </div>
               <div class="compare-item">
                 <div class="compare-label">kalan anapara</div>
-                <div class="compare-value" id="oldPrincipal">¥0</div>
+                <div class="compare-value" id="oldPrincipal">TL 0</div>
               </div>
               <div class="compare-item">
                 <div class="compare-label">kalan faiz</div>
-                <div class="compare-value" id="oldInterest">¥0</div>
+                <div class="compare-value" id="oldInterest">TL 0</div>
               </div>
             </div>
 
@@ -734,7 +734,7 @@
               <div class="compare-item">
                 <div class="compare-label">aylık ödeme</div>
                 <div class="compare-value" id="newPayment" style="color: var(--accent-green)">
-                  ¥0
+                  TL 0
                 </div>
               </div>
               <div class="compare-item">
@@ -746,13 +746,13 @@
               <div class="compare-item">
                 <div class="compare-label">kalan anapara</div>
                 <div class="compare-value" id="newPrincipal" style="color: var(--accent-green)">
-                  ¥0
+                  TL 0
                 </div>
               </div>
               <div class="compare-item">
                 <div class="compare-label">kalan faiz</div>
                 <div class="compare-value" id="newInterest" style="color: var(--accent-green)">
-                  ¥0
+                  TL 0
                 </div>
               </div>
             </div>
@@ -765,7 +765,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -914,23 +916,23 @@
 
         // Update display
         document.getElementById("totalSavings").textContent =
-          "¥" + Math.round(savings).toLocaleString();
+          "TL " + Math.round(savings).toLocaleString();
 
         document.getElementById("oldPayment").textContent =
-          "¥" + Math.round(oldPayment).toLocaleString();
+          "TL " + Math.round(oldPayment).toLocaleString();
         document.getElementById("oldMonths").textContent = remainingMonths + "月";
         document.getElementById("oldPrincipal").textContent =
-          "¥" + Math.round(remainingPrincipal).toLocaleString();
+          "TL " + Math.round(remainingPrincipal).toLocaleString();
         document.getElementById("oldInterest").textContent =
-          "¥" + Math.round(oldInterest).toLocaleString();
+          "TL " + Math.round(oldInterest).toLocaleString();
 
         document.getElementById("newPayment").textContent =
-          "¥" + Math.round(newPayment).toLocaleString();
+          "TL " + Math.round(newPayment).toLocaleString();
         document.getElementById("newMonths").textContent = newMonths + "月";
         document.getElementById("newPrincipal").textContent =
-          "¥" + Math.round(newPrincipal).toLocaleString();
+          "TL " + Math.round(newPrincipal).toLocaleString();
         document.getElementById("newInterest").textContent =
-          "¥" + Math.round(newInterest).toLocaleString();
+          "TL " + Math.round(newInterest).toLocaleString();
 
         // Generate tips
         generateTips(savings, earlyAmount, newMonths, remainingMonths, newPayment, oldPayment);

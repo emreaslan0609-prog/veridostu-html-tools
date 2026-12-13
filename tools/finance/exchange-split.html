@@ -572,11 +572,11 @@
 
         <div class="summary-grid">
           <div class="summary-item">
-            <div class="value" id="totalExpense">¥0</div>
+            <div class="value" id="totalExpense">TL 0</div>
             <div class="label">toplam harcama</div>
           </div>
           <div class="summary-item">
-            <div class="value" id="perPerson">¥0</div>
+            <div class="value" id="perPerson">TL 0</div>
             <div class="label">kişi başına</div>
           </div>
         </div>
@@ -740,8 +740,8 @@
         const total = expenses.reduce((sum, e) => sum + e.amount, 0);
         const perPerson = people.length > 0 ? total / people.length : 0;
 
-        document.getElementById("totalExpense").textContent = "¥" + total.toFixed(2);
-        document.getElementById("perPerson").textContent = "¥" + perPerson.toFixed(2);
+        document.getElementById("totalExpense").textContent = "TL " + total.toFixed(2);
+        document.getElementById("perPerson").textContent = "TL " + perPerson.toFixed(2);
 
         // 计算每个人的收支情况
         const balances = {};
@@ -777,13 +777,13 @@
           const statusSpan = document.createElement("div");
           statusSpan.className = diff >= 0 ? "owed" : "owes";
           statusSpan.textContent =
-            diff >= 0 ? "应收 ¥" + diff.toFixed(2) : "应付 ¥" + Math.abs(diff).toFixed(2);
+            diff >= 0 ? "应收 TL " + diff.toFixed(2) : "应付 TL " + Math.abs(diff).toFixed(2);
 
           const detailSpan = document.createElement("div");
           detailSpan.style.fontSize = "0.8rem";
           detailSpan.style.color = "var(--text-secondary)";
           detailSpan.textContent =
-            "已付 ¥" + b.paid.toFixed(2) + " / 应付 ¥" + b.shouldPay.toFixed(2);
+            "已付 TL " + b.paid.toFixed(2) + " / 应付 TL " + b.shouldPay.toFixed(2);
 
           rightDiv.appendChild(statusSpan);
           rightDiv.appendChild(detailSpan);
@@ -855,7 +855,7 @@
 
             const amount = document.createElement("span");
             amount.className = "settlement-arrow";
-            amount.textContent = "¥" + s.amount.toFixed(2);
+            amount.textContent = "TL " + s.amount.toFixed(2);
 
             div.appendChild(text);
             div.appendChild(amount);

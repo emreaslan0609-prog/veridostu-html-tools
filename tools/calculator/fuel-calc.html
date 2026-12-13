@@ -563,7 +563,7 @@
               Ücretleri hesapla
             </button>
 
-            <div class="result-highlight" id="costResult">¥0.00</div>
+            <div class="result-highlight" id="costResult">TL 0.00</div>
 
             <div class="result-grid">
               <div class="result-card">
@@ -572,11 +572,11 @@
               </div>
               <div class="result-card">
                 <h5>kilometre başına maliyet</h5>
-                <div class="value" id="costPerKm">¥0.00</div>
+                <div class="value" id="costPerKm">TL 0.00</div>
               </div>
               <div class="result-card">
                 <h5>Yıllık maliyet tahmini</h5>
-                <div class="value" id="yearCost">¥0</div>
+                <div class="value" id="yearCost">TL 0</div>
               </div>
             </div>
           </div>
@@ -655,7 +655,7 @@
               </div>
               <div class="result-card">
                 <h5>Tahmini maliyet</h5>
-                <div class="value" id="tripCost">¥0</div>
+                <div class="value" id="tripCost">TL 0</div>
               </div>
               <div class="result-card">
                 <h5>Mevcut pil ömrü</h5>
@@ -671,7 +671,7 @@
               </div>
               <div class="result-card">
                 <h5>yakıt ikmali maliyeti</h5>
-                <div class="value" id="fillCost">¥0</div>
+                <div class="value" id="fillCost">TL 0</div>
               </div>
             </div>
           </div>
@@ -749,19 +749,19 @@
             <div class="result-grid" style="margin-top: 1.5rem">
               <div class="result-card">
                 <h5>Yıllık yakıt maliyeti araç</h5>
-                <div class="value" id="gasYearlyCost">¥0</div>
+                <div class="value" id="gasYearlyCost">TL 0</div>
               </div>
               <div class="result-card">
                 <h5>Elektrikli araç yıllık maliyeti</h5>
-                <div class="value" id="evYearlyCost">¥0</div>
+                <div class="value" id="evYearlyCost">TL 0</div>
               </div>
               <div class="result-card">
                 <h5>yıllık tasarruf</h5>
-                <div class="value" id="yearlySaving">¥0</div>
+                <div class="value" id="yearlySaving">TL 0</div>
               </div>
               <div class="result-card">
                 <h5>Kilometre başına fiyat farkı</h5>
-                <div class="value" id="perKmDiff">¥0</div>
+                <div class="value" id="perKmDiff">TL 0</div>
               </div>
             </div>
           </div>
@@ -859,10 +859,10 @@
         const costPerKm = totalCost / distance;
         const yearCost = (15000 / 100) * consumption * price; // 假设年行驶15000km
 
-        document.getElementById("costResult").textContent = "¥" + totalCost.toFixed(2);
+        document.getElementById("costResult").textContent = "TL " + totalCost.toFixed(2);
         document.getElementById("totalFuel").textContent = totalFuel.toFixed(2) + " L";
-        document.getElementById("costPerKm").textContent = "¥" + costPerKm.toFixed(2);
-        document.getElementById("yearCost").textContent = "¥" + Math.round(yearCost);
+        document.getElementById("costPerKm").textContent = "TL " + costPerKm.toFixed(2);
+        document.getElementById("yearCost").textContent = "TL " + Math.round(yearCost);
       };
 
       window.calcTrip = function () {
@@ -880,11 +880,11 @@
         const fillCost = needToFill * price;
 
         document.getElementById("neededFuel").textContent = neededFuel.toFixed(1) + " L";
-        document.getElementById("tripCost").textContent = "¥" + tripCost.toFixed(2);
+        document.getElementById("tripCost").textContent = "TL " + tripCost.toFixed(2);
         document.getElementById("currentRange").textContent = Math.round(currentRange) + " km";
         document.getElementById("fullRange").textContent = Math.round(fullRange) + " km";
         document.getElementById("needToFill").textContent = needToFill.toFixed(1) + " L";
-        document.getElementById("fillCost").textContent = "¥" + fillCost.toFixed(2);
+        document.getElementById("fillCost").textContent = "TL " + fillCost.toFixed(2);
       };
 
       window.calcCompare = function () {
@@ -899,10 +899,10 @@
         const saving = gasCost - evCost;
         const perKmDiff = saving / yearlyDistance;
 
-        document.getElementById("gasYearlyCost").textContent = "¥" + Math.round(gasCost);
-        document.getElementById("evYearlyCost").textContent = "¥" + Math.round(evCost);
-        document.getElementById("yearlySaving").textContent = "¥" + Math.round(saving);
-        document.getElementById("perKmDiff").textContent = "¥" + perKmDiff.toFixed(2);
+        document.getElementById("gasYearlyCost").textContent = "TL " + Math.round(gasCost);
+        document.getElementById("evYearlyCost").textContent = "TL " + Math.round(evCost);
+        document.getElementById("yearlySaving").textContent = "TL " + Math.round(saving);
+        document.getElementById("perKmDiff").textContent = "TL " + perKmDiff.toFixed(2);
       };
 
       loadTheme();

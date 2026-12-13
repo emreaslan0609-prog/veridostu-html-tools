@@ -611,7 +611,7 @@
 
         <div class="result-hero">
           <div class="label">Aylık tasarruf gerekli</div>
-          <div class="big" id="monthlyRequired">¥0</div>
+          <div class="big" id="monthlyRequired">TL 0</div>
           <div class="sub" id="targetDate"></div>
         </div>
 
@@ -619,8 +619,8 @@
           <div class="card-title">Tasarruf ilerlemesi</div>
           <div class="progress-section">
             <div class="progress-header">
-              <span id="currentAmount">¥0</span>
-              <span id="goalAmountDisplay">¥0</span>
+              <span id="currentAmount">TL 0</span>
+              <span id="goalAmountDisplay">TL 0</span>
             </div>
             <div class="progress-bar">
               <div class="progress-fill" id="progressFill">0%</div>
@@ -629,19 +629,19 @@
 
           <div class="result-row">
             <span class="label">Geri kalanının saklanması gerekiyor</span>
-            <span class="value" id="remaining">¥0</span>
+            <span class="value" id="remaining">TL 0</span>
           </div>
           <div class="result-row">
             <span class="label">Tahmini faiz geliri</span>
-            <span class="value" id="interestEarned">¥0</span>
+            <span class="value" id="interestEarned">TL 0</span>
           </div>
           <div class="result-row">
             <span class="label">Haftalık tasarruf gerekli</span>
-            <span class="value" id="weeklyRequired">¥0</span>
+            <span class="value" id="weeklyRequired">TL 0</span>
           </div>
           <div class="result-row">
             <span class="label">Günlük tasarruf gerekli</span>
-            <span class="value" id="dailyRequired">¥0</span>
+            <span class="value" id="dailyRequired">TL 0</span>
           </div>
         </div>
 
@@ -704,7 +704,7 @@
         targetDate.setMonth(targetDate.getMonth() + months);
 
         const fmt = (n) =>
-          "¥" + n.toLocaleString("zh-CN", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+          "TL " + n.toLocaleString("zh-CN", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
 
         document.getElementById("monthlyRequired").textContent = fmt(monthlyRequired);
         document.getElementById("targetDate").textContent =
@@ -797,7 +797,7 @@
 
       function formatMoney(n) {
         return (
-          "¥" + n.toLocaleString("zh-CN", { minimumFractionDigits: 0, maximumFractionDigits: 0 })
+          "TL " + n.toLocaleString("zh-CN", { minimumFractionDigits: 0, maximumFractionDigits: 0 })
         );
       }
 

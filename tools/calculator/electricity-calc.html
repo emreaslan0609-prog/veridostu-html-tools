@@ -651,7 +651,7 @@
           <div class="result-section">
             <h3>Hesaplama sonucu</h3>
             <p style="color: var(--pico-muted-color); margin-bottom: 0">aylık elektrik faturası</p>
-            <div class="result-highlight" id="totalCost">¥0.00</div>
+            <div class="result-highlight" id="totalCost">TL 0.00</div>
 
             <div class="result-row">
               <span>toplam elektrik tüketimi</span>
@@ -659,22 +659,22 @@
             </div>
             <div class="result-row">
               <span>ortalama elektrik fiyatı</span>
-              <strong id="avgPrice">¥0.00/derece</strong>
+              <strong id="avgPrice">TL 0.00/derece</strong>
             </div>
 
             <div id="tierBreakdown">
               <h4 style="margin-top: 1rem">Gruplandırma ayrıntıları</h4>
               <div class="result-row">
                 <span>ilk vites</span>
-                <span id="tier1Cost">0derece × ¥0.00 = ¥0.00</span>
+                <span id="tier1Cost">0derece × TL 0.00 = TL 0.00</span>
               </div>
               <div class="result-row">
                 <span>İkinci vites</span>
-                <span id="tier2Cost">0derece × ¥0.00 = ¥0.00</span>
+                <span id="tier2Cost">0derece × TL 0.00 = TL 0.00</span>
               </div>
               <div class="result-row">
                 <span>üçüncü vites</span>
-                <span id="tier3Cost">0derece × ¥0.00 = ¥0.00</span>
+                <span id="tier3Cost">0derece × TL 0.00 = TL 0.00</span>
               </div>
             </div>
 
@@ -682,26 +682,26 @@
               <h4 style="margin-top: 1rem">Tepe ve vadi ayrıntıları</h4>
               <div class="result-row">
                 <span>yoğun zaman</span>
-                <span id="peakCost">0derece × ¥0.00 = ¥0.00</span>
+                <span id="peakCost">0derece × TL 0.00 = TL 0.00</span>
               </div>
               <div class="result-row">
                 <span>Genellikle</span>
-                <span id="flatCost">0derece × ¥0.00 = ¥0.00</span>
+                <span id="flatCost">0derece × TL 0.00 = TL 0.00</span>
               </div>
               <div class="result-row">
                 <span>Vadi zamanı</span>
-                <span id="valleyCost">0derece × ¥0.00 = ¥0.00</span>
+                <span id="valleyCost">0derece × TL 0.00 = TL 0.00</span>
               </div>
             </div>
 
             <h4 style="margin-top: 1.5rem">yıllık tahmin</h4>
             <div class="result-row">
               <span>yıllık elektrik faturası</span>
-              <strong id="yearlyCost">¥0.00</strong>
+              <strong id="yearlyCost">TL 0.00</strong>
             </div>
             <div class="result-row">
               <span>ortalama günlük elektrik faturası</span>
-              <strong id="dailyCost">¥0.00</strong>
+              <strong id="dailyCost">TL 0.00</strong>
             </div>
           </div>
         </div>
@@ -727,7 +727,7 @@
 
           <div class="result-row" style="margin-top: 1rem; font-weight: bold">
             <span>Elektrikli ev aletleri için toplam aylık elektrik faturası</span>
-            <strong id="applianceTotalCost">¥0.00</strong>
+            <strong id="applianceTotalCost">TL 0.00</strong>
           </div>
         </div>
 
@@ -838,11 +838,11 @@
           totalCost = tier1Cost + tier2Cost + tier3Cost;
 
           document.getElementById("tier1Cost").textContent =
-            tier1Usage + "度 × ¥" + tier1Price.toFixed(2) + " = ¥" + tier1Cost.toFixed(2);
+            tier1Usage + "度 × TL " + tier1Price.toFixed(2) + " = TL " + tier1Cost.toFixed(2);
           document.getElementById("tier2Cost").textContent =
-            tier2Usage + "度 × ¥" + tier2Price.toFixed(2) + " = ¥" + tier2Cost.toFixed(2);
+            tier2Usage + "度 × TL " + tier2Price.toFixed(2) + " = TL " + tier2Cost.toFixed(2);
           document.getElementById("tier3Cost").textContent =
-            tier3Usage + "度 × ¥" + tier3Price.toFixed(2) + " = ¥" + tier3Cost.toFixed(2);
+            tier3Usage + "度 × TL " + tier3Price.toFixed(2) + " = TL " + tier3Cost.toFixed(2);
         } else if (type === "tou") {
           const peakPrice = parseFloat(document.getElementById("peakPrice").value) || 0;
           const flatPrice = parseFloat(document.getElementById("flatPrice").value) || 0;
@@ -861,14 +861,22 @@
           totalCost = peakCost + flatCost + valleyCost;
 
           document.getElementById("peakCost").textContent =
-            peakUsage.toFixed(1) + "度 × ¥" + peakPrice.toFixed(2) + " = ¥" + peakCost.toFixed(2);
+            peakUsage.toFixed(1) +
+            "度 × TL " +
+            peakPrice.toFixed(2) +
+            " = TL " +
+            peakCost.toFixed(2);
           document.getElementById("flatCost").textContent =
-            flatUsage.toFixed(1) + "度 × ¥" + flatPrice.toFixed(2) + " = ¥" + flatCost.toFixed(2);
+            flatUsage.toFixed(1) +
+            "度 × TL " +
+            flatPrice.toFixed(2) +
+            " = TL " +
+            flatCost.toFixed(2);
           document.getElementById("valleyCost").textContent =
             valleyUsage.toFixed(1) +
-            "度 × ¥" +
+            "度 × TL " +
             valleyPrice.toFixed(2) +
-            " = ¥" +
+            " = TL " +
             valleyCost.toFixed(2);
         } else {
           const fixedPrice = parseFloat(document.getElementById("fixedPrice").value) || 0;
@@ -877,11 +885,11 @@
 
         const avgPrice = usage > 0 ? totalCost / usage : 0;
 
-        document.getElementById("totalCost").textContent = "¥" + totalCost.toFixed(2);
+        document.getElementById("totalCost").textContent = "TL " + totalCost.toFixed(2);
         document.getElementById("totalUsage").textContent = usage + " 度";
-        document.getElementById("avgPrice").textContent = "¥" + avgPrice.toFixed(4) + "/度";
-        document.getElementById("yearlyCost").textContent = "¥" + (totalCost * 12).toFixed(2);
-        document.getElementById("dailyCost").textContent = "¥" + (totalCost / 30).toFixed(2);
+        document.getElementById("avgPrice").textContent = "TL " + avgPrice.toFixed(4) + "/度";
+        document.getElementById("yearlyCost").textContent = "TL " + (totalCost * 12).toFixed(2);
+        document.getElementById("dailyCost").textContent = "TL " + (totalCost / 30).toFixed(2);
 
         calcAppliances();
       };
@@ -911,7 +919,7 @@
             ', \'hours\', this.value)" aria-label="数字输入框" placeholder="请输入数字输入框">' +
             '<span id="appCost' +
             index +
-            '">¥0.00</span>';
+            '">TL 0.00</span>';
           container.appendChild(row);
         });
       }
@@ -952,10 +960,10 @@
           const cost = monthlyKwh * price;
           totalCost += cost;
           const costEl = document.getElementById("appCost" + index);
-          if (costEl) costEl.textContent = "¥" + cost.toFixed(2);
+          if (costEl) costEl.textContent = "TL " + cost.toFixed(2);
         });
 
-        document.getElementById("applianceTotalCost").textContent = "¥" + totalCost.toFixed(2);
+        document.getElementById("applianceTotalCost").textContent = "TL " + totalCost.toFixed(2);
       }
 
       loadTheme();

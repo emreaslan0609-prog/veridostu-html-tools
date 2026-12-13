@@ -634,7 +634,7 @@ cherry"
                   <option value="fixed4">Rezerv4ondalık basamaklar</option>
                   <option value="percent">Yüzdeye dönüştür</option>
                   <option value="scientific">bilimsel gösterim</option>
-                  <option value="currency-cny">RMB (¥)</option>
+                  <option value="currency-cny">RMB (TL )</option>
                   <option value="currency-usd">ABD doları ($)</option>
                 </select>
               </div>
@@ -827,7 +827,7 @@ cherry"
               case "scientific":
                 return num.toExponential(2);
               case "currency-cny":
-                return "¥" + num.toLocaleString("zh-CN", { minimumFractionDigits: 2 });
+                return "TL " + num.toLocaleString("zh-CN", { minimumFractionDigits: 2 });
               case "currency-usd":
                 return "$" + num.toLocaleString("en-US", { minimumFractionDigits: 2 });
               default:

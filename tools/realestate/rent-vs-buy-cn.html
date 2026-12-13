@@ -753,23 +753,23 @@
             <div class="result-title">💰 Ev satın alma planı</div>
             <div class="result-item">
               <span class="result-label">Peşinat tutarı</span>
-              <span class="result-value" id="buyDownPayment">¥0</span>
+              <span class="result-value" id="buyDownPayment">TL 0</span>
             </div>
             <div class="result-item">
               <span class="result-label">Aylık ödeme tutarı</span>
-              <span class="result-value" id="buyMonthlyPayment">¥0</span>
+              <span class="result-value" id="buyMonthlyPayment">TL 0</span>
             </div>
             <div class="result-item">
               <span class="result-label">Toplam geri ödeme tutarı</span>
-              <span class="result-value" id="buyTotalPayment">¥0</span>
+              <span class="result-value" id="buyTotalPayment">TL 0</span>
             </div>
             <div class="result-item">
               <span class="result-label">özellik değeri</span>
-              <span class="result-value" id="buyHouseValue">¥0</span>
+              <span class="result-value" id="buyHouseValue">TL 0</span>
             </div>
             <div class="result-item">
               <span class="result-label">net değer</span>
-              <span class="result-value highlight" id="buyNetWorth">¥0</span>
+              <span class="result-value highlight" id="buyNetWorth">TL 0</span>
             </div>
           </div>
 
@@ -777,23 +777,23 @@
             <div class="result-title">🏢 Kiralama planı</div>
             <div class="result-item">
               <span class="result-label">Birikmiş kira</span>
-              <span class="result-value" id="rentTotalRent">¥0</span>
+              <span class="result-value" id="rentTotalRent">TL 0</span>
             </div>
             <div class="result-item">
               <span class="result-label">Peşinat yatırım geliri</span>
-              <span class="result-value" id="rentDownPaymentReturn">¥0</span>
+              <span class="result-value" id="rentDownPaymentReturn">TL 0</span>
             </div>
             <div class="result-item">
               <span class="result-label">Aylık ödeme farkı geliri</span>
-              <span class="result-value" id="rentMonthlySavings">¥0</span>
+              <span class="result-value" id="rentMonthlySavings">TL 0</span>
             </div>
             <div class="result-item">
               <span class="result-label">toplam yatırım geliri</span>
-              <span class="result-value" id="rentTotalReturn">¥0</span>
+              <span class="result-value" id="rentTotalReturn">TL 0</span>
             </div>
             <div class="result-item">
               <span class="result-label">net değer</span>
-              <span class="result-value highlight" id="rentNetWorth">¥0</span>
+              <span class="result-value highlight" id="rentNetWorth">TL 0</span>
             </div>
           </div>
         </div>
@@ -820,7 +820,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -921,25 +923,26 @@
 
         // Update UI
         document.getElementById("buyDownPayment").textContent =
-          "¥" + (downPaymentAmount / 10000).toFixed(1) + "万";
-        document.getElementById("buyMonthlyPayment").textContent = "¥" + monthlyPayment.toFixed(0);
+          "TL " + (downPaymentAmount / 10000).toFixed(1) + "万";
+        document.getElementById("buyMonthlyPayment").textContent =
+          "TL " + monthlyPayment.toFixed(0);
         document.getElementById("buyTotalPayment").textContent =
-          "¥" + (totalPayment / 10000).toFixed(1) + "万";
+          "TL " + (totalPayment / 10000).toFixed(1) + "万";
         document.getElementById("buyHouseValue").textContent =
-          "¥" + (futureHouseValue / 10000).toFixed(1) + "万";
+          "TL " + (futureHouseValue / 10000).toFixed(1) + "万";
         document.getElementById("buyNetWorth").textContent =
-          "¥" + (buyNetWorth / 10000).toFixed(1) + "万";
+          "TL " + (buyNetWorth / 10000).toFixed(1) + "万";
 
         document.getElementById("rentTotalRent").textContent =
-          "¥" + (totalRent / 10000).toFixed(1) + "万";
+          "TL " + (totalRent / 10000).toFixed(1) + "万";
         document.getElementById("rentDownPaymentReturn").textContent =
-          "¥" + (downPaymentReturn / 10000).toFixed(1) + "万";
+          "TL " + (downPaymentReturn / 10000).toFixed(1) + "万";
         document.getElementById("rentMonthlySavings").textContent =
-          "¥" + (monthlySavings / 10000).toFixed(1) + "万";
+          "TL " + (monthlySavings / 10000).toFixed(1) + "万";
         document.getElementById("rentTotalReturn").textContent =
-          "¥" + (totalReturn / 10000).toFixed(1) + "万";
+          "TL " + (totalReturn / 10000).toFixed(1) + "万";
         document.getElementById("rentNetWorth").textContent =
-          "¥" + (rentNetWorth / 10000).toFixed(1) + "万";
+          "TL " + (rentNetWorth / 10000).toFixed(1) + "万";
 
         // Determine winner
         const buyCard = document.getElementById("buyCard");
@@ -954,7 +957,7 @@
           analysis = `
           <div class="analysis-item">
             <span class="analysis-icon">📈</span>
-            <span>买房方案在 ${compareYears} 年后净资产更高，比租房多 <strong>¥${advantage}万</strong></span>
+            <span>买房方案在 ${compareYears} 年后净资产更高，比租房多 <strong>TL ${advantage}万</strong></span>
           </div>
           <div class="analysis-item">
             <span class="analysis-icon">🏠</span>
@@ -971,7 +974,7 @@
           analysis = `
           <div class="analysis-item">
             <span class="analysis-icon">💰</span>
-            <span>租房方案在 ${compareYears} 年后净资产更高，比买房多 <strong>¥${advantage}万</strong></span>
+            <span>租房方案在 ${compareYears} 年后净资产更高，比买房多 <strong>TL ${advantage}万</strong></span>
           </div>
           <div class="analysis-item">
             <span class="analysis-icon">📊</span>

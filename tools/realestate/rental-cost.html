@@ -870,15 +870,15 @@
             <div class="result-cards">
               <div class="result-card primary">
                 <div class="result-label">Toplam kiralama maliyeti</div>
-                <div class="result-value" id="totalCost">¥0</div>
+                <div class="result-value" id="totalCost">TL 0</div>
               </div>
               <div class="result-card">
                 <div class="result-label">ortalama aylık maliyet</div>
-                <div class="result-value" id="monthlyCost">¥0</div>
+                <div class="result-value" id="monthlyCost">TL 0</div>
               </div>
               <div class="result-card">
                 <div class="result-label">ilk ay giderleri</div>
-                <div class="result-value" id="firstMonth">¥0</div>
+                <div class="result-value" id="firstMonth">TL 0</div>
               </div>
             </div>
 
@@ -970,9 +970,9 @@
         const firstMonth =
           monthlyRent + deposit + agencyFee + propertyFee + utilities + internet + parking + other;
 
-        document.getElementById("totalCost").textContent = "¥" + formatMoney(totalCost);
-        document.getElementById("monthlyCost").textContent = "¥" + formatMoney(monthlyCost);
-        document.getElementById("firstMonth").textContent = "¥" + formatMoney(firstMonth);
+        document.getElementById("totalCost").textContent = "TL " + formatMoney(totalCost);
+        document.getElementById("monthlyCost").textContent = "TL " + formatMoney(monthlyCost);
+        document.getElementById("firstMonth").textContent = "TL " + formatMoney(firstMonth);
 
         const breakdownList = document.getElementById("breakdownList");
         breakdownList.textContent = "";
@@ -999,7 +999,7 @@
 
             const valueSpan = document.createElement("span");
             valueSpan.className = "breakdown-value";
-            valueSpan.textContent = "¥" + formatMoney(item.value);
+            valueSpan.textContent = "TL " + formatMoney(item.value);
 
             div.appendChild(labelSpan);
             div.appendChild(valueSpan);
@@ -1014,7 +1014,7 @@
         totalLabel.textContent = "总计";
         const totalValue = document.createElement("span");
         totalValue.className = "breakdown-value";
-        totalValue.textContent = "¥" + formatMoney(totalCost);
+        totalValue.textContent = "TL " + formatMoney(totalCost);
         totalDiv.appendChild(totalLabel);
         totalDiv.appendChild(totalValue);
         breakdownList.appendChild(totalDiv);

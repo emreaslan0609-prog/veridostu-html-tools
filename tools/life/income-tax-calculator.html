@@ -1223,25 +1223,25 @@
 
         document.getElementById("resultHero").innerHTML = `
                 <div class="label">每月应缴个税</div>
-                <div class="value">¥ ${formatMoney(data.monthlyTax)}</div>
-                <div class="sub">税后月收入约 ¥${formatMoney(data.afterTaxMonthly)}</div>
+                <div class="value">TL  ${formatMoney(data.monthlyTax)}</div>
+                <div class="sub">税后月收入约 TL ${formatMoney(data.afterTaxMonthly)}</div>
             `;
 
         document.getElementById("resultGrid").innerHTML = `
                 <div class="result-item">
-                    <div class="value">¥${formatMoney(data.monthlySalary)}</div>
+                    <div class="value">TL ${formatMoney(data.monthlySalary)}</div>
                     <div class="label">税前月薪</div>
                 </div>
                 <div class="result-item">
-                    <div class="value">¥${formatMoney(data.socialInsurance)}</div>
+                    <div class="value">TL ${formatMoney(data.socialInsurance)}</div>
                     <div class="label">五险一金</div>
                 </div>
                 <div class="result-item">
-                    <div class="value">¥${formatMoney(data.specialDeduction)}</div>
+                    <div class="value">TL ${formatMoney(data.specialDeduction)}</div>
                     <div class="label">专项附加扣除</div>
                 </div>
                 <div class="result-item">
-                    <div class="value green">¥${formatMoney(data.afterTaxMonthly)}</div>
+                    <div class="value green">TL ${formatMoney(data.afterTaxMonthly)}</div>
                     <div class="label">税后月收入</div>
                 </div>
             `;
@@ -1249,14 +1249,14 @@
         document.getElementById("taxBreakdown").innerHTML = `
                 <div class="title">📝 计算明细</div>
                 <table class="breakdown-table">
-                    <tr><td>年度收入</td><td>¥${formatMoney(data.monthlySalary * 12)}</td></tr>
-                    <tr><td>- 年度五险一金</td><td>¥${formatMoney(data.socialInsurance * 12)}</td></tr>
-                    <tr><td>- 年度专项附加扣除</td><td>¥${formatMoney(data.specialDeduction * 12)}</td></tr>
-                    <tr><td>- 基本扣除（6万）</td><td>¥60,000.00</td></tr>
-                    <tr><td><strong>年度应纳税所得额</strong></td><td class="highlight">¥${formatMoney(data.taxableIncome)}</td></tr>
+                    <tr><td>年度收入</td><td>TL ${formatMoney(data.monthlySalary * 12)}</td></tr>
+                    <tr><td>- 年度五险一金</td><td>TL ${formatMoney(data.socialInsurance * 12)}</td></tr>
+                    <tr><td>- 年度专项附加扣除</td><td>TL ${formatMoney(data.specialDeduction * 12)}</td></tr>
+                    <tr><td>- 基本扣除（6万）</td><td>TL 60,000.00</td></tr>
+                    <tr><td><strong>年度应纳税所得额</strong></td><td class="highlight">TL ${formatMoney(data.taxableIncome)}</td></tr>
                     <tr><td>适用税率</td><td>${(data.taxRate * 100).toFixed(0)}%</td></tr>
-                    <tr><td><strong>年度应纳个税</strong></td><td class="highlight">¥${formatMoney(data.annualTax)}</td></tr>
-                    <tr><td><strong>月均个税</strong></td><td class="highlight">¥${formatMoney(data.monthlyTax)}</td></tr>
+                    <tr><td><strong>年度应纳个税</strong></td><td class="highlight">TL ${formatMoney(data.annualTax)}</td></tr>
+                    <tr><td><strong>月均个税</strong></td><td class="highlight">TL ${formatMoney(data.monthlyTax)}</td></tr>
                 </table>
             `;
 
@@ -1275,13 +1275,13 @@
 
         document.getElementById("resultHero").innerHTML = `
                 <div class="label">年终奖应缴个税</div>
-                <div class="value">¥ ${formatMoney(data.tax)}</div>
-                <div class="sub">税后到手约 ¥${formatMoney(data.afterTax)}</div>
+                <div class="value">TL  ${formatMoney(data.tax)}</div>
+                <div class="sub">税后到手约 TL ${formatMoney(data.afterTax)}</div>
             `;
 
         document.getElementById("resultGrid").innerHTML = `
                 <div class="result-item">
-                    <div class="value">¥${formatMoney(data.bonus)}</div>
+                    <div class="value">TL ${formatMoney(data.bonus)}</div>
                     <div class="label">年终奖金额</div>
                 </div>
                 <div class="result-item">
@@ -1289,11 +1289,11 @@
                     <div class="label">适用税率</div>
                 </div>
                 <div class="result-item">
-                    <div class="value">¥${formatMoney(data.tax)}</div>
+                    <div class="value">TL ${formatMoney(data.tax)}</div>
                     <div class="label">应缴个税</div>
                 </div>
                 <div class="result-item">
-                    <div class="value green">¥${formatMoney(data.afterTax)}</div>
+                    <div class="value green">TL ${formatMoney(data.afterTax)}</div>
                     <div class="label">税后金额</div>
                 </div>
             `;
@@ -1301,10 +1301,10 @@
         document.getElementById("taxBreakdown").innerHTML = `
                 <div class="title">📝 计算明细（单独计税）</div>
                 <table class="breakdown-table">
-                    <tr><td>年终奖金额</td><td>¥${formatMoney(data.bonus)}</td></tr>
-                    <tr><td>÷ 12个月</td><td>¥${formatMoney(data.bonus / 12)}</td></tr>
+                    <tr><td>年终奖金额</td><td>TL ${formatMoney(data.bonus)}</td></tr>
+                    <tr><td>÷ 12个月</td><td>TL ${formatMoney(data.bonus / 12)}</td></tr>
                     <tr><td>适用税率</td><td>${(data.rate * 100).toFixed(0)}%</td></tr>
-                    <tr><td><strong>应纳税额</strong></td><td class="highlight">¥${formatMoney(data.tax)}</td></tr>
+                    <tr><td><strong>应纳税额</strong></td><td class="highlight">TL ${formatMoney(data.tax)}</td></tr>
                 </table>
             `;
 
@@ -1323,25 +1323,25 @@
 
         document.getElementById("resultHero").innerHTML = `
                 <div class="label">${action}</div>
-                <div class="value" style="color: ${data.diff > 0 ? "var(--accent-cyan)" : "var(--accent-green)"}">¥ ${formatMoney(Math.abs(data.diff))}</div>
-                <div class="sub">年度应纳税额 ¥${formatMoney(data.shouldPay)}</div>
+                <div class="value" style="color: ${data.diff > 0 ? "var(--accent-cyan)" : "var(--accent-green)"}">TL  ${formatMoney(Math.abs(data.diff))}</div>
+                <div class="sub">年度应纳税额 TL ${formatMoney(data.shouldPay)}</div>
             `;
 
         document.getElementById("resultGrid").innerHTML = `
                 <div class="result-item">
-                    <div class="value">¥${formatMoney(data.annualSalary)}</div>
+                    <div class="value">TL ${formatMoney(data.annualSalary)}</div>
                     <div class="label">年度总收入</div>
                 </div>
                 <div class="result-item">
-                    <div class="value">¥${formatMoney(data.taxableIncome)}</div>
+                    <div class="value">TL ${formatMoney(data.taxableIncome)}</div>
                     <div class="label">应纳税所得额</div>
                 </div>
                 <div class="result-item">
-                    <div class="value">¥${formatMoney(data.shouldPay)}</div>
+                    <div class="value">TL ${formatMoney(data.shouldPay)}</div>
                     <div class="label">应纳税额</div>
                 </div>
                 <div class="result-item">
-                    <div class="value ${actionClass}">¥${formatMoney(Math.abs(data.diff))}</div>
+                    <div class="value ${actionClass}">TL ${formatMoney(Math.abs(data.diff))}</div>
                     <div class="label">${action}</div>
                 </div>
             `;
@@ -1349,15 +1349,15 @@
         document.getElementById("taxBreakdown").innerHTML = `
                 <div class="title">📝 汇算明细</div>
                 <table class="breakdown-table">
-                    <tr><td>年度收入</td><td>¥${formatMoney(data.annualSalary)}</td></tr>
-                    <tr><td>- 年度五险一金</td><td>¥${formatMoney(data.annualInsurance)}</td></tr>
-                    <tr><td>- 专项附加扣除</td><td>¥${formatMoney(data.annualDeduction)}</td></tr>
-                    <tr><td>- 基本扣除</td><td>¥60,000.00</td></tr>
-                    <tr><td><strong>应纳税所得额</strong></td><td class="highlight">¥${formatMoney(data.taxableIncome)}</td></tr>
+                    <tr><td>年度收入</td><td>TL ${formatMoney(data.annualSalary)}</td></tr>
+                    <tr><td>- 年度五险一金</td><td>TL ${formatMoney(data.annualInsurance)}</td></tr>
+                    <tr><td>- 专项附加扣除</td><td>TL ${formatMoney(data.annualDeduction)}</td></tr>
+                    <tr><td>- 基本扣除</td><td>TL 60,000.00</td></tr>
+                    <tr><td><strong>应纳税所得额</strong></td><td class="highlight">TL ${formatMoney(data.taxableIncome)}</td></tr>
                     <tr><td>适用税率</td><td>${(data.taxRate * 100).toFixed(0)}%</td></tr>
-                    <tr><td><strong>应纳税额</strong></td><td>¥${formatMoney(data.shouldPay)}</td></tr>
-                    <tr><td>已预缴税额</td><td>¥${formatMoney(data.prepaidTax)}</td></tr>
-                    <tr><td><strong>${action}</strong></td><td class="highlight">¥${formatMoney(Math.abs(data.diff))}</td></tr>
+                    <tr><td><strong>应纳税额</strong></td><td>TL ${formatMoney(data.shouldPay)}</td></tr>
+                    <tr><td>已预缴税额</td><td>TL ${formatMoney(data.prepaidTax)}</td></tr>
+                    <tr><td><strong>${action}</strong></td><td class="highlight">TL ${formatMoney(Math.abs(data.diff))}</td></tr>
                 </table>
             `;
 

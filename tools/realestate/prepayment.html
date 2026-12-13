@@ -747,7 +747,7 @@
           <div>
             <div class="result-hero">
               <div class="label">Faizden tasarruf edin</div>
-              <div class="big" id="savedInterest">¥0.00milyon</div>
+              <div class="big" id="savedInterest">TL 0.00milyon</div>
               <div class="note" id="savedNote">
                 Erken geri ödeme sonrasında toplam faiz tasarrufu
               </div>
@@ -757,19 +757,19 @@
               <div class="card-title">Mevcut geri ödeme durumu</div>
               <div class="result-row">
                 <span class="label">Orijinal aylık ödeme</span>
-                <span class="value" id="originalMonthly">¥0.00</span>
+                <span class="value" id="originalMonthly">TL 0.00</span>
               </div>
               <div class="result-row">
                 <span class="label">Anapara geri ödendi</span>
-                <span class="value" id="paidPrincipal">¥0.00milyon</span>
+                <span class="value" id="paidPrincipal">TL 0.00milyon</span>
               </div>
               <div class="result-row">
                 <span class="label">Ödenen faiz</span>
-                <span class="value" id="paidInterest">¥0.00milyon</span>
+                <span class="value" id="paidInterest">TL 0.00milyon</span>
               </div>
               <div class="result-row">
                 <span class="label">kalan anapara</span>
-                <span class="value" id="remainingPrincipal">¥0.00milyon</span>
+                <span class="value" id="remainingPrincipal">TL 0.00milyon</span>
               </div>
 
               <div class="section-title">Erken ödeme sonrasında</div>
@@ -784,22 +784,22 @@
                 </div>
                 <div class="compare-card before">
                   <div class="title">Orijinal aylık ödeme</div>
-                  <div class="value" id="oldMonthly">¥0.00</div>
+                  <div class="value" id="oldMonthly">TL 0.00</div>
                 </div>
                 <div class="compare-card after">
                   <div class="title">yeni aylık ödeme</div>
-                  <div class="value" id="newMonthly">¥0.00</div>
+                  <div class="value" id="newMonthly">TL 0.00</div>
                 </div>
               </div>
 
               <div class="section-title">İlgi karşılaştırması</div>
               <div class="result-row danger">
                 <span class="label">Erken geri ödeme olmadan toplam faiz</span>
-                <span class="value" id="totalInterestWithout">¥0.00milyon</span>
+                <span class="value" id="totalInterestWithout">TL 0.00milyon</span>
               </div>
               <div class="result-row highlight">
                 <span class="label">Erken ödeme sonrası toplam faiz</span>
-                <span class="value" id="totalInterestWith">¥0.00milyon</span>
+                <span class="value" id="totalInterestWith">TL 0.00milyon</span>
               </div>
 
               <div class="tip-box" id="tipBox">
@@ -821,7 +821,7 @@
         // 格式化金额（万元）
         function formatWan(value) {
           return (
-            "¥" +
+            "TL " +
             value.toLocaleString("zh-CN", {
               minimumFractionDigits: 2,
               maximumFractionDigits: 2
@@ -833,7 +833,7 @@
         // 格式化金额（元）
         function formatYuan(value) {
           return (
-            "¥" +
+            "TL " +
             value.toLocaleString("zh-CN", {
               minimumFractionDigits: 2,
               maximumFractionDigits: 2

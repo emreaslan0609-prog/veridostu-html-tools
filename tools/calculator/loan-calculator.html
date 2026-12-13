@@ -902,15 +902,15 @@
           <div class="results">
             <div class="result-item highlight">
               <span class="result-label">aylık geri ödeme</span>
-              <span class="result-value" id="monthly">¥ --</span>
+              <span class="result-value" id="monthly">TL --</span>
             </div>
             <div class="result-item">
               <span class="result-label">Toplam faiz</span>
-              <span class="result-value" id="totalInterest">¥ --</span>
+              <span class="result-value" id="totalInterest">TL --</span>
             </div>
             <div class="result-item">
               <span class="result-label">Toplam geri ödeme</span>
-              <span class="result-value" id="totalPayment">¥ --</span>
+              <span class="result-value" id="totalPayment">TL --</span>
             </div>
           </div>
         </div>
@@ -946,7 +946,7 @@
 
         // Format numbers with thousand separators
         const formatMoney = (num) => {
-          return "¥ " + num.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+          return "TL  " + num.toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
         };
 
         document.getElementById("monthly").textContent = formatMoney(monthly);

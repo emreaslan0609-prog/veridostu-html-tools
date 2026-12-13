@@ -572,20 +572,20 @@
         <div class="card">
           <div class="result-hero">
             <div class="label">Kişi başı ödeme</div>
-            <div class="big" id="perPerson">¥0</div>
+            <div class="big" id="perPerson">TL 0</div>
           </div>
 
           <div class="result-row">
             <span class="label">fatura tutarı</span>
-            <span class="value" id="displayBill">¥0</span>
+            <span class="value" id="displayBill">TL 0</span>
           </div>
           <div class="result-row">
             <span class="label">Bahşiş miktarı</span>
-            <span class="value" id="tipAmount">¥0</span>
+            <span class="value" id="tipAmount">TL 0</span>
           </div>
           <div class="result-row" style="background: rgba(236, 72, 153, 0.1)">
             <span class="label">toplam</span>
-            <span class="value" style="color: var(--accent-cyan)" id="total">¥0</span>
+            <span class="value" style="color: var(--accent-cyan)" id="total">TL 0</span>
           </div>
         </div>
 
@@ -638,7 +638,7 @@
         const total = bill + tip;
         const perPerson = total / people;
 
-        const fmt = (n) => "¥" + n.toFixed(2);
+        const fmt = (n) => "TL " + n.toFixed(2);
 
         document.getElementById("displayBill").textContent = fmt(bill);
         document.getElementById("tipAmount").textContent = fmt(tip) + " (" + tipPercent + "%)";

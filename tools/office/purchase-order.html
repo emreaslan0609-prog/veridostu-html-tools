@@ -789,11 +789,11 @@
               <div class="summary-box">
                 <div class="summary-row">
                   <span class="label">Ara toplam</span>
-                  <span class="value" id="subtotal">¥0.00</span>
+                  <span class="value" id="subtotal">TL 0.00</span>
                 </div>
                 <div class="summary-row total">
                   <span class="label">toplam</span>
-                  <span class="value" id="total">¥0.00</span>
+                  <span class="value" id="total">TL 0.00</span>
                 </div>
               </div>
             </div>
@@ -1006,7 +1006,7 @@
         // Amount cell
         var amountCell = document.createElement("td");
         amountCell.className = "amount-col";
-        amountCell.textContent = "¥" + formatNumber(amount);
+        amountCell.textContent = "TL " + formatNumber(amount);
         row.appendChild(amountCell);
 
         // Action cell
@@ -1057,8 +1057,8 @@
           subtotal += lineItems[i].quantity * lineItems[i].unitPrice;
         }
 
-        document.getElementById("subtotal").textContent = "¥" + formatNumber(subtotal);
-        document.getElementById("total").textContent = "¥" + formatNumber(subtotal);
+        document.getElementById("subtotal").textContent = "TL " + formatNumber(subtotal);
+        document.getElementById("total").textContent = "TL " + formatNumber(subtotal);
 
         saveToStorage();
       }

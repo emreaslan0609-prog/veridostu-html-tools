@@ -590,11 +590,11 @@
         const totalInterest = total - totalPrincipal;
 
         document.getElementById("total").textContent =
-          "¥" + total.toLocaleString("zh-CN", { maximumFractionDigits: 2 });
+          "TL " + total.toLocaleString("zh-CN", { maximumFractionDigits: 2 });
         document.getElementById("totalPrincipal").textContent =
-          "¥" + totalPrincipal.toLocaleString("zh-CN", { maximumFractionDigits: 0 });
+          "TL " + totalPrincipal.toLocaleString("zh-CN", { maximumFractionDigits: 0 });
         document.getElementById("totalInterest").textContent =
-          "¥" + totalInterest.toLocaleString("zh-CN", { maximumFractionDigits: 0 });
+          "TL " + totalInterest.toLocaleString("zh-CN", { maximumFractionDigits: 0 });
 
         // 绘制图表
         const years = [];

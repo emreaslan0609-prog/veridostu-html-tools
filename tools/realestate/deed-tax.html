@@ -737,7 +737,7 @@
           <div class="result-section" id="resultSection">
             <div class="result-card">
               <div class="result-label">Ödenecek tapu vergisi</div>
-              <div class="result-value" id="resultValue">¥0</div>
+              <div class="result-value" id="resultValue">TL 0</div>
               <div class="result-rate" id="resultRate">vergi oranı: 0%</div>
             </div>
 
@@ -834,7 +834,7 @@
         const priceYuan = price * 10000;
         const tax = priceYuan * rate;
 
-        resultValue.textContent = "¥" + formatMoney(tax);
+        resultValue.textContent = "TL " + formatMoney(tax);
         resultRate.textContent = "税率: " + (rate * 100).toFixed(1) + "%";
 
         detailList.textContent = "";
@@ -845,7 +845,7 @@
             value: houseType === 1 ? "首套房" : houseType === 2 ? "二套房" : "三套及以上"
           },
           { label: "房屋面积", value: area + " ㎡" },
-          { label: "成交价格", value: "¥" + formatMoney(priceYuan) },
+          { label: "成交价格", value: "TL " + formatMoney(priceYuan) },
           { label: "适用税率", value: (rate * 100).toFixed(1) + "%" }
         ];
 

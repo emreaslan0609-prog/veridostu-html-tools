@@ -1714,29 +1714,29 @@
               ? ' <span style="font-size:0.7rem;background:var(--color-accent-primary);color:var(--color-bg-deep);padding:1px 6px;border-radius:9999px">最优</span>'
               : "") +
             "</div>" +
-            '<div class="result-row"><span class="result-row-label">税前年薪（含年终）</span><span class="result-row-value">¥' +
+            '<div class="result-row"><span class="result-row-label">税前年薪（含年终）</span><span class="result-row-value">TL ' +
             fmt(r.grossAnnual) +
             "</span></div>" +
-            '<div class="result-row"><span class="result-row-label">五险一金（个人）</span><span class="result-row-value deduct">-¥' +
+            '<div class="result-row"><span class="result-row-label">五险一金（个人）</span><span class="result-row-value deduct">-TL ' +
             fmt(r.annualSS) +
             "</span></div>" +
-            '<div class="result-row"><span class="result-row-label">个人所得税</span><span class="result-row-value deduct">-¥' +
+            '<div class="result-row"><span class="result-row-label">个人所得税</span><span class="result-row-value deduct">-TL ' +
             fmt(r.totalTax) +
             "</span></div>" +
             '<hr class="result-divider">' +
-            '<div class="result-row"><span class="result-row-label">税后年薪</span><span class="result-row-value">¥' +
+            '<div class="result-row"><span class="result-row-label">税后年薪</span><span class="result-row-value">TL ' +
             fmt(r.netAnnual) +
             "</span></div>" +
-            '<div class="result-row"><span class="result-row-label">税后月均</span><span class="result-row-value">¥' +
+            '<div class="result-row"><span class="result-row-label">税后月均</span><span class="result-row-value">TL ' +
             fmt(r.netMonthly) +
             "</span></div>" +
             (r.equityAnnual > 0
-              ? '<div class="result-row"><span class="result-row-label">股票年均归属</span><span class="result-row-value">+¥' +
+              ? '<div class="result-row"><span class="result-row-label">股票年均归属</span><span class="result-row-value">+TL ' +
                 fmt(r.equityAnnual) +
                 "</span></div>"
               : "") +
             '<hr class="result-divider">' +
-            '<div class="result-row"><span class="result-row-label">年化总薪酬</span><span class="result-row-value highlight">¥' +
+            '<div class="result-row"><span class="result-row-label">年化总薪酬</span><span class="result-row-value highlight">TL ' +
             fmt(r.totalAnnual) +
             "</span></div>";
           container.appendChild(div);
@@ -1754,7 +1754,7 @@
           barDiv.innerHTML =
             '<div class="bar-label"><span>' +
             name +
-            "</span><span>¥" +
+            "</span><span>TL " +
             fmt(r.totalAnnual) +
             " / 年</span></div>" +
             '<div class="bar-track"><div class="bar-fill" style="width:' +

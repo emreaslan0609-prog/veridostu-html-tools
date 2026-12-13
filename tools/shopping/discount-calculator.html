@@ -632,7 +632,7 @@
         <div class="price-display">
           <div class="price-row">
             <div class="price-label">orijinal fiyat</div>
-            <div class="price-value original" id="displayOriginal">¥0.00</div>
+            <div class="price-value original" id="displayOriginal">TL 0.00</div>
           </div>
           <div class="price-row">
             <div class="price-label">İndirim</div>
@@ -640,17 +640,19 @@
           </div>
           <div class="price-row">
             <div class="price-label">İndirim tutarı</div>
-            <div class="price-value saved" id="displaySaved">-¥0.00</div>
+            <div class="price-value saved" id="displaySaved">-TL 0.00</div>
           </div>
           <div class="divider"></div>
           <div class="price-row">
             <div class="price-label">Ödenen fiili tutar</div>
-            <div class="price-value final" id="displayFinal">¥0.00</div>
+            <div class="price-value final" id="displayFinal">TL 0.00</div>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -687,11 +689,11 @@
         // Calculate actual discount (like 8折 for 20% off)
         const actualDiscount = 10 - discountPercent / 10;
 
-        document.getElementById("displayOriginal").textContent = "¥" + original.toFixed(2);
+        document.getElementById("displayOriginal").textContent = "TL " + original.toFixed(2);
         document.getElementById("displayDiscount").textContent =
           discountPercent.toFixed(1) + "% (" + actualDiscount.toFixed(1) + "折)";
-        document.getElementById("displaySaved").textContent = "-¥" + discountAmount.toFixed(2);
-        document.getElementById("displayFinal").textContent = "¥" + finalPrice.toFixed(2);
+        document.getElementById("displaySaved").textContent = "-TL " + discountAmount.toFixed(2);
+        document.getElementById("displayFinal").textContent = "TL " + finalPrice.toFixed(2);
       }
 
       // Initialize

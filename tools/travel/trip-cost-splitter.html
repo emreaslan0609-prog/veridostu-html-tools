@@ -656,11 +656,11 @@
             <div class="summary-grid">
               <div class="summary-card">
                 <div class="label">toplam maliyet</div>
-                <div class="value" id="totalAmount">¥0.00</div>
+                <div class="value" id="totalAmount">TL 0.00</div>
               </div>
               <div class="summary-card">
                 <div class="label">Kişi başı maliyet</div>
-                <div class="value cyan" id="perPersonAmount">¥0.00</div>
+                <div class="value cyan" id="perPersonAmount">TL 0.00</div>
               </div>
               <div class="summary-card">
                 <div class="label">Katılımcı sayısı</div>
@@ -941,7 +941,7 @@
             escapeHtml(e.payer) +
             " 付款</div></div>" +
             '<div style="display: flex; align-items: center; gap: 12px;">' +
-            '<span class="amount">¥' +
+            '<span class="amount">TL ' +
             e.amount.toFixed(2) +
             "</span>" +
             '<button class="btn btn-danger btn-icon" onclick="deleteExpense(' +
@@ -967,8 +967,9 @@
       }
       function renderSummary() {
         var result = calculateSettlement();
-        document.getElementById("totalAmount").textContent = "¥" + result.total.toFixed(2);
-        document.getElementById("perPersonAmount").textContent = "¥" + result.perPerson.toFixed(2);
+        document.getElementById("totalAmount").textContent = "TL " + result.total.toFixed(2);
+        document.getElementById("perPersonAmount").textContent =
+          "TL " + result.perPerson.toFixed(2);
         document.getElementById("participantCount").textContent = travelers.length;
         var settlementContainer = document.getElementById("settlementList");
         if (result.settlements.length === 0) {
@@ -989,7 +990,7 @@
               '<span class="arrow">→</span><span class="to">' +
               escapeHtml(s.to) +
               "</span>" +
-              '<span class="amount">¥' +
+              '<span class="amount">TL ' +
               s.amount.toFixed(2) +
               "</span></div>";
           }
@@ -1009,16 +1010,16 @@
               '<div class="balance-item"><div><div class="name">' +
               escapeHtml(name) +
               "</div>" +
-              '<div class="paid">已付 ¥' +
+              '<div class="paid">已付 TL ' +
               data.paid.toFixed(2) +
-              " / 应付 ¥" +
+              " / 应付 TL " +
               data.shouldPay.toFixed(2) +
               "</div></div>" +
               '<div class="balance ' +
               balanceClass +
               '">' +
               balanceSign +
-              "¥" +
+              "TL " +
               data.balance.toFixed(2) +
               "</div></div>";
           }
@@ -1042,12 +1043,12 @@
         }
         var text = "【旅行费用分摊】\n\n";
         text += "参与人: " + travelers.join("、") + "\n";
-        text += "总费用: ¥" + result.total.toFixed(2) + "\n";
-        text += "人均: ¥" + result.perPerson.toFixed(2) + "\n\n";
+        text += "总费用: TL " + result.total.toFixed(2) + "\n";
+        text += "人均: TL " + result.perPerson.toFixed(2) + "\n\n";
         text += "费用明细:\n";
         for (var i = 0; i < expenses.length; i++) {
           var e = expenses[i];
-          text += "- " + e.desc + ": ¥" + e.amount.toFixed(2) + " (" + e.payer + "付)\n";
+          text += "- " + e.desc + ": TL " + e.amount.toFixed(2) + " (" + e.payer + "付)\n";
         }
         text += "\n结算方案:\n";
         if (result.settlements.length === 0) {
@@ -1055,7 +1056,7 @@
         } else {
           for (var i = 0; i < result.settlements.length; i++) {
             var s = result.settlements[i];
-            text += "- " + s.from + " → " + s.to + ": ¥" + s.amount.toFixed(2) + "\n";
+            text += "- " + s.from + " → " + s.to + ": TL " + s.amount.toFixed(2) + "\n";
           }
         }
         navigator.clipboard.writeText(text).then(function () {

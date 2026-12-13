@@ -821,19 +821,19 @@
               <div id="summarySection">
                 <div class="summary-row">
                   <span>Ara toplam</span>
-                  <span id="subtotal">¥0.00</span>
+                  <span id="subtotal">TL 0.00</span>
                 </div>
                 <div class="summary-row">
                   <span>İndirim</span>
-                  <span id="discountAmount">-¥0.00</span>
+                  <span id="discountAmount">-TL 0.00</span>
                 </div>
                 <div class="summary-row">
                   <span>Vergi miktarı</span>
-                  <span id="taxAmount">¥0.00</span>
+                  <span id="taxAmount">TL 0.00</span>
                 </div>
                 <div class="summary-row total">
                   <span>toplam</span>
-                  <span id="totalAmount">¥0.00</span>
+                  <span id="totalAmount">TL 0.00</span>
                 </div>
               </div>
             </div>
@@ -989,7 +989,7 @@
           const subtotalInput = document.createElement("input");
           subtotalInput.type = "text";
           subtotalInput.readOnly = true;
-          subtotalInput.value = "¥" + (item.quantity * item.price).toFixed(2);
+          subtotalInput.value = "TL " + (item.quantity * item.price).toFixed(2);
 
           const removeBtn = document.createElement("button");
           removeBtn.className = "btn-remove";
@@ -1018,10 +1018,10 @@
         const taxAmount = (afterDiscount * taxRate) / 100;
         const total = afterDiscount + taxAmount;
 
-        document.getElementById("subtotal").textContent = "¥" + subtotal.toFixed(2);
-        document.getElementById("discountAmount").textContent = "-¥" + discountAmount.toFixed(2);
-        document.getElementById("taxAmount").textContent = "¥" + taxAmount.toFixed(2);
-        document.getElementById("totalAmount").textContent = "¥" + total.toFixed(2);
+        document.getElementById("subtotal").textContent = "TL " + subtotal.toFixed(2);
+        document.getElementById("discountAmount").textContent = "-TL " + discountAmount.toFixed(2);
+        document.getElementById("taxAmount").textContent = "TL " + taxAmount.toFixed(2);
+        document.getElementById("totalAmount").textContent = "TL " + total.toFixed(2);
       }
 
       // 更新预览
@@ -1193,10 +1193,10 @@
             td2.textContent = item.quantity;
             const td3 = document.createElement("td");
             td3.className = "text-right";
-            td3.textContent = "¥" + item.price.toFixed(2);
+            td3.textContent = "TL " + item.price.toFixed(2);
             const td4 = document.createElement("td");
             td4.className = "text-right";
-            td4.textContent = "¥" + (item.quantity * item.price).toFixed(2);
+            td4.textContent = "TL " + (item.quantity * item.price).toFixed(2);
             tr.appendChild(td1);
             tr.appendChild(td2);
             tr.appendChild(td3);
@@ -1218,7 +1218,7 @@
         const span1a = document.createElement("span");
         span1a.textContent = "小计";
         const span1b = document.createElement("span");
-        span1b.textContent = "¥" + subtotal.toFixed(2);
+        span1b.textContent = "TL " + subtotal.toFixed(2);
         row1.appendChild(span1a);
         row1.appendChild(span1b);
         summaryTable.appendChild(row1);
@@ -1229,7 +1229,7 @@
           const span2a = document.createElement("span");
           span2a.textContent = "折扣 (" + discountRate + "%)";
           const span2b = document.createElement("span");
-          span2b.textContent = "-¥" + discountAmount.toFixed(2);
+          span2b.textContent = "-TL " + discountAmount.toFixed(2);
           row2.appendChild(span2a);
           row2.appendChild(span2b);
           summaryTable.appendChild(row2);
@@ -1240,7 +1240,7 @@
         const span3a = document.createElement("span");
         span3a.textContent = "税额 (" + taxRate + "%)";
         const span3b = document.createElement("span");
-        span3b.textContent = "¥" + taxAmount.toFixed(2);
+        span3b.textContent = "TL " + taxAmount.toFixed(2);
         row3.appendChild(span3a);
         row3.appendChild(span3b);
         summaryTable.appendChild(row3);
@@ -1250,7 +1250,7 @@
         const span4a = document.createElement("span");
         span4a.textContent = "总计";
         const span4b = document.createElement("span");
-        span4b.textContent = "¥" + total.toFixed(2);
+        span4b.textContent = "TL " + total.toFixed(2);
         row4.appendChild(span4a);
         row4.appendChild(span4b);
         summaryTable.appendChild(row4);

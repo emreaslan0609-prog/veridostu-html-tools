@@ -587,11 +587,11 @@
 
         <div class="summary-grid">
           <div class="summary-item">
-            <div class="value" id="totalDebt">¥0</div>
+            <div class="value" id="totalDebt">TL 0</div>
             <div class="label">toplam borç</div>
           </div>
           <div class="summary-item">
-            <div class="value" id="totalInterest">¥0</div>
+            <div class="value" id="totalInterest">TL 0</div>
             <div class="label">Tahmini toplam faiz</div>
           </div>
           <div class="summary-item">
@@ -832,7 +832,7 @@
         }
 
         const fmt = (n) =>
-          "¥" + n.toLocaleString("zh-CN", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+          "TL " + n.toLocaleString("zh-CN", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
 
         document.getElementById("totalDebt").textContent = fmt(totalDebt);
         document.getElementById("totalInterest").textContent = fmt(totalInterest);

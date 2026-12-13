@@ -588,7 +588,7 @@
                 <div class="label">yıllık getiri oranı</div>
               </div>
               <div class="result-item">
-                <div class="value" id="totalProfit">¥0</div>
+                <div class="value" id="totalProfit">TL 0</div>
                 <div class="label">toplam gelir</div>
               </div>
               <div class="result-item">
@@ -603,27 +603,27 @@
           <div class="card-title">Detaylı analiz</div>
           <div class="metric-row">
             <span class="label">ilk yatırım</span>
-            <span class="value" id="displayInitial">¥0</span>
+            <span class="value" id="displayInitial">TL 0</span>
           </div>
           <div class="metric-row">
             <span class="label">nihai değer</span>
-            <span class="value" id="displayFinal">¥0</span>
+            <span class="value" id="displayFinal">TL 0</span>
           </div>
           <div class="metric-row">
             <span class="label">temettü almak/faiz</span>
-            <span class="value" id="displayDividends">¥0</span>
+            <span class="value" id="displayDividends">TL 0</span>
           </div>
           <div class="metric-row">
             <span class="label">sermaye kazançları</span>
-            <span class="value" id="capitalGain">¥0</span>
+            <span class="value" id="capitalGain">TL 0</span>
           </div>
           <div class="metric-row">
             <span class="label">toplam gelir</span>
-            <span class="value" id="displayTotalProfit">¥0</span>
+            <span class="value" id="displayTotalProfit">TL 0</span>
           </div>
           <div class="metric-row">
             <span class="label">ortalama yıllık gelir</span>
-            <span class="value" id="avgYearlyProfit">¥0</span>
+            <span class="value" id="avgYearlyProfit">TL 0</span>
           </div>
           <div class="metric-row">
             <span class="label">
@@ -709,7 +709,7 @@
         const avgYearlyProfit = years > 0 ? totalProfit / years : 0;
 
         const fmt = (n) =>
-          "¥" + n.toLocaleString("zh-CN", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+          "TL " + n.toLocaleString("zh-CN", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
         const fmtPct = (n) => (n >= 0 ? "+" : "") + n.toFixed(2) + "%";
 
         // 更新核心指标

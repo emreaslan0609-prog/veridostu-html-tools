@@ -2,7 +2,7 @@
 
 [tools.veridostu.com](https://tools.veridostu.com/) için Türkçeleştirilmiş, ücretsiz tarayıcı araçları koleksiyonu.
 
-<!-- stats:start -->1091 araç · 35 kategori<!-- stats:end -->
+<!-- stats:start -->1079 araç · 35 kategori<!-- stats:end -->
 
 Metin ve veri işleme, JSON / Base64, görsel düzenleme, tarih ve zaman, hesaplama, dönüştürme, güvenlik ve geliştirici araçlarına tek yerden erişin. Araçları arayın, kategoriye göre filtreleyin, favorilerinize ekleyin veya son kullandıklarınıza dönün. Açık ve koyu tema desteklenir.
 
@@ -59,3 +59,11 @@ Logo ve simgeler `favicon.svg`, PNG simgeler ve `social-preview.png` dosyaların
 ## Lisans ve kaynak
 
 MIT lisansı geçerlidir; özgün telif ve lisans bildirimi `LICENSE` ve `NOTICE` dosyalarında korunur. Bu depo, chicogong tarafından geliştirilen HTML araçları projesinin Veridostu için Türkçeleştirilmiş türevidir. Ürün ve depo bağlantıları bu Veridostu deposuna yönelir.
+
+## Güvenlik temizliği ve yerelleştirme
+
+Bilinen kod çalıştırma/XSS riskleri ve savunmasız kütüphaneler nedeniyle HTML önizleme, JavaScript oyun alanı, Excel görüntüleyici, SVG düzenleyici/PNG dönüştürücü/görüntüleyici, PDF görüntü dönüştürücü/bölme/birleştirme/sıkıştırma, HTML–Markdown ve zengin metin temizleme araçları kaldırıldı (12 araç). Katalog, kategori bağlantıları ve sitemap buna göre yenilendi. Yeni servis çalışanı önbelleği eski sayfaları temizler. Bu işlem bütün kalan araçlar için güvenlik garantisi değildir; harici CDN bağımlılıkları ayrıca takip edilmelidir.
+
+Saat dilimi dönüştürücüler Türkçe ve İstanbul başlangıç ayarı kullanır. Dönüşüm seçilen kaynak saat dilimini ve yaz saatini hesaba katar. Genel hesaplayıcılardaki para simgesi TL olarak güncellendi; ülkeye özel döviz referansları gerçek para birimi kodlarını korur.
+
+Fork kaynağından otomatik kod eşitlemesi yapılmaz. `npm run sync` yalnızca bu deponun yerel `tools.json` verisinden sayfa üretir. İş akışları bu deponun kodunu test eder ve yayımlar. Kaynak proje ve üçüncü taraf kütüphanelerin lisans/atıf bağlantıları korunur.

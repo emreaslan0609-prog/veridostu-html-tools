@@ -622,49 +622,50 @@
       // Timezone Data
       // ============================================
       var TIMEZONES = [
-        { id: "Asia/Shanghai", city: "上海", country: "中国" },
-        { id: "Asia/Hong_Kong", city: "香港", country: "中国" },
-        { id: "Asia/Taipei", city: "台北", country: "中国台湾" },
-        { id: "Asia/Tokyo", city: "东京", country: "日本" },
-        { id: "Asia/Seoul", city: "首尔", country: "韩国" },
-        { id: "Asia/Singapore", city: "新加坡", country: "新加坡" },
-        { id: "Asia/Dubai", city: "迪拜", country: "阿联酋" },
-        { id: "Asia/Kolkata", city: "孟买", country: "印度" },
-        { id: "Asia/Bangkok", city: "曼谷", country: "泰国" },
-        { id: "Asia/Jakarta", city: "雅加达", country: "印度尼西亚" },
-        { id: "Europe/London", city: "伦敦", country: "英国" },
-        { id: "Europe/Paris", city: "巴黎", country: "法国" },
-        { id: "Europe/Berlin", city: "柏林", country: "德国" },
-        { id: "Europe/Moscow", city: "莫斯科", country: "俄罗斯" },
-        { id: "Europe/Rome", city: "罗马", country: "意大利" },
-        { id: "Europe/Madrid", city: "马德里", country: "西班牙" },
-        { id: "Europe/Amsterdam", city: "阿姆斯特丹", country: "荷兰" },
-        { id: "America/New_York", city: "纽约", country: "美国" },
-        { id: "America/Los_Angeles", city: "洛杉矶", country: "美国" },
-        { id: "America/Chicago", city: "芝加哥", country: "美国" },
-        { id: "America/Denver", city: "丹佛", country: "美国" },
-        { id: "America/Toronto", city: "多伦多", country: "加拿大" },
-        { id: "America/Vancouver", city: "温哥华", country: "加拿大" },
-        { id: "America/Sao_Paulo", city: "圣保罗", country: "巴西" },
-        { id: "America/Mexico_City", city: "墨西哥城", country: "墨西哥" },
-        { id: "Australia/Sydney", city: "悉尼", country: "澳大利亚" },
-        { id: "Australia/Melbourne", city: "墨尔本", country: "澳大利亚" },
-        { id: "Pacific/Auckland", city: "奥克兰", country: "新西兰" },
-        { id: "Pacific/Honolulu", city: "檀香山", country: "美国" },
-        { id: "Africa/Cairo", city: "开罗", country: "埃及" },
-        { id: "Africa/Johannesburg", city: "约翰内斯堡", country: "南非" },
-        { id: "UTC", city: "UTC", country: "协调世界时" }
+        { id: "Europe/Istanbul", city: "İstanbul", country: "Türkiye" },
+        { id: "Asia/Shanghai", city: "Şanghay", country: "Çin" },
+        { id: "Asia/Hong_Kong", city: "Hong Kong", country: "Çin" },
+        { id: "Asia/Taipei", city: "Taipei", country: "Tayvan" },
+        { id: "Asia/Tokyo", city: "Tokyo", country: "Japonya" },
+        { id: "Asia/Seoul", city: "Seul", country: "Güney Kore" },
+        { id: "Asia/Singapore", city: "Singapur", country: "Singapur" },
+        { id: "Asia/Dubai", city: "Dubai", country: "Birleşik Arap Emirlikleri" },
+        { id: "Asia/Kolkata", city: "Mumbai", country: "Hindistan" },
+        { id: "Asia/Bangkok", city: "Bangkok", country: "Tayland" },
+        { id: "Asia/Jakarta", city: "Cakarta", country: "Endonezya" },
+        { id: "Europe/London", city: "Londra", country: "Birleşik Krallık" },
+        { id: "Europe/Paris", city: "Paris", country: "Fransa" },
+        { id: "Europe/Berlin", city: "Berlin", country: "Almanya" },
+        { id: "Europe/Moscow", city: "Moskova", country: "Rusya" },
+        { id: "Europe/Rome", city: "Roma", country: "İtalya" },
+        { id: "Europe/Madrid", city: "Madrid", country: "İspanya" },
+        { id: "Europe/Amsterdam", city: "Amsterdam", country: "Hollanda" },
+        { id: "America/New_York", city: "New York", country: "ABD" },
+        { id: "America/Los_Angeles", city: "Los Angeles", country: "ABD" },
+        { id: "America/Chicago", city: "Chicago", country: "ABD" },
+        { id: "America/Denver", city: "Denver", country: "ABD" },
+        { id: "America/Toronto", city: "Toronto", country: "Kanada" },
+        { id: "America/Vancouver", city: "Vancouver", country: "Kanada" },
+        { id: "America/Sao_Paulo", city: "São Paulo", country: "Brezilya" },
+        { id: "America/Mexico_City", city: "Meksiko", country: "Meksika" },
+        { id: "Australia/Sydney", city: "Sidney", country: "Avustralya" },
+        { id: "Australia/Melbourne", city: "Melbourne", country: "Avustralya" },
+        { id: "Pacific/Auckland", city: "Auckland", country: "Yeni Zelanda" },
+        { id: "Pacific/Honolulu", city: "Honolulu", country: "ABD" },
+        { id: "Africa/Cairo", city: "Kahire", country: "Mısır" },
+        { id: "Africa/Johannesburg", city: "Johannesburg", country: "Güney Afrika" },
+        { id: "UTC", city: "UTC", country: "Eşgüdümlü Evrensel Zaman" }
       ];
 
       var PRESETS = {
-        local: { id: Intl.DateTimeFormat().resolvedOptions().timeZone, city: "本地", country: "" },
-        utc: { id: "UTC", city: "UTC", country: "协调世界时" },
-        newyork: { id: "America/New_York", city: "纽约", country: "美国" },
-        london: { id: "Europe/London", city: "伦敦", country: "英国" },
-        tokyo: { id: "Asia/Tokyo", city: "东京", country: "日本" },
-        sydney: { id: "Australia/Sydney", city: "悉尼", country: "澳大利亚" },
-        dubai: { id: "Asia/Dubai", city: "迪拜", country: "阿联酋" },
-        singapore: { id: "Asia/Singapore", city: "新加坡", country: "新加坡" }
+        local: { id: Intl.DateTimeFormat().resolvedOptions().timeZone, city: "Yerel", country: "" },
+        utc: { id: "UTC", city: "UTC", country: "Eşgüdümlü Evrensel Zaman" },
+        newyork: { id: "America/New_York", city: "New York", country: "ABD" },
+        london: { id: "Europe/London", city: "Londra", country: "Birleşik Krallık" },
+        tokyo: { id: "Asia/Tokyo", city: "Tokyo", country: "Japonya" },
+        sydney: { id: "Australia/Sydney", city: "Sidney", country: "Avustralya" },
+        dubai: { id: "Asia/Dubai", city: "Dubai", country: "Birleşik Arap Emirlikleri" },
+        singapore: { id: "Asia/Singapore", city: "Singapur", country: "Singapur" }
       };
 
       var LS_KEY = "webutils_world_clocks";
@@ -768,7 +769,7 @@
               city = localTz.city;
               country = localTz.country;
             } else {
-              city = "本地";
+              city = "Yerel";
               country = preset.id;
             }
           }
@@ -808,7 +809,7 @@
           emptyDiv.appendChild(svg);
 
           var p = document.createElement("p");
-          p.textContent = "点击上方按钮添加城市时钟";
+          p.textContent = "Şehir saati eklemek için yukarıdaki düğmeleri kullanın";
           emptyDiv.appendChild(p);
 
           grid.appendChild(emptyDiv);
@@ -847,7 +848,7 @@
 
         var removeBtn = document.createElement("button");
         removeBtn.className = "clock-remove";
-        removeBtn.setAttribute("aria-label", "移除");
+        removeBtn.setAttribute("aria-label", "Kaldır");
         removeBtn.onclick = function () {
           removeClock(index);
         };
@@ -913,7 +914,7 @@
 
         try {
           // Format time
-          var timeStr = now.toLocaleTimeString("zh-CN", {
+          var timeStr = now.toLocaleTimeString("tr-TR", {
             timeZone: timezone,
             hour: "2-digit",
             minute: "2-digit",
@@ -922,7 +923,7 @@
           });
 
           // Format date
-          var dateStr = now.toLocaleDateString("zh-CN", {
+          var dateStr = now.toLocaleDateString("tr-TR", {
             timeZone: timezone,
             weekday: "short",
             month: "short",
@@ -937,7 +938,7 @@
           card.querySelector("[data-offset]").textContent = "UTC " + offsetStr;
         } catch (e) {
           card.querySelector("[data-time]").textContent = "--:--:--";
-          card.querySelector("[data-date]").textContent = "无效时区";
+          card.querySelector("[data-date]").textContent = "Geçersiz saat dilimi";
           card.querySelector("[data-offset]").textContent = "";
         }
       }

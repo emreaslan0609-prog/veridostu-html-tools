@@ -672,11 +672,11 @@
             <p style="color: var(--pico-muted-color); margin-bottom: 0">
               Vergi sonrası aylık gelir
             </p>
-            <div class="result-highlight" id="netSalary">¥0</div>
+            <div class="result-highlight" id="netSalary">TL 0</div>
 
             <div class="result-row">
               <span>Vergi öncesi maaş</span>
-              <strong id="grossDisplay">¥0</strong>
+              <strong id="grossDisplay">TL 0</strong>
             </div>
 
             <div class="section-title" style="border-top: none; margin-top: 0">
@@ -684,52 +684,52 @@
             </div>
             <div class="result-row deduct">
               <span>Emeklilik sigortası</span>
-              <span id="pensionDeduct">-¥0</span>
+              <span id="pensionDeduct">-TL 0</span>
             </div>
             <div class="result-row deduct">
               <span>sağlık sigortası</span>
-              <span id="medicalDeduct">-¥0</span>
+              <span id="medicalDeduct">-TL 0</span>
             </div>
             <div class="result-row deduct">
               <span>işsizlik sigortası</span>
-              <span id="unemploymentDeduct">-¥0</span>
+              <span id="unemploymentDeduct">-TL 0</span>
             </div>
             <div class="result-row deduct">
               <span>konut yardım fonu</span>
-              <span id="housingDeduct">-¥0</span>
+              <span id="housingDeduct">-TL 0</span>
             </div>
             <div class="result-row" style="font-weight: bold">
               <span>Toplam beş sigorta ve bir fon</span>
-              <span id="socialTotal">-¥0</span>
+              <span id="socialTotal">-TL 0</span>
             </div>
 
             <div class="section-title">kişisel gelir vergisi</div>
             <div class="result-row">
               <span>vergiye tabi gelir</span>
-              <span id="taxableIncome">¥0</span>
+              <span id="taxableIncome">TL 0</span>
             </div>
             <div class="result-row deduct">
               <span>kişisel gelir vergisi</span>
-              <span id="taxDeduct">-¥0</span>
+              <span id="taxDeduct">-TL 0</span>
             </div>
 
             <details>
               <summary>yıllık özet</summary>
               <div class="result-row">
                 <span>Yıllık vergi öncesi gelir</span>
-                <strong id="yearlyGross">¥0</strong>
+                <strong id="yearlyGross">TL 0</strong>
               </div>
               <div class="result-row">
                 <span>Yıllık beş sigorta ve bir konut fonu</span>
-                <span id="yearlySocial">-¥0</span>
+                <span id="yearlySocial">-TL 0</span>
               </div>
               <div class="result-row">
                 <span>Yıllık kişisel vergi</span>
-                <span id="yearlyTax">-¥0</span>
+                <span id="yearlyTax">-TL 0</span>
               </div>
               <div class="result-row" style="font-weight: bold">
                 <span>yıllık vergi sonrası gelir</span>
-                <strong id="yearlyNet">¥0</strong>
+                <strong id="yearlyNet">TL 0</strong>
               </div>
             </details>
 
@@ -870,7 +870,8 @@
 
       function formatMoney(num) {
         return (
-          "¥" + num.toLocaleString("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+          "TL " +
+          num.toLocaleString("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })
         );
       }
 

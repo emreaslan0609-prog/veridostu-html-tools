@@ -564,30 +564,30 @@
           <div>
             <div class="result-hero">
               <div class="label">Ödenecek kişisel vergi</div>
-              <div class="big" id="taxAmount">¥0</div>
+              <div class="big" id="taxAmount">TL 0</div>
             </div>
 
             <div class="card" style="margin-top: 20px">
               <div class="card-title">Hesaplama ayrıntıları</div>
               <div class="result-row">
                 <span class="label">Vergi öncesi aylık maaş</span>
-                <span class="value" id="grossSalary">¥0</span>
+                <span class="value" id="grossSalary">TL 0</span>
               </div>
               <div class="result-row">
                 <span class="label">eşik</span>
-                <span class="value">¥5,000</span>
+                <span class="value">TL 5,000</span>
               </div>
               <div class="result-row">
                 <span class="label">Beş sigorta ve bir fon</span>
-                <span class="value" id="insuranceDisplay">¥0</span>
+                <span class="value" id="insuranceDisplay">TL 0</span>
               </div>
               <div class="result-row">
                 <span class="label">Özel ek kesintiler</span>
-                <span class="value" id="deductionsDisplay">¥0</span>
+                <span class="value" id="deductionsDisplay">TL 0</span>
               </div>
               <div class="result-row">
                 <span class="label">vergiye tabi gelir</span>
-                <span class="value" id="taxableIncome">¥0</span>
+                <span class="value" id="taxableIncome">TL 0</span>
               </div>
               <div class="result-row">
                 <span class="label">Geçerli vergi oranı</span>
@@ -595,7 +595,7 @@
               </div>
               <div class="result-row" style="background: rgba(245, 158, 11, 0.1)">
                 <span class="label">Vergi sonrası aylık maaş</span>
-                <span class="value" style="color: var(--accent-cyan)" id="netSalary">¥0</span>
+                <span class="value" style="color: var(--accent-cyan)" id="netSalary">TL 0</span>
               </div>
             </div>
           </div>
@@ -651,7 +651,7 @@
         const netSalary = salary - insurance - tax;
 
         const fmt = (n) =>
-          "¥" + n.toLocaleString("zh-CN", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
+          "TL " + n.toLocaleString("zh-CN", { minimumFractionDigits: 0, maximumFractionDigits: 0 });
 
         document.getElementById("taxAmount").textContent = fmt(tax);
         document.getElementById("grossSalary").textContent = fmt(salary);
@@ -679,9 +679,14 @@
 
           const rangeDiv = document.createElement("div");
           rangeDiv.className = "range";
-          const maxText = bracket.max === Infinity ? "以上" : " - ¥" + bracket.max.toLocaleString();
+          const maxText =
+            bracket.max === Infinity ? "以上" : " - TL " + bracket.max.toLocaleString();
           rangeDiv.textContent =
-            "¥" + bracket.min.toLocaleString() + maxText + "，速算扣除数: ¥" + bracket.deduction;
+            "TL " +
+            bracket.min.toLocaleString() +
+            maxText +
+            "，速算扣除数: TL " +
+            bracket.deduction;
 
           div.appendChild(rateDiv);
           div.appendChild(rangeDiv);

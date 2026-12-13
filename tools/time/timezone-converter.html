@@ -856,6 +856,7 @@
     </style>
     <script src="../../i18n/tr-phrases.js" defer></script>
     <script src="../../assets/js/locale-tr.js" defer></script>
+    <script src="../../assets/js/timezone-utils.js"></script>
   </head>
   <body>
     <h1 class="tool-page-heading">saat dilimi dönüştürücü</h1>
@@ -864,7 +865,7 @@
         <div class="container">
           <!-- Current Time Display -->
           <div class="current-time">
-            <div class="label">şimdiki zaman (yerel)</div>
+            <div class="label">Türkiye saati (İstanbul)</div>
             <div class="value" id="currentTime">--:--:--</div>
           </div>
 
@@ -898,8 +899,12 @@
             </div>
 
             <div class="quick-zones">
-              <button class="quick-zone" onclick="addQuickZone('Asia/Shanghai')" aria-label="Pekin">
-                Pekin
+              <button
+                class="quick-zone"
+                onclick="addQuickZone('Europe/Istanbul')"
+                aria-label="İstanbul"
+              >
+                İstanbul
               </button>
               <button
                 class="quick-zone"
@@ -982,34 +987,40 @@
 
       // 常用时区列表
       var timezones = [
-        { id: "Pacific/Honolulu", name: "檀香山", offset: -10 },
-        { id: "America/Anchorage", name: "安克雷奇", offset: -9 },
-        { id: "America/Los_Angeles", name: "洛杉矶", offset: -8 },
-        { id: "America/Denver", name: "丹佛", offset: -7 },
-        { id: "America/Chicago", name: "芝加哥", offset: -6 },
-        { id: "America/New_York", name: "纽约", offset: -5 },
-        { id: "America/Sao_Paulo", name: "圣保罗", offset: -3 },
-        { id: "Atlantic/Reykjavik", name: "雷克雅未克", offset: 0 },
-        { id: "Europe/London", name: "伦敦", offset: 0 },
-        { id: "Europe/Paris", name: "巴黎", offset: 1 },
-        { id: "Europe/Berlin", name: "柏林", offset: 1 },
-        { id: "Europe/Moscow", name: "莫斯科", offset: 3 },
-        { id: "Asia/Dubai", name: "迪拜", offset: 4 },
-        { id: "Asia/Kolkata", name: "孟买", offset: 5.5 },
-        { id: "Asia/Bangkok", name: "曼谷", offset: 7 },
-        { id: "Asia/Singapore", name: "新加坡", offset: 8 },
-        { id: "Asia/Shanghai", name: "北京/上海", offset: 8 },
-        { id: "Asia/Hong_Kong", name: "香港", offset: 8 },
-        { id: "Asia/Taipei", name: "台北", offset: 8 },
-        { id: "Asia/Tokyo", name: "东京", offset: 9 },
-        { id: "Asia/Seoul", name: "首尔", offset: 9 },
-        { id: "Australia/Sydney", name: "悉尼", offset: 11 },
-        { id: "Pacific/Auckland", name: "奥克兰", offset: 13 },
+        { id: "Europe/Istanbul", name: "İstanbul", offset: 3 },
+        { id: "Pacific/Honolulu", name: "Honolulu", offset: -10 },
+        { id: "America/Anchorage", name: "Anchorage", offset: -9 },
+        { id: "America/Los_Angeles", name: "Los Angeles", offset: -8 },
+        { id: "America/Denver", name: "Denver", offset: -7 },
+        { id: "America/Chicago", name: "Chicago", offset: -6 },
+        { id: "America/New_York", name: "New York", offset: -5 },
+        { id: "America/Sao_Paulo", name: "São Paulo", offset: -3 },
+        { id: "Atlantic/Reykjavik", name: "Reykjavik", offset: 0 },
+        { id: "Europe/London", name: "Londra", offset: 0 },
+        { id: "Europe/Paris", name: "Paris", offset: 1 },
+        { id: "Europe/Berlin", name: "Berlin", offset: 1 },
+        { id: "Europe/Moscow", name: "Moskova", offset: 3 },
+        { id: "Asia/Dubai", name: "Dubai", offset: 4 },
+        { id: "Asia/Kolkata", name: "Mumbai", offset: 5.5 },
+        { id: "Asia/Bangkok", name: "Bangkok", offset: 7 },
+        { id: "Asia/Singapore", name: "Singapur", offset: 8 },
+        { id: "Asia/Shanghai", name: "Pekin / Şanghay", offset: 8 },
+        { id: "Asia/Hong_Kong", name: "Hong Kong", offset: 8 },
+        { id: "Asia/Taipei", name: "Taipei", offset: 8 },
+        { id: "Asia/Tokyo", name: "Tokyo", offset: 9 },
+        { id: "Asia/Seoul", name: "Seul", offset: 9 },
+        { id: "Australia/Sydney", name: "Sidney", offset: 11 },
+        { id: "Pacific/Auckland", name: "Auckland", offset: 13 },
         { id: "UTC", name: "UTC", offset: 0 }
       ];
 
       // 用户选择的时区
-      var selectedTimezones = ["Asia/Shanghai", "America/New_York", "Europe/London", "Asia/Tokyo"];
+      var selectedTimezones = [
+        "Europe/Istanbul",
+        "America/New_York",
+        "Europe/London",
+        "Asia/Tokyo"
+      ];
 
       // 初始化时区选择器
       function initTimezoneSelectors() {
@@ -1033,26 +1044,15 @@
         });
 
         // 默认选择本地时区
-        var localTz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-        var matchingTz = timezones.find(function (tz) {
-          return tz.id === localTz;
-        });
-        if (matchingTz) {
-          sourceTimezone.value = matchingTz.id;
-        } else {
-          sourceTimezone.value = "Asia/Shanghai";
-        }
+        sourceTimezone.value = "Europe/Istanbul";
       }
 
       // 使用当前时间
       function useNow() {
-        var now = new Date();
-        var year = now.getFullYear();
-        var month = String(now.getMonth() + 1).padStart(2, "0");
-        var day = String(now.getDate()).padStart(2, "0");
-        var hours = String(now.getHours()).padStart(2, "0");
-        var minutes = String(now.getMinutes()).padStart(2, "0");
-        inputTime.value = year + "-" + month + "-" + day + "T" + hours + ":" + minutes;
+        inputTime.value = VeridostuTime.toInputValue(
+          new Date(),
+          sourceTimezone.value || "Europe/Istanbul"
+        );
         convertTime();
       }
 
@@ -1068,7 +1068,7 @@
       // 格式化时间
       function formatTime(date, tzId) {
         try {
-          return date.toLocaleTimeString("zh-CN", {
+          return date.toLocaleTimeString("tr-TR", {
             timeZone: tzId,
             hour: "2-digit",
             minute: "2-digit",
@@ -1083,7 +1083,7 @@
       // 格式化日期
       function formatDate(date, tzId) {
         try {
-          return date.toLocaleDateString("zh-CN", {
+          return date.toLocaleDateString("tr-TR", {
             timeZone: tzId,
             year: "numeric",
             month: "2-digit",
@@ -1146,7 +1146,11 @@
         var sourceTz = sourceTimezone.value;
 
         // 创建日期对象
-        var localDate = new Date(timeValue);
+        var localDate = VeridostuTime.wallTimeToDate(timeValue, sourceTz);
+        if (!localDate) {
+          timezoneGrid.textContent = "Seçilen saat bu saat diliminde geçerli değil.";
+          return;
+        }
 
         // 渲染时区列表
         renderTimezones(localDate, sourceTz);
@@ -1188,7 +1192,7 @@
           if (dayDiff !== 0) {
             var diffSpan = document.createElement("span");
             diffSpan.className = "tz-day-diff " + (dayDiff > 0 ? "next" : "prev");
-            diffSpan.textContent = dayDiff > 0 ? "+" + dayDiff + "天" : dayDiff + "天";
+            diffSpan.textContent = dayDiff > 0 ? "+" + dayDiff + " gün" : dayDiff + " gün";
             timeSpan.appendChild(diffSpan);
           }
 
@@ -1242,7 +1246,8 @@
       // 更新当前时间显示
       function updateCurrentTime() {
         var now = new Date();
-        document.getElementById("currentTime").textContent = now.toLocaleTimeString("zh-CN", {
+        document.getElementById("currentTime").textContent = now.toLocaleTimeString("tr-TR", {
+          timeZone: "Europe/Istanbul",
           hour: "2-digit",
           minute: "2-digit",
           second: "2-digit",
@@ -1261,7 +1266,7 @@
           var hash = btoa(encodeURIComponent(JSON.stringify(state)));
           history.replaceState(null, "", "#" + hash);
         } catch (e) {
-          console.error("保存状态失败:", e);
+          console.error("Ayarlar kaydedilemedi:", e);
         }
       }
 
@@ -1275,7 +1280,7 @@
             if (state.zones && state.zones.length > 0) selectedTimezones = state.zones;
             convertTime();
           } catch (e) {
-            console.error("加载状态失败:", e);
+            console.error("Ayarlar yüklenemedi:", e);
             useNow();
           }
         } else {

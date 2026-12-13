@@ -621,7 +621,7 @@
           <div class="card-title">📊 temel göstergeler</div>
           <div class="metrics">
             <div class="metric-card">
-              <div class="metric-value" id="netProfit">¥0</div>
+              <div class="metric-value" id="netProfit">TL 0</div>
               <div class="metric-label">net kar</div>
             </div>
             <div class="metric-card">
@@ -663,7 +663,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -721,7 +723,7 @@
 
         // Update metrics
         document.getElementById("netProfit").textContent =
-          "¥" + netProfit.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+          "TL " + netProfit.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
         document.getElementById("annualizedReturn").textContent = annualizedReturn.toFixed(2) + "%";
         document.getElementById("paybackPeriod").textContent =
           paybackPeriod > 0 ? paybackPeriod.toFixed(1) + "年" : "N/A";

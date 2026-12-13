@@ -702,7 +702,7 @@
         <div class="card">
           <div class="card-title">💰 toplam fatura</div>
           <div class="total-input">
-            <span class="total-label">¥</span>
+            <span class="total-label">TL</span>
             <input
               type="number"
               id="totalBill"
@@ -730,7 +730,7 @@
           <div class="summary-grid">
             <div class="summary-item">
               <div class="summary-label">toplam fatura</div>
-              <div class="summary-value" id="summaryTotal">¥500</div>
+              <div class="summary-value" id="summaryTotal">TL 500</div>
             </div>
             <div class="summary-item">
               <div class="summary-label">Katılımcı sayısı</div>
@@ -738,7 +738,7 @@
             </div>
             <div class="summary-item">
               <div class="summary-label">kişi başına</div>
-              <div class="summary-value" id="summaryAvg">¥125</div>
+              <div class="summary-value" id="summaryAvg">TL 125</div>
             </div>
           </div>
 
@@ -754,7 +754,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -837,9 +839,9 @@
         const avgShare = totalBill / numPeople;
 
         // Update summary
-        document.getElementById("summaryTotal").textContent = "¥" + totalBill.toFixed(2);
+        document.getElementById("summaryTotal").textContent = "TL " + totalBill.toFixed(2);
         document.getElementById("summaryPeople").textContent = numPeople + "人";
-        document.getElementById("summaryAvg").textContent = "¥" + avgShare.toFixed(2);
+        document.getElementById("summaryAvg").textContent = "TL " + avgShare.toFixed(2);
 
         // Calculate balances
         const balances = people.map((p) => ({
@@ -887,7 +889,7 @@
               <span class="result-arrow">→</span>
               <span style="color:${s.to.color}">${s.to.emoji} ${s.to.name}</span>
             </div>
-            <span class="result-amount pay">¥${s.amount.toFixed(2)}</span>
+            <span class="result-amount pay">TL ${s.amount.toFixed(2)}</span>
           </div>
         `
             )

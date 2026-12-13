@@ -491,7 +491,7 @@
             </select>
           </div>
           <div class="result">
-            <div class="result-value" id="total">¥0.00</div>
+            <div class="result-value" id="total">TL 0.00</div>
             <div class="result-label">Tahmini elektrik faturası</div>
           </div>
           <div class="breakdown" id="breakdown"></div>
@@ -537,7 +537,7 @@
           breakdown.push({ label: "工业电价", value: total, kwh: usage });
         }
 
-        document.getElementById("total").textContent = "¥" + total.toFixed(2);
+        document.getElementById("total").textContent = "TL " + total.toFixed(2);
         document.getElementById("breakdown").innerHTML = breakdown
           .map(
             (b) =>
@@ -545,7 +545,7 @@
               b.label +
               " (" +
               b.kwh +
-              "度)</span><span>¥" +
+              "度)</span><span>TL " +
               b.value.toFixed(2) +
               "</span></div>"
           )

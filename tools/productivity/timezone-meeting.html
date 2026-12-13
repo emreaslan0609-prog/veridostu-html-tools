@@ -649,7 +649,7 @@
             <input type="time" id="meetingTime" value="14:00" onchange="render()" />
             <label>saat diliminde:</label>
             <select id="baseTimezone" onchange="render()">
-              <option value="8">Çin (UTC+8)</option>
+              <option value="3">Türkiye (UTC+3)</option>
             </select>
           </div>
         </div>
@@ -676,45 +676,48 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
 
     <script>
       const TIMEZONES = [
-        { name: "中国 (UTC+8)", offset: 8, cities: "Beijing, Shanghai, Hong Kong" },
-        { name: "日本/韩国 (UTC+9)", offset: 9, cities: "Tokyo, Seoul" },
-        { name: "新加坡 (UTC+8)", offset: 8, cities: "Singapore" },
-        { name: "印度 (UTC+5:30)", offset: 5.5, cities: "Mumbai, Delhi" },
-        { name: "迪拜 (UTC+4)", offset: 4, cities: "Dubai" },
-        { name: "莫斯科 (UTC+3)", offset: 3, cities: "Moscow" },
-        { name: "英国 (UTC+0)", offset: 0, cities: "London" },
-        { name: "德国/法国 (UTC+1)", offset: 1, cities: "Berlin, Paris" },
-        { name: "美东 (UTC-5)", offset: -5, cities: "New York, Toronto" },
-        { name: "美中 (UTC-6)", offset: -6, cities: "Chicago, Dallas" },
-        { name: "美西 (UTC-8)", offset: -8, cities: "San Francisco, LA" },
-        { name: "澳洲东部 (UTC+10)", offset: 10, cities: "Sydney, Melbourne" }
+        { name: "Türkiye (UTC+3)", offset: 3, cities: "İstanbul, Ankara, İzmir" },
+        { name: "Çin (UTC+8)", offset: 8, cities: "Beijing, Shanghai, Hong Kong" },
+        { name: "Japonya/Güney Kore (UTC+9)", offset: 9, cities: "Tokyo, Seoul" },
+        { name: "Singapur (UTC+8)", offset: 8, cities: "Singapore" },
+        { name: "Hindistan (UTC+5:30)", offset: 5.5, cities: "Mumbai, Delhi" },
+        { name: "Dubai (UTC+4)", offset: 4, cities: "Dubai" },
+        { name: "Moskova (UTC+3)", offset: 3, cities: "Moscow" },
+        { name: "Birleşik Krallık (UTC+0)", offset: 0, cities: "London" },
+        { name: "Almanya/Fransa (UTC+1)", offset: 1, cities: "Berlin, Paris" },
+        { name: "ABD Doğu (UTC-5)", offset: -5, cities: "New York, Toronto" },
+        { name: "ABD Merkez (UTC-6)", offset: -6, cities: "Chicago, Dallas" },
+        { name: "ABD Batı (UTC-8)", offset: -8, cities: "San Francisco, LA" },
+        { name: "Doğu Avustralya (UTC+10)", offset: 10, cities: "Sydney, Melbourne" }
       ];
 
       let locations = [
-        { id: 1, name: "北京", timezone: 8 },
-        { id: 2, name: "纽约", timezone: -5 },
-        { id: 3, name: "伦敦", timezone: 0 }
+        { id: 1, name: "İstanbul", timezone: 3 },
+        { id: 2, name: "New York", timezone: -5 },
+        { id: 3, name: "Londra", timezone: 0 }
       ];
 
       function addLocation() {
         locations.push({
           id: Date.now(),
-          name: "新位置",
-          timezone: 8
+          name: "Yeni konum",
+          timezone: 3
         });
         render();
       }
 
       function deleteLocation(id) {
         if (locations.length <= 1) {
-          alert("至少需要保留一个位置");
+          alert("En az bir konum kalmalıdır");
           return;
         }
         locations = locations.filter((l) => l.id !== id);
@@ -746,7 +749,7 @@
           .map(
             (loc) => `
         <div class="location-item">
-          <input type="text" value="${loc.name}" onchange="updateLocation(${loc.id}, 'name', this.value)" placeholder="位置名称">
+          <input type="text" value="${loc.name}" onchange="updateLocation(${loc.id}, 'name', this.value)" placeholder="Konum adı">
           <select onchange="updateLocation(${loc.id}, 'timezone', this.value)">
             ${TIMEZONES.map(
               (tz) => `

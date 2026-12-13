@@ -601,15 +601,15 @@
         <div class="summary">
           <div class="summary-card income">
             <div class="summary-label">toplam gelir</div>
-            <div class="summary-value" id="totalIncome">¥0</div>
+            <div class="summary-value" id="totalIncome">TL 0</div>
           </div>
           <div class="summary-card expense">
             <div class="summary-label">toplam harcama</div>
-            <div class="summary-value" id="totalExpense">¥0</div>
+            <div class="summary-value" id="totalExpense">TL 0</div>
           </div>
           <div class="summary-card balance">
             <div class="summary-label">denge</div>
-            <div class="summary-value" id="balance">¥0</div>
+            <div class="summary-value" id="balance">TL 0</div>
           </div>
         </div>
 
@@ -649,7 +649,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -739,7 +741,7 @@
             </div>
           </div>
           <div class="transaction-amount">
-            ${t.type === "income" ? "+" : "-"}¥${t.amount.toFixed(2)}
+            ${t.type === "income" ? "+" : "-"}TL ${t.amount.toFixed(2)}
           </div>
           <button class="transaction-delete" onclick="deleteTransaction(${t.id})">×</button>
         </div>
@@ -761,9 +763,9 @@
 
         const balance = income - expense;
 
-        document.getElementById("totalIncome").textContent = "¥" + income.toFixed(2);
-        document.getElementById("totalExpense").textContent = "¥" + expense.toFixed(2);
-        document.getElementById("balance").textContent = "¥" + balance.toFixed(2);
+        document.getElementById("totalIncome").textContent = "TL " + income.toFixed(2);
+        document.getElementById("totalExpense").textContent = "TL " + expense.toFixed(2);
+        document.getElementById("balance").textContent = "TL " + balance.toFixed(2);
       }
 
       // Initialize

@@ -145,7 +145,7 @@
     <script>
       // Show cached tools if available
       if ("caches" in window) {
-        caches.open("veridostu-tr-v1").then((cache) => {
+        caches.open("veridostu-tr-v2").then((cache) => {
           cache.keys().then((requests) => {
             const tools = requests
               .map((req) => new URL(req.url))

@@ -819,7 +819,7 @@
                 />
               </div>
               <div class="form-group">
-                <label class="form-label" for="expenseAmount">Tutar (¥)</label>
+                <label class="form-label" for="expenseAmount">Tutar (TL )</label>
                 <input
                   type="number"
                   id="expenseAmount"
@@ -886,7 +886,7 @@
             <div class="summary-title">Maliyet özeti</div>
             <div class="summary-total">
               <span class="summary-total-label">toplam</span>
-              <span class="summary-total-currency">¥</span>
+              <span class="summary-total-currency">TL</span>
               <span class="summary-total-value" id="totalAmount">0.00</span>
             </div>
             <div class="summary-breakdown" id="categoryBreakdown"></div>
@@ -1176,7 +1176,7 @@
 
           var amountTd = document.createElement("td");
           amountTd.className = "amount";
-          amountTd.textContent = "¥" + formatCurrency(e.amount);
+          amountTd.textContent = "TL " + formatCurrency(e.amount);
 
           var actionsTd = document.createElement("td");
           actionsTd.className = "actions";
@@ -1234,7 +1234,7 @@
 
             var valueDiv = document.createElement("div");
             valueDiv.className = "breakdown-value";
-            valueDiv.textContent = "¥" + formatCurrency(breakdown[c]);
+            valueDiv.textContent = "TL " + formatCurrency(breakdown[c]);
 
             item.appendChild(catDiv);
             item.appendChild(valueDiv);

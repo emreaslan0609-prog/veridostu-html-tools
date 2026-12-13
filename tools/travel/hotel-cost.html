@@ -535,12 +535,12 @@
           <div class="card">
             <div class="result-card">
               <div class="result-label">toplam maliyet</div>
-              <div class="result-value" id="totalCost">¥0.00</div>
+              <div class="result-value" id="totalCost">TL 0.00</div>
 
               <div class="result-breakdown">
                 <div class="breakdown-item">
                   <span class="label">oda ücreti ara toplamı</span>
-                  <span class="value" id="subtotal">¥0.00</span>
+                  <span class="value" id="subtotal">TL 0.00</span>
                 </div>
                 <div class="breakdown-item">
                   <span class="label">oda sayısı</span>
@@ -548,15 +548,15 @@
                 </div>
                 <div class="breakdown-item">
                   <span class="label">vergiler</span>
-                  <span class="value" id="taxAmount">¥0.00</span>
+                  <span class="value" id="taxAmount">TL 0.00</span>
                 </div>
                 <div class="breakdown-item">
                   <span class="label">gecelik ortalama</span>
-                  <span class="value" id="avgPerNight">¥0.00</span>
+                  <span class="value" id="avgPerNight">TL 0.00</span>
                 </div>
                 <div class="breakdown-item">
                   <span class="label">oda başına gecelik ortalama</span>
-                  <span class="value" id="avgPerRoomPerNight">¥0.00</span>
+                  <span class="value" id="avgPerRoomPerNight">TL 0.00</span>
                 </div>
               </div>
             </div>
@@ -606,13 +606,13 @@
         var avgPerNight = nights > 0 ? total / nights : 0;
         var avgPerRoomPerNight = nights > 0 && rooms > 0 ? total / nights / rooms : 0;
 
-        document.getElementById("subtotal").textContent = "¥" + subtotal.toFixed(2);
+        document.getElementById("subtotal").textContent = "TL " + subtotal.toFixed(2);
         document.getElementById("roomCount").textContent = rooms + " 间";
-        document.getElementById("taxAmount").textContent = "¥" + taxAmount.toFixed(2);
-        document.getElementById("totalCost").textContent = "¥" + total.toFixed(2);
-        document.getElementById("avgPerNight").textContent = "¥" + avgPerNight.toFixed(2);
+        document.getElementById("taxAmount").textContent = "TL " + taxAmount.toFixed(2);
+        document.getElementById("totalCost").textContent = "TL " + total.toFixed(2);
+        document.getElementById("avgPerNight").textContent = "TL " + avgPerNight.toFixed(2);
         document.getElementById("avgPerRoomPerNight").textContent =
-          "¥" + avgPerRoomPerNight.toFixed(2);
+          "TL " + avgPerRoomPerNight.toFixed(2);
 
         saveData();
       }
@@ -623,12 +623,12 @@
         document.getElementById("rooms").value = 1;
         document.getElementById("taxRate").value = 0;
 
-        document.getElementById("subtotal").textContent = "¥0.00";
+        document.getElementById("subtotal").textContent = "TL 0.00";
         document.getElementById("roomCount").textContent = "1 间";
-        document.getElementById("taxAmount").textContent = "¥0.00";
-        document.getElementById("totalCost").textContent = "¥0.00";
-        document.getElementById("avgPerNight").textContent = "¥0.00";
-        document.getElementById("avgPerRoomPerNight").textContent = "¥0.00";
+        document.getElementById("taxAmount").textContent = "TL 0.00";
+        document.getElementById("totalCost").textContent = "TL 0.00";
+        document.getElementById("avgPerNight").textContent = "TL 0.00";
+        document.getElementById("avgPerRoomPerNight").textContent = "TL 0.00";
 
         localStorage.removeItem(LS_KEY);
       }

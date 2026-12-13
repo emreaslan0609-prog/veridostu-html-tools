@@ -657,7 +657,7 @@
           <div>
             <div class="result-hero">
               <div class="label">Emeklilik için gerekli finansman</div>
-              <div class="big" id="targetAmount">¥0</div>
+              <div class="big" id="targetAmount">TL 0</div>
               <div class="tip">Sosyal güvenlik hariçtir, yalnızca kişisel tasarruflar</div>
             </div>
 
@@ -669,11 +669,11 @@
               </div>
               <div class="result-row">
                 <span class="label">Emeklilikte beklenen birikim</span>
-                <span class="value" id="projectedSavings">¥0</span>
+                <span class="value" id="projectedSavings">TL 0</span>
               </div>
               <div class="result-row">
                 <span class="label">fon açığı/fazlalık</span>
-                <span class="value" id="gap">¥0</span>
+                <span class="value" id="gap">TL 0</span>
               </div>
 
               <div class="progress-section">
@@ -697,11 +697,11 @@
             <span class="label">
               Emeklilik sonrası aylık giderler (enflasyon dikkate alınarak))
             </span>
-            <span class="value" id="futureExpense">¥0</span>
+            <span class="value" id="futureExpense">TL 0</span>
           </div>
           <div class="result-row">
             <span class="label">Net aylık giderler (sosyal güvenlik hariç))</span>
-            <span class="value" id="netExpense">¥0</span>
+            <span class="value" id="netExpense">TL 0</span>
           </div>
           <div class="result-row">
             <span class="label">Emeklilik sonrası yaşam yılları</span>
@@ -709,7 +709,7 @@
           </div>
           <div class="result-row">
             <span class="label">Önerilen aylık tasarruflar</span>
-            <span class="value" id="suggestedSavings">¥0</span>
+            <span class="value" id="suggestedSavings">TL 0</span>
           </div>
         </div>
       </div>
@@ -772,7 +772,7 @@
         }
 
         const fmt = (n) =>
-          "¥" +
+          "TL " +
           Math.abs(n).toLocaleString("zh-CN", {
             minimumFractionDigits: 0,
             maximumFractionDigits: 0

@@ -648,17 +648,17 @@
           <div class="result-grid">
             <div class="result-item">
               <span class="result-label">Vergi hariç tutar</span>
-              <span class="result-value" id="priceWithoutTax">¥0.00</span>
+              <span class="result-value" id="priceWithoutTax">TL 0.00</span>
             </div>
             <div class="result-item">
               <span class="result-label">Vergi miktarı</span>
               <span class="result-value" id="taxAmount" style="color: var(--accent-green)">
-                ¥0.00
+                TL 0.00
               </span>
             </div>
             <div class="result-item highlight">
               <span class="result-label">Toplam fiyat ve vergi</span>
-              <span class="result-value" id="totalAmount">¥0.00</span>
+              <span class="result-value" id="totalAmount">TL 0.00</span>
             </div>
           </div>
 
@@ -670,7 +670,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -728,9 +730,9 @@
         total = Math.round(total * 100) / 100;
 
         // Update display
-        document.getElementById("priceWithoutTax").textContent = "¥" + priceWithoutTax.toFixed(2);
-        document.getElementById("taxAmount").textContent = "¥" + tax.toFixed(2);
-        document.getElementById("totalAmount").textContent = "¥" + total.toFixed(2);
+        document.getElementById("priceWithoutTax").textContent = "TL " + priceWithoutTax.toFixed(2);
+        document.getElementById("taxAmount").textContent = "TL " + tax.toFixed(2);
+        document.getElementById("totalAmount").textContent = "TL " + total.toFixed(2);
 
         // Update formula
         if (mode === "withTax") {

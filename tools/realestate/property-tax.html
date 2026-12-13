@@ -862,7 +862,7 @@
           <div class="result-section" id="resultSection">
             <div class="total-card">
               <div class="total-label">Toplam vergiler</div>
-              <div class="total-value" id="totalValue">¥0</div>
+              <div class="total-value" id="totalValue">TL 0</div>
             </div>
 
             <div class="tax-grid" id="taxGrid"></div>
@@ -1027,7 +1027,7 @@
           return sum + t.amount;
         }, 0);
 
-        document.getElementById("totalValue").textContent = "¥" + formatMoney(total);
+        document.getElementById("totalValue").textContent = "TL " + formatMoney(total);
 
         const taxGrid = document.getElementById("taxGrid");
         taxGrid.textContent = "";
@@ -1051,7 +1051,7 @@
 
           const value = document.createElement("div");
           value.className = "tax-card-value";
-          value.textContent = "¥" + formatMoney(tax.amount);
+          value.textContent = "TL " + formatMoney(tax.amount);
 
           card.appendChild(header);
           card.appendChild(value);
@@ -1070,7 +1070,7 @@
           tdFormula.textContent = tax.formula;
 
           const tdAmount = document.createElement("td");
-          tdAmount.textContent = "¥" + formatMoney(tax.amount);
+          tdAmount.textContent = "TL " + formatMoney(tax.amount);
 
           tr.appendChild(tdName);
           tr.appendChild(tdFormula);

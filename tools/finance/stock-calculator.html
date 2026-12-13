@@ -718,19 +718,19 @@
         const fmt = (n) =>
           n.toLocaleString("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-        document.getElementById("totalCost").textContent = "¥" + fmt(totalCost);
-        document.getElementById("totalRevenue").textContent = "¥" + fmt(totalRevenue);
-        document.getElementById("totalFees").textContent = "¥" + fmt(totalFees);
+        document.getElementById("totalCost").textContent = "TL " + fmt(totalCost);
+        document.getElementById("totalRevenue").textContent = "TL " + fmt(totalRevenue);
+        document.getElementById("totalFees").textContent = "TL " + fmt(totalFees);
 
         const profitEl = document.getElementById("netProfit");
-        profitEl.textContent = (netProfit >= 0 ? "+¥" : "-¥") + fmt(Math.abs(netProfit));
+        profitEl.textContent = (netProfit >= 0 ? "+TL " : "-TL ") + fmt(Math.abs(netProfit));
         profitEl.className = "result-value " + (netProfit >= 0 ? "profit" : "loss");
 
         const rateEl = document.getElementById("returnRate");
         rateEl.textContent = (returnRate >= 0 ? "+" : "") + returnRate.toFixed(2) + "%";
         rateEl.className = "result-value " + (returnRate >= 0 ? "profit" : "loss");
 
-        document.getElementById("costPrice").textContent = "¥" + fmt(costPrice);
+        document.getElementById("costPrice").textContent = "TL " + fmt(costPrice);
       }
 
       // 初始化

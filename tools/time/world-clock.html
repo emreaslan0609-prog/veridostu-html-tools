@@ -559,25 +559,26 @@
 
     <script>
       var timezones = [
-        { id: "America/New_York", name: "纽约" },
-        { id: "America/Los_Angeles", name: "洛杉矶" },
-        { id: "America/Chicago", name: "芝加哥" },
-        { id: "Europe/London", name: "伦敦" },
-        { id: "Europe/Paris", name: "巴黎" },
-        { id: "Europe/Berlin", name: "柏林" },
-        { id: "Europe/Moscow", name: "莫斯科" },
-        { id: "Asia/Tokyo", name: "东京" },
-        { id: "Asia/Shanghai", name: "上海" },
-        { id: "Asia/Hong_Kong", name: "香港" },
-        { id: "Asia/Singapore", name: "新加坡" },
-        { id: "Asia/Seoul", name: "首尔" },
-        { id: "Asia/Dubai", name: "迪拜" },
-        { id: "Asia/Kolkata", name: "孟买" },
-        { id: "Australia/Sydney", name: "悉尼" },
-        { id: "Pacific/Auckland", name: "奥克兰" }
+        { id: "Europe/Istanbul", name: "İstanbul" },
+        { id: "America/New_York", name: "New York" },
+        { id: "America/Los_Angeles", name: "Los Angeles" },
+        { id: "America/Chicago", name: "Chicago" },
+        { id: "Europe/London", name: "Londra" },
+        { id: "Europe/Paris", name: "Paris" },
+        { id: "Europe/Berlin", name: "Berlin" },
+        { id: "Europe/Moscow", name: "Moskova" },
+        { id: "Asia/Tokyo", name: "Tokyo" },
+        { id: "Asia/Shanghai", name: "Şanghay" },
+        { id: "Asia/Hong_Kong", name: "Hong Kong" },
+        { id: "Asia/Singapore", name: "Singapur" },
+        { id: "Asia/Seoul", name: "Seul" },
+        { id: "Asia/Dubai", name: "Dubai" },
+        { id: "Asia/Kolkata", name: "Mumbai" },
+        { id: "Australia/Sydney", name: "Sidney" },
+        { id: "Pacific/Auckland", name: "Auckland" }
       ];
 
-      var selectedZones = ["America/New_York", "Europe/London", "Asia/Tokyo"];
+      var selectedZones = ["Europe/Istanbul", "America/New_York", "Europe/London", "Asia/Tokyo"];
 
       function init() {
         var select = document.getElementById("tzSelect");
@@ -632,13 +633,13 @@
             var tzOffset = getTimezoneOffset(tzId);
             var diff = tzOffset - localOffset;
             var diffStr = diff >= 0 ? "+" + diff : "" + diff;
-            diffEl.textContent = "与本地时差: " + diffStr + " 小时";
+            diffEl.textContent = "Yerel saat farkı: " + diffStr + " saat";
           }
         });
       }
 
       function formatTimeInZone(date, tzId) {
-        return date.toLocaleString("zh-CN", {
+        return date.toLocaleString("tr-TR", {
           timeZone: tzId,
           hour: "2-digit",
           minute: "2-digit",
@@ -648,26 +649,13 @@
       }
 
       function formatDateInZone(date, tzId) {
-        var days = ["星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六"];
-        var parts = new Intl.DateTimeFormat("zh-CN", {
+        return date.toLocaleDateString("tr-TR", {
           timeZone: tzId,
           year: "numeric",
-          month: "numeric",
+          month: "long",
           day: "numeric",
-          weekday: "short"
-        }).formatToParts(date);
-
-        var year = "",
-          month = "",
-          day = "",
-          weekday = "";
-        parts.forEach(function (p) {
-          if (p.type === "year") year = p.value;
-          if (p.type === "month") month = p.value;
-          if (p.type === "day") day = p.value;
-          if (p.type === "weekday") weekday = p.value;
+          weekday: "long"
         });
-        return year + "年" + month + "月" + day + "日 " + weekday;
       }
 
       function formatTime(date) {
@@ -681,16 +669,12 @@
       }
 
       function formatDate(date) {
-        var days = ["星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六"];
-        return (
-          date.getFullYear() +
-          "年" +
-          (date.getMonth() + 1) +
-          "月" +
-          date.getDate() +
-          "日 " +
-          days[date.getDay()]
-        );
+        return date.toLocaleDateString("tr-TR", {
+          year: "numeric",
+          month: "long",
+          day: "numeric",
+          weekday: "long"
+        });
       }
 
       function renderClocks() {

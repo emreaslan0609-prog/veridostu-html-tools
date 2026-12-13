@@ -727,7 +727,7 @@
           <div class="result-card">
             <div class="result-main">
               <div class="result-label">Bu yolculuk için yakıt maliyeti</div>
-              <div class="result-value" id="tripCost">¥0.00</div>
+              <div class="result-value" id="tripCost">TL 0.00</div>
             </div>
             <div class="result-grid">
               <div class="result-item">
@@ -736,7 +736,7 @@
               </div>
               <div class="result-item">
                 <div class="result-item-label">kilometre başına maliyet</div>
-                <div class="result-item-value" id="tripPerKm">¥0.00</div>
+                <div class="result-item-value" id="tripPerKm">TL 0.00</div>
               </div>
             </div>
           </div>
@@ -792,12 +792,12 @@
           <div class="result-card">
             <div class="result-main">
               <div class="result-label">aylık yakıt maliyetleri</div>
-              <div class="result-value" id="monthlyCost">¥0.00</div>
+              <div class="result-value" id="monthlyCost">TL 0.00</div>
             </div>
             <div class="result-grid">
               <div class="result-item">
                 <div class="result-item-label">Yıllık yakıt maliyetleri</div>
-                <div class="result-item-value" id="yearlyCost">¥0</div>
+                <div class="result-item-value" id="yearlyCost">TL 0</div>
               </div>
               <div class="result-item">
                 <div class="result-item-label">Aylık benzin tüketimi</div>
@@ -857,7 +857,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -897,9 +899,11 @@
         const cost = fuel * price;
         const perKm = cost / distance;
 
-        document.getElementById("tripCost").textContent = "¥" + cost.toFixed(2);
+        document.getElementById("tripCost").textContent = "TL " + cost.toFixed(2);
         document.getElementById("tripFuel").textContent = fuel.toFixed(2) + " L";
-        document.getElementById("tripPerKm").textContent = perKm ? "¥" + perKm.toFixed(2) : "¥0.00";
+        document.getElementById("tripPerKm").textContent = perKm
+          ? "TL " + perKm.toFixed(2)
+          : "TL 0.00";
       }
 
       function calculateMonthly() {
@@ -912,8 +916,8 @@
         const yearlyFuel = monthlyFuel * 12;
         const yearlyCost = monthlyCost * 12;
 
-        document.getElementById("monthlyCost").textContent = "¥" + monthlyCost.toFixed(2);
-        document.getElementById("yearlyCost").textContent = "¥" + yearlyCost.toFixed(0);
+        document.getElementById("monthlyCost").textContent = "TL " + monthlyCost.toFixed(2);
+        document.getElementById("yearlyCost").textContent = "TL " + yearlyCost.toFixed(0);
         document.getElementById("monthlyFuel").textContent = monthlyFuel.toFixed(1) + " L";
         document.getElementById("yearlyFuel").textContent = yearlyFuel.toFixed(0) + " L";
       }
@@ -941,7 +945,7 @@
           <div class="comparison-row">
             <div class="comparison-label">${car.name}</div>
             <div class="comparison-value" style="color:var(--color-text-secondary)">${car.consumption}L/100km</div>
-            <div class="comparison-value" style="color:var(--accent-orange)">¥${cost.toFixed(0)}</div>
+            <div class="comparison-value" style="color:var(--accent-orange)">TL ${cost.toFixed(0)}</div>
           </div>
         `;
           })

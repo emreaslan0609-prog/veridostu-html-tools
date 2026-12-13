@@ -1,6 +1,6 @@
 # Veridostu Tools
 
-1,091+ open-source browser tools with a Turkish interface for [tools.veridostu.com](https://tools.veridostu.com/).
+1,079+ open-source browser tools with a Turkish interface for [tools.veridostu.com](https://tools.veridostu.com/).
 
 See the [Turkish README](README.md) for installation, deployment, localization, privacy and licensing details.
 

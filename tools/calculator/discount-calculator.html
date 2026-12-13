@@ -581,7 +581,7 @@
           <div class="input-group">
             <label for="originalPrice">orijinal fiyat</label>
             <div class="price-input">
-              <span aria-hidden="true">¥</span>
+              <span aria-hidden="true">TL</span>
               <input
                 type="number"
                 id="originalPrice"
@@ -695,7 +695,7 @@
           <div class="results" role="status" aria-live="polite">
             <div class="result-item">
               <span class="result-label">orijinal fiyat</span>
-              <span class="result-value" id="origPrice">¥0.00</span>
+              <span class="result-value" id="origPrice">TL 0.00</span>
             </div>
             <div class="result-item">
               <span class="result-label">indirim oranı</span>
@@ -703,12 +703,12 @@
             </div>
             <div class="result-item total">
               <span class="result-label">İndirim sonrası fiyat</span>
-              <span class="result-value" id="finalPrice">¥0.00</span>
+              <span class="result-value" id="finalPrice">TL 0.00</span>
             </div>
           </div>
 
           <div class="savings">
-            <div class="amount" id="savedAmount">kaydet ¥0.00</div>
+            <div class="amount" id="savedAmount">kaydet TL 0.00</div>
             <div class="text">
               Dayak atmakla eşdeğerdir
               <span id="actualDiscount">70</span>
@@ -777,10 +777,10 @@
         const final = original * discountRate;
         const saved = original - final;
 
-        document.getElementById("origPrice").textContent = "¥" + original.toFixed(2);
+        document.getElementById("origPrice").textContent = "TL " + original.toFixed(2);
         document.getElementById("discountRate").textContent = currentDiscount + "%";
-        document.getElementById("finalPrice").textContent = "¥" + final.toFixed(2);
-        document.getElementById("savedAmount").textContent = "节省 ¥" + saved.toFixed(2);
+        document.getElementById("finalPrice").textContent = "TL " + final.toFixed(2);
+        document.getElementById("savedAmount").textContent = "节省 TL " + saved.toFixed(2);
         document.getElementById("actualDiscount").textContent = formatDiscount(currentDiscount);
         document.getElementById("savedPercent").textContent = 100 - currentDiscount;
 
@@ -793,7 +793,7 @@
             const save = original - price;
             return `<div class="compare-item" style="${d === currentDiscount ? "background: #fff0f8; border-radius: 8px; padding: 10px;" : ""}">
                     <span>${formatDiscount(d)}折 (省${100 - d}%)</span>
-                    <span>¥${price.toFixed(2)} <small style="color: #e67e22;">(省¥${save.toFixed(2)})</small></span>
+                    <span>TL ${price.toFixed(2)} <small style="color: #e67e22;">(省TL ${save.toFixed(2)})</small></span>
                 </div>`;
           })
           .join("");

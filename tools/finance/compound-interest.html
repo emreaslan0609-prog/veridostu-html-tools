@@ -687,15 +687,15 @@
           <div>
             <div class="result-big">
               <div class="result-label">nihai varlık</div>
-              <div class="result-value" id="finalAmount">¥0</div>
+              <div class="result-value" id="finalAmount">TL 0</div>
               <div class="result-breakdown">
                 <div class="breakdown-item">
                   <div class="breakdown-label">Toplam anapara</div>
-                  <div class="breakdown-value" id="totalPrincipal">¥0</div>
+                  <div class="breakdown-value" id="totalPrincipal">TL 0</div>
                 </div>
                 <div class="breakdown-item">
                   <div class="breakdown-label">toplam faiz</div>
-                  <div class="breakdown-value" id="totalInterest">¥0</div>
+                  <div class="breakdown-value" id="totalInterest">TL 0</div>
                 </div>
               </div>
             </div>
@@ -722,7 +722,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -752,11 +754,11 @@
 
         // Update display
         document.getElementById("finalAmount").textContent =
-          "¥" + finalAmount.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+          "TL " + finalAmount.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
         document.getElementById("totalPrincipal").textContent =
-          "¥" + totalPrincipal.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+          "TL " + totalPrincipal.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
         document.getElementById("totalInterest").textContent =
-          "¥" + totalInterest.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+          "TL " + totalInterest.toFixed(0).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
 
         // Render chart
         renderChart(P, r, t, n, monthlyAdd);
@@ -794,7 +796,7 @@
 
           bars += `
           <div class="chart-bar" style="height: ${height}%">
-            <div class="chart-bar-value">¥${(d.amount / 10000).toFixed(1)}万</div>
+            <div class="chart-bar-value">TL ${(d.amount / 10000).toFixed(1)}万</div>
             <div class="chart-bar-label">${d.year}年</div>
           </div>
         `;

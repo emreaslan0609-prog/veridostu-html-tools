@@ -59,7 +59,7 @@ test('representative calculator works without browser errors', async ({ page }) 
   await page.getByLabel(tr('账单金额')).fill('100');
   await page.getByRole('button', { name: tr('增加人数') }).click();
 
-  await expect(page.locator('#perPerson')).toHaveText('¥57.50');
+  await expect(page.locator('#perPerson')).toHaveText('TL 57.50');
   await expect(page.getByRole('link', { name: tr('返回全部工具') })).toBeVisible();
   expect(errors).toEqual([]);
 });

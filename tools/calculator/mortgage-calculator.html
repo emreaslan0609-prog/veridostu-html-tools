@@ -766,21 +766,21 @@
 
           <div class="result-card">
             <div class="result-card-title">aylık geri ödeme</div>
-            <div class="result-card-value" id="monthlyPayment">¥0</div>
+            <div class="result-card-value" id="monthlyPayment">TL 0</div>
             <div class="result-card-sub" id="monthlyNote"></div>
           </div>
 
           <div class="summary-row">
             <span class="summary-label">toplam kredi tutarı</span>
-            <span class="summary-value" id="totalPrincipal">¥0</span>
+            <span class="summary-value" id="totalPrincipal">TL 0</span>
           </div>
           <div class="summary-row">
             <span class="summary-label">Faiz öde</span>
-            <span class="summary-value" id="totalInterest">¥0</span>
+            <span class="summary-value" id="totalInterest">TL 0</span>
           </div>
           <div class="summary-row">
             <span class="summary-label">Toplam geri ödeme</span>
-            <span class="summary-value" id="totalPayment">¥0</span>
+            <span class="summary-value" id="totalPayment">TL 0</span>
           </div>
 
           <div class="chart-container">
@@ -853,7 +853,8 @@
 
       function formatMoney(num) {
         return (
-          "¥" + num.toLocaleString("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })
+          "TL " +
+          num.toLocaleString("zh-CN", { minimumFractionDigits: 2, maximumFractionDigits: 2 })
         );
       }
 

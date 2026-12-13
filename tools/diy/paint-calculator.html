@@ -751,12 +751,12 @@
             </div>
             <div class="result-item">
               <div class="result-label">Tahmini maliyet</div>
-              <div class="result-value" id="totalCost">¥0</div>
+              <div class="result-value" id="totalCost">TL 0</div>
               <div class="result-unit">yuan</div>
             </div>
             <div class="result-item">
               <div class="result-label">Yedek kapasite ücreti dahil</div>
-              <div class="result-value" id="totalCostExtra">¥0</div>
+              <div class="result-value" id="totalCostExtra">TL 0</div>
               <div class="result-unit">yuan (+10%)</div>
             </div>
           </div>
@@ -770,7 +770,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -858,8 +860,8 @@
         document.getElementById("paintArea").textContent = paintArea.toFixed(1);
         document.getElementById("totalPaintArea").textContent = totalPaintArea.toFixed(1);
         document.getElementById("paintNeeded").textContent = paintNeeded.toFixed(1);
-        document.getElementById("totalCost").textContent = "¥" + totalCost.toFixed(0);
-        document.getElementById("totalCostExtra").textContent = "¥" + totalCostExtra.toFixed(0);
+        document.getElementById("totalCost").textContent = "TL " + totalCost.toFixed(0);
+        document.getElementById("totalCostExtra").textContent = "TL " + totalCostExtra.toFixed(0);
 
         // Generate tips
         generateTips(paintNeeded, coats, coverage);

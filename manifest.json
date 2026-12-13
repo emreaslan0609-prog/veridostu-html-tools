@@ -1,7 +1,7 @@
 {
   "name": "Veridostu Araçlar",
   "short_name": "Veridostu",
-  "description": "1091 ücretsiz tarayıcı aracı. Çoğu işlem yereldir; ağ araçları üçüncü taraf hizmetlere bağlanabilir.",
+  "description": "1079 ücretsiz tarayıcı aracı. Çoğu işlem yereldir; ağ araçları üçüncü taraf hizmetlere bağlanabilir.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

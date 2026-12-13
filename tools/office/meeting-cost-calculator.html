@@ -610,7 +610,7 @@
           <div class="timer-label">Toplantı süresi</div>
           <div class="timer-value" id="timerValue">00:00:00</div>
           <div class="timer-label">Kümülatif maliyet</div>
-          <div class="cost-value" id="costValue">¥0.00</div>
+          <div class="cost-value" id="costValue">TL 0.00</div>
         </div>
 
         <div class="controls">
@@ -637,18 +637,20 @@
               <div class="stat-label">Katılımcı sayısı</div>
             </div>
             <div class="stat-item">
-              <div class="stat-value" id="avgSalary">¥0</div>
+              <div class="stat-value" id="avgSalary">TL 0</div>
               <div class="stat-label">ortalama saatlik ücret</div>
             </div>
             <div class="stat-item">
-              <div class="stat-value" id="costPerMinute">¥0</div>
+              <div class="stat-value" id="costPerMinute">TL 0</div>
               <div class="stat-label">dakika başına maliyet</div>
             </div>
           </div>
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -715,11 +717,11 @@
 
         const avgSalary =
           participants.reduce((sum, p) => sum + p.hourlySalary, 0) / participants.length;
-        document.getElementById("avgSalary").textContent = "¥" + avgSalary.toFixed(0);
+        document.getElementById("avgSalary").textContent = "TL " + avgSalary.toFixed(0);
 
         const totalHourlyCost = participants.reduce((sum, p) => sum + p.hourlySalary, 0);
         const costPerMin = totalHourlyCost / 60;
-        document.getElementById("costPerMinute").textContent = "¥" + costPerMin.toFixed(2);
+        document.getElementById("costPerMinute").textContent = "TL " + costPerMin.toFixed(2);
       }
 
       function startTimer() {
@@ -762,7 +764,7 @@
         const hours = seconds / 3600;
         const cost = totalHourlyCost * hours;
 
-        document.getElementById("costValue").textContent = "¥" + cost.toFixed(2);
+        document.getElementById("costValue").textContent = "TL " + cost.toFixed(2);
       }
 
       // Initialize

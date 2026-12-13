@@ -579,11 +579,11 @@
         <div class="card">
           <div class="summary-grid">
             <div class="summary-item">
-              <div class="value" id="totalCost">¥0.00</div>
+              <div class="value" id="totalCost">TL 0.00</div>
               <div class="label">Malzemeler maliyeti</div>
             </div>
             <div class="summary-item">
-              <div class="value" id="costPerServing">¥0.00</div>
+              <div class="value" id="costPerServing">TL 0.00</div>
               <div class="label">porsiyon başına maliyet</div>
             </div>
             <div class="summary-item highlight">
@@ -611,14 +611,14 @@
                 />
               </div>
               <div>
-                <label>satış fiyatı (¥)</label>
+                <label>satış fiyatı (TL )</label>
                 <input type="number" id="sellingPrice" value="0" min="0" oninput="calculate()" />
               </div>
             </div>
 
             <div class="result-row">
               <span class="label">Önerilen satış fiyatı (Hedef maliyet oranına göre)</span>
-              <span class="value" id="suggestedPrice">¥0.00</span>
+              <span class="value" id="suggestedPrice">TL 0.00</span>
             </div>
             <div class="result-row">
               <span class="label">gerçek maliyet oranı</span>
@@ -626,7 +626,7 @@
             </div>
             <div class="result-row profit">
               <span class="label">Hisse başına kar</span>
-              <span class="value" id="profitPerServing">¥0.00</span>
+              <span class="value" id="profitPerServing">TL 0.00</span>
             </div>
           </div>
         </div>
@@ -685,7 +685,7 @@
         const priceGroup = document.createElement("div");
         priceGroup.className = "form-group";
         const priceLabel = document.createElement("label");
-        priceLabel.textContent = "单价(¥)";
+        priceLabel.textContent = "单价(TL )";
         const priceInput = document.createElement("input");
         priceInput.type = "number";
         priceInput.className = "ingredient-price";
@@ -761,11 +761,12 @@
           profitMargin = (profitPerServing / sellingPrice) * 100;
         }
 
-        document.getElementById("totalCost").textContent = "¥" + totalCost.toFixed(2);
-        document.getElementById("costPerServing").textContent = "¥" + costPerServing.toFixed(2);
-        document.getElementById("suggestedPrice").textContent = "¥" + suggestedPrice.toFixed(2);
+        document.getElementById("totalCost").textContent = "TL " + totalCost.toFixed(2);
+        document.getElementById("costPerServing").textContent = "TL " + costPerServing.toFixed(2);
+        document.getElementById("suggestedPrice").textContent = "TL " + suggestedPrice.toFixed(2);
         document.getElementById("actualCostRate").textContent = actualCostRate.toFixed(1) + "%";
-        document.getElementById("profitPerServing").textContent = "¥" + profitPerServing.toFixed(2);
+        document.getElementById("profitPerServing").textContent =
+          "TL " + profitPerServing.toFixed(2);
         document.getElementById("profitMargin").textContent = profitMargin.toFixed(1) + "%";
 
         const breakdownEl = document.getElementById("costBreakdown");
@@ -785,7 +786,7 @@
           const costSpan = document.createElement("span");
           costSpan.style.fontWeight = "600";
           const percent = totalCost > 0 ? ((item.cost / totalCost) * 100).toFixed(1) : 0;
-          costSpan.textContent = "¥" + item.cost.toFixed(2) + " (" + percent + "%)";
+          costSpan.textContent = "TL " + item.cost.toFixed(2) + " (" + percent + "%)";
 
           div.appendChild(nameSpan);
           div.appendChild(costSpan);

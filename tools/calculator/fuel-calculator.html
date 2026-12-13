@@ -520,7 +520,7 @@
         const costPer100 = consumption * price;
         const kmPerLiter = distance / fuel;
         document.getElementById("consumption").textContent = consumption.toFixed(2);
-        document.getElementById("costPer100").textContent = "¥" + costPer100.toFixed(2);
+        document.getElementById("costPer100").textContent = "TL " + costPer100.toFixed(2);
         document.getElementById("kmPerLiter").textContent = kmPerLiter.toFixed(1) + "km";
       }
       document.querySelectorAll("input").forEach((el) => el.addEventListener("input", calculate));

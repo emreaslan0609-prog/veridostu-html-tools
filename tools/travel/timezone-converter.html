@@ -488,6 +488,7 @@
     </style>
     <script src="../../i18n/tr-phrases.js" defer></script>
     <script src="../../assets/js/locale-tr.js" defer></script>
+    <script src="../../assets/js/timezone-utils.js"></script>
   </head>
   <body>
     <div class="tool-main" role="main">
@@ -508,13 +509,14 @@
           <div class="timezone-card current">
             <div class="timezone-label">yerel saat</div>
             <div class="timezone-time" id="localTime">--:--:--</div>
-            <div class="timezone-date" id="localDate">----yıl--ay--gün</div>
+            <div class="timezone-date" id="localDate">--.--.----</div>
           </div>
 
           <div class="grid-2">
             <div class="timezone-card">
               <div class="timezone-label">Kaynak saat dilimi</div>
               <select id="fromTz">
+                <option value="Europe/Istanbul">Türkiye — İstanbul (UTC+3)</option>
                 <option value="Asia/Shanghai">Çin (UTC+8)</option>
                 <option value="America/New_York">New York (UTC-5)</option>
                 <option value="America/Los_Angeles">Los Angeles (UTC-8)</option>
@@ -537,12 +539,13 @@
                 <option value="Europe/Paris">Paris (UTC+1)</option>
                 <option value="Asia/Tokyo">Tokyo (UTC+9)</option>
                 <option value="Asia/Seoul">Seul (UTC+9)</option>
+                <option value="Europe/Istanbul">Türkiye — İstanbul (UTC+3)</option>
                 <option value="Asia/Shanghai">Çin (UTC+8)</option>
                 <option value="Asia/Dubai">Dubai (UTC+4)</option>
                 <option value="Australia/Sydney">Sidney (UTC+11)</option>
               </select>
               <div class="timezone-time" id="toTime" style="font-size: 2rem">--:--:--</div>
-              <div class="timezone-date" id="toDate">----yıl--ay--gün</div>
+              <div class="timezone-date" id="toDate">--.--.----</div>
             </div>
           </div>
         </main>
@@ -589,10 +592,10 @@
 
       function updateLocalTime() {
         const now = new Date();
-        document.getElementById("localTime").textContent = now.toLocaleTimeString("zh-CN", {
+        document.getElementById("localTime").textContent = now.toLocaleTimeString("tr-TR", {
           hour12: false
         });
-        document.getElementById("localDate").textContent = now.toLocaleDateString("zh-CN", {
+        document.getElementById("localDate").textContent = now.toLocaleDateString("tr-TR", {
           year: "numeric",
           month: "long",
           day: "numeric",
@@ -607,44 +610,14 @@
         const fromTz = document.getElementById("fromTz").value;
         const toTz = document.getElementById("toTz").value;
 
-        // 将输入时间解析为源时区的时间，然后转换到目标时区
-        // 使用 Intl.DateTimeFormat 获取源时区的当前偏移量来正确解析输入时间
-        const inputDate = new Date(fromTime);
+        const adjustedDate = VeridostuTime.wallTimeToDate(fromTime, fromTz);
+        if (!adjustedDate) {
+          document.getElementById("toTime").textContent = "Geçersiz yerel saat";
+          return;
+        }
 
-        // 获取源时区和本地时区的偏移差
-        const localFormatter = new Intl.DateTimeFormat("en-US", {
-          timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone,
-          timeZoneName: "shortOffset"
-        });
-        const fromFormatter = new Intl.DateTimeFormat("en-US", {
-          timeZone: fromTz,
-          timeZoneName: "shortOffset"
-        });
-
-        // 通过格式化同一时间点获取偏移信息
-        const localParts = localFormatter.formatToParts(inputDate);
-        const fromParts = fromFormatter.formatToParts(inputDate);
-
-        const getOffset = (parts) => {
-          const tzPart = parts.find((p) => p.type === "timeZoneName");
-          if (!tzPart) return 0;
-          const match = tzPart.value.match(/GMT([+-]?)(\d+)?:?(\d+)?/);
-          if (!match) return 0;
-          const sign = match[1] === "-" ? -1 : 1;
-          const hours = parseInt(match[2] || "0", 10);
-          const mins = parseInt(match[3] || "0", 10);
-          return sign * (hours * 60 + mins);
-        };
-
-        const localOffset = getOffset(localParts);
-        const fromOffset = getOffset(fromParts);
-        const offsetDiff = (fromOffset - localOffset) * 60 * 1000;
-
-        // 调整时间：将本地时区解析的时间调整为源时区的时间
-        const adjustedDate = new Date(inputDate.getTime() - offsetDiff);
-
-        const toTime = adjustedDate.toLocaleTimeString("zh-CN", { timeZone: toTz, hour12: false });
-        const toDate = adjustedDate.toLocaleDateString("zh-CN", {
+        const toTime = adjustedDate.toLocaleTimeString("tr-TR", { timeZone: toTz, hour12: false });
+        const toDate = adjustedDate.toLocaleDateString("tr-TR", {
           timeZone: toTz,
           year: "numeric",
           month: "long",
@@ -664,7 +637,12 @@
       updateLocalTime();
 
       const now = new Date();
-      document.getElementById("fromTime").value = now.toISOString().slice(0, 16);
+      document.getElementById("fromTz").value = "Europe/Istanbul";
+      document.getElementById("toTz").value = "Europe/London";
+      document.getElementById("fromTime").value = VeridostuTime.toInputValue(
+        now,
+        "Europe/Istanbul"
+      );
       convertTime();
     </script>
 

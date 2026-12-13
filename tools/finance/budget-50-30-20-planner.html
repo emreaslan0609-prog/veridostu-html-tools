@@ -1268,7 +1268,7 @@
               <div class="input-group">
                 <label for="incomeInput">vergi gelirinden sonra</label>
                 <div class="income-input-wrap">
-                  <span class="currency-prefix" id="currencyPrefix">¥</span>
+                  <span class="currency-prefix" id="currencyPrefix">TL</span>
                   <input
                     type="number"
                     id="incomeInput"
@@ -1297,11 +1297,11 @@
                 <div class="options-bar" style="margin-bottom: 0">
                   <div class="option-item">
                     <select id="currencySelect">
-                      <option value="CNY">¥ RMB</option>
+                      <option value="CNY">TL RMB</option>
                       <option value="USD">$ ABD doları</option>
                       <option value="EUR">€ Avro</option>
                       <option value="GBP">£ pound</option>
-                      <option value="JPY">¥ yen</option>
+                      <option value="JPY">TL yen</option>
                       <option value="HKD">HK$ Hong Kong doları</option>
                     </select>
                   </div>
@@ -1418,7 +1418,9 @@
                     <text class="donut-center-text-label" x="100" y="90" id="donutLabel">
                       aylık gelir
                     </text>
-                    <text class="donut-center-text-value" x="100" y="108" id="donutValue">¥ 0</text>
+                    <text class="donut-center-text-value" x="100" y="108" id="donutValue">
+                      TL 0
+                    </text>
                   </g>
                 </svg>
               </div>
@@ -1432,8 +1434,8 @@
                     </span>
                     <span class="budget-card-badge" id="badgeNeeds">50%</span>
                   </div>
-                  <div class="budget-card-amount" id="amtNeeds">¥ 0</div>
-                  <div class="budget-card-sub" id="subNeeds">yıllık ¥ 0</div>
+                  <div class="budget-card-amount" id="amtNeeds">TL 0</div>
+                  <div class="budget-card-sub" id="subNeeds">yıllık TL 0</div>
                   <div class="budget-card-examples">
                     Kira · Yemek Hizmetleri · Ulaşım · Su ve elektrik · Tıbbi bakım
                   </div>
@@ -1450,8 +1452,8 @@
                     </span>
                     <span class="budget-card-badge" id="badgeWants">30%</span>
                   </div>
-                  <div class="budget-card-amount" id="amtWants">¥ 0</div>
-                  <div class="budget-card-sub" id="subWants">yıllık ¥ 0</div>
+                  <div class="budget-card-amount" id="amtWants">TL 0</div>
+                  <div class="budget-card-sub" id="subWants">yıllık TL 0</div>
                   <div class="budget-card-examples">
                     Eğlence · Alışveriş · Seyahat · Abonelikler · Restoranlar
                   </div>
@@ -1468,8 +1470,8 @@
                     </span>
                     <span class="budget-card-badge" id="badgeSavings">20%</span>
                   </div>
-                  <div class="budget-card-amount" id="amtSavings">¥ 0</div>
-                  <div class="budget-card-sub" id="subSavings">yıllık ¥ 0</div>
+                  <div class="budget-card-amount" id="amtSavings">TL 0</div>
+                  <div class="budget-card-sub" id="subSavings">yıllık TL 0</div>
                   <div class="budget-card-examples">
                     Acil Durum Fonu · Yatırımlar · Geri Ödemeler · Emeklilik Tasarrufları
                   </div>
@@ -1485,15 +1487,15 @@
             <div id="status" class="status"></div>
             <div id="stats" class="stats show">
               <div class="stat-item">
-                <span class="stat-value" id="statMonthly">¥ 0</span>
+                <span class="stat-value" id="statMonthly">TL 0</span>
                 <span class="stat-label">aylık gelir</span>
               </div>
               <div class="stat-item">
-                <span class="stat-value" id="statAnnual">¥ 0</span>
+                <span class="stat-value" id="statAnnual">TL 0</span>
                 <span class="stat-label">yıllık gelir</span>
               </div>
               <div class="stat-item">
-                <span class="stat-value" id="statDaily">¥ 0</span>
+                <span class="stat-value" id="statDaily">TL 0</span>
                 <span class="stat-label">Günlük ortalama</span>
               </div>
             </div>
@@ -1555,16 +1557,16 @@
       var period = "monthly"; // 'monthly' | 'annual'
 
       var CURRENCY_SYMBOLS = {
-        CNY: "¥",
+        CNY: "TL ",
         USD: "$",
         EUR: "€",
         GBP: "£",
-        JPY: "¥",
+        JPY: "TL ",
         HKD: "HK$"
       };
 
       function getCurrencySymbol() {
-        return CURRENCY_SYMBOLS[currencySelectEl.value] || "¥";
+        return CURRENCY_SYMBOLS[currencySelectEl.value] || "TL ";
       }
 
       function fmt(num) {

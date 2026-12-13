@@ -1059,7 +1059,7 @@ telefon:XXX-XXXX-XXXX"
                 <div class="totals-section">
                   <div class="total-line">
                     <span>Ara toplam:</span>
-                    <span id="previewSubtotal">¥0.00</span>
+                    <span id="previewSubtotal">TL 0.00</span>
                   </div>
                   <div class="total-line" id="previewTaxRow" style="display: none">
                     <span>
@@ -1067,11 +1067,11 @@ telefon:XXX-XXXX-XXXX"
                       <span id="previewTaxRate">0</span>
                       %):
                     </span>
-                    <span id="previewTax">¥0.00</span>
+                    <span id="previewTax">TL 0.00</span>
                   </div>
                   <div class="total-line grand-total">
                     <span>toplam:</span>
-                    <span id="previewTotal">¥0.00</span>
+                    <span id="previewTotal">TL 0.00</span>
                   </div>
                 </div>
                 <div class="payment-section">
@@ -1081,11 +1081,11 @@ telefon:XXX-XXXX-XXXX"
                   </div>
                   <div class="total-line" id="previewPaidRow" style="display: none">
                     <span>Gerçek makbuz:</span>
-                    <span id="previewPaid">¥0.00</span>
+                    <span id="previewPaid">TL 0.00</span>
                   </div>
                   <div class="total-line" id="previewChangeRow" style="display: none">
                     <span>değişiklik:</span>
-                    <span id="previewChange">¥0.00</span>
+                    <span id="previewChange">TL 0.00</span>
                   </div>
                 </div>
                 <div class="receipt-footer">
@@ -1253,7 +1253,7 @@ telefon:XXX-XXXX-XXXX"
 
         var totalSpan = document.createElement("span");
         totalSpan.className = "item-total";
-        totalSpan.textContent = "¥" + total;
+        totalSpan.textContent = "TL " + total;
 
         var removeBtn = document.createElement("button");
         removeBtn.className = "btn btn-remove";
@@ -1314,7 +1314,7 @@ telefon:XXX-XXXX-XXXX"
 
         var priceSpan = document.createElement("span");
         priceSpan.className = "item-price";
-        priceSpan.textContent = "¥" + total;
+        priceSpan.textContent = "TL " + total;
 
         line.appendChild(nameSpan);
         line.appendChild(qtySpan);
@@ -1354,18 +1354,18 @@ telefon:XXX-XXXX-XXXX"
 
         // Totals
         var totals = calculateTotals();
-        document.getElementById("previewSubtotal").textContent = "¥" + totals.subtotal.toFixed(2);
+        document.getElementById("previewSubtotal").textContent = "TL " + totals.subtotal.toFixed(2);
 
         var taxRow = document.getElementById("previewTaxRow");
         if (totals.taxEnabled) {
           taxRow.style.display = "flex";
           document.getElementById("previewTaxRate").textContent = totals.taxRate;
-          document.getElementById("previewTax").textContent = "¥" + totals.tax.toFixed(2);
+          document.getElementById("previewTax").textContent = "TL " + totals.tax.toFixed(2);
         } else {
           taxRow.style.display = "none";
         }
 
-        document.getElementById("previewTotal").textContent = "¥" + totals.total.toFixed(2);
+        document.getElementById("previewTotal").textContent = "TL " + totals.total.toFixed(2);
 
         // Payment
         var paymentLabels = {
@@ -1385,12 +1385,12 @@ telefon:XXX-XXXX-XXXX"
 
         if (amountPaid > 0) {
           paidRow.style.display = "flex";
-          document.getElementById("previewPaid").textContent = "¥" + amountPaid.toFixed(2);
+          document.getElementById("previewPaid").textContent = "TL " + amountPaid.toFixed(2);
 
           if (amountPaid >= totals.total) {
             changeRow.style.display = "flex";
             document.getElementById("previewChange").textContent =
-              "¥" + (amountPaid - totals.total).toFixed(2);
+              "TL " + (amountPaid - totals.total).toFixed(2);
           } else {
             changeRow.style.display = "none";
           }

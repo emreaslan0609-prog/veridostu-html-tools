@@ -618,7 +618,7 @@
 
         <div class="result-card" id="resultCard" style="display: none">
           <div class="result-label">Ödenecek dava ücretleri</div>
-          <div class="result-value" id="resultFee">¥ 0</div>
+          <div class="result-value" id="resultFee">TL 0</div>
           <div class="result-note" id="resultNote">
             "Dava Harçlarının Ödenmesine İlişkin Tedbirler"e göre hesaplanmıştır.
           </div>
@@ -720,12 +720,12 @@
         if (caseType === "property" || caseType === "ip") {
           const amount = parseFloat(document.getElementById("amount").value) || 0;
           fee = calculatePropertyFee(amount);
-          breakdown.push({ label: "标的额", value: "¥ " + amount.toLocaleString() });
-          breakdown.push({ label: "案件受理费", value: "¥ " + Math.round(fee).toLocaleString() });
+          breakdown.push({ label: "标的额", value: "TL  " + amount.toLocaleString() });
+          breakdown.push({ label: "案件受理费", value: "TL  " + Math.round(fee).toLocaleString() });
           note = "财产案件按标的额比例计算";
         } else if (caseType === "divorce") {
           fee = 300; // 基础离婚案件费
-          breakdown.push({ label: "离婚案件基础费", value: "¥ 300" });
+          breakdown.push({ label: "离婚案件基础费", value: "TL  300" });
 
           const hasProperty = document.getElementById("divorceProperty").value === "yes";
           if (hasProperty) {
@@ -735,32 +735,33 @@
               fee += extraFee;
               breakdown.push({
                 label: "财产分割金额",
-                value: "¥ " + propertyAmount.toLocaleString()
+                value: "TL  " + propertyAmount.toLocaleString()
               });
               breakdown.push({
                 label: "超过20万部分费用",
-                value: "¥ " + Math.round(extraFee).toLocaleString()
+                value: "TL  " + Math.round(extraFee).toLocaleString()
               });
             }
           }
           note = "涉及财产分割，超过20万元部分按0.5%加收";
         } else if (caseType === "labor") {
           fee = 10;
-          breakdown.push({ label: "劳动争议案件费", value: "¥ 10" });
+          breakdown.push({ label: "劳动争议案件费", value: "TL  10" });
           note = "劳动争议案件每件10元";
         } else if (caseType === "admin") {
           fee = 50;
-          breakdown.push({ label: "行政案件费", value: "¥ 50" });
+          breakdown.push({ label: "行政案件费", value: "TL  50" });
           note = "行政案件每件50元";
         } else {
           fee = 100;
-          breakdown.push({ label: "其他非财产案件", value: "¥ 100" });
+          breakdown.push({ label: "其他非财产案件", value: "TL  100" });
           note = "其他非财产案件每件50-100元";
         }
 
         // Show result
         document.getElementById("resultCard").style.display = "block";
-        document.getElementById("resultFee").textContent = "¥ " + Math.round(fee).toLocaleString();
+        document.getElementById("resultFee").textContent =
+          "TL  " + Math.round(fee).toLocaleString();
         document.getElementById("resultNote").textContent = note;
 
         // Show breakdown
@@ -780,7 +781,7 @@
         ${breakdownHtml}
         <div class="breakdown-row" style="font-weight:600;color:var(--color-accent-cyan)">
           <span class="breakdown-label">合计</span>
-          <span class="breakdown-value">¥ ${Math.round(fee).toLocaleString()}</span>
+          <span class="breakdown-value">TL  ${Math.round(fee).toLocaleString()}</span>
         </div>
       `;
       }

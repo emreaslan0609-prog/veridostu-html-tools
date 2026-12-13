@@ -672,11 +672,11 @@
               <div class="summary-label">Öğe sayısını karşılaştır</div>
             </div>
             <div class="summary-item">
-              <div class="summary-value" id="avgPrice">¥0</div>
+              <div class="summary-value" id="avgPrice">TL 0</div>
               <div class="summary-label">ortalama fiyat</div>
             </div>
             <div class="summary-item">
-              <div class="summary-value" id="maxSavings">¥0</div>
+              <div class="summary-value" id="maxSavings">TL 0</div>
               <div class="summary-label">En büyük teklif</div>
             </div>
             <div class="summary-item">
@@ -687,7 +687,9 @@
         </div>
 
         <footer>
-          <a href="https://github.com/nicexe/html-tools" target="_blank">GitHub</a>
+          <a href="https://github.com/emreaslan0609-prog/veridostu-html-tools" target="_blank">
+            GitHub
+          </a>
         </footer>
       </div>
     </div>
@@ -787,14 +789,14 @@
             <div class="item-details">
               <div class="detail-row">
                 <span class="detail-label">原价</span>
-                <span class="detail-value">¥${item.originalPrice.toFixed(2)}</span>
+                <span class="detail-value">TL ${item.originalPrice.toFixed(2)}</span>
               </div>
               ${
                 item.discount > 0
                   ? `
                 <div class="detail-row">
                   <span class="detail-label">折扣 (${item.discount}%)</span>
-                  <span class="detail-value savings">-¥${item.discountAmount.toFixed(2)}</span>
+                  <span class="detail-value savings">-TL ${item.discountAmount.toFixed(2)}</span>
                 </div>
               `
                   : ""
@@ -804,7 +806,7 @@
                   ? `
                 <div class="detail-row">
                   <span class="detail-label">运费</span>
-                  <span class="detail-value">+¥${item.shipping.toFixed(2)}</span>
+                  <span class="detail-value">+TL ${item.shipping.toFixed(2)}</span>
                 </div>
               `
                   : ""
@@ -812,7 +814,7 @@
               <hr style="border:1px solid var(--border-subtle);margin:.5rem 0">
               <div class="detail-row">
                 <span class="detail-label">实付金额</span>
-                <span class="detail-value final-price">¥${item.finalPrice.toFixed(2)}</span>
+                <span class="detail-value final-price">TL ${item.finalPrice.toFixed(2)}</span>
               </div>
             </div>
           </div>
@@ -840,8 +842,8 @@
         );
 
         document.getElementById("totalItems").textContent = totalItems;
-        document.getElementById("avgPrice").textContent = "¥" + avgPrice.toFixed(2);
-        document.getElementById("maxSavings").textContent = "¥" + maxSavings.toFixed(2);
+        document.getElementById("avgPrice").textContent = "TL " + avgPrice.toFixed(2);
+        document.getElementById("maxSavings").textContent = "TL " + maxSavings.toFixed(2);
         document.getElementById("bestDeal").textContent = bestDeal.name;
       }
 

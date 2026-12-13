@@ -790,19 +790,19 @@
 
           <div class="summary">
             <div class="summary-card">
-              <div class="summary-value" id="dailySalary">¥454.55</div>
+              <div class="summary-value" id="dailySalary">TL 454.55</div>
               <div class="summary-label">günlük maaş</div>
             </div>
             <div class="summary-card">
-              <div class="summary-value" id="hourlySalary">¥56.82</div>
+              <div class="summary-value" id="hourlySalary">TL 56.82</div>
               <div class="summary-label">Saatlik ücret</div>
             </div>
             <div class="summary-card">
-              <div class="summary-value" id="overtimePay">¥0</div>
+              <div class="summary-value" id="overtimePay">TL 0</div>
               <div class="summary-label">Fazla mesai ücreti (o gün)</div>
             </div>
             <div class="summary-card">
-              <div class="summary-value" id="totalDailyPay">¥454.55</div>
+              <div class="summary-value" id="totalDailyPay">TL 454.55</div>
               <div class="summary-label">Günlük toplam gelir</div>
             </div>
           </div>
@@ -926,10 +926,10 @@
         var overtimePay = (overtimeMinutes / 60) * hourlySalary * overtimeRate;
         var totalDailyPay = dailySalary + overtimePay;
 
-        document.getElementById("dailySalary").textContent = "¥" + dailySalary.toFixed(2);
-        document.getElementById("hourlySalary").textContent = "¥" + hourlySalary.toFixed(2);
-        document.getElementById("overtimePay").textContent = "¥" + overtimePay.toFixed(2);
-        document.getElementById("totalDailyPay").textContent = "¥" + totalDailyPay.toFixed(2);
+        document.getElementById("dailySalary").textContent = "TL " + dailySalary.toFixed(2);
+        document.getElementById("hourlySalary").textContent = "TL " + hourlySalary.toFixed(2);
+        document.getElementById("overtimePay").textContent = "TL " + overtimePay.toFixed(2);
+        document.getElementById("totalDailyPay").textContent = "TL " + totalDailyPay.toFixed(2);
 
         // Weekly/Monthly stats
         var weekDays = parseInt(weekDaysEl.value) || 5;

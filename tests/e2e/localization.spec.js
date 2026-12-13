@@ -48,7 +48,7 @@ test('Veridostu homepage fits desktop and mobile and links to the owned reposito
     );
     await expect(page.locator('.tool-card').first()).toBeVisible();
     expect(
-      await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)
+      await page.evaluate(() => document.documentElement.scrollWidth <= globalThis.innerWidth + 1)
     ).toBe(true);
     await page.screenshot({ path: `screenshots/veridostu-home-${name}.png` });
   }

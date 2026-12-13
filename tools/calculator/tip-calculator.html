@@ -491,7 +491,7 @@
             <div>
               <label class="field-label" for="bill"><span>fatura tutarı</span></label>
               <div class="amount-box">
-                <span class="sign">¥</span>
+                <span class="sign">TL</span>
                 <input
                   type="number"
                   id="bill"
@@ -556,23 +556,23 @@
           <div class="result" role="status" aria-live="polite">
             <div class="result-hero">
               <div class="cap">Her insan başa çıkabilir</div>
-              <div class="big" id="perPerson">¥0.00</div>
+              <div class="big" id="perPerson">TL 0.00</div>
             </div>
             <div class="breakdown">
               <div class="b-row">
                 <span>fatura tutarı</span>
-                <span class="v" id="rBill">¥0.00</span>
+                <span class="v" id="rBill">TL 0.00</span>
               </div>
               <div class="b-row">
                 <span>
                   bahşiş
                   <span id="rPctTag">· 15%</span>
                 </span>
-                <span class="v" id="rTip">¥0.00</span>
+                <span class="v" id="rTip">TL 0.00</span>
               </div>
               <div class="b-row total">
                 <span>toplam ödeme</span>
-                <span class="v" id="rTotal">¥0.00</span>
+                <span class="v" id="rTotal">TL 0.00</span>
               </div>
             </div>
           </div>
@@ -621,7 +621,7 @@
           return document.getElementById(id);
         };
         var fmt = function (n) {
-          return "¥" + (Math.round(n * 100) / 100).toFixed(2);
+          return "TL " + (Math.round(n * 100) / 100).toFixed(2);
         };
 
         function render() {

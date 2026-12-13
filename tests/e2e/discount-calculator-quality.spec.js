@@ -31,8 +31,8 @@ test('discount calculator uses Chinese discount notation and calculates the fina
 
   await expect(eightyPercentButton).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#discountRate')).toHaveText('80%');
-  await expect(page.locator('#finalPrice')).toHaveText('¥80.00');
-  await expect(page.locator('#savedAmount')).toHaveText(tr('节省 ¥20.00'));
+  await expect(page.locator('#finalPrice')).toHaveText('TL 80.00');
+  await expect(page.locator('#savedAmount')).toHaveText(tr('节省 TL 20.00'));
   await expect(page.locator('#actualDiscount')).toHaveText('8');
   await expect(page.locator('#compareList')).toContainText(tr('9.5折'));
   await expect(page.locator('#compareList')).toContainText(tr('8折'));
@@ -41,7 +41,7 @@ test('discount calculator uses Chinese discount notation and calculates the fina
 
   await customDiscount.fill('100');
   await expect(page.locator('#discountRate')).toHaveText('100%');
-  await expect(page.locator('#finalPrice')).toHaveText('¥100.00');
+  await expect(page.locator('#finalPrice')).toHaveText('TL 100.00');
   await expect(page.locator('#actualDiscount')).toHaveText('10');
   await expect(discountGroup.locator('[aria-pressed="true"]')).toHaveCount(0);
 
@@ -50,7 +50,7 @@ test('discount calculator uses Chinese discount notation and calculates the fina
   await expect(
     page.getByRole('alert').filter({ hasText: tr('请输入大于或等于 0 的原价') })
   ).toBeVisible();
-  await expect(page.locator('#finalPrice')).not.toHaveText('¥-100.00');
+  await expect(page.locator('#finalPrice')).not.toHaveText('TL -100.00');
 
   await customDiscount.fill('101');
   await expect(customDiscount).toHaveAttribute('aria-invalid', 'true');

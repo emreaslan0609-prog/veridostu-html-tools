@@ -585,15 +585,15 @@
 
         <div class="summary-grid">
           <div class="summary-item income">
-            <div class="value" id="totalIncome">¥0</div>
+            <div class="value" id="totalIncome">TL 0</div>
             <div class="label">toplam gelir</div>
           </div>
           <div class="summary-item expense">
-            <div class="value" id="totalExpense">¥0</div>
+            <div class="value" id="totalExpense">TL 0</div>
             <div class="label">toplam harcama</div>
           </div>
           <div class="summary-item balance">
-            <div class="value" id="balance">¥0</div>
+            <div class="value" id="balance">TL 0</div>
             <div class="label">denge</div>
           </div>
         </div>
@@ -877,7 +877,7 @@
 
         const balance = totalIncome - totalExpense - totalSaving;
 
-        const fmt = (n) => "¥" + n.toLocaleString("zh-CN");
+        const fmt = (n) => "TL " + n.toLocaleString("zh-CN");
 
         document.getElementById("totalIncome").textContent = fmt(totalIncome);
         document.getElementById("totalExpense").textContent = fmt(totalExpense);

@@ -733,7 +733,7 @@
             <div class="summary-card">
               <div class="summary-grid">
                 <div class="summary-item">
-                  <div class="summary-value" id="totalCoverage">¥0</div>
+                  <div class="summary-value" id="totalCoverage">TL 0</div>
                   <div class="summary-label">Önerilen toplam garanti edilen tutar</div>
                 </div>
                 <div class="summary-item">
@@ -741,7 +741,7 @@
                   <div class="summary-label">İşaretlenen öğeler</div>
                 </div>
                 <div class="summary-item">
-                  <div class="summary-value" id="estimatedPremium">¥0</div>
+                  <div class="summary-value" id="estimatedPremium">TL 0</div>
                   <div class="summary-label">Tahmini prim</div>
                 </div>
               </div>
@@ -978,7 +978,7 @@
 
           const amountDiv = document.createElement("div");
           amountDiv.className = "checklist-amount";
-          amountDiv.textContent = "建议保额: ¥" + formatNumber(amount);
+          amountDiv.textContent = "建议保额: TL " + formatNumber(amount);
 
           info.appendChild(title);
           info.appendChild(desc);
@@ -1024,7 +1024,7 @@
           }
         });
 
-        document.getElementById("totalCoverage").textContent = "¥" + formatNumber(totalCoverage);
+        document.getElementById("totalCoverage").textContent = "TL " + formatNumber(totalCoverage);
         document.getElementById("checkedCount").textContent =
           checkedCount + "/" + insuranceItems.length;
 
@@ -1041,7 +1041,7 @@
           totalCoverage * basePremiumRate * (duration / 7) * travelers
         );
         document.getElementById("estimatedPremium").textContent =
-          "¥" + formatNumber(estimatedPremium);
+          "TL " + formatNumber(estimatedPremium);
 
         saveState();
       }
@@ -1091,7 +1091,7 @@
         let text = "旅行保险清单\n";
         text += "================\n";
         text += "行程天数: " + duration + " 天\n";
-        text += "行程费用: ¥" + formatNumber(tripCost) + "\n";
+        text += "行程费用: TL " + formatNumber(tripCost) + "\n";
         text += "目的地: " + destNames[destination] + "\n\n";
 
         text += "已选保险项目:\n";
@@ -1104,7 +1104,7 @@
             if (item.useTripCost) {
               amount = parseFloat(tripCost) * (item.costMultiplier || 1);
             }
-            text += "✓ " + item.name + " - 建议保额: ¥" + formatNumber(amount) + "\n";
+            text += "✓ " + item.name + " - 建议保额: TL " + formatNumber(amount) + "\n";
             text += "  " + item.desc + "\n\n";
           }
         });

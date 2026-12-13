@@ -546,7 +546,7 @@
           <h3>Hesaplama sonucu</h3>
           <div class="result-row">
             <span class="result-label">orijinal fiyat</span>
-            <span class="result-value" id="resultOriginal">¥0.00</span>
+            <span class="result-value" id="resultOriginal">TL 0.00</span>
           </div>
           <div class="result-row">
             <span class="result-label">İndirim</span>
@@ -554,11 +554,11 @@
           </div>
           <div class="result-row">
             <span class="result-label">Alınan fiyat</span>
-            <span class="result-value highlight" id="resultFinal">¥0.00</span>
+            <span class="result-value highlight" id="resultFinal">TL 0.00</span>
           </div>
           <div class="result-row">
             <span class="result-label">Kaydedilen tutar</span>
-            <span class="result-value savings" id="resultSavings">¥0.00</span>
+            <span class="result-value savings" id="resultSavings">TL 0.00</span>
           </div>
           <div class="result-row">
             <span class="result-label">Tasarruf oranı</span>
@@ -660,10 +660,10 @@
         savings = original - final;
         savingsPercent = original > 0 ? (savings / original) * 100 : 0;
 
-        document.getElementById("resultOriginal").textContent = "¥" + original.toFixed(2);
+        document.getElementById("resultOriginal").textContent = "TL " + original.toFixed(2);
         document.getElementById("resultDiscount").textContent = (discount / 10).toFixed(1) + "折";
-        document.getElementById("resultFinal").textContent = "¥" + final.toFixed(2);
-        document.getElementById("resultSavings").textContent = "¥" + savings.toFixed(2);
+        document.getElementById("resultFinal").textContent = "TL " + final.toFixed(2);
+        document.getElementById("resultSavings").textContent = "TL " + savings.toFixed(2);
         document.getElementById("resultSavingsPercent").textContent =
           savingsPercent.toFixed(1) + "%";
       };

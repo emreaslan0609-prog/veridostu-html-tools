@@ -893,7 +893,7 @@
               <div style="margin-bottom: 8px; color: var(--color-text-secondary)">
                 Kullanılmayan yıllık izinlere ilişkin ücret tazminatı
               </div>
-              <div class="value" id="compensationValue">¥0</div>
+              <div class="value" id="compensationValue">TL 0</div>
               <div class="info-note">
                 💡 Yönetmeliklere göre işveren, çalışanın rızasıyla yıllık izin düzenlemediği veya
                 kullanılması gereken gün sayısından daha az yıllık izin düzenlemesi durumunda,
@@ -1119,10 +1119,10 @@
             details.push({ label: "未休年假", value: unusedDays + " 天", highlight: true });
 
             if (monthlySalary > 0) {
-              details.push({ label: "日工资", value: "¥" + dailySalary.toFixed(2) });
+              details.push({ label: "日工资", value: "TL " + dailySalary.toFixed(2) });
               showCompensation = true;
               document.getElementById("compensationValue").textContent =
-                "¥" + compensation.toFixed(2);
+                "TL " + compensation.toFixed(2);
             }
             break;
           }

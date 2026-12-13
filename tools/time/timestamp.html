@@ -1142,7 +1142,7 @@
       // Date Formatters
       // ============================================
       function formatDate(date) {
-        return date.toLocaleString("zh-CN", {
+        return date.toLocaleString("tr-TR", {
           year: "numeric",
           month: "2-digit",
           day: "2-digit",
@@ -1155,7 +1155,7 @@
 
       function formatUtc(date) {
         return (
-          date.toLocaleString("zh-CN", {
+          date.toLocaleString("tr-TR", {
             year: "numeric",
             month: "2-digit",
             day: "2-digit",
@@ -1183,20 +1183,20 @@
 
         var result;
         if (years > 0) {
-          result = years + " 年";
+          result = years + " yıl";
         } else if (months > 0) {
-          result = months + " 个月";
+          result = months + " ay";
         } else if (days > 0) {
-          result = days + " 天";
+          result = days + " gün";
         } else if (hours > 0) {
-          result = hours + " 小时";
+          result = hours + " saat";
         } else if (minutes > 0) {
-          result = minutes + " 分钟";
+          result = minutes + " dakika";
         } else {
-          result = seconds + " 秒";
+          result = seconds + " saniye";
         }
 
-        return isFuture ? result + "后" : result + "前";
+        return isFuture ? result + "sonra" : result + "önce";
       }
 
       // ============================================
@@ -1205,14 +1205,14 @@
       function convertTimestamp() {
         var input = tsInputEl.value.trim();
         if (!input) {
-          showStatus(tsStatusEl, "请输入时间戳", "error");
+          showStatus(tsStatusEl, "Zaman damgası girin", "error");
           tsResultEl.style.display = "none";
           return;
         }
 
         var ts = parseInt(input, 10);
         if (isNaN(ts)) {
-          showStatus(tsStatusEl, "无效的时间戳", "error");
+          showStatus(tsStatusEl, "Geçersiz zaman damgası", "error");
           tsResultEl.style.display = "none";
           return;
         }
@@ -1224,7 +1224,7 @@
 
         var date = new Date(ts);
         if (isNaN(date.getTime())) {
-          showStatus(tsStatusEl, "无效的时间戳", "error");
+          showStatus(tsStatusEl, "Geçersiz zaman damgası", "error");
           tsResultEl.style.display = "none";
           return;
         }
@@ -1235,20 +1235,20 @@
         document.getElementById("resultRelative").textContent = relativeTime(date);
 
         tsResultEl.style.display = "table";
-        showStatus(tsStatusEl, "转换成功", "success");
+        showStatus(tsStatusEl, "Dönüşüm tamamlandı", "success");
       }
 
       function convertDate() {
         var input = dateInputEl.value;
         if (!input) {
-          showStatus(dateStatusEl, "请选择日期时间", "error");
+          showStatus(dateStatusEl, "Tarih ve saat seçin", "error");
           dateResultEl.style.display = "none";
           return;
         }
 
         var date = new Date(input);
         if (isNaN(date.getTime())) {
-          showStatus(dateStatusEl, "无效的日期", "error");
+          showStatus(dateStatusEl, "Geçersiz tarih", "error");
           dateResultEl.style.display = "none";
           return;
         }
@@ -1260,7 +1260,7 @@
         document.getElementById("resultMillis").textContent = ms;
 
         dateResultEl.style.display = "table";
-        showStatus(dateStatusEl, "转换成功", "success");
+        showStatus(dateStatusEl, "Dönüşüm tamamlandı", "success");
       }
 
       function showStatus(el, msg, type) {
