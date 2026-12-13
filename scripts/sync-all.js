@@ -770,7 +770,11 @@ function updateManifest(toolCount) {
   const updated = JSON.stringify(manifest, null, 2) + '\n';
   if (updated === original) return false;
   fs.writeFileSync(MANIFEST_JSON, updated);
-  execFileSync(process.execPath, [path.join(ROOT_DIR, 'node_modules/prettier/bin/prettier.cjs'), '--write', MANIFEST_JSON], { stdio: 'pipe' });
+  execFileSync(
+    process.execPath,
+    [path.join(ROOT_DIR, 'node_modules/prettier/bin/prettier.cjs'), '--write', MANIFEST_JSON],
+    { stdio: 'pipe' }
+  );
   return true;
 }
 
